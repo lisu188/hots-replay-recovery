@@ -1,0 +1,78 @@
+{
+  "format": "opening-hidden-bit-observation-v1",
+  "observed_local_date": "2026-11-28",
+  "tools": {
+    "opening_hidden_bit.py": "a638111c50478c280687ee60c1bbfb282901ce82486e725e8ebb5e897e8289ab",
+    "test_opening_hidden_bit.py": "264d2954dc27b06fd40e187881309b2c3e57c7c65e591312ccd8fa29e156dd7f"
+  },
+  "inputs": {
+    "exe_sha256": "efdf5a2f13dfe4f66a63f525f4d4ae3c953064232c60da74b4e6540aa534dca9",
+    "static_text_sha256": "3ef739d3cda2f8c592fcbeb3a2fdb690224458c13916f1abc8d525191a32df83",
+    "gateorder_map_sha256": "bda7aafd1d63c77b3b4d29ff2afee96da09a3104b54b4a1d625bb299607d9008",
+    "candidate_map_sha256": "fa349ed928b649ea203133237999e8d4202a6e13b328224619eb1399cff23d6c",
+    "parent_private_ledger_sha256": "fc02a41fdbf87bbc62cb29ec78ae11fc7476c2936a6574cfc7bbd171ab0d5d24"
+  },
+  "receipt": {
+    "native": {
+      "code_windows": 17,
+      "call_edges": 20,
+      "hide_callers": 7,
+      "unhide_callers": 6,
+      "hidden_state": 10,
+      "unitsetstate_native_index": 1501,
+      "placement_flags": [
+        "UnitNoCreate",
+        "PointHidden",
+        "HeightOffset",
+        "HeightAbsolute",
+        "UnitHidden",
+        "ForcePlacement",
+        "DeferModelLoad",
+        "CameraLockSource",
+        "NoDoodadFootprint",
+        "CameraHidden",
+        "NoSoundEmitters",
+        "DisableNoFlyZone",
+        "ForceOcclusionHide",
+        "SoundFogVisible"
+      ]
+    },
+    "placements": {
+      "object_units": 165,
+      "flags": [
+        "ForcePlacement=1"
+      ],
+      "unit_hidden": 0
+    },
+    "scripts": {
+      "scripts": 24,
+      "allowed_uses": [
+        "nativelib.galaxy/libNtve_gf_ReplaceUnit/libNtve_gf_ShowHideUnit",
+        "nativelib.galaxy/libNtve_gf_ShowHideUnit/c_unitStateHidden",
+        "nativelib.galaxy/libNtve_gf_UnitIsHidden/c_unitStateHidden"
+      ]
+    },
+    "ledger": {
+      "rows": 172,
+      "known_96": 18,
+      "known_95": 154,
+      "prior_known_bits": 16186,
+      "known_bits": 16358,
+      "bit31_value": 0,
+      "parent_sha256": "fc02a41fdbf87bbc62cb29ec78ae11fc7476c2936a6574cfc7bbd171ab0d5d24",
+      "private_sha256": "2a118d87ed1664d69dfd60a83f28cd0168b4639065741ae2c84bae17ca48344d"
+    },
+    "remaining_conditions": [
+      "no counter hide from the order or effect paths at 0xbb8788, 0xbcbbcf or 0xbd350c before loop 64",
+      "no source-2 hide from the registered handler path at 0xc4ed78 before loop 64",
+      "no unmodeled native caller outside the whole-text rel32 scan (indirect dispatch excluded)"
+    ],
+    "first_sync_value_known": false
+  },
+  "repeat_identical": true,
+  "claims": {
+    "native_execution": false,
+    "first_sync_value_known": false,
+    "game_launched": false
+  }
+}

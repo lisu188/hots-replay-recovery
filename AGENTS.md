@@ -2388,3 +2388,16 @@ respect the 720-loop cooldown. Witnessed conditional identification, not a
 static catalog proof. Flags, m_sequence and target quest timing stay open, so
 the commands remain withheld from the sparse stream. Abathur's award (ordinal
 317) still lacks a native selector-1 witness: one local 98348 Abathur pick only.
+
+## Opening descriptor bit 31 resolved as hidden state - 2026-11-28
+
+Read docs/OPENING_HIDDEN_BIT.md and observations/opening-hidden-bit.json.
+Bit31 = hide counter +0x4c>0 or +0x3c/+0x41 bit4; hide 0x99e2b0 sources 1/2/
+counter, spatial update 0x9aa400 only on becoming hidden. UnitSetState Hidden=10
+(native 1501) uses source1. Placement UnitHidden (flag index4) -> request bit8 +
+source1; none of 165 placements has it (only ForcePlacement). Galaxy UnitCreate
+never sets request bit8; the 7 opening beacons use IgnorePlacement. No reachable
+script hide in 22 pinned libraries and both map scripts. Ledger 2a118d87...:
+18 slots 96/96, 154 slots 95/96 (bit29 left). Remaining: 3 counter paths in
+order/effect code, 1 source-2 registered-handler path, indirect dispatch.
+Loop-64 sync value still unknown.
