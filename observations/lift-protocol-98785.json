@@ -1,0 +1,202 @@
+{
+  "format": "lift-protocol-98785-observation-v1",
+  "observed_local_date": "2026-11-30",
+  "tools": {
+    "lift_protocol_98785.py": "03b3d8a4c5fc108e03b99238dcde0b86c43a8eb08fe15f2cad4dfc39066b7d25",
+    "test_lift_protocol_98785.py": "953d7093f39240ac7fe3c7a2feee9f43be877960f4af8d2b1d3d4c5d8ae2109b"
+  },
+  "inputs": {
+    "old_exe": {
+      "role": "original 98348 client restored from the Blizzard CDN (private path)",
+      "bytes": 53573840,
+      "sha256": "efdf5a2f13dfe4f66a63f525f4d4ae3c953064232c60da74b4e6540aa534dca9"
+    },
+    "new_exe": {
+      "role": "installed 98785 client, read-only",
+      "bytes": 53571792,
+      "sha256": "e85cd9bd26746c0404956ccd187595dc5abfcb2c1a12c3c27ea06396ce360255"
+    }
+  },
+  "receipt": {
+    "format": "hots-replay-protocol-lift-98348-to-98785-v1",
+    "executables": {
+      "old": {
+        "bytes": 53573840,
+        "sha256": "efdf5a2f13dfe4f66a63f525f4d4ae3c953064232c60da74b4e6540aa534dca9",
+        "file_version": "2.57.0.98348"
+      },
+      "new": {
+        "bytes": 53571792,
+        "sha256": "e85cd9bd26746c0404956ccd187595dc5abfcb2c1a12c3c27ea06396ce360255",
+        "file_version": "2.57.1.98785"
+      }
+    },
+    "native_schema_tables": [
+      {
+        "name": "native_main",
+        "bytes": 391633,
+        "sha256": "ce3b1f764575730f2c08c89eed73ea843ec4cc702b727c9577ca071ce610e741",
+        "types": 8330,
+        "identical": true,
+        "old_file_offset": 43169040,
+        "new_file_offset": 43169312,
+        "old_rva": "0x292c510",
+        "new_rva": "0x292c620",
+        "rva_delta": 272
+      },
+      {
+        "name": "native_second",
+        "bytes": 374767,
+        "sha256": "be18239cfccd7c70df267a1dad1cc1c6fa36589be4b37c386d458c3d69e3fed3",
+        "types": 7892,
+        "identical": true,
+        "old_file_offset": 44180528,
+        "new_file_offset": 44180800,
+        "old_rva": "0x2a23430",
+        "new_rva": "0x2a23540",
+        "rva_delta": 272
+      }
+    ],
+    "protocol_program": {
+      "bytes": 13744,
+      "sha256": "245aba71f1702e6bae480924df478c8479978e54c383dff4757eb40863932b2f",
+      "identical": true,
+      "old_rva": "0x27c6960",
+      "new_rva": "0x27c6a70",
+      "rva_delta": 272
+    },
+    "aligned_window": {
+      "old_rva": [
+        "0x27bde20",
+        "0x27cba10"
+      ],
+      "new_rva": [
+        "0x27bdf30",
+        "0x27cbb20"
+      ],
+      "words": 7038,
+      "identical": 4967,
+      "identical_text_pointers": 0,
+      "relocated_text_pointers": 2071,
+      "pointer_deltas": [
+        {
+          "delta": -13600,
+          "words": 1791
+        },
+        {
+          "delta": -12144,
+          "words": 66
+        },
+        {
+          "delta": -5792,
+          "words": 2
+        },
+        {
+          "delta": 208,
+          "words": 12
+        },
+        {
+          "delta": 2512,
+          "words": 39
+        },
+        {
+          "delta": 2864,
+          "words": 130
+        },
+        {
+          "delta": 4464,
+          "words": 31
+        }
+      ]
+    },
+    "accessor_table": {
+      "old_rva": "0x27becb0",
+      "new_rva": "0x27bedc0",
+      "words": 3989,
+      "identical": 2801,
+      "identical_text_pointers": 0,
+      "relocated_text_pointers": 1188,
+      "pointer_deltas": [
+        {
+          "delta": -13600,
+          "words": 1178
+        },
+        {
+          "delta": -12144,
+          "words": 10
+        }
+      ]
+    },
+    "replay_member_names": [
+      "replay.attributes.events",
+      "replay.details",
+      "replay.event.info",
+      "replay.game.events",
+      "replay.initData",
+      "replay.load.info",
+      "replay.local.battlelobby",
+      "replay.message.events",
+      "replay.resumable.events",
+      "replay.server.battlelobby",
+      "replay.smartcam.events",
+      "replay.sync.events",
+      "replay.sync.history",
+      "replay.tracker.events"
+    ],
+    "anchor_slots": {
+      "selection_payload_root": {
+        "old_rva": "0x27beb7c",
+        "new_rva": "0x27bec8c",
+        "value": 303
+      },
+      "setup_root": {
+        "old_rva": "0x27bec74",
+        "new_rva": "0x27bed84",
+        "value": 775
+      },
+      "map_mod_comparison_root": {
+        "old_rva": "0x27bec98",
+        "new_rva": "0x27beda8",
+        "value": 815
+      },
+      "tracker_born_root": {
+        "old_rva": "0x27c9f3c",
+        "new_rva": "0x27ca04c",
+        "value": 933
+      },
+      "tracker_init_root": {
+        "old_rva": "0x27c9f54",
+        "new_rva": "0x27ca064",
+        "value": 970
+      },
+      "game_event_id_enum": {
+        "old_rva": "0x27c9fac",
+        "new_rva": "0x27ca0bc",
+        "value": 138
+      }
+    },
+    "established": [
+      "native schema table bytes",
+      "replay protocol program bytes",
+      "aligned protocol window apart from relocated .text pointers",
+      "replay member names",
+      "root and enum anchor slots"
+    ],
+    "not_established": [
+      "pointer targets execute equivalent code",
+      "catalog or script data",
+      "map, mod and dependency handles or checksums",
+      "synchronization behaviour",
+      "native playback"
+    ],
+    "executables_loaded_or_run": false
+  },
+  "repeat_identical": true,
+  "claims": {
+    "executables_loaded_or_run": false,
+    "game_launched": false,
+    "native_playback": false,
+    "code_equivalence_established": false,
+    "catalog_delta_measured": false
+  }
+}

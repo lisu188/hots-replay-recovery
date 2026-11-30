@@ -2401,3 +2401,20 @@ script hide in 22 pinned libraries and both map scripts. Ledger 2a118d87...:
 18 slots 96/96, 154 slots 95/96 (bit29 left). Remaining: 3 counter paths in
 order/effect code, 1 source-2 registered-handler path, indirect dispatch.
 Loop-64 sync value still unknown.
+
+## Newest-client goal and replay protocol lift - 2026-11-30
+
+The user's goal is now TEN_GREYMANE compatibility with the newest client,
+2.57.1.98785 (Ribbit EU/US seqn 4160002, rechecked 2026-11-30). The
+offline-only constraint above still holds, so native playback stays
+unverifiable. Approved plan: measure the 98348->98785 lift in milestones
+(protocol, genuine public 98785 replays, local CASC/MNDX inventory, catalog
+and script delta, 98785 target profile, static code equivalence), then
+continue the frontier on the 98785 profile. Read docs/LIFT_PROTOCOL_98785.md
+and observations/lift-protocol-98785.json: both native schema tables
+(ce3b1f76..., be18239c...), the protocol program (245aba71...) and the
+56,304-byte protocol window are byte-identical apart from 2,071 relocated
+.text pointers (seven deltas); the 14 member names and six anchor slots are
+unchanged. The native codecs apply to 98785 replays through this receipt;
+their 98348 pins stay unchanged. Not established: code equivalence, catalog
+or script data, handles/checksums, synchronization, playback.
