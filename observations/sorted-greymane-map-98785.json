@@ -1,0 +1,204 @@
+{
+  "target_build": 98785,
+  "parent_sha256": "d40d0de0d6ba816e2d0cedb5ca04e5afe93ca2dd9759aa7f711273f284ebe519",
+  "parent_bytes": 2215779,
+  "candidate_sha256": "b758f7822374fd0bf90ff46e7f13ecfbdc50dedcda38baf7aa7399aa031c2301",
+  "candidate_bytes": 2216766,
+  "catalog_sha256": "9747189f1c71e3fa92b0ee8ab7f9ce582d208a46cfa8241da9ee16fdfe4046df",
+  "historical_catalog_sha256": "aaf264de6c3e31ce4bee1b1a5d658d695036393e4077e539630dd553698e9bbb",
+  "changed_member": "Base.StormData\\GameData\\HeroData.xml",
+  "unchanged_members": 72,
+  "choices": [
+    {
+      "talent": "GreymaneInnerBeastWolfheart",
+      "tier": 1,
+      "column": 1,
+      "index": 0,
+      "requires": []
+    },
+    {
+      "talent": "GreymaneGilneanCocktailPerfectAim",
+      "tier": 1,
+      "column": 2,
+      "index": 1,
+      "requires": []
+    },
+    {
+      "talent": "GreymaneInnerBeastViciousness",
+      "tier": 1,
+      "column": 3,
+      "index": 2,
+      "requires": []
+    },
+    {
+      "talent": "GreymaneDarkflightThickSkin",
+      "tier": 2,
+      "column": 1,
+      "index": 3,
+      "requires": []
+    },
+    {
+      "talent": "GreymaneDisengageEyesInTheDark",
+      "tier": 2,
+      "column": 2,
+      "index": 4,
+      "requires": []
+    },
+    {
+      "talent": "GreymaneInnerBeastInsatiable",
+      "tier": 2,
+      "column": 3,
+      "index": 5,
+      "requires": []
+    },
+    {
+      "talent": "GreymaneGilneanCocktailDraughtOverflow",
+      "tier": 2,
+      "column": 4,
+      "index": 6,
+      "requires": []
+    },
+    {
+      "talent": "GreymaneWorgenFormQuicksilverBullets",
+      "tier": 3,
+      "column": 1,
+      "index": 7,
+      "requires": []
+    },
+    {
+      "talent": "GreymaneGilneanCocktailIncendiaryElixir",
+      "tier": 3,
+      "column": 2,
+      "index": 8,
+      "requires": []
+    },
+    {
+      "talent": "GreymaneWizenedDuelist",
+      "tier": 3,
+      "column": 3,
+      "index": 9,
+      "requires": []
+    },
+    {
+      "talent": "GreymaneHeroicAbilityGoForTheThroat",
+      "tier": 4,
+      "column": 1,
+      "index": 10,
+      "requires": []
+    },
+    {
+      "talent": "GreymaneHeroicAbilityCursedBullet",
+      "tier": 4,
+      "column": 2,
+      "index": 11,
+      "requires": []
+    },
+    {
+      "talent": "GreymaneDarkflightDisengageRunningWild",
+      "tier": 5,
+      "column": 1,
+      "index": 12,
+      "requires": []
+    },
+    {
+      "talent": "GreymaneRazorSwipeUnfetteredAssault",
+      "tier": 5,
+      "column": 2,
+      "index": 13,
+      "requires": []
+    },
+    {
+      "talent": "GreymaneInnerBeastOnTheProwl",
+      "tier": 5,
+      "column": 3,
+      "index": 14,
+      "requires": []
+    },
+    {
+      "talent": "GreymaneEagerWolf",
+      "tier": 6,
+      "column": 1,
+      "index": 15,
+      "requires": []
+    },
+    {
+      "talent": "GreymaneLordofHisPack",
+      "tier": 6,
+      "column": 2,
+      "index": 16,
+      "requires": []
+    },
+    {
+      "talent": "GreymaneWorgenFormAlphaKiller",
+      "tier": 6,
+      "column": 3,
+      "index": 17,
+      "requires": []
+    },
+    {
+      "talent": "GreymaneGoForTheThroatUnleashed",
+      "tier": 7,
+      "column": 1,
+      "index": 18,
+      "requires": [
+        "GreymaneHeroicAbilityGoForTheThroat"
+      ]
+    },
+    {
+      "talent": "GreymaneCursedBulletGilneanRoulette",
+      "tier": 7,
+      "column": 2,
+      "index": 19,
+      "requires": [
+        "GreymaneHeroicAbilityCursedBullet"
+      ]
+    },
+    {
+      "talent": "GreymaneHuntersBlunderbuss",
+      "tier": 7,
+      "column": 3,
+      "index": 20,
+      "requires": []
+    },
+    {
+      "talent": "GreymaneToothAndClaw",
+      "tier": 7,
+      "column": 4,
+      "index": 21,
+      "requires": []
+    }
+  ],
+  "parent_checks": {
+    "content_members": 73,
+    "live_blocks": 75,
+    "raw_table_results": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "native_member_flags": {
+      "256": 1,
+      "336": 74
+    }
+  },
+  "candidate_checks": {
+    "content_members": 73,
+    "live_blocks": 75,
+    "raw_table_results": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "native_member_flags": {
+      "256": 1,
+      "336": 74
+    }
+  },
+  "engine_selection_verified": false
+}
