@@ -1,12 +1,28 @@
 import unittest
+from pathlib import Path
+from tempfile import TemporaryDirectory
 
-from compose_game_inputs_98785 import assignments, decode_current, extend
+from compose_game_inputs_98785 import assignments, decode_current, extend, fingerprint, pinned, pinned_receipt
 from native_game_events import GameEvent, encode_game_events
 from opening_birth_wire import target_protocol
 from verify_composed_inputs_98785 import prefix, raw_join
 
 
 class CompositionTests(unittest.TestCase):
+    def test_public_receipt_line_endings_recover_exact_expected_bytes(self):
+        lf = b'{\n  "count": 7\n}\n'
+        crlf = lf.replace(b"\n", b"\r\n")
+        with TemporaryDirectory() as root:
+            path = Path(root) / "receipt.json"
+            for checkout, original in ((lf, crlf), (crlf, lf)):
+                path.write_bytes(checkout)
+                self.assertEqual(pinned_receipt(path, fingerprint(original)), original)
+                with self.assertRaises(ValueError):
+                    pinned(path, fingerprint(original))
+            path.write_bytes(lf.replace(b"7", b"8"))
+            with self.assertRaises(ValueError):
+                pinned_receipt(path, fingerprint(crlf))
+
     def test_exact_duplicates_and_conflicting_payloads(self):
         source = {4: {"sequence": 81}}
         extend(source, {4: {"sequence": 81}, 7: {"sequence": 82}})

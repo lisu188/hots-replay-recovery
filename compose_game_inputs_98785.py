@@ -30,6 +30,18 @@ def pinned(path, expected):
     return data
 
 
+def pinned_receipt(path, expected):
+    """Reconstruct the exact pinned public receipt after Git normalizes text line endings."""
+    data = path.read_bytes()
+    if fingerprint(data) == expected:
+        return data
+    lf = data.replace(b"\r\n", b"\n")
+    for candidate in (lf, lf.replace(b"\n", b"\r\n")):
+        if fingerprint(candidate) == expected:
+            return candidate
+    raise ValueError("Receipt length or SHA-256 differs")
+
+
 def source_identities(source, expected):
     pinned(source, expected)
     protocol = load_protocol(41810)
@@ -95,7 +107,7 @@ def extend(known, incoming):
 
 
 def validate_talents(receipt_path, folder, branch, expected_map, source):
-    raw = pinned(receipt_path, branch["talent_receipt"])
+    raw = pinned_receipt(receipt_path, branch["talent_receipt"])
     info = json.loads(raw)
     check(
         info["target_build"] == CURRENT
@@ -128,7 +140,7 @@ def map_transition(spec, current, previous, receipt):
         return None
     check(previous is not None and receipt is not None, "Missing parent map or map transition receipt")
     pinned(previous, spec["parent_map"])
-    data = pinned(receipt, spec["map_delta_receipt"])
+    data = pinned_receipt(receipt, spec["map_delta_receipt"])
     transition = json.loads(data)
     check(
         transition["target_build"] == CURRENT
