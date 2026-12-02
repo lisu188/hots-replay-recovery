@@ -1,0 +1,184 @@
+{
+  "target_build": 98785,
+  "target_root_key": "3df8639047d04a9cdb8b3afdae20a3d8",
+  "source_sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "baseline_sha256": "e0b0ae027d152539b26714e10cf1788055cc18bd46cec73e57b2e13d8988db17",
+  "conditional_tracker_model_sha256": "4fb2990a2c35b1199fca861e86bbc98ed4e1d1abd01d1791d8d06ad6e462efce",
+  "controls": [
+    {
+      "sha256": "15a6c8289223469540e2dc87ad7bffdb63fff4ab3c7e775f88fea6b7e20d745c",
+      "bytes": 743279,
+      "selection_witnesses": [],
+      "opening_point_commands": {
+        "issues": 8,
+        "closes": 8,
+        "updates": 74
+      }
+    },
+    {
+      "sha256": "373c6f94fcb443fb856104480db6cbb0c4805e122ea046f238ff289681f3204e",
+      "bytes": 799013,
+      "selection_witnesses": [
+        {
+          "hero": "HeroGreymane",
+          "unit_link": 614,
+          "subgroup": 15,
+          "intra": 1,
+          "count": 1,
+          "birth_loop": 82,
+          "selection_loop": 82
+        }
+      ],
+      "opening_point_commands": {
+        "issues": 8,
+        "closes": 8,
+        "updates": 9
+      }
+    },
+    {
+      "sha256": "fcc27fd12e3bd59d18a87551dd0dee27b002ffbebf17d58edb0c64bdcb27ab59",
+      "bytes": 1986358,
+      "selection_witnesses": [],
+      "opening_point_commands": {
+        "issues": 10,
+        "closes": 10,
+        "updates": 316
+      }
+    },
+    {
+      "sha256": "1cd9a1f8fc4d0186d7a82329c55e7d45670868fde78c01d6ea6b4b399f47693c",
+      "bytes": 934020,
+      "selection_witnesses": [
+        {
+          "hero": "HeroKaelthas",
+          "unit_link": 632,
+          "subgroup": 15,
+          "intra": 1,
+          "count": 1,
+          "birth_loop": 74,
+          "selection_loop": 75
+        }
+      ],
+      "opening_point_commands": {
+        "issues": 10,
+        "closes": 9,
+        "updates": 156
+      }
+    },
+    {
+      "sha256": "5cb124138d8570dc016bb7d40bd8b9b7735b3e9e1e1526b1c37969fba3491436",
+      "bytes": 1454835,
+      "selection_witnesses": [],
+      "opening_point_commands": {
+        "issues": 9,
+        "closes": 9,
+        "updates": 82
+      }
+    },
+    {
+      "sha256": "6d807d51907a6b629a5d0d95048aaaf7ae591d206bb64556dbaf7fdc71819288",
+      "bytes": 1148070,
+      "selection_witnesses": [
+        {
+          "hero": "HeroGreymane",
+          "unit_link": 614,
+          "subgroup": 15,
+          "intra": 1,
+          "count": 1,
+          "birth_loop": 50,
+          "selection_loop": 52
+        },
+        {
+          "hero": "HeroAnubarak",
+          "unit_link": 468,
+          "subgroup": 15,
+          "intra": 1,
+          "count": 1,
+          "birth_loop": 66,
+          "selection_loop": 67
+        }
+      ],
+      "opening_point_commands": {
+        "issues": 10,
+        "closes": 10,
+        "updates": 196
+      }
+    },
+    {
+      "sha256": "7e4a58a27a7b365f369a841cd3609761483c4b9294319cfabb86dd566906f736",
+      "bytes": 1596557,
+      "selection_witnesses": [
+        {
+          "hero": "HeroGreymane",
+          "unit_link": 614,
+          "subgroup": 15,
+          "intra": 1,
+          "count": 1,
+          "birth_loop": 66,
+          "selection_loop": 67
+        },
+        {
+          "hero": "HeroFaerieDragon",
+          "unit_link": 470,
+          "subgroup": 15,
+          "intra": 1,
+          "count": 1,
+          "birth_loop": 74,
+          "selection_loop": 75
+        }
+      ],
+      "opening_point_commands": {
+        "issues": 10,
+        "closes": 10,
+        "updates": 12
+      }
+    }
+  ],
+  "selections": [
+    {
+      "ordinal": 22,
+      "loop": 52,
+      "hero": "HeroGreymane",
+      "source_link": 807,
+      "target_link": 614
+    },
+    {
+      "ordinal": 23,
+      "loop": 59,
+      "hero": "HeroFaerieDragon",
+      "source_link": 64,
+      "target_link": 470
+    },
+    {
+      "ordinal": 24,
+      "loop": 60,
+      "hero": "HeroAnubarak",
+      "source_link": 739,
+      "target_link": 468
+    },
+    {
+      "ordinal": 25,
+      "loop": 60,
+      "hero": "HeroKaelthas",
+      "source_link": 827,
+      "target_link": 632
+    }
+  ],
+  "first_sync_loop": 64,
+  "continuous_rows": 30,
+  "continuous_bytes": 671,
+  "continuous_sha256": "314387499174606f72cff46774abec3b634c1f09baf8f562c0c30db241f55e92",
+  "projected_inputs": 17630,
+  "omitted_inputs": 86627,
+  "target_bytes": 141205,
+  "target_sha256": "6f62b863c8ed893e37f47ec0ab0288adf1df661a805c3006e338cb992cf2959a",
+  "ledger_sha256": "d943e2f275eac2a72cbaca8ef9f62cfbdbf0c12f240246c9650ed7fa96cdd6b7",
+  "loop65_rows": 33,
+  "loop65_bytes": 701,
+  "loop65_sha256": "c50b8e79e9ef5aa20be56dc0abb0df4cfa061b85aeb1c19977e4828b7516380a",
+  "first_missing_source_ordinal": 33,
+  "first_missing_source_loop": 68,
+  "verified_target_sync_records": 0,
+  "conditional_on_98785_opening_unit_allocation": true,
+  "full_game_member": false
+}
