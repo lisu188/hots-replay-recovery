@@ -1,0 +1,114 @@
+{
+  "parent_rows": 21052,
+  "selection_ordinals_already_in_parent": 4,
+  "covered_new_ordinals": {
+    "instant": 166,
+    "phoenix": 8,
+    "selection": 10
+  },
+  "conflicting_new_ordinals": 0,
+  "all_source_branch_wires_recovered": true,
+  "subsets": [
+    {
+      "branches": [],
+      "rows": 21052,
+      "wire": {
+        "bytes": 187576,
+        "sha256": "c6de2d85c7628295ca5ccabc33cdd073310443c176ff6c224baad428590a0d3c"
+      }
+    },
+    {
+      "branches": [
+        "instant"
+      ],
+      "rows": 21218,
+      "wire": {
+        "bytes": 189900,
+        "sha256": "57349e84b8cc995fe28cddab8ccb0c828614e6279da30cbd9a5a752c3c3d0f31"
+      }
+    },
+    {
+      "branches": [
+        "phoenix"
+      ],
+      "rows": 21060,
+      "wire": {
+        "bytes": 187760,
+        "sha256": "9536b23451ffd4453bb3156deb639685bbd5d09dab8e75592b830d68e6397adb"
+      }
+    },
+    {
+      "branches": [
+        "selection"
+      ],
+      "rows": 21062,
+      "wire": {
+        "bytes": 187726,
+        "sha256": "b311f71bc8e991994abe2213571017cce677dab8405720fde8bbbe78ec4a2503"
+      }
+    },
+    {
+      "branches": [
+        "instant",
+        "phoenix"
+      ],
+      "rows": 21226,
+      "wire": {
+        "bytes": 190084,
+        "sha256": "aad9bfd94fe4f4c6038a92d9c0795d4e83b01e0d16a5621f522d93c5802044f0"
+      }
+    },
+    {
+      "branches": [
+        "instant",
+        "selection"
+      ],
+      "rows": 21228,
+      "wire": {
+        "bytes": 190050,
+        "sha256": "9a32849e60815472b122db706eacfb978aad5708355e10811ee97d6df6086b46"
+      }
+    },
+    {
+      "branches": [
+        "phoenix",
+        "selection"
+      ],
+      "rows": 21070,
+      "wire": {
+        "bytes": 187910,
+        "sha256": "930102558f7d5d37b1d555903ea8c0d922556e8bbbb5391cc29ddb9591713f18"
+      }
+    },
+    {
+      "branches": [
+        "instant",
+        "phoenix",
+        "selection"
+      ],
+      "rows": 21236,
+      "wire": {
+        "bytes": 190234,
+        "sha256": "93527bb90c5e8cb7fa4455589f78c4c4b6c20e601475d05c32f1bdfb654c9eea"
+      }
+    }
+  ],
+  "producer_evidence": {
+    "parent": {
+      "bytes": 1828,
+      "sha256": "2ba651bf92024e29a1b4bda4608e2dc3fa48c7544339f6c26e754915299df94b"
+    },
+    "instant": {
+      "bytes": 3469,
+      "sha256": "ae44f753c1d0503e980b15a9ec4293373cc0ba617c9984517cb89bb052c1a497"
+    },
+    "phoenix": {
+      "bytes": 1809,
+      "sha256": "4e1d150137a2bf88e51f40f4b3a88f897a25eafca60ebe9d951144870aab6d8d"
+    },
+    "selection": {
+      "bytes": 2606,
+      "sha256": "8940167b13016c13bbf07ef50e3d5e7b14f4685378714c0340e1c86e74fea4d4"
+    }
+  }
+}
