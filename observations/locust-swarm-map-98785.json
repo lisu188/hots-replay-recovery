@@ -1,0 +1,63 @@
+{
+  "target_build": 98785,
+  "parent_sha256": "1bf4d31a2e5994817c87ef15411cf40415673fa2dc4d66424bdf91b84d8f6af1",
+  "candidate_sha256": "023f1d4e5eb7c9809a374a50b12469aff006e968b6db660d51adad02b0b618fd",
+  "candidate_bytes": 2219548,
+  "source_talent": "AnubarakHeroicAbilityCarrionSwarm",
+  "target_talent": "AnubarakLocustSwarm",
+  "stock_index": 9,
+  "stock_tier": 4,
+  "stock_column": 1,
+  "historical_catalog_sha256": "aaf264de6c3e31ce4bee1b1a5d658d695036393e4077e539630dd553698e9bbb",
+  "current_catalog_sha256": "dc93090a22364084ffdbdfe1186af51efa5bca6fa0bec9ee6b98705a753acd9f",
+  "damage_per_impact": 66,
+  "heal_caster_per_impact": 18,
+  "base_mana": 100,
+  "base_cooldown": 100,
+  "level_scaling": "0.04",
+  "unchanged_members": 71,
+  "changed_members": {
+    "Base.StormData\\GameData\\AbilData.xml": {
+      "before": "d248bb4dce013606c3b2f0d9ff9557e07fd3d87284b1bb9a2bf1621d3b7fe3b2",
+      "after": "07c392ec4de38ef6be2800d63d8308c4e486e027c52a158b989e4575d9a79841"
+    },
+    "Base.StormData\\GameData\\EffectData.xml": {
+      "before": "5f88a1207858fee9991a212f72952c586714447b0326fbb3b70619f09eae177b",
+      "after": "c31956bea2130248666fc3b8e1fcfe3a56c12b80b23f0984d479775bbd4bb788"
+    }
+  },
+  "parent_checks": {
+    "content_members": 73,
+    "live_blocks": 75,
+    "raw_table_results": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "native_member_flags": {
+      "256": 1,
+      "336": 74
+    }
+  },
+  "candidate_checks": {
+    "content_members": 73,
+    "live_blocks": 75,
+    "raw_table_results": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "native_member_flags": {
+      "256": 1,
+      "336": 74
+    }
+  },
+  "source_scheduling_reconstructed": false,
+  "engine_verified": false
+}

@@ -1,0 +1,34 @@
+{
+  "reader_sha256": "4013071b5683ce8090096d84082879d34a30620ada741acc5841cb5bd89fa2ee",
+  "maps": [
+    {
+      "map_sha256": "1bf4d31a2e5994817c87ef15411cf40415673fa2dc4d66424bdf91b84d8f6af1",
+      "selector": 9,
+      "tier": 4,
+      "column": 1,
+      "damage_to_target": 68,
+      "healing_to_caster": 24,
+      "mana": 75,
+      "cooldown_seconds": 100,
+      "level_scaling": "0.04",
+      "periodic_search_count": 6,
+      "interval_seconds": 1,
+      "active_duration_seconds": 6
+    },
+    {
+      "map_sha256": "023f1d4e5eb7c9809a374a50b12469aff006e968b6db660d51adad02b0b618fd",
+      "selector": 9,
+      "tier": 4,
+      "column": 1,
+      "damage_to_target": 66,
+      "healing_to_caster": 18,
+      "mana": 100,
+      "cooldown_seconds": 100,
+      "level_scaling": "0.04",
+      "periodic_search_count": 6,
+      "interval_seconds": 1,
+      "active_duration_seconds": 6
+    }
+  ],
+  "engine_verified": false
+}
