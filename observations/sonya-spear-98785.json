@@ -1,0 +1,658 @@
+{
+  "target_build": 98785,
+  "root_key": "3df8639047d04a9cdb8b3afdae20a3d8",
+  "map_sha256": "7c9765847c1bbeacf6e2a4ec5591edfb4e064edb7c7b70c93191bbde48a64e79",
+  "source_sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "route": {
+    "historical_catalog": "aaf264de6c3e31ce4bee1b1a5d658d695036393e4077e539630dd553698e9bbb",
+    "native_catalog": "1e4bc827d905d70772f6e3cd06707b147fa2e8349e94ae9c659b6aa91a79444f",
+    "terrain": {
+      "MapInfo": "ce391782dbafe292da064b6c33963f43e99d479551d14a67bf1a4ade12953d1b",
+      "t3SyncHeightMap": "1e40648f6489f131dfac23717ae530fa32ca6858975e401c9f480df28b166c5f"
+    },
+    "targeting_abilities": [
+      "BarbarianAncientSpear",
+      "BarbarianLeap",
+      "BarbarianSeismicSlam"
+    ],
+    "spear_cooldown_seconds": 13
+  },
+  "cohort_sha256": "e0531fcda8f4995d69ffd546f260e82106ea646c6991cc659bd66b4e5a0295ab",
+  "physical_archives": [
+    {
+      "sha256": "2fca3c78d0e459d4452e3fb1f41ff3fce22b9c1f8f113019389195ff171bf618",
+      "bytes": 688705,
+      "build": 41810,
+      "primary_sonyas": 0,
+      "heroic_choices": [],
+      "primary_point_issues": {},
+      "primary_typed_unit_links": {},
+      "clone_basic_issues": 0,
+      "clone_sonya_generations": 0,
+      "different_users_with_common_point_order": 3,
+      "minimum_basic_issue_spacing": null
+    },
+    {
+      "sha256": "7efa1c335816eebe802747ae4b16252ed22fcd8387b09d24b115b2917542b52a",
+      "bytes": 850813,
+      "build": 41810,
+      "primary_sonyas": 0,
+      "heroic_choices": [],
+      "primary_point_issues": {},
+      "primary_typed_unit_links": {},
+      "clone_basic_issues": 0,
+      "clone_sonya_generations": 0,
+      "different_users_with_common_point_order": 5,
+      "minimum_basic_issue_spacing": null
+    },
+    {
+      "sha256": "8c4fb83989b528ea3227f6c97758293d1f650e33caa3d38c6a2a84d27ab0850d",
+      "bytes": 488833,
+      "build": 41810,
+      "primary_sonyas": 0,
+      "heroic_choices": [],
+      "primary_point_issues": {},
+      "primary_typed_unit_links": {},
+      "clone_basic_issues": 0,
+      "clone_sonya_generations": 0,
+      "different_users_with_common_point_order": 2,
+      "minimum_basic_issue_spacing": null
+    },
+    {
+      "sha256": "9fe40a6e9ce43228d1b3a3004c3a6a23dac5069f07bcfe2ceefdadc686e6105a",
+      "bytes": 95511,
+      "build": 41810,
+      "primary_sonyas": 0,
+      "heroic_choices": [],
+      "primary_point_issues": {},
+      "primary_typed_unit_links": {},
+      "clone_basic_issues": 0,
+      "clone_sonya_generations": 0,
+      "different_users_with_common_point_order": 0,
+      "minimum_basic_issue_spacing": null
+    },
+    {
+      "sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+      "bytes": 635140,
+      "build": 41810,
+      "primary_sonyas": 1,
+      "heroic_choices": [
+        [
+          6459,
+          "BarbarianHeroicAbilityWrathoftheBerserker"
+        ]
+      ],
+      "primary_point_issues": {
+        "spear_post": 42,
+        "spear_pre": 16
+      },
+      "primary_typed_unit_links": {
+        "261": 182
+      },
+      "clone_basic_issues": 0,
+      "clone_sonya_generations": 0,
+      "different_users_with_common_point_order": 2,
+      "minimum_basic_issue_spacing": 3
+    },
+    {
+      "sha256": "1230eee79fd3b50a3ee471c587bc77dd14aef67d57bf22cd8df52e877329323a",
+      "bytes": 884754,
+      "build": 98348,
+      "primary_sonyas": 0,
+      "heroic_choices": [],
+      "primary_point_issues": {},
+      "primary_typed_unit_links": {},
+      "clone_basic_issues": 0,
+      "clone_sonya_generations": 0,
+      "different_users_with_common_point_order": 7,
+      "minimum_basic_issue_spacing": null
+    },
+    {
+      "sha256": "4732077e899f6894c29586795a01e2a27fba622dbf22b5d29c7b30d57e3ce4fc",
+      "bytes": 929289,
+      "build": 98348,
+      "primary_sonyas": 0,
+      "heroic_choices": [],
+      "primary_point_issues": {},
+      "primary_typed_unit_links": {},
+      "clone_basic_issues": 0,
+      "clone_sonya_generations": 0,
+      "different_users_with_common_point_order": 8,
+      "minimum_basic_issue_spacing": null
+    },
+    {
+      "sha256": "59bea7829e0ae19e0fc7eccd540c9541589aaafe6c2930ac3b7d5cbfcfa164c7",
+      "bytes": 1090464,
+      "build": 98348,
+      "primary_sonyas": 1,
+      "heroic_choices": [
+        [
+          6803,
+          "BarbarianHeroicAbilityLeap"
+        ]
+      ],
+      "primary_point_issues": {
+        "leap_post": 13,
+        "spear_post": 53,
+        "spear_pre": 27
+      },
+      "primary_typed_unit_links": {
+        "263": 188
+      },
+      "clone_basic_issues": 0,
+      "clone_sonya_generations": 0,
+      "different_users_with_common_point_order": 4,
+      "minimum_basic_issue_spacing": 2
+    },
+    {
+      "sha256": "6050999619a7d6732765025f2bc55b487bc5f1c3f6a511d500c4ad270ce8eed4",
+      "bytes": 1250999,
+      "build": 98348,
+      "primary_sonyas": 0,
+      "heroic_choices": [],
+      "primary_point_issues": {},
+      "primary_typed_unit_links": {},
+      "clone_basic_issues": 0,
+      "clone_sonya_generations": 0,
+      "different_users_with_common_point_order": 10,
+      "minimum_basic_issue_spacing": null
+    },
+    {
+      "sha256": "6753244ac500b071916b00bf9e498d99a67fd6aa2950e67bd6c46a04cfedf39e",
+      "bytes": 1283019,
+      "build": 98348,
+      "primary_sonyas": 0,
+      "heroic_choices": [],
+      "primary_point_issues": {},
+      "primary_typed_unit_links": {},
+      "clone_basic_issues": 0,
+      "clone_sonya_generations": 0,
+      "different_users_with_common_point_order": 9,
+      "minimum_basic_issue_spacing": null
+    },
+    {
+      "sha256": "715e309bba5d3151d3e1b47461041627db7644d91a8b549c309950e44d6067e8",
+      "bytes": 1138445,
+      "build": 98348,
+      "primary_sonyas": 0,
+      "heroic_choices": [],
+      "primary_point_issues": {},
+      "primary_typed_unit_links": {},
+      "clone_basic_issues": 0,
+      "clone_sonya_generations": 0,
+      "different_users_with_common_point_order": 10,
+      "minimum_basic_issue_spacing": null
+    },
+    {
+      "sha256": "72c43e7e28920acc3866b925768e6e6c5273b303eb455a85925ceb1e1146f2bd",
+      "bytes": 917495,
+      "build": 98348,
+      "primary_sonyas": 0,
+      "heroic_choices": [],
+      "primary_point_issues": {},
+      "primary_typed_unit_links": {},
+      "clone_basic_issues": 0,
+      "clone_sonya_generations": 0,
+      "different_users_with_common_point_order": 7,
+      "minimum_basic_issue_spacing": null
+    },
+    {
+      "sha256": "742c87226b179fcb187998c561f160e806d3f4b9648f9f0dd3167466448ed9db",
+      "bytes": 1161874,
+      "build": 98348,
+      "primary_sonyas": 0,
+      "heroic_choices": [],
+      "primary_point_issues": {},
+      "primary_typed_unit_links": {},
+      "clone_basic_issues": 0,
+      "clone_sonya_generations": 0,
+      "different_users_with_common_point_order": 5,
+      "minimum_basic_issue_spacing": null
+    },
+    {
+      "sha256": "78d20d5f3cbeb85843420e9bc058fa0873d246c74224732e7cdaee5a138bf85a",
+      "bytes": 1240746,
+      "build": 98348,
+      "primary_sonyas": 1,
+      "heroic_choices": [
+        [
+          6602,
+          "BarbarianHeroicAbilityWrathoftheBerserker"
+        ]
+      ],
+      "primary_point_issues": {
+        "spear_post": 46,
+        "spear_pre": 25
+      },
+      "primary_typed_unit_links": {
+        "26": 116,
+        "263": 128
+      },
+      "clone_basic_issues": 0,
+      "clone_sonya_generations": 0,
+      "different_users_with_common_point_order": 7,
+      "minimum_basic_issue_spacing": 2
+    },
+    {
+      "sha256": "882f4895651799f7cc42c6b48dd4452f33408a147e6bc9c15c142e36ad77e21c",
+      "bytes": 1113273,
+      "build": 98348,
+      "primary_sonyas": 0,
+      "heroic_choices": [],
+      "primary_point_issues": {},
+      "primary_typed_unit_links": {},
+      "clone_basic_issues": 0,
+      "clone_sonya_generations": 0,
+      "different_users_with_common_point_order": 8,
+      "minimum_basic_issue_spacing": null
+    },
+    {
+      "sha256": "889b1d8f2ef029abdc691fce6d52c20489c0cab2fe1220c1003d30608fdcd78e",
+      "bytes": 1544389,
+      "build": 98348,
+      "primary_sonyas": 0,
+      "heroic_choices": [],
+      "primary_point_issues": {},
+      "primary_typed_unit_links": {},
+      "clone_basic_issues": 0,
+      "clone_sonya_generations": 0,
+      "different_users_with_common_point_order": 10,
+      "minimum_basic_issue_spacing": null
+    },
+    {
+      "sha256": "9872b043e48093abc65e11b7b6d091861e83fc4d202b40b745824da647cb6ef3",
+      "bytes": 1485554,
+      "build": 98348,
+      "primary_sonyas": 0,
+      "heroic_choices": [],
+      "primary_point_issues": {},
+      "primary_typed_unit_links": {},
+      "clone_basic_issues": 0,
+      "clone_sonya_generations": 0,
+      "different_users_with_common_point_order": 8,
+      "minimum_basic_issue_spacing": null
+    },
+    {
+      "sha256": "98ac891fa4fb8e1698e5fc35609fcf75abfe7e89aee9c7f05afff93b10338ab3",
+      "bytes": 1247616,
+      "build": 98348,
+      "primary_sonyas": 0,
+      "heroic_choices": [],
+      "primary_point_issues": {},
+      "primary_typed_unit_links": {},
+      "clone_basic_issues": 0,
+      "clone_sonya_generations": 0,
+      "different_users_with_common_point_order": 8,
+      "minimum_basic_issue_spacing": null
+    },
+    {
+      "sha256": "a3c97e9a669e73e4c2b19a8f6c5e2de0315cbc5725be82cf1e887ed6319a01c4",
+      "bytes": 978482,
+      "build": 98348,
+      "primary_sonyas": 0,
+      "heroic_choices": [],
+      "primary_point_issues": {},
+      "primary_typed_unit_links": {},
+      "clone_basic_issues": 0,
+      "clone_sonya_generations": 0,
+      "different_users_with_common_point_order": 6,
+      "minimum_basic_issue_spacing": null
+    },
+    {
+      "sha256": "a956b186a0459a47d9b0fdd8af4ccb65c437f11926186471c434e543e218b2d7",
+      "bytes": 841451,
+      "build": 98348,
+      "primary_sonyas": 0,
+      "heroic_choices": [],
+      "primary_point_issues": {},
+      "primary_typed_unit_links": {},
+      "clone_basic_issues": 0,
+      "clone_sonya_generations": 0,
+      "different_users_with_common_point_order": 9,
+      "minimum_basic_issue_spacing": null
+    },
+    {
+      "sha256": "afcf49a656068f343173fc79afff2d2ebf15066f531cb192382cdba9d1ea3272",
+      "bytes": 1357323,
+      "build": 98348,
+      "primary_sonyas": 1,
+      "heroic_choices": [
+        [
+          6677,
+          "BarbarianHeroicAbilityLeap"
+        ]
+      ],
+      "primary_point_issues": {
+        "leap_post": 8,
+        "spear_post": 39,
+        "spear_pre": 18
+      },
+      "primary_typed_unit_links": {
+        "26": 34,
+        "263": 166
+      },
+      "clone_basic_issues": 4,
+      "clone_sonya_generations": 2,
+      "different_users_with_common_point_order": 6,
+      "minimum_basic_issue_spacing": 2
+    },
+    {
+      "sha256": "b1520f5a6950d83deb84356478d6f148ed4eff6939ca524c4a0b632082214c3f",
+      "bytes": 1188774,
+      "build": 98348,
+      "primary_sonyas": 0,
+      "heroic_choices": [],
+      "primary_point_issues": {},
+      "primary_typed_unit_links": {},
+      "clone_basic_issues": 0,
+      "clone_sonya_generations": 0,
+      "different_users_with_common_point_order": 8,
+      "minimum_basic_issue_spacing": null
+    },
+    {
+      "sha256": "bc16af7f68496cddc4698f70b3853402a0f30aa37951aec3a6b555ed703879e8",
+      "bytes": 1461420,
+      "build": 98348,
+      "primary_sonyas": 0,
+      "heroic_choices": [],
+      "primary_point_issues": {},
+      "primary_typed_unit_links": {},
+      "clone_basic_issues": 0,
+      "clone_sonya_generations": 0,
+      "different_users_with_common_point_order": 8,
+      "minimum_basic_issue_spacing": null
+    },
+    {
+      "sha256": "ce9c2b6160f5b6154abe8cbcecae982dc00c61910bee691627c3a57c8c99dc77",
+      "bytes": 1209005,
+      "build": 98348,
+      "primary_sonyas": 0,
+      "heroic_choices": [],
+      "primary_point_issues": {},
+      "primary_typed_unit_links": {},
+      "clone_basic_issues": 0,
+      "clone_sonya_generations": 0,
+      "different_users_with_common_point_order": 6,
+      "minimum_basic_issue_spacing": null
+    },
+    {
+      "sha256": "d41417f0fd11a1d512e30fa77882bdebf220432bd7e9412b40440cb79a7c9cec",
+      "bytes": 1780350,
+      "build": 98348,
+      "primary_sonyas": 0,
+      "heroic_choices": [],
+      "primary_point_issues": {},
+      "primary_typed_unit_links": {},
+      "clone_basic_issues": 0,
+      "clone_sonya_generations": 0,
+      "different_users_with_common_point_order": 8,
+      "minimum_basic_issue_spacing": null
+    },
+    {
+      "sha256": "db40f495edb70b2127b97cae4f479de19e18e61b2a5a0e0413052b571e1dbf7e",
+      "bytes": 1689868,
+      "build": 98348,
+      "primary_sonyas": 0,
+      "heroic_choices": [],
+      "primary_point_issues": {},
+      "primary_typed_unit_links": {},
+      "clone_basic_issues": 0,
+      "clone_sonya_generations": 0,
+      "different_users_with_common_point_order": 10,
+      "minimum_basic_issue_spacing": null
+    },
+    {
+      "sha256": "eba0a8353d6fd4d19363267f7164b8a9d8a0dfd6f2974583f7403fc49760661c",
+      "bytes": 1482008,
+      "build": 98348,
+      "primary_sonyas": 0,
+      "heroic_choices": [],
+      "primary_point_issues": {},
+      "primary_typed_unit_links": {},
+      "clone_basic_issues": 0,
+      "clone_sonya_generations": 0,
+      "different_users_with_common_point_order": 9,
+      "minimum_basic_issue_spacing": null
+    },
+    {
+      "sha256": "fc85db148697edec3488605f13591275d3b46b362009089584697249491df76c",
+      "bytes": 750402,
+      "build": 98348,
+      "primary_sonyas": 0,
+      "heroic_choices": [],
+      "primary_point_issues": {},
+      "primary_typed_unit_links": {},
+      "clone_basic_issues": 0,
+      "clone_sonya_generations": 0,
+      "different_users_with_common_point_order": 9,
+      "minimum_basic_issue_spacing": null
+    },
+    {
+      "sha256": "fe801daf9df44f10db2b950989308c8ee2fa55c03b4adfef7ac383b4d46583bf",
+      "bytes": 1133707,
+      "build": 98348,
+      "primary_sonyas": 0,
+      "heroic_choices": [],
+      "primary_point_issues": {},
+      "primary_typed_unit_links": {},
+      "clone_basic_issues": 0,
+      "clone_sonya_generations": 0,
+      "different_users_with_common_point_order": 7,
+      "minimum_basic_issue_spacing": null
+    },
+    {
+      "sha256": "0ef4a186b74a127ad278612773af6abde0de018942d02d86f096bd69b9f321c1",
+      "bytes": 1339241,
+      "build": 98785,
+      "primary_sonyas": 1,
+      "heroic_choices": [
+        [
+          6987,
+          "BarbarianHeroicAbilityLeap"
+        ]
+      ],
+      "primary_point_issues": {
+        "leap_post": 7,
+        "spear_post": 21,
+        "spear_pre": 11
+      },
+      "primary_typed_unit_links": {
+        "261": 182
+      },
+      "clone_basic_issues": 0,
+      "clone_sonya_generations": 0,
+      "different_users_with_common_point_order": 6,
+      "minimum_basic_issue_spacing": 221
+    },
+    {
+      "sha256": "15a6c8289223469540e2dc87ad7bffdb63fff4ab3c7e775f88fea6b7e20d745c",
+      "bytes": 743279,
+      "build": 98785,
+      "primary_sonyas": 0,
+      "heroic_choices": [],
+      "primary_point_issues": {},
+      "primary_typed_unit_links": {},
+      "clone_basic_issues": 0,
+      "clone_sonya_generations": 0,
+      "different_users_with_common_point_order": 7,
+      "minimum_basic_issue_spacing": null
+    },
+    {
+      "sha256": "1cd9a1f8fc4d0186d7a82329c55e7d45670868fde78c01d6ea6b4b399f47693c",
+      "bytes": 934020,
+      "build": 98785,
+      "primary_sonyas": 0,
+      "heroic_choices": [],
+      "primary_point_issues": {},
+      "primary_typed_unit_links": {},
+      "clone_basic_issues": 0,
+      "clone_sonya_generations": 0,
+      "different_users_with_common_point_order": 8,
+      "minimum_basic_issue_spacing": null
+    },
+    {
+      "sha256": "23a579ac18ca28ef7db51ea7eaa54da0aec0259391bed59de99d90134025b5cb",
+      "bytes": 1574655,
+      "build": 98785,
+      "primary_sonyas": 0,
+      "heroic_choices": [],
+      "primary_point_issues": {},
+      "primary_typed_unit_links": {},
+      "clone_basic_issues": 0,
+      "clone_sonya_generations": 0,
+      "different_users_with_common_point_order": 8,
+      "minimum_basic_issue_spacing": null
+    },
+    {
+      "sha256": "373c6f94fcb443fb856104480db6cbb0c4805e122ea046f238ff289681f3204e",
+      "bytes": 799013,
+      "build": 98785,
+      "primary_sonyas": 0,
+      "heroic_choices": [],
+      "primary_point_issues": {},
+      "primary_typed_unit_links": {},
+      "clone_basic_issues": 0,
+      "clone_sonya_generations": 0,
+      "different_users_with_common_point_order": 6,
+      "minimum_basic_issue_spacing": null
+    },
+    {
+      "sha256": "43fcbbf825cfa696a3247895f0076dd86dfd0d0c5d0bdccea9966b043a0a4093",
+      "bytes": 1235078,
+      "build": 98785,
+      "primary_sonyas": 0,
+      "heroic_choices": [],
+      "primary_point_issues": {},
+      "primary_typed_unit_links": {},
+      "clone_basic_issues": 0,
+      "clone_sonya_generations": 0,
+      "different_users_with_common_point_order": 10,
+      "minimum_basic_issue_spacing": null
+    },
+    {
+      "sha256": "4b7533cf38861a0990586a1dfcbf03d87a5473cd4d05d7eb956021e0000e4f7d",
+      "bytes": 666294,
+      "build": 98785,
+      "primary_sonyas": 0,
+      "heroic_choices": [],
+      "primary_point_issues": {},
+      "primary_typed_unit_links": {},
+      "clone_basic_issues": 0,
+      "clone_sonya_generations": 0,
+      "different_users_with_common_point_order": 9,
+      "minimum_basic_issue_spacing": null
+    },
+    {
+      "sha256": "52ce5ee255383b6d7c36919d2bc0cded5a6b0a785b8149aa4bcee7c3b03ee734",
+      "bytes": 1081143,
+      "build": 98785,
+      "primary_sonyas": 0,
+      "heroic_choices": [],
+      "primary_point_issues": {},
+      "primary_typed_unit_links": {},
+      "clone_basic_issues": 0,
+      "clone_sonya_generations": 0,
+      "different_users_with_common_point_order": 7,
+      "minimum_basic_issue_spacing": null
+    },
+    {
+      "sha256": "5cb124138d8570dc016bb7d40bd8b9b7735b3e9e1e1526b1c37969fba3491436",
+      "bytes": 1454835,
+      "build": 98785,
+      "primary_sonyas": 0,
+      "heroic_choices": [],
+      "primary_point_issues": {},
+      "primary_typed_unit_links": {},
+      "clone_basic_issues": 0,
+      "clone_sonya_generations": 0,
+      "different_users_with_common_point_order": 8,
+      "minimum_basic_issue_spacing": null
+    },
+    {
+      "sha256": "6d807d51907a6b629a5d0d95048aaaf7ae591d206bb64556dbaf7fdc71819288",
+      "bytes": 1148070,
+      "build": 98785,
+      "primary_sonyas": 0,
+      "heroic_choices": [],
+      "primary_point_issues": {},
+      "primary_typed_unit_links": {},
+      "clone_basic_issues": 0,
+      "clone_sonya_generations": 0,
+      "different_users_with_common_point_order": 7,
+      "minimum_basic_issue_spacing": null
+    },
+    {
+      "sha256": "7e4a58a27a7b365f369a841cd3609761483c4b9294319cfabb86dd566906f736",
+      "bytes": 1596557,
+      "build": 98785,
+      "primary_sonyas": 0,
+      "heroic_choices": [],
+      "primary_point_issues": {},
+      "primary_typed_unit_links": {},
+      "clone_basic_issues": 0,
+      "clone_sonya_generations": 0,
+      "different_users_with_common_point_order": 10,
+      "minimum_basic_issue_spacing": null
+    },
+    {
+      "sha256": "9c4428f2fee3e1195a40001a52c77efde024220353e977b14c9064d5cff5c1aa",
+      "bytes": 1351155,
+      "build": 98785,
+      "primary_sonyas": 0,
+      "heroic_choices": [],
+      "primary_point_issues": {},
+      "primary_typed_unit_links": {},
+      "clone_basic_issues": 0,
+      "clone_sonya_generations": 0,
+      "different_users_with_common_point_order": 8,
+      "minimum_basic_issue_spacing": null
+    },
+    {
+      "sha256": "9d043256a861b99564b0ae5bd80da495a1141144d2f0b2c698bd194f403abce1",
+      "bytes": 971815,
+      "build": 98785,
+      "primary_sonyas": 0,
+      "heroic_choices": [],
+      "primary_point_issues": {},
+      "primary_typed_unit_links": {},
+      "clone_basic_issues": 0,
+      "clone_sonya_generations": 0,
+      "different_users_with_common_point_order": 9,
+      "minimum_basic_issue_spacing": null
+    },
+    {
+      "sha256": "b00e19355789b907882858a13b8fcf980f859088e5a07ed6f84c9ce0051def18",
+      "bytes": 1191738,
+      "build": 98785,
+      "primary_sonyas": 0,
+      "heroic_choices": [],
+      "primary_point_issues": {},
+      "primary_typed_unit_links": {},
+      "clone_basic_issues": 0,
+      "clone_sonya_generations": 0,
+      "different_users_with_common_point_order": 6,
+      "minimum_basic_issue_spacing": null
+    },
+    {
+      "sha256": "fcc27fd12e3bd59d18a87551dd0dee27b002ffbebf17d58edb0c64bdcb27ab59",
+      "bytes": 1986358,
+      "build": 98785,
+      "primary_sonyas": 0,
+      "heroic_choices": [],
+      "primary_point_issues": {},
+      "primary_typed_unit_links": {},
+      "clone_basic_issues": 0,
+      "clone_sonya_generations": 0,
+      "different_users_with_common_point_order": 3,
+      "minimum_basic_issue_spacing": null
+    }
+  ],
+  "parent_ledger_sha256": "26a4a05f20258e071ed58ac25ba4378011584744dd702d041bea18aa65ed9f2c",
+  "sparse_rows": 58,
+  "game_bytes": 1380,
+  "game_sha256": "86ad459a5cd5eb9cea61abc7008aaa068d08032b585673dd486a28f91742a936",
+  "ledger_bytes": 957,
+  "ledger_sha256": "9b54eda1619ef9c93c9167f80fb912597c19827cb50378e4c9a3ebf5e84b4880",
+  "verified_target_sync_records": 0,
+  "live_target_simulation_verified": false
+}
