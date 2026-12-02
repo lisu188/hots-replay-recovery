@@ -1,0 +1,186 @@
+{
+  "build": 98785,
+  "target_root_key": "3df8639047d04a9cdb8b3afdae20a3d8",
+  "map": {
+    "bytes": 2226033,
+    "sha256": "7c9765847c1bbeacf6e2a4ec5591edfb4e064edb7c7b70c93191bbde48a64e79"
+  },
+  "map_transition": {
+    "from": {
+      "bytes": 2220850,
+      "sha256": "377ea28789362dc80c1a03023927321cc72934909170a1992a1d7c02111674d1"
+    },
+    "to": {
+      "bytes": 2226033,
+      "sha256": "7c9765847c1bbeacf6e2a4ec5591edfb4e064edb7c7b70c93191bbde48a64e79"
+    },
+    "delta_receipt": {
+      "bytes": 2756,
+      "sha256": "434c2671fb38272b5d9e1c48efc29e2a50a1b4304695bc539d2eef0753a5f37b"
+    },
+    "changed_members": [
+      "Base.StormData\\GameData\\ButtonData.xml",
+      "Base.StormData\\GameData\\EffectData.xml",
+      "Base.StormData\\GameData\\HeroData.xml",
+      "Base.StormData\\GameData\\TalentData.xml",
+      "Base.StormData\\GameData\\ValidatorData.xml",
+      "enUS.StormData\\LocalizedData\\GameStrings.txt"
+    ],
+    "unchanged_members": 67
+  },
+  "source": {
+    "bytes": 635140,
+    "sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824"
+  },
+  "branches": {
+    "clicks": {
+      "rows": 20609,
+      "above_declared_parents": 20609,
+      "already_present": 0,
+      "new_to_union": 20609,
+      "wire": {
+        "bytes": 178382,
+        "sha256": "1ee4171cca754fb2b3c56926815036da2485a2b60506195fb76b17f19791ded3"
+      },
+      "ledger": {
+        "bytes": 338775,
+        "sha256": "27dff517ddf53c1625c1b82f7249a1544cb63aec37c3fe800e2d2703420a832c"
+      }
+    },
+    "ordered": {
+      "rows": 20636,
+      "above_declared_parents": 27,
+      "already_present": 20609,
+      "new_to_union": 27,
+      "wire": {
+        "bytes": 178571,
+        "sha256": "ce43e67536d87c50e6d57834ad414288cc8706b2acbb7d49970bdb766f34a678"
+      },
+      "ledger": {
+        "bytes": 339236,
+        "sha256": "119ef92ce17e1858181ba9cbdf65d4fd87b91b4d9129b31f26ac10acd87cea17"
+      }
+    },
+    "heldout_points": {
+      "rows": 20683,
+      "above_declared_parents": 47,
+      "already_present": 20636,
+      "new_to_union": 47,
+      "wire": {
+        "bytes": 179323,
+        "sha256": "6f5b62235f807178db75e8335f720226563c3c6ecc6ace9625ab65656d524dab"
+      },
+      "ledger": {
+        "bytes": 340050,
+        "sha256": "d7293917044a0dfa6629e2b87f20b729bc951c515fb45586a4858bb753935f56"
+      }
+    },
+    "unit_commands": {
+      "rows": 20712,
+      "above_declared_parents": 76,
+      "already_present": 20636,
+      "new_to_union": 76,
+      "wire": {
+        "bytes": 180875,
+        "sha256": "33d1a3083cfb92db3458b8a3c8cbe4b6a57302c92e2d4d0986dc67064020cf33"
+      },
+      "ledger": {
+        "bytes": 340508,
+        "sha256": "034f086a4351420b94783d2c95b55ea5235f8d455fd66b25a4945e608d158d52"
+      }
+    },
+    "pings": {
+      "rows": 72,
+      "above_declared_parents": 72,
+      "already_present": 0,
+      "new_to_union": 72,
+      "wire": {
+        "bytes": 1409,
+        "sha256": "508fe29ab13ab7857790a571f897d1530f1147e5bddc570c26eb8a38adee01d3"
+      },
+      "ledger": {
+        "bytes": 1200,
+        "sha256": "0b953fb6b47f4fe2e2680605a249876372295e917e2d6402b9b12ec415bf45d1"
+      }
+    },
+    "spawn_commands": {
+      "rows": 65,
+      "above_declared_parents": 65,
+      "already_present": 0,
+      "new_to_union": 65,
+      "wire": {
+        "bytes": 1556,
+        "sha256": "e1d3b92eb9e03c4e6f1d3514bdaebd78a24bf4c06e62848ea21953536f3103a2"
+      },
+      "ledger": {
+        "bytes": 1065,
+        "sha256": "8977d1fee4812ae6dfc6ee7d7b20bf1b0f0243bda70857b060692527fe23e3c0"
+      }
+    },
+    "blast_talents": {
+      "rows": 20640,
+      "above_declared_parents": 4,
+      "already_present": 20636,
+      "new_to_union": 4,
+      "wire": {
+        "bytes": 178599,
+        "sha256": "005b0efb06f83071bda648917edbfa6f46827be16c47ac16fc1bafcba6841dc0"
+      },
+      "ledger": {
+        "bytes": 339308,
+        "sha256": "cca90a1f52cc61f72a686d540c353537a3e0d88c623bcd8e1c0bfd2efa1d0a0e"
+      }
+    }
+  },
+  "talents": {
+    "game_rows": 20640,
+    "awards": 41,
+    "award_file": {
+      "bytes": 4455,
+      "sha256": "22e80d88f779576eebee3aaf2c7b26b9188ea85c0907501a1dc38ca744e8de47"
+    },
+    "map_sha256": "7c9765847c1bbeacf6e2a4ec5591edfb4e064edb7c7b70c93191bbde48a64e79",
+    "parent_sha256": "1ee4171cca754fb2b3c56926815036da2485a2b60506195fb76b17f19791ded3",
+    "talent_receipt": {
+      "bytes": 37392,
+      "sha256": "004d6d3db97759c32142a66c180a0b04685930d45f0e23f7960cd7a40f13a1b6"
+    }
+  },
+  "source_rows": 104257,
+  "game_rows": 20900,
+  "additional_rows_vs_baseline": 264,
+  "omitted_rows": 83357,
+  "continuous_rows": 33,
+  "continuous_last_loop": 65,
+  "first_missing": [
+    68,
+    46
+  ],
+  "by_event_id": {
+    "5": 2,
+    "7": 10,
+    "27": 1389,
+    "28": 4,
+    "32": 2,
+    "36": 72,
+    "39": 1702,
+    "49": 17593,
+    "56": 10,
+    "101": 2,
+    "103": 9,
+    "104": 64,
+    "110": 41
+  },
+  "wire": {
+    "bytes": 184518,
+    "sha256": "b132bd768b15134130b5f2bda98af2e3c9806c374e55cd6bc107f3274993a0f9"
+  },
+  "ledger": {
+    "bytes": 343657,
+    "sha256": "7a39eadc400752482ca546edee25c776e2a3a1f1ec838956422e90807460acab"
+  },
+  "zero_conflicting_ordinals": true,
+  "all_constituent_wires_recovered": true,
+  "verified_target_sync_records": 0,
+  "target_execution_verified": false
+}

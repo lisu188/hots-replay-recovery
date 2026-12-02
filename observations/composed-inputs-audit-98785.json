@@ -1,0 +1,149 @@
+{
+  "branches": 7,
+  "rows": 20900,
+  "wire": {
+    "bytes": 184518,
+    "sha256": "b132bd768b15134130b5f2bda98af2e3c9806c374e55cd6bc107f3274993a0f9"
+  },
+  "ordinal_ledger": {
+    "bytes": 343657,
+    "sha256": "7a39eadc400752482ca546edee25c776e2a3a1f1ec838956422e90807460acab"
+  },
+  "all_source_frames_audited": true,
+  "all_constituent_wires_recovered_without_payload_encoding": true,
+  "source_audit": {
+    "target_build": 98785,
+    "source_sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+    "source_member_sha256": "ea69dd77edd02f3ed2c42a2def1faab6dc4d0eb46da291c44f76bfb49a65eed6",
+    "game_sha256": "b132bd768b15134130b5f2bda98af2e3c9806c374e55cd6bc107f3274993a0f9",
+    "ledger_sha256": "7a39eadc400752482ca546edee25c776e2a3a1f1ec838956422e90807460acab",
+    "game_bytes": 184518,
+    "source_inputs": 104257,
+    "admitted": 20900,
+    "omitted": 83357,
+    "admitted_with_changed_payload": 3221,
+    "admitted_with_same_payload": 17679,
+    "last_projected_loop": 19732,
+    "first_omitted_ordinal": 33,
+    "by_event_id": {
+      "5": {
+        "event": "SUserFinishedLoadingSyncEvent",
+        "admitted": 2,
+        "missing": 0
+      },
+      "56": {
+        "event": "STriggerSoundLengthSyncEvent",
+        "admitted": 10,
+        "missing": 0
+      },
+      "7": {
+        "event": "SUserOptionsEvent",
+        "admitted": 10,
+        "missing": 0
+      },
+      "28": {
+        "event": "SSelectionDeltaEvent",
+        "admitted": 4,
+        "missing": 154
+      },
+      "27": {
+        "event": "SCmdEvent",
+        "admitted": 1389,
+        "missing": 3169
+      },
+      "104": {
+        "event": "SCmdUpdateTargetPointEvent",
+        "admitted": 64,
+        "missing": 32844
+      },
+      "103": {
+        "event": "SCommandManagerStateEvent",
+        "admitted": 9,
+        "missing": 33537
+      },
+      "46": {
+        "event": "STriggerSoundOffsetEvent",
+        "admitted": 0,
+        "missing": 998
+      },
+      "49": {
+        "event": "SCameraUpdateEvent",
+        "admitted": 17593,
+        "missing": 0
+      },
+      "110": {
+        "event": "SHeroTalentTreeSelectedEvent",
+        "admitted": 41,
+        "missing": 29
+      },
+      "39": {
+        "event": "SUnitClickEvent",
+        "admitted": 1702,
+        "missing": 1054
+      },
+      "32": {
+        "event": "STriggerChatMessageEvent",
+        "admitted": 2,
+        "missing": 0
+      },
+      "36": {
+        "event": "STriggerPingEvent",
+        "admitted": 72,
+        "missing": 9
+      },
+      "105": {
+        "event": "SCmdUpdateTargetUnitEvent",
+        "admitted": 0,
+        "missing": 10851
+      },
+      "64": {
+        "event": "STriggerSoundtrackDoneEvent",
+        "admitted": 0,
+        "missing": 46
+      },
+      "98": {
+        "event": "STriggerCutsceneEndSceneFiredEvent",
+        "admitted": 0,
+        "missing": 121
+      },
+      "55": {
+        "event": "STriggerDialogControlEvent",
+        "admitted": 0,
+        "missing": 313
+      },
+      "48": {
+        "event": "STriggerTransmissionCompleteEvent",
+        "admitted": 0,
+        "missing": 181
+      },
+      "47": {
+        "event": "STriggerTransmissionOffsetEvent",
+        "admitted": 0,
+        "missing": 51
+      },
+      "101": {
+        "event": "SGameUserLeaveEvent",
+        "admitted": 2,
+        "missing": 0
+      }
+    },
+    "field_changes": {
+      "103/changed/m_sequence": 9,
+      "104/changed/m_sequence": 64,
+      "110/changed/m_index": 27,
+      "27/added/m_vector": 1389,
+      "27/changed/m_abil.m_abilLink": 73,
+      "27/changed/m_cmdFlags": 1382,
+      "27/changed/m_data.TargetUnit.m_snapshotUnitLink": 76,
+      "27/changed/m_data.TargetUnit.m_tag": 75,
+      "28/changed/m_delta.m_addSubgroups.[].m_unitLink": 4,
+      "28/changed/m_delta.m_addUnitTags.[]": 4,
+      "36/changed/m_unit": 16,
+      "39/changed/m_unitTag": 1702,
+      "7/changed/m_baseBuildNum": 10,
+      "7/changed/m_buildNum": 10
+    },
+    "private_changes_sha256": "0a7580b1362c2c7e69dd3760013f3f79a4f2f99c3b0c3624e5539388895ab844",
+    "state_equivalence_verified": false
+  }
+}
