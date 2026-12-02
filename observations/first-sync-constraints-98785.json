@@ -1,0 +1,179 @@
+{
+  "heldout": [
+    {
+      "sha256": "43fcbbf825cfa696a3247895f0076dd86dfd0d0c5d0bdccea9966b043a0a4093",
+      "bytes": 1235078,
+      "map_id": "f557190f8aaab160789272ce086b8b69d6a8037b152de150332603dae3dc098f",
+      "rows": 96,
+      "wire_bytes": 1268,
+      "all_markers": 323,
+      "non_observer_player_groups": 10,
+      "observers": 0,
+      "event_ids": {
+        "5": 2,
+        "56": 10,
+        "7": 10,
+        "49": 20,
+        "66": 24,
+        "55": 4,
+        "32": 1,
+        "28": 4,
+        "27": 9,
+        "103": 8,
+        "104": 4
+      },
+      "tested_shortcuts": {
+        "all_file_events_through_63": {
+          "rows": 92,
+          "folded": 53158,
+          "residual": 26457
+        },
+        "all_file_events_through_64": {
+          "rows": 96,
+          "folded": 57144,
+          "residual": 30663
+        },
+        "ten_six_classes_through_63": {
+          "rows": 37,
+          "folded": 21892,
+          "residual": 64891
+        },
+        "ten_six_classes_through_64": {
+          "rows": 39,
+          "folded": 28369,
+          "residual": 50734
+        }
+      },
+      "canonical_setup_cache_crc": 1593488478
+    },
+    {
+      "sha256": "52ce5ee255383b6d7c36919d2bc0cded5a6b0a785b8149aa4bcee7c3b03ee734",
+      "bytes": 1081143,
+      "map_id": "f557190f8aaab160789272ce086b8b69d6a8037b152de150332603dae3dc098f",
+      "rows": 61,
+      "wire_bytes": 901,
+      "all_markers": 251,
+      "non_observer_player_groups": 10,
+      "observers": 0,
+      "event_ids": {
+        "5": 2,
+        "56": 10,
+        "7": 10,
+        "49": 15,
+        "66": 4,
+        "28": 4,
+        "55": 6,
+        "27": 1,
+        "104": 3,
+        "64": 6
+      },
+      "tested_shortcuts": {
+        "all_file_events_through_63": {
+          "rows": 54,
+          "folded": 5248,
+          "residual": 34409
+        },
+        "all_file_events_through_64": {
+          "rows": 61,
+          "folded": 15657,
+          "residual": 44992
+        },
+        "ten_six_classes_through_63": {
+          "rows": 29,
+          "folded": 61867,
+          "residual": 25410
+        },
+        "ten_six_classes_through_64": {
+          "rows": 30,
+          "folded": 42979,
+          "residual": 13578
+        }
+      },
+      "canonical_setup_cache_crc": 80847536
+    },
+    {
+      "sha256": "9c4428f2fee3e1195a40001a52c77efde024220353e977b14c9064d5cff5c1aa",
+      "bytes": 1351155,
+      "map_id": "f557190f8aaab160789272ce086b8b69d6a8037b152de150332603dae3dc098f",
+      "rows": 76,
+      "wire_bytes": 904,
+      "all_markers": 337,
+      "non_observer_player_groups": 10,
+      "observers": 0,
+      "event_ids": {
+        "5": 2,
+        "56": 10,
+        "7": 10,
+        "49": 10,
+        "66": 34,
+        "32": 1,
+        "28": 3,
+        "27": 2,
+        "104": 2,
+        "103": 2
+      },
+      "tested_shortcuts": {
+        "all_file_events_through_63": {
+          "rows": 72,
+          "folded": 2510,
+          "residual": 1278
+        },
+        "all_file_events_through_64": {
+          "rows": 76,
+          "folded": 20461,
+          "residual": 17117
+        },
+        "ten_six_classes_through_63": {
+          "rows": 28,
+          "folded": 33444,
+          "residual": 36756
+        },
+        "ten_six_classes_through_64": {
+          "rows": 29,
+          "folded": 53801,
+          "residual": 57113
+        }
+      },
+      "canonical_setup_cache_crc": 3643466736
+    }
+  ],
+  "earlier_dragon_observers": 1,
+  "results": {
+    "all_file_events_through_63": {
+      "matches": 0,
+      "tested": 3,
+      "constant_correction_matching_pairs": 0,
+      "constant_correction_pairs": 3
+    },
+    "all_file_events_through_64": {
+      "matches": 0,
+      "tested": 3,
+      "constant_correction_matching_pairs": 0,
+      "constant_correction_pairs": 3
+    },
+    "ten_six_classes_through_63": {
+      "matches": 0,
+      "tested": 3,
+      "constant_correction_matching_pairs": 0,
+      "constant_correction_pairs": 3
+    },
+    "ten_six_classes_through_64": {
+      "matches": 0,
+      "tested": 3,
+      "constant_correction_matching_pairs": 0,
+      "constant_correction_pairs": 3
+    }
+  },
+  "common_stock_resource_handles": 6,
+  "same_map_word": 886294905,
+  "same_mod_word": 2205785326,
+  "distinct_canonical_setup_crcs": 4,
+  "custom_setup": {
+    "known_setup_parts_sha256": "dfd2cfd33f52cb4c74ec9df6aa6cddc40acae7f1cffda29383d7870f8c7a4154",
+    "setup_bytes": 4222,
+    "conditional_zero_parameter_cache_crc": 1276917869,
+    "rank_cache32": 32,
+    "rank_fold16": 16,
+    "two_serializer_roundtrips": 36
+  }
+}
