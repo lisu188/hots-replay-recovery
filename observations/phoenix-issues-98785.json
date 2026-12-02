@@ -1,0 +1,81 @@
+{
+  "target_build": 98785,
+  "root_key": "3df8639047d04a9cdb8b3afdae20a3d8",
+  "route": {
+    "ability": "KaelthasPhoenix",
+    "award": "KaelthasHeroicAbilityPhoenix",
+    "spawn_location": "CasterPoint",
+    "cooldown_seconds": 60,
+    "timed_life_seconds": 7,
+    "cast_intro_seconds": 0.1,
+    "current_catalog_sha256": "39cf6954288e32edd73dfed13f82e45ab5f944a54f9f3fa9adaf2aacc7ffc13b",
+    "map_sha256": "7c9765847c1bbeacf6e2a4ec5591edfb4e064edb7c7b70c93191bbde48a64e79"
+  },
+  "source": {
+    "sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+    "build": 41810,
+    "heroic_award_loops": [
+      6529
+    ],
+    "complete_lives": 8,
+    "simple_link": 573,
+    "issue_flags": 2097408,
+    "all_point_issues_with_link_and_flags": 9,
+    "uniquely_linked_lives": 8,
+    "birth_delay_loops": {
+      "3": 7,
+      "7": 1
+    },
+    "other_matching_point_updates": 1,
+    "unresolved_lives": {},
+    "life_loops_min_max": [
+      115,
+      128
+    ],
+    "shared_link_348_by_hero": {
+      "HeroTyrande": 33,
+      "HeroGreymane": 58,
+      "HeroNova": 7,
+      "HeroBarbarian": 34,
+      "HeroKaelthas": 35
+    },
+    "opening_greymanes": 2,
+    "greymane_type_changes": 0,
+    "carrion_swarm_bug_births": 60
+  },
+  "control": {
+    "sha256": "1cd9a1f8fc4d0186d7a82329c55e7d45670868fde78c01d6ea6b4b399f47693c",
+    "build": 98785,
+    "heroic_award_loops": [
+      6727
+    ],
+    "complete_lives": 7,
+    "simple_link": 388,
+    "issue_flags": 1048832,
+    "all_point_issues_with_link_and_flags": 11,
+    "uniquely_linked_lives": 4,
+    "birth_delay_loops": {
+      "3": 4
+    },
+    "other_matching_point_updates": 0,
+    "unresolved_lives": {
+      "multiple_explicit_issues": 2,
+      "no_matching_explicit_issue": 1
+    },
+    "life_loops_min_max": [
+      123,
+      127
+    ],
+    "shared_link_348_by_hero": {},
+    "opening_greymanes": 0,
+    "greymane_type_changes": 0,
+    "carrion_swarm_bug_births": 0
+  },
+  "sparse_rows": 8,
+  "game_bytes": 192,
+  "game_sha256": "e158d356c6d273d2bd47f3869c2ef2e4b16aad3588ab3b0777c7f5eb4add3f6a",
+  "ledger_bytes": 134,
+  "ledger_sha256": "fcd6737e172dc6375ddc0119a6a670efc003bcc58931f2391ff8b0658a39f549",
+  "verified_target_sync_records": 0,
+  "live_target_simulation_verified": false
+}
