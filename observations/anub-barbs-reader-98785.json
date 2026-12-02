@@ -1,0 +1,50 @@
+{
+  "reader_sha256": "4013071b5683ce8090096d84082879d34a30620ada741acc5841cb5bd89fa2ee",
+  "stock_catalog_sha256": "dc93090a22364084ffdbdfe1186af51efa5bca6fa0bec9ee6b98705a753acd9f",
+  "maps": [
+    {
+      "map_sha256": "d05bf75cc5f3d636b3c25929f749a6e4375fa374c07743d54f567dc9d3cfa942",
+      "talent_selectors": 21,
+      "base_damage": 21,
+      "damage_scale": "0.04",
+      "resolved_nonstructure_ability_to_damage_route": true,
+      "search_pulses": 28,
+      "search_period_seconds": "0.125",
+      "damage_period_seconds": 1,
+      "slow": "-0.30",
+      "level_four": [
+        "AnubarakMasteryBedOfBarbs",
+        "AnubarakMasteryShedExoskeletonHardenCarapace",
+        "AnubarakMasteryUnderkingBurrowCharge"
+      ],
+      "level_seven": [
+        "AnubarakCombatStyleChitinousPlating",
+        "AnubarakSubterraneanShield",
+        "AnubarakMasteryLeechingScarabs"
+      ]
+    },
+    {
+      "map_sha256": "c35918857033c4746352e4b499d4595f5f4c5bba4f51b0c5f26dd91a857cd850",
+      "talent_selectors": 21,
+      "base_damage": 26,
+      "damage_scale": "0.04",
+      "resolved_nonstructure_ability_to_damage_route": true,
+      "search_pulses": 28,
+      "search_period_seconds": "0.125",
+      "damage_period_seconds": 1,
+      "slow": "-0.30",
+      "level_four": [
+        "AnubarakMasteryUnderkingBurrowCharge",
+        "AnubarakMasteryShedExoskeletonHardenCarapace"
+      ],
+      "level_seven": [
+        "AnubarakCombatStyleChitinousPlating",
+        "AnubarakSubterraneanShield",
+        "AnubarakMasteryBedOfBarbs",
+        "AnubarakMasteryLeechingScarabs"
+      ]
+    }
+  ],
+  "preserved_talent_ids_selectors_and_prerequisites": 21,
+  "engine_verified": false
+}

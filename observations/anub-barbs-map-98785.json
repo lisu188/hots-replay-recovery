@@ -1,0 +1,98 @@
+{
+  "target_build": 98785,
+  "parent_sha256": "d05bf75cc5f3d636b3c25929f749a6e4375fa374c07743d54f567dc9d3cfa942",
+  "parent_bytes": 2211210,
+  "candidate_sha256": "c35918857033c4746352e4b499d4595f5f4c5bba4f51b0c5f26dd91a857cd850",
+  "candidate_bytes": 2213147,
+  "historical_catalog_sha256": "aaf264de6c3e31ce4bee1b1a5d658d695036393e4077e539630dd553698e9bbb",
+  "target_catalog_sha256": "dc93090a22364084ffdbdfe1186af51efa5bca6fa0bec9ee6b98705a753acd9f",
+  "moved_cells": [
+    {
+      "selector": 3,
+      "talent": "AnubarakMasteryBedOfBarbs",
+      "old": [
+        2,
+        1
+      ],
+      "new": [
+        3,
+        3
+      ]
+    },
+    {
+      "selector": 5,
+      "talent": "AnubarakMasteryUnderkingBurrowCharge",
+      "old": [
+        2,
+        3
+      ],
+      "new": [
+        2,
+        1
+      ]
+    },
+    {
+      "selector": 8,
+      "talent": "AnubarakMasteryLeechingScarabs",
+      "old": [
+        3,
+        3
+      ],
+      "new": [
+        3,
+        4
+      ]
+    }
+  ],
+  "base_damage": 26,
+  "level_scaling": "0.040000",
+  "inherited_move_factor": "-0.30",
+  "search_period_count": 28,
+  "search_period_seconds": "0.125",
+  "damage_period_seconds": 1,
+  "changed_members": {
+    "Base.StormData\\GameData\\EffectData.xml": {
+      "before": "830fe4da6b187ebc2e18bffe1a51e598c45513241927ac824813f3b713dde4e6",
+      "after": "7fa089df1b59a9c30a560eddf9b0f373f9f413912ba6e7ae75977427b033c196"
+    },
+    "Base.StormData\\GameData\\HeroData.xml": {
+      "before": "5935a7bc75468157148828f2a841c0d5974791b290d18944fc7980701cfac89b",
+      "after": "498149f19842e1c23848c87ddc7e9bdb2643eac0802d9422ad389ebc9bb7bbda"
+    }
+  },
+  "unchanged_members": 71,
+  "parent_checks": {
+    "content_members": 73,
+    "live_blocks": 75,
+    "raw_table_results": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "native_member_flags": {
+      "256": 1,
+      "336": 74
+    }
+  },
+  "candidate_checks": {
+    "content_members": 73,
+    "live_blocks": 75,
+    "raw_table_results": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "native_member_flags": {
+      "256": 1,
+      "336": 74
+    }
+  },
+  "historical_runtime_effect_chain_verified": false,
+  "engine_selection_verified": false
+}
