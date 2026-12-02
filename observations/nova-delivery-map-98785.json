@@ -1,0 +1,58 @@
+{
+  "target_build": 98785,
+  "parent_sha256": "c35918857033c4746352e4b499d4595f5f4c5bba4f51b0c5f26dd91a857cd850",
+  "parent_bytes": 2213147,
+  "candidate_sha256": "d40d0de0d6ba816e2d0cedb5ca04e5afe93ca2dd9759aa7f711273f284ebe519",
+  "candidate_bytes": 2215779,
+  "unchanged_members": 70,
+  "changes": {
+    "Base.StormData\\GameData\\HeroData.xml": {
+      "before": "498149f19842e1c23848c87ddc7e9bdb2643eac0802d9422ad389ebc9bb7bbda",
+      "after": "c830cb94043caee839773a124c479d08c4ae41e5383b24e5cfad183c2d43eca3"
+    },
+    "Base.StormData\\GameData\\TalentData.xml": {
+      "before": "f3221c2f10e838146ffbfa7dbbebfe6e96d6da35893f5a3254d04df66fda449a",
+      "after": "10ca40fc56fd5d8ea66ccaccf44ef5e6bdebb42c465cef73271ba7c7f578562d"
+    },
+    "Base.StormData\\GameData\\EffectData.xml": {
+      "before": "7fa089df1b59a9c30a560eddf9b0f373f9f413912ba6e7ae75977427b033c196",
+      "after": "5f88a1207858fee9991a212f72952c586714447b0326fbb3b70619f09eae177b"
+    }
+  },
+  "historical_catalog_sha256": "aaf264de6c3e31ce4bee1b1a5d658d695036393e4077e539630dd553698e9bbb",
+  "stock_catalog_sha256": "721086138a01ff65659616556ea617c85f968d8bd28ec888fa6397bde0ce113a",
+  "stock_common_sha256": "e313828c13bf3b053abd3d58e5d78da72b111202977f0873617eefbfadc61bd5",
+  "parent_checks": {
+    "content_members": 73,
+    "live_blocks": 75,
+    "raw_table_results": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "native_member_flags": {
+      "256": 1,
+      "336": 74
+    }
+  },
+  "candidate_checks": {
+    "content_members": 73,
+    "live_blocks": 75,
+    "raw_table_results": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "native_member_flags": {
+      "256": 1,
+      "336": 74
+    }
+  },
+  "live_simulation_verified": false
+}
