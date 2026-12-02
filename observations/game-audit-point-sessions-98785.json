@@ -1,0 +1,130 @@
+{
+  "target_build": 98785,
+  "source_sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "source_member_sha256": "ea69dd77edd02f3ed2c42a2def1faab6dc4d0eb46da291c44f76bfb49a65eed6",
+  "game_sha256": "803a6d2ea8f66b8eaa2777aa9ccf4678abceaa61934da2e5064c4e31c3c79cab",
+  "ledger_sha256": "ac9bc72fba1ec46957c78e7364bcd9a35c8992fc0f085cb161a7a1a3bc9ccf1f",
+  "game_bytes": 166468,
+  "source_inputs": 104257,
+  "admitted": 18907,
+  "omitted": 85350,
+  "admitted_with_changed_payload": 1291,
+  "admitted_with_same_payload": 17616,
+  "last_projected_loop": 19732,
+  "first_omitted_ordinal": 33,
+  "by_event_id": {
+    "5": {
+      "event": "SUserFinishedLoadingSyncEvent",
+      "admitted": 2,
+      "missing": 0
+    },
+    "56": {
+      "event": "STriggerSoundLengthSyncEvent",
+      "admitted": 10,
+      "missing": 0
+    },
+    "7": {
+      "event": "SUserOptionsEvent",
+      "admitted": 10,
+      "missing": 0
+    },
+    "28": {
+      "event": "SSelectionDeltaEvent",
+      "admitted": 4,
+      "missing": 154
+    },
+    "27": {
+      "event": "SCmdEvent",
+      "admitted": 1248,
+      "missing": 3310
+    },
+    "104": {
+      "event": "SCmdUpdateTargetPointEvent",
+      "admitted": 17,
+      "missing": 32891
+    },
+    "103": {
+      "event": "SCommandManagerStateEvent",
+      "admitted": 9,
+      "missing": 33537
+    },
+    "46": {
+      "event": "STriggerSoundOffsetEvent",
+      "admitted": 0,
+      "missing": 998
+    },
+    "49": {
+      "event": "SCameraUpdateEvent",
+      "admitted": 17593,
+      "missing": 0
+    },
+    "110": {
+      "event": "SHeroTalentTreeSelectedEvent",
+      "admitted": 10,
+      "missing": 60
+    },
+    "39": {
+      "event": "SUnitClickEvent",
+      "admitted": 0,
+      "missing": 2756
+    },
+    "32": {
+      "event": "STriggerChatMessageEvent",
+      "admitted": 2,
+      "missing": 0
+    },
+    "36": {
+      "event": "STriggerPingEvent",
+      "admitted": 0,
+      "missing": 81
+    },
+    "105": {
+      "event": "SCmdUpdateTargetUnitEvent",
+      "admitted": 0,
+      "missing": 10851
+    },
+    "64": {
+      "event": "STriggerSoundtrackDoneEvent",
+      "admitted": 0,
+      "missing": 46
+    },
+    "98": {
+      "event": "STriggerCutsceneEndSceneFiredEvent",
+      "admitted": 0,
+      "missing": 121
+    },
+    "55": {
+      "event": "STriggerDialogControlEvent",
+      "admitted": 0,
+      "missing": 313
+    },
+    "48": {
+      "event": "STriggerTransmissionCompleteEvent",
+      "admitted": 0,
+      "missing": 181
+    },
+    "47": {
+      "event": "STriggerTransmissionOffsetEvent",
+      "admitted": 0,
+      "missing": 51
+    },
+    "101": {
+      "event": "SGameUserLeaveEvent",
+      "admitted": 2,
+      "missing": 0
+    }
+  },
+  "field_changes": {
+    "103/changed/m_sequence": 9,
+    "104/changed/m_sequence": 17,
+    "110/changed/m_index": 3,
+    "27/added/m_vector": 1248,
+    "27/changed/m_cmdFlags": 1241,
+    "28/changed/m_delta.m_addSubgroups.[].m_unitLink": 4,
+    "28/changed/m_delta.m_addUnitTags.[]": 4,
+    "7/changed/m_baseBuildNum": 10,
+    "7/changed/m_buildNum": 10
+  },
+  "private_changes_sha256": "fe77ff85f43fcbdc292d81b7d6e670d258de3b26201026160c53f24b321aee7b",
+  "state_equivalence_verified": false
+}
