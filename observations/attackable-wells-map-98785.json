@@ -1,0 +1,88 @@
+{
+  "target_build": 98785,
+  "parent_sha256": "7c9765847c1bbeacf6e2a4ec5591edfb4e064edb7c7b70c93191bbde48a64e79",
+  "candidate_sha256": "3e76baaf8905017fc36a782a80fde8db620552d585ab0e2a0596cb9dd6ad489e",
+  "candidate_bytes": 2240899,
+  "source_and_current_receipt_canonical_sha256": "c2578ffe4a9a8537a9dbf99df6a59c74c99a2e535609bb970592bd4ac5f74042",
+  "native_alternate_unitdata_sha256": "fd263a6d3d8489c0b6dc8ee034c86f16dda4febc513cd9a9f9718b759cb5c65d",
+  "native_alternate_content_md5": "1ca41dd480a09e377a4889b46ed8f7c2",
+  "stock_shared_units_sha256": "e313828c13bf3b053abd3d58e5d78da72b111202977f0873617eefbfadc61bd5",
+  "stock_behavior_sha256": "ad326522849b387aef954d3f1f80165d18d1fa0a6d212d29f07ec5b06daf6884",
+  "stock_game_library_sha256": "a6384749fbe8f676cbd6ccb9ec1aeac004815d37a8e1c2f8f9f8f176b2bfca09",
+  "stock_well_records": {
+    "TownMoonwellL2": {
+      "stock_well_life_start": 550,
+      "stock_well_life_max": 550,
+      "shield_fields_on_checked_chain": [],
+      "kept_behaviors": [
+        "StatusBarController",
+        "BuildingMediumDamage",
+        "ImmunetoSylvanasBlackArrowStructureDebuff"
+      ],
+      "removed_behaviors": [
+        "StructureInvulnerability",
+        "PermaInvulnerable"
+      ]
+    },
+    "TownMoonwellL3": {
+      "stock_well_life_start": 700,
+      "stock_well_life_max": 700,
+      "shield_fields_on_checked_chain": [],
+      "kept_behaviors": [
+        "StatusBarController",
+        "BuildingMediumDamage",
+        "ImmunetoSylvanasBlackArrowStructureDebuff"
+      ],
+      "removed_behaviors": [
+        "StructureInvulnerability",
+        "PermaInvulnerable"
+      ]
+    }
+  },
+  "changed_members": {
+    "Base.StormData\\GameData\\UnitData.xml": {
+      "before": "894bf4e9f02cb4b18a4ff53e9269fd1f54d5fafb3afc484fffd79734e0f78072",
+      "after": "d9324f0ab75d2341be3c9e0aeb2c04396d65da1235e25274eae2bc07782c8e07"
+    },
+    "MapScript.galaxy": {
+      "before": "38bde241c87da5760d7cfa7341e19613d063f51f11458ebcfd361e572fc18059",
+      "after": "aba0c84432c32cb565e02011deb2265f1a380930859f51ec45d2fe3fbd4073ff"
+    }
+  },
+  "unchanged_content_members": 71,
+  "parent_checks": {
+    "content_members": 73,
+    "live_blocks": 75,
+    "raw_table_results": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "native_member_flags": {
+      "256": 1,
+      "336": 74
+    }
+  },
+  "candidate_checks": {
+    "content_members": 73,
+    "live_blocks": 75,
+    "raw_table_results": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "native_member_flags": {
+      "256": 1,
+      "336": 74
+    }
+  },
+  "exact_41810_hit_points_known": false,
+  "combat_outcomes_verified": false,
+  "client_execution_verified": false
+}

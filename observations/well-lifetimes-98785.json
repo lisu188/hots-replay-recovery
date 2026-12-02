@@ -1,0 +1,656 @@
+{
+  "map_sha256": "7c9765847c1bbeacf6e2a4ec5591edfb4e064edb7c7b70c93191bbde48a64e79",
+  "source": {
+    "sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+    "build": 41810,
+    "opening_types": {
+      "TownMoonwellL2": 6,
+      "TownMoonwellL3": 6,
+      "TownTownHallL2": 6,
+      "TownTownHallL3": 6
+    },
+    "wells_lost": 8,
+    "same_owner_hall_died_on_same_loop": 0,
+    "towns": [
+      {
+        "town": 1,
+        "region": 2,
+        "well": {
+          "tag": [
+            30,
+            1
+          ],
+          "unit": "TownMoonwellL3",
+          "team_owner": 11,
+          "xy": [
+            64,
+            104
+          ],
+          "town": 1,
+          "region": 2,
+          "object_id": 73,
+          "death": {
+            "ordinal": 5966,
+            "loop": 17786,
+            "credited_player": 9,
+            "killer_type": "AbathurLocustBombardStrain",
+            "killer_tag": [
+              121,
+              150
+            ]
+          }
+        },
+        "hall": {
+          "tag": [
+            50,
+            1
+          ],
+          "unit": "TownTownHallL3",
+          "team_owner": 11,
+          "xy": [
+            56,
+            107
+          ],
+          "town": 1,
+          "region": 2,
+          "object_id": 153,
+          "death": null
+        }
+      },
+      {
+        "town": 2,
+        "region": 4,
+        "well": {
+          "tag": [
+            126,
+            1
+          ],
+          "unit": "TownMoonwellL2",
+          "team_owner": 11,
+          "xy": [
+            94,
+            143
+          ],
+          "town": 2,
+          "region": 4,
+          "object_id": 1620,
+          "death": {
+            "ordinal": 1271,
+            "loop": 3721,
+            "credited_player": 12,
+            "killer_type": "WizardMinion",
+            "killer_tag": [
+              154,
+              10
+            ]
+          }
+        },
+        "hall": {
+          "tag": [
+            53,
+            1
+          ],
+          "unit": "TownTownHallL2",
+          "team_owner": 11,
+          "xy": [
+            89,
+            139
+          ],
+          "town": 2,
+          "region": 4,
+          "object_id": 163,
+          "death": {
+            "ordinal": 2120,
+            "loop": 6397,
+            "credited_player": 6,
+            "killer_type": "HeroGreymane",
+            "killer_tag": [
+              173,
+              1
+            ]
+          }
+        }
+      },
+      {
+        "town": 3,
+        "region": 12,
+        "well": {
+          "tag": [
+            112,
+            1
+          ],
+          "unit": "TownMoonwellL3",
+          "team_owner": 11,
+          "xy": [
+            48,
+            76
+          ],
+          "town": 3,
+          "region": 12,
+          "object_id": 1077,
+          "death": null
+        },
+        "hall": {
+          "tag": [
+            51,
+            1
+          ],
+          "unit": "TownTownHallL3",
+          "team_owner": 11,
+          "xy": [
+            55,
+            72
+          ],
+          "town": 3,
+          "region": 12,
+          "object_id": 154,
+          "death": null
+        }
+      },
+      {
+        "town": 4,
+        "region": 13,
+        "well": {
+          "tag": [
+            124,
+            1
+          ],
+          "unit": "TownMoonwellL2",
+          "team_owner": 11,
+          "xy": [
+            97,
+            49
+          ],
+          "town": 4,
+          "region": 13,
+          "object_id": 1610,
+          "death": {
+            "ordinal": 3395,
+            "loop": 10145,
+            "credited_player": 12,
+            "killer_type": "MercLanerRangedMage",
+            "killer_tag": [
+              46,
+              39
+            ]
+          }
+        },
+        "hall": {
+          "tag": [
+            48,
+            1
+          ],
+          "unit": "TownTownHallL2",
+          "team_owner": 11,
+          "xy": [
+            90,
+            54
+          ],
+          "town": 4,
+          "region": 13,
+          "object_id": 150,
+          "death": {
+            "ordinal": 4378,
+            "loop": 13050,
+            "credited_player": 12,
+            "killer_type": "RangedMinion",
+            "killer_tag": [
+              152,
+              146
+            ]
+          }
+        }
+      },
+      {
+        "town": 5,
+        "region": 7,
+        "well": {
+          "tag": [
+            26,
+            1
+          ],
+          "unit": "TownMoonwellL3",
+          "team_owner": 11,
+          "xy": [
+            70,
+            84
+          ],
+          "town": 5,
+          "region": 7,
+          "object_id": 61,
+          "death": null
+        },
+        "hall": {
+          "tag": [
+            27,
+            1
+          ],
+          "unit": "TownTownHallL3",
+          "team_owner": 11,
+          "xy": [
+            64,
+            91
+          ],
+          "town": 5,
+          "region": 7,
+          "object_id": 62,
+          "death": null
+        }
+      },
+      {
+        "town": 6,
+        "region": 11,
+        "well": {
+          "tag": [
+            6,
+            1
+          ],
+          "unit": "TownMoonwellL2",
+          "team_owner": 11,
+          "xy": [
+            100,
+            84
+          ],
+          "town": 6,
+          "region": 11,
+          "object_id": 24,
+          "death": {
+            "ordinal": 3511,
+            "loop": 10496,
+            "credited_player": 12,
+            "killer_type": "RangedMinion",
+            "killer_tag": [
+              57,
+              40
+            ]
+          }
+        },
+        "hall": {
+          "tag": [
+            8,
+            1
+          ],
+          "unit": "TownTownHallL2",
+          "team_owner": 11,
+          "xy": [
+            92,
+            88
+          ],
+          "town": 6,
+          "region": 11,
+          "object_id": 28,
+          "death": null
+        }
+      },
+      {
+        "town": 7,
+        "region": 17,
+        "well": {
+          "tag": [
+            41,
+            1
+          ],
+          "unit": "TownMoonwellL3",
+          "team_owner": 12,
+          "xy": [
+            183,
+            104
+          ],
+          "town": 7,
+          "region": 17,
+          "object_id": 108,
+          "death": null
+        },
+        "hall": {
+          "tag": [
+            56,
+            1
+          ],
+          "unit": "TownTownHallL3",
+          "team_owner": 12,
+          "xy": [
+            192,
+            107
+          ],
+          "town": 7,
+          "region": 17,
+          "object_id": 269,
+          "death": null
+        }
+      },
+      {
+        "town": 8,
+        "region": 21,
+        "well": {
+          "tag": [
+            123,
+            1
+          ],
+          "unit": "TownMoonwellL2",
+          "team_owner": 12,
+          "xy": [
+            153,
+            143
+          ],
+          "town": 8,
+          "region": 21,
+          "object_id": 1609,
+          "death": {
+            "ordinal": 3901,
+            "loop": 11635,
+            "credited_player": 1,
+            "killer_type": "HeroFaerieDragon",
+            "killer_tag": [
+              172,
+              1
+            ]
+          }
+        },
+        "hall": {
+          "tag": [
+            49,
+            1
+          ],
+          "unit": "TownTownHallL2",
+          "team_owner": 12,
+          "xy": [
+            159,
+            139
+          ],
+          "town": 8,
+          "region": 21,
+          "object_id": 151,
+          "death": {
+            "ordinal": 4056,
+            "loop": 12074,
+            "credited_player": 4,
+            "killer_type": "VehicleDragon",
+            "killer_tag": [
+              102,
+              98
+            ]
+          }
+        }
+      },
+      {
+        "town": 9,
+        "region": 30,
+        "well": {
+          "tag": [
+            29,
+            1
+          ],
+          "unit": "TownMoonwellL3",
+          "team_owner": 12,
+          "xy": [
+            199,
+            76
+          ],
+          "town": 9,
+          "region": 30,
+          "object_id": 72,
+          "death": null
+        },
+        "hall": {
+          "tag": [
+            55,
+            1
+          ],
+          "unit": "TownTownHallL3",
+          "team_owner": 12,
+          "xy": [
+            193,
+            72
+          ],
+          "town": 9,
+          "region": 30,
+          "object_id": 268,
+          "death": null
+        }
+      },
+      {
+        "town": 10,
+        "region": 22,
+        "well": {
+          "tag": [
+            125,
+            1
+          ],
+          "unit": "TownMoonwellL2",
+          "team_owner": 12,
+          "xy": [
+            150,
+            49
+          ],
+          "town": 10,
+          "region": 22,
+          "object_id": 1619,
+          "death": {
+            "ordinal": 2192,
+            "loop": 6531,
+            "credited_player": 4,
+            "killer_type": "HeroKaelthas",
+            "killer_tag": [
+              179,
+              1
+            ]
+          }
+        },
+        "hall": {
+          "tag": [
+            52,
+            1
+          ],
+          "unit": "TownTownHallL2",
+          "team_owner": 12,
+          "xy": [
+            158,
+            54
+          ],
+          "town": 10,
+          "region": 22,
+          "object_id": 162,
+          "death": {
+            "ordinal": 2521,
+            "loop": 7555,
+            "credited_player": 4,
+            "killer_type": "HeroKaelthas",
+            "killer_tag": [
+              179,
+              1
+            ]
+          }
+        }
+      },
+      {
+        "town": 11,
+        "region": 15,
+        "well": {
+          "tag": [
+            37,
+            1
+          ],
+          "unit": "TownMoonwellL3",
+          "team_owner": 12,
+          "xy": [
+            177,
+            84
+          ],
+          "town": 11,
+          "region": 15,
+          "object_id": 92,
+          "death": {
+            "ordinal": 5970,
+            "loop": 17820,
+            "credited_player": 11,
+            "killer_type": "WizardMinion",
+            "killer_tag": [
+              89,
+              78
+            ]
+          }
+        },
+        "hall": {
+          "tag": [
+            40,
+            1
+          ],
+          "unit": "TownTownHallL3",
+          "team_owner": 12,
+          "xy": [
+            184,
+            91
+          ],
+          "town": 11,
+          "region": 15,
+          "object_id": 96,
+          "death": {
+            "ordinal": 5906,
+            "loop": 17547,
+            "credited_player": 2,
+            "killer_type": "VehicleDragon",
+            "killer_tag": [
+              113,
+              122
+            ]
+          }
+        }
+      },
+      {
+        "town": 12,
+        "region": 25,
+        "well": {
+          "tag": [
+            16,
+            1
+          ],
+          "unit": "TownMoonwellL2",
+          "team_owner": 12,
+          "xy": [
+            147,
+            84
+          ],
+          "town": 12,
+          "region": 25,
+          "object_id": 42,
+          "death": {
+            "ordinal": 3001,
+            "loop": 9008,
+            "credited_player": 11,
+            "killer_type": "FootmanMinion",
+            "killer_tag": [
+              233,
+              46
+            ]
+          }
+        },
+        "hall": {
+          "tag": [
+            19,
+            1
+          ],
+          "unit": "TownTownHallL2",
+          "team_owner": 12,
+          "xy": [
+            156,
+            88
+          ],
+          "town": 12,
+          "region": 25,
+          "object_id": 46,
+          "death": {
+            "ordinal": 3852,
+            "loop": 11539,
+            "credited_player": 4,
+            "killer_type": "VehicleDragon",
+            "killer_tag": [
+              102,
+              98
+            ]
+          }
+        }
+      }
+    ],
+    "sonya_well_issues": [
+      {
+        "ordinal": 58021,
+        "loop": 10084,
+        "tag": [
+          124,
+          1
+        ],
+        "town": 4
+      },
+      {
+        "ordinal": 58044,
+        "loop": 10090,
+        "tag": [
+          124,
+          1
+        ],
+        "town": 4
+      },
+      {
+        "ordinal": 58209,
+        "loop": 10113,
+        "tag": [
+          124,
+          1
+        ],
+        "town": 4
+      }
+    ],
+    "last_tracker_loop": 19680
+  },
+  "current": [
+    {
+      "sha256": "43fcbbf825cfa696a3247895f0076dd86dfd0d0c5d0bdccea9966b043a0a4093",
+      "build": 98785,
+      "opening_types": {
+        "TownMoonwellL2": 6,
+        "TownMoonwellL3": 6,
+        "TownTownHallL2": 6,
+        "TownTownHallL3": 6
+      },
+      "wells_lost": 6,
+      "same_owner_hall_died_on_same_loop": 6
+    },
+    {
+      "sha256": "52ce5ee255383b6d7c36919d2bc0cded5a6b0a785b8149aa4bcee7c3b03ee734",
+      "build": 98785,
+      "opening_types": {
+        "TownMoonwellL2": 6,
+        "TownMoonwellL3": 6,
+        "TownTownHallL2": 6,
+        "TownTownHallL3": 6
+      },
+      "wells_lost": 4,
+      "same_owner_hall_died_on_same_loop": 4
+    },
+    {
+      "sha256": "5cb124138d8570dc016bb7d40bd8b9b7735b3e9e1e1526b1c37969fba3491436",
+      "build": 98785,
+      "opening_types": {
+        "TownMoonwellL2": 6,
+        "TownMoonwellL3": 6,
+        "TownTownHallL2": 6,
+        "TownTownHallL3": 6
+      },
+      "wells_lost": 7,
+      "same_owner_hall_died_on_same_loop": 7
+    },
+    {
+      "sha256": "9c4428f2fee3e1195a40001a52c77efde024220353e977b14c9064d5cff5c1aa",
+      "build": 98785,
+      "opening_types": {
+        "TownMoonwellL2": 6,
+        "TownMoonwellL3": 6,
+        "TownTownHallL2": 6,
+        "TownTownHallL3": 6
+      },
+      "wells_lost": 5,
+      "same_owner_hall_died_on_same_loop": 5
+    }
+  ],
+  "target_sync_verified": 0
+}
