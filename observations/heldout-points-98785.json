@@ -1,0 +1,97 @@
+{
+  "target_build": 98785,
+  "source_sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "map_sha256": "377ea28789362dc80c1a03023927321cc72934909170a1992a1d7c02111674d1",
+  "layout": {
+    "MapInfo": "ce391782dbafe292da064b6c33963f43e99d479551d14a67bf1a4ade12953d1b",
+    "t3SyncHeightMap": "1e40648f6489f131dfac23717ae530fa32ca6858975e401c9f480df28b166c5f"
+  },
+  "heldout_controls": [
+    {
+      "sha256": "b00e19355789b907882858a13b8fcf980f859088e5a07ed6f84c9ce0051def18",
+      "build": 98785,
+      "scores": {
+        "first_changed_point_between_consecutive_issues_one_update_per_loop": {
+          "match": 495
+        },
+        "later_point_between_consecutive_issues_one_update_per_loop": {
+          "match": 444
+        }
+      },
+      "counterexamples": []
+    },
+    {
+      "sha256": "23a579ac18ca28ef7db51ea7eaa54da0aec0259391bed59de99d90134025b5cb",
+      "build": 98785,
+      "scores": {
+        "first_changed_point_between_consecutive_issues_one_update_per_loop": {
+          "match": 760
+        },
+        "later_point_between_consecutive_issues_one_update_per_loop": {
+          "match": 675
+        }
+      },
+      "counterexamples": []
+    }
+  ],
+  "heldout_shared_accounts": 0,
+  "development_counts": {
+    "first_changed_point_between_consecutive_issues_one_update_per_loop": {
+      "match": 3701
+    },
+    "later_point_between_consecutive_issues_one_update_per_loop": {
+      "match": 2826
+    }
+  },
+  "comparison_counts": {
+    "numeric_98348": 24,
+    "historical_41810": 5,
+    "heldout_98785": 2
+  },
+  "scores": {
+    "numeric_98348": {
+      "first_changed_point_between_consecutive_issues_one_update_per_loop": {
+        "match": 12041
+      },
+      "later_point_between_consecutive_issues_one_update_per_loop": {
+        "match": 10479
+      }
+    },
+    "historical_41810": {
+      "first_changed_point_between_consecutive_issues_one_update_per_loop": {
+        "omitted": 134
+      },
+      "later_point_between_consecutive_issues_one_update_per_loop": {
+        "omitted": 341
+      }
+    },
+    "heldout_98785": {
+      "first_changed_point_between_consecutive_issues_one_update_per_loop": {
+        "match": 1255
+      },
+      "later_point_between_consecutive_issues_one_update_per_loop": {
+        "match": 1119
+      }
+    }
+  },
+  "source_numeric_confirmation_available": false,
+  "game": {
+    "parent_sha256": "ce43e67536d87c50e6d57834ad414288cc8706b2acbb7d49970bdb766f34a678",
+    "parent_rows": 20636,
+    "new_rows": 47,
+    "new_by_rule": {
+      "first_changed_point_between_consecutive_issues_one_update_per_loop": 22,
+      "later_point_between_consecutive_issues_one_update_per_loop": 25
+    },
+    "admitted": 20683,
+    "omitted": 83574,
+    "game_sha256": "6f5b62235f807178db75e8335f720226563c3c6ecc6ace9625ab65656d524dab",
+    "game_bytes": 179323,
+    "ledger_sha256": "d7293917044a0dfa6629e2b87f20b729bc951c515fb45586a4858bb753935f56",
+    "ledger_bytes": 340050,
+    "prior_projected_records_matching": 47,
+    "continuous_opening_rows": 33
+  },
+  "verified_target_sync_records": 0,
+  "target_simulation_verified": false
+}
