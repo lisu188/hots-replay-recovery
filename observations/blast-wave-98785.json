@@ -1,0 +1,211 @@
+{
+  "target_build": 98785,
+  "map_inputs": {
+    "parent_sha256": "377ea28789362dc80c1a03023927321cc72934909170a1992a1d7c02111674d1",
+    "candidate_sha256": "7c9765847c1bbeacf6e2a4ec5591edfb4e064edb7c7b70c93191bbde48a64e79",
+    "equal_content_members": 67,
+    "equal_wave_input_sha256": {
+      "DocumentHeader": "dfa71d76f83f2562c7b5cd80f3875eb4107e26fa52a4ef0be1b7b4e45536524b",
+      "DocumentInfo": "9be26bf0683c7ee9db415c0ba7f60bff5ab2c6fbcc6ab22ee112fb9321d495f1",
+      "MapInfo": "ce391782dbafe292da064b6c33963f43e99d479551d14a67bf1a4ade12953d1b",
+      "Objects": "5b1f268a147bc854a1d0321826f9e055f45aa690cb970f0e703c5e8cf01476a9",
+      "Regions": "38b9ffdede3a729297c22a3607f148b52d156391db3ff764ac939b231a672d59",
+      "MapScript.galaxy": "38bde241c87da5760d7cfa7341e19613d063f51f11458ebcfd361e572fc18059",
+      "Base.StormData\\GameData\\UnitData.xml": "894bf4e9f02cb4b18a4ff53e9269fd1f54d5fafb3afc484fffd79734e0f78072",
+      "t3SyncHeightMap": "1e40648f6489f131dfac23717ae530fa32ca6858975e401c9f480df28b166c5f"
+    }
+  },
+  "original_blast_reward_loops": [
+    11490,
+    11909
+  ],
+  "unchanged_conditional_tracker": {
+    "full_records": 349,
+    "partial_bytes": 19229,
+    "sha256": "d61bdc39dcd255614372eec841a8ad19ac6b4924e3bab8be5e5b35ba30268fc5",
+    "templates_bytes": 9111,
+    "templates_sha256": "305a61bde95c441fb3f58ec5be50fd98a2e08126fe67b2662bbf48b5151e6999",
+    "regular_wave_templates": 42
+  },
+  "pre_wave": {
+    "projected_visible_births": 182,
+    "source_visible_births": 183,
+    "removed_gate_blockers": 54,
+    "source_only_item_loop": 355,
+    "clean_tag_if_only_projected_births_and_empty_ready": [
+      182,
+      1
+    ],
+    "clean_tag_if_source_high_water_and_empty_ready": [
+      183,
+      1
+    ],
+    "projected_clean_example_frame_sha256": "56fd4f2dec483525d986fa4306987292b267834765561b24cea9bf554d073d13"
+  },
+  "source_retirement_hypothesis": {
+    "recorded_wave_units": 42,
+    "first_birth": [
+      102,
+      2
+    ],
+    "gate_reuses": 42,
+    "precompleted_descending_batches_minimum": 21,
+    "interleaved_descending_batches_minimum": 15,
+    "complete_abstract_pool_witness_verified": true,
+    "visible_wave_ordinals_for_each_witness_batch": [
+      [
+        0
+      ],
+      [
+        1,
+        4,
+        5,
+        12
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9,
+        10,
+        11
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        17,
+        31,
+        41
+      ],
+      [
+        18,
+        19,
+        30
+      ],
+      [
+        20,
+        21,
+        22,
+        23
+      ],
+      [
+        24,
+        25,
+        26
+      ],
+      [
+        27,
+        28,
+        29
+      ],
+      [
+        32,
+        33,
+        34,
+        40
+      ],
+      [
+        35,
+        36
+      ],
+      [
+        37,
+        38,
+        39
+      ]
+    ]
+  },
+  "dragon_98785_retirement_hypothesis": {
+    "recorded_wave_units": 42,
+    "first_birth": [
+      184,
+      1
+    ],
+    "gate_reuses": 36,
+    "precompleted_descending_batches_minimum": 17,
+    "interleaved_descending_batches_minimum": 13,
+    "complete_abstract_pool_witness_verified": true,
+    "visible_wave_ordinals_for_each_witness_batch": [
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9,
+        13
+      ],
+      [
+        10,
+        11,
+        12
+      ],
+      [
+        14,
+        15
+      ],
+      [
+        16,
+        19,
+        20
+      ],
+      [
+        17,
+        18
+      ],
+      [
+        21,
+        22
+      ],
+      [
+        23,
+        24,
+        25
+      ],
+      [
+        26,
+        27,
+        28
+      ],
+      [
+        29,
+        30,
+        40,
+        41
+      ],
+      [
+        31,
+        32
+      ],
+      [
+        33,
+        39
+      ],
+      [
+        34,
+        35,
+        36,
+        37,
+        38
+      ]
+    ],
+    "last_clean_loop": 612,
+    "last_gate_reuse_loop": 620,
+    "inclusive_post_clean_loop_labels": 9,
+    "single_post_clean_batch_per_loop_fits": false
+  },
+  "new_complete_tracker_frames": 0,
+  "verified_target_first_footman_tag": null
+}
