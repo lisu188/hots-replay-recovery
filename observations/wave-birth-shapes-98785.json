@@ -1,0 +1,199 @@
+{
+  "target_build": 98785,
+  "target_root_key": "3df8639047d04a9cdb8b3afdae20a3d8",
+  "route": {
+    "map_sha256": "d40d0de0d6ba816e2d0cedb5ca04e5afe93ca2dd9759aa7f711273f284ebe519",
+    "objects_sha256": "5b1f268a147bc854a1d0321826f9e055f45aa690cb970f0e703c5e8cf01476a9",
+    "active_nativelib_sha256": "c7df2bc2fc3b43acffcc54f37a605af646e5dfedbdcb383a54ddc3bc06ebf876",
+    "active_shared_unit_sha256": "e313828c13bf3b053abd3d58e5d78da72b111202977f0873617eefbfadc61bd5",
+    "active_core_unit_sha256": "22ea89bb0e94448ed19e7c4621880712b7872693a42b93d03947620f70a70e62",
+    "create_wrapper_sha256": "a30abd7a1b4357e13b4a321a99903209126c39fcdea9398e0f8b57a18fe24858",
+    "wave_create_sha256": "f50702fc0e85f473ef52bd0bdebe9cc8cc64a4004c1937605b026d8f9990bd96",
+    "gate_remove_sha256": "cfc79b0ca427ac1627aaa19992a8c8c4fc611012fdc183dc54dd4fab668850b2"
+  },
+  "final_map_binding": {
+    "parent_sha256": "d40d0de0d6ba816e2d0cedb5ca04e5afe93ca2dd9759aa7f711273f284ebe519",
+    "final_map_sha256": "377ea28789362dc80c1a03023927321cc72934909170a1992a1d7c02111674d1",
+    "final_map_bytes": 2220850,
+    "equal_members": 70,
+    "key_identical_members": {
+      "DocumentHeader": {
+        "bytes": 12217,
+        "sha256": "dfa71d76f83f2562c7b5cd80f3875eb4107e26fa52a4ef0be1b7b4e45536524b"
+      },
+      "DocumentInfo": {
+        "bytes": 1744,
+        "sha256": "9be26bf0683c7ee9db415c0ba7f60bff5ab2c6fbcc6ab22ee112fb9321d495f1"
+      },
+      "MapInfo": {
+        "bytes": 1069,
+        "sha256": "ce391782dbafe292da064b6c33963f43e99d479551d14a67bf1a4ade12953d1b"
+      },
+      "Objects": {
+        "bytes": 540292,
+        "sha256": "5b1f268a147bc854a1d0321826f9e055f45aa690cb970f0e703c5e8cf01476a9"
+      },
+      "Regions": {
+        "bytes": 16574,
+        "sha256": "38b9ffdede3a729297c22a3607f148b52d156391db3ff764ac939b231a672d59"
+      },
+      "MapScript.galaxy": {
+        "bytes": 98324,
+        "sha256": "38bde241c87da5760d7cfa7341e19613d063f51f11458ebcfd361e572fc18059"
+      },
+      "Base.StormData\\GameData\\UnitData.xml": {
+        "bytes": 474,
+        "sha256": "894bf4e9f02cb4b18a4ff53e9269fd1f54d5fafb3afc484fffd79734e0f78072"
+      }
+    },
+    "changed_records": {
+      "Base.StormData\\GameData\\AbilData.xml": [
+        "CAbilEffectInstant/AnubarakLocustSwarm"
+      ],
+      "Base.StormData\\GameData\\EffectData.xml": [
+        "CEffectCreateHealer/AnubarakLocustSwarmHeal",
+        "CEffectDamage/AnubarakLocustSwarmDamage"
+      ],
+      "Base.StormData\\GameData\\HeroData.xml": [
+        "CHero/Anubarak",
+        "CHero/Barbarian",
+        "CHero/Greymane",
+        "CHero/Nova"
+      ]
+    },
+    "current_script_libraries": {
+      "gamelib.galaxy": "a6384749fbe8f676cbd6ccb9ec1aeac004815d37a8e1c2f8f9f8f176b2bfca09",
+      "mapmechanicslib.galaxy": "d49dbde21198963f953efa16c8d8bb6b035d2d8bd8f0d41b5989fecbb4e35b1f",
+      "heroeslib.galaxy": "15f0314a1c48a0391e76e22360847e7ef0c91b12a29da15d79453045c175a683"
+    }
+  },
+  "source": {
+    "sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+    "build": 41810,
+    "physical_births": 2802,
+    "physical_bytes": 131401
+  },
+  "controls": [
+    {
+      "sha256": "15a6c8289223469540e2dc87ad7bffdb63fff4ab3c7e775f88fea6b7e20d745c",
+      "build": 98785,
+      "physical_births": 2452,
+      "physical_bytes": 117006
+    },
+    {
+      "sha256": "373c6f94fcb443fb856104480db6cbb0c4805e122ea046f238ff289681f3204e",
+      "build": 98785,
+      "physical_births": 3072,
+      "physical_bytes": 152554
+    },
+    {
+      "sha256": "fcc27fd12e3bd59d18a87551dd0dee27b002ffbebf17d58edb0c64bdcb27ab59",
+      "build": 98785,
+      "physical_births": 5938,
+      "physical_bytes": 299700
+    },
+    {
+      "sha256": "1cd9a1f8fc4d0186d7a82329c55e7d45670868fde78c01d6ea6b4b399f47693c",
+      "build": 98785,
+      "physical_births": 4432,
+      "physical_bytes": 217704
+    },
+    {
+      "sha256": "5cb124138d8570dc016bb7d40bd8b9b7735b3e9e1e1526b1c37969fba3491436",
+      "build": 98785,
+      "physical_births": 4150,
+      "physical_bytes": 202651,
+      "first_footman": {
+        "loop": 612,
+        "ordinal": 380,
+        "recorded_tag": [
+          184,
+          1
+        ]
+      }
+    },
+    {
+      "sha256": "6d807d51907a6b629a5d0d95048aaaf7ae591d206bb64556dbaf7fdc71819288",
+      "build": 98785,
+      "physical_births": 5779,
+      "physical_bytes": 297143
+    },
+    {
+      "sha256": "7e4a58a27a7b365f369a841cd3609761483c4b9294319cfabb86dd566906f736",
+      "build": 98785,
+      "physical_births": 5223,
+      "physical_bytes": 251129
+    },
+    {
+      "sha256": "9d043256a861b99564b0ae5bd80da495a1141144d2f0b2c698bd194f403abce1",
+      "build": 98785,
+      "physical_births": 4717,
+      "physical_bytes": 231297
+    }
+  ],
+  "current_birth_frames": 35763,
+  "current_birth_bytes": 1769184,
+  "source_slot_102_history": [
+    {
+      "ordinal": 112,
+      "loop": 0,
+      "event": 1,
+      "generation": 1,
+      "bytes": 60,
+      "sha256": "12b1bc961b98f030a1d2ad596fd865b76837ded5391d9ee20fc7e44b864e9aa3"
+    },
+    {
+      "ordinal": 272,
+      "loop": 610,
+      "event": 2,
+      "generation": 1,
+      "bytes": 32,
+      "sha256": "a8bd362e70e7cb5a101154670f96c48fccdbc3814a5ff65fb37639a338703944"
+    },
+    {
+      "ordinal": 328,
+      "loop": 691,
+      "event": 1,
+      "generation": 2,
+      "bytes": 45,
+      "sha256": "53d3ea604f7140af92569127a46b54c5495b78812fb9c7daef2ec0250015ac21"
+    },
+    {
+      "ordinal": 427,
+      "loop": 1175,
+      "event": 2,
+      "generation": 2,
+      "bytes": 39,
+      "sha256": "093e76d89bd6bacdbfa8a089ed1a20ab5d99cf54cfc6e1d0d45330e2416b3394"
+    }
+  ],
+  "source_footman_mentions": {
+    "updated_target": 10
+  },
+  "first_source_game_mention": {
+    "ordinal": 5046,
+    "loop": 1058,
+    "field": "updated_target"
+  },
+  "known_birth_shapes": 42,
+  "tag_independent_bytes": 1719,
+  "first_frame": {
+    "ordinal": 328,
+    "loop": 691,
+    "prefix_bytes": 10,
+    "prefix_hex": "030009020902050e0009",
+    "separator_bytes": 2,
+    "suffix_bytes": 30
+  },
+  "anchored_partial_bytes": 476,
+  "anchored_partial_sha256": "75a47af0ed30c3c415bffa056fa954a15525e0bf69bb44d9bea1896dad127d6d",
+  "total_partial_bytes": 19229,
+  "total_partial_sha256": "d61bdc39dcd255614372eec841a8ad19ac6b4924e3bab8be5e5b35ba30268fc5",
+  "prior_complete_frames": 349,
+  "prior_prefix_uses_98348_startup_model": true,
+  "known_parent_bytes": 466,
+  "candidate_counterfactual_wires": 55,
+  "source_tag_identity_example_sha256": "53d3ea604f7140af92569127a46b54c5495b78812fb9c7daef2ec0250015ac21",
+  "verified_new_full_frames": 0,
+  "verified_target_sync_records": 0
+}

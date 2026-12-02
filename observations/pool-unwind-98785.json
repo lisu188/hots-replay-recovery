@@ -1,0 +1,50 @@
+{
+  "old_sha256": "efdf5a2f13dfe4f66a63f525f4d4ae3c953064232c60da74b4e6540aa534dca9",
+  "current_sha256": "e85cd9bd26746c0404956ccd187595dc5abfcb2c1a12c3c27ea06396ce360255",
+  "current_bytes": 53571792,
+  "old_runtime_functions": 204195,
+  "current_runtime_functions": 204179,
+  "functions": {
+    "create": {
+      "old_rva": "0x996d90",
+      "new_candidate_rva": "0x996c50",
+      "bytes": 727,
+      "unwind_descriptor_sha256": "ae008a59916a9bc8f836bdc92d531bbe2111735a1cad8413fd2b446c3b61e3a2",
+      "stored_body_equal": false
+    },
+    "allocate": {
+      "old_rva": "0x990af0",
+      "new_candidate_rva": "0x9909b0",
+      "bytes": 464,
+      "unwind_descriptor_sha256": "eefa5c05d19aa8ebfee9b713bd4f40a2b014819d24e75e92d4f0d379a7e7afb5",
+      "stored_body_equal": false
+    },
+    "retire": {
+      "old_rva": "0x9926c0",
+      "new_candidate_rva": "0x992580",
+      "bytes": 470,
+      "unwind_descriptor_sha256": "5c573d850e49bb415791e089bfad52d2e7b2312b73781d4d0db573c454cff119",
+      "stored_body_equal": false
+    },
+    "drain": {
+      "old_rva": "0x997400",
+      "new_candidate_rva": "0x9972c0",
+      "bytes": 360,
+      "unwind_descriptor_sha256": "05b2ab208f7070d24e8c5bee2b39d8fe4cf4f3be431db5406b9b464968269fe8",
+      "stored_body_equal": false
+    },
+    "tick_fragment": {
+      "old_rva": "0x9859a3",
+      "matching_neighborhoods": 0,
+      "new_candidate_rva": null
+    },
+    "unit_phase": {
+      "old_rva": "0x999690",
+      "new_candidate_rva": "0x999550",
+      "bytes": 3128,
+      "unwind_descriptor_sha256": "4f5280d7c375470e77c0c263a8faf6a9b8ac9fb95dbfe8b8bc8243e2d61e4412",
+      "stored_body_equal": false
+    }
+  },
+  "current_instruction_identity_verified": false
+}
