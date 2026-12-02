@@ -1,0 +1,83 @@
+{
+  "target_build": 98785,
+  "parent_sha256": "377ea28789362dc80c1a03023927321cc72934909170a1992a1d7c02111674d1",
+  "candidate_sha256": "7c9765847c1bbeacf6e2a4ec5591edfb4e064edb7c7b70c93191bbde48a64e79",
+  "candidate_bytes": 2226033,
+  "historical_catalog_sha256": "aaf264de6c3e31ce4bee1b1a5d658d695036393e4077e539630dd553698e9bbb",
+  "stock_catalog_sha256": "9747189f1c71e3fa92b0ee8ab7f9ce582d208a46cfa8241da9ee16fdfe4046df",
+  "talent": "GreymaneGilneanCocktailConcentratedBlast",
+  "selector": 15,
+  "tier": 6,
+  "column": 1,
+  "bonus_fraction": "0.8",
+  "gated_damage_effects": [
+    "GreymaneGilneanCocktailDamage",
+    "GreymaneGilneanCocktailSpreadDamage"
+  ],
+  "validators": [
+    "TEN41810GreymaneOwnsConcentratedBlast",
+    "GreymaneInnerBeastCasterHasBuff"
+  ],
+  "new_english_strings": 2,
+  "changed_members": {
+    "Base.StormData\\GameData\\ButtonData.xml": {
+      "before": "93f81e7b0ed536c026c426e2ee96e815fe198ad2bbf7d5b8c0530f0f86a6bb70",
+      "after": "16eae178a2d8ee7e595f4aba1d7fb449e67719031ee9826c92d732259c827351"
+    },
+    "Base.StormData\\GameData\\EffectData.xml": {
+      "before": "c31956bea2130248666fc3b8e1fcfe3a56c12b80b23f0984d479775bbd4bb788",
+      "after": "0e02f64abed5bec1d2d2e08762aa0e1d7b26fab1c175a0cb43963d68d5de14bb"
+    },
+    "Base.StormData\\GameData\\HeroData.xml": {
+      "before": "b01ba8e69d25b827c7b3b55b485a13d0baaa5896541f29b90a5c236f7e4bc5ed",
+      "after": "c5376f0caa1708e2febb12c1b104a0d53ac0de7a145724d9337bf2a0b46f9f1b"
+    },
+    "Base.StormData\\GameData\\TalentData.xml": {
+      "before": "10ca40fc56fd5d8ea66ccaccf44ef5e6bdebb42c465cef73271ba7c7f578562d",
+      "after": "d1dfbe2ce16b6c3c05309d92dbdb35277904d36fff60ad1ee25bba30b5232df3"
+    },
+    "Base.StormData\\GameData\\ValidatorData.xml": {
+      "before": "d538e6001e9173439fa6862ee778b26276c3d462c0efeb4aef3238de7939f33a",
+      "after": "b6e2fa272930b9610e981435b5f4d9d653743a9800ed12784b79e20889f61e73"
+    },
+    "enUS.StormData\\LocalizedData\\GameStrings.txt": {
+      "before": "15a11b55847f8b16306e0eeb14411373d1c3a456cc860c6c2dde34a56c70747e",
+      "after": "24e30ff849d6f1dcfa255dfee9f2b491a78a0078c894c1cf2ad407ea460b4253"
+    }
+  },
+  "unchanged_members": 67,
+  "parent_checks": {
+    "content_members": 73,
+    "live_blocks": 75,
+    "raw_table_results": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "native_member_flags": {
+      "256": 1,
+      "336": 74
+    }
+  },
+  "candidate_checks": {
+    "content_members": 73,
+    "live_blocks": 75,
+    "raw_table_results": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "native_member_flags": {
+      "256": 1,
+      "336": 74
+    }
+  },
+  "historical_gate_timing_and_modifier_order_verified": false,
+  "engine_verified": false
+}
