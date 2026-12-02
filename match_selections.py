@@ -182,9 +182,13 @@ def catalog(controls, build):
 
 
 def plan(source, package, mechanics, curve, controls, build):
-    """98348 predicts opening tags; the 98285 lane uses the unchanged historical tracker by design."""
-    if build not in (98285, 98348):
+    """Model opening allocations on builds 98348 and 98785. Build 98285 retains historical tags."""
+    if build not in (98285, 98348, 98785):
         raise ValueError("Unsupported selection build")
+    if build == 98785:
+        from literal_inputs_98785 import ROOT_KEY
+        if not controls or any(c.get("build") != build or c.get("content_root") != ROOT_KEY for c in controls):
+            raise ValueError("Current selection plan requires matching physical build and content root")
     pinned(source, SOURCE)
     p, raw_tracker, end = read_tracker(source, 41810)
     humans, game, _ = opening_members(source, p, 41810)
