@@ -1,0 +1,77 @@
+{
+  "source": {
+    "9": {
+      "hero": "Abathur",
+      "matched_link": 173,
+      "linked": {
+        "ordinary": 49,
+        "unmatched": 14
+      },
+      "neighbor_loop_births": {},
+      "ordinary_with_competing_commands": {}
+    },
+    "5": {
+      "hero": "Nova",
+      "matched_link": 244,
+      "linked": {
+        "unmatched": 2,
+        "cloaked": 11,
+        "ordinary": 2
+      },
+      "neighbor_loop_births": {},
+      "ordinary_with_competing_commands": {}
+    }
+  },
+  "controls": {
+    "9d043256a861b99564b0ae5bd80da495a1141144d2f0b2c698bd194f403abce1": {
+      "9": {
+        "hero": "Abathur",
+        "matched_link": 154,
+        "linked": {
+          "ordinary": 132,
+          "unmatched": 22
+        },
+        "neighbor_loop_births": {},
+        "ordinary_with_competing_commands": {}
+      }
+    },
+    "4b7533cf38861a0990586a1dfcbf03d87a5473cd4d05d7eb956021e0000e4f7d": {
+      "4": {
+        "hero": "Abathur",
+        "matched_link": 154,
+        "linked": {
+          "ordinary": 47,
+          "unmatched": 4
+        },
+        "neighbor_loop_births": {},
+        "ordinary_with_competing_commands": {}
+      }
+    },
+    "b00e19355789b907882858a13b8fcf980f859088e5a07ed6f84c9ce0051def18": {
+      "4": {
+        "hero": "Nova",
+        "matched_link": 521,
+        "linked": {
+          "ordinary": 20,
+          "unmatched": 9
+        },
+        "neighbor_loop_births": {
+          "-1": 1
+        },
+        "ordinary_with_competing_commands": {}
+      }
+    }
+  },
+  "map_catalog_scope": {
+    "map_sha256": "7c9765847c1bbeacf6e2a4ec5591edfb4e064edb7c7b70c93191bbde48a64e79",
+    "existing_ability_overrides": [
+      "AnubarakLocustSwarm",
+      "GreymaneGilneanCocktail",
+      "GreymaneGoForTheThroat"
+    ],
+    "direct_spawn_route_overrides": 0,
+    "explicit_caster_unit_overrides": 0
+  },
+  "verified_source_ordinals": 65,
+  "sparse_sha256": "e1d3b92eb9e03c4e6f1d3514bdaebd78a24bf4c06e62848ea21953536f3103a2"
+}

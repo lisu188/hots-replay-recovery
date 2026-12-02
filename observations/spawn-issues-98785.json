@@ -1,0 +1,85 @@
+{
+  "target_build": 98785,
+  "root_key": "3df8639047d04a9cdb8b3afdae20a3d8",
+  "source_sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "map_sha256": "7c9765847c1bbeacf6e2a4ec5591edfb4e064edb7c7b70c93191bbde48a64e79",
+  "routes": {
+    "Abathur": {
+      "source_name": "Toxic Nest",
+      "ability": "AbathurToxicNest",
+      "initial": "AbathurToxicNestInitialSet",
+      "creation": "ToxicNestCreateUnit",
+      "unit": "AbathurToxicNest",
+      "stock_sha256": "757008e78542e0e291977695711a724b5811caba2a3328d66068f432dad2a9ea"
+    },
+    "Nova": {
+      "source_name": "Holo Decoy",
+      "ability": "NovaHoloDecoy",
+      "initial": "NovaHoloDecoyInitialSet",
+      "creation": "NovaHoloCloneCreateUnit",
+      "unit": "NovaHoloClone",
+      "stock_sha256": "721086138a01ff65659616556ea617c85f968d8bd28ec888fa6397bde0ce113a"
+    }
+  },
+  "controls": [
+    {
+      "replay": "9d043256a861b99564b0ae5bd80da495a1141144d2f0b2c698bd194f403abce1",
+      "bytes": 971815,
+      "hero": "Abathur",
+      "link": 154,
+      "flags": 34603264,
+      "ordinary_birth_matches": 132,
+      "same_shape_issues": 154
+    },
+    {
+      "replay": "4b7533cf38861a0990586a1dfcbf03d87a5473cd4d05d7eb956021e0000e4f7d",
+      "bytes": 666294,
+      "hero": "Abathur",
+      "link": 154,
+      "flags": 34603264,
+      "ordinary_birth_matches": 47,
+      "same_shape_issues": 51
+    },
+    {
+      "replay": "b00e19355789b907882858a13b8fcf980f859088e5a07ed6f84c9ce0051def18",
+      "bytes": 1191738,
+      "hero": "Nova",
+      "link": 521,
+      "flags": 1048832,
+      "ordinary_birth_matches": 20,
+      "same_shape_issues": 29
+    }
+  ],
+  "mappings": {
+    "Abathur": {
+      "source_link": 173,
+      "source_flags": 256,
+      "target_link": 154,
+      "target_flags": 34603264
+    },
+    "Nova": {
+      "source_link": 244,
+      "source_flags": 256,
+      "target_link": 521,
+      "target_flags": 1048832
+    }
+  },
+  "source_categories": {
+    "Abathur_ordinary_birth": 49,
+    "nest_attempt_without_same_cell_birth": 14,
+    "withheld_nova_no_same_cell_birth": 2,
+    "withheld_nova_historical_cloaked_birth": 11,
+    "Nova_ordinary_birth": 2
+  },
+  "sparse_rows": 65,
+  "game_bytes": 1556,
+  "game_sha256": "e1d3b92eb9e03c4e6f1d3514bdaebd78a24bf4c06e62848ea21953536f3103a2",
+  "ledger_bytes": 1065,
+  "ledger_sha256": "8977d1fee4812ae6dfc6ee7d7b20bf1b0f0243bda70857b060692527fe23e3c0",
+  "conditional_on": [
+    "same target ability indices and input options on the selected custom map",
+    "event translation does not simulate cast acceptance, cloak or the resulting unit"
+  ],
+  "synthesized_issuers": 0,
+  "verified_target_sync_records": 0
+}
