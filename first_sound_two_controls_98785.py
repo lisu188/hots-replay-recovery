@@ -1,12 +1,14 @@
 """Check two additional physical build-98785 recordings against TEN's first sound report."""
 
 import argparse
+from importlib import import_module
 import json
 from pathlib import Path
 
 from literal_inputs_98785 import check
 from predict_camp_captures import SOURCE
-from sound_round_98785 import inspect
+
+inspect = import_module("research.sound-round-98785.sound_round_98785").inspect
 
 CONTROLS = {
     "4b7533cf38861a0990586a1dfcbf03d87a5473cd4d05d7eb956021e0000e4f7d": 666294,
