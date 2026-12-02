@@ -1,0 +1,298 @@
+{
+  "target_build": 98785,
+  "root_key": "3df8639047d04a9cdb8b3afdae20a3d8",
+  "source_sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "target_package_sha256": "377ea28789362dc80c1a03023927321cc72934909170a1992a1d7c02111674d1",
+  "bindings": {
+    "Objects": "5b1f268a147bc854a1d0321826f9e055f45aa690cb970f0e703c5e8cf01476a9",
+    "MapInfo": "ce391782dbafe292da064b6c33963f43e99d479551d14a67bf1a4ade12953d1b",
+    "Regions": "38b9ffdede3a729297c22a3607f148b52d156391db3ff764ac939b231a672d59",
+    "t3SyncHeightMap": "1e40648f6489f131dfac23717ae530fa32ca6858975e401c9f480df28b166c5f",
+    "Base.StormData\\GameData\\UnitData.xml": "894bf4e9f02cb4b18a4ff53e9269fd1f54d5fafb3afc484fffd79734e0f78072"
+  },
+  "controls": [
+    "15a6c8289223469540e2dc87ad7bffdb63fff4ab3c7e775f88fea6b7e20d745c",
+    "373c6f94fcb443fb856104480db6cbb0c4805e122ea046f238ff289681f3204e",
+    "fcc27fd12e3bd59d18a87551dd0dee27b002ffbebf17d58edb0c64bdcb27ab59",
+    "1cd9a1f8fc4d0186d7a82329c55e7d45670868fde78c01d6ea6b4b399f47693c",
+    "5cb124138d8570dc016bb7d40bd8b9b7735b3e9e1e1526b1c37969fba3491436",
+    "6d807d51907a6b629a5d0d95048aaaf7ae591d206bb64556dbaf7fdc71819288",
+    "7e4a58a27a7b365f369a841cd3609761483c4b9294319cfabb86dd566906f736",
+    "9d043256a861b99564b0ae5bd80da495a1141144d2f0b2c698bd194f403abce1",
+    "b00e19355789b907882858a13b8fcf980f859088e5a07ed6f84c9ce0051def18"
+  ],
+  "references": {
+    "HeroAnubarak": {
+      "link": 468,
+      "update_recordings": 1,
+      "selection_recordings": 1,
+      "native_issues": 200,
+      "native_dragon_exact_structure_issues": 0,
+      "observed_aliases": [],
+      "heldout_native_issues": 0
+    },
+    "HeroFaerieDragon": {
+      "link": 470,
+      "update_recordings": 1,
+      "selection_recordings": 1,
+      "native_issues": 71,
+      "native_dragon_exact_structure_issues": 0,
+      "observed_aliases": [],
+      "heldout_native_issues": 0
+    },
+    "HeroGreymane": {
+      "link": 614,
+      "update_recordings": 3,
+      "selection_recordings": 2,
+      "native_issues": 400,
+      "native_dragon_exact_structure_issues": 0,
+      "observed_aliases": [],
+      "heldout_native_issues": 0
+    },
+    "HeroKaelthas": {
+      "link": 632,
+      "update_recordings": 1,
+      "selection_recordings": 1,
+      "native_issues": 30,
+      "native_dragon_exact_structure_issues": 0,
+      "observed_aliases": [],
+      "heldout_native_issues": 0
+    },
+    "HeroNova": {
+      "link": 112,
+      "update_recordings": 1,
+      "selection_recordings": 1,
+      "native_issues": 139,
+      "native_dragon_exact_structure_issues": 0,
+      "observed_aliases": [],
+      "heldout_native_issues": 139
+    },
+    "KingsCore": {
+      "link": 336,
+      "update_recordings": 3,
+      "selection_recordings": 0,
+      "native_issues": 484,
+      "native_dragon_exact_structure_issues": 76,
+      "observed_aliases": [],
+      "heldout_native_issues": 165
+    },
+    "TownCannonTowerL2": {
+      "link": 294,
+      "update_recordings": 7,
+      "selection_recordings": 0,
+      "native_issues": 724,
+      "native_dragon_exact_structure_issues": 103,
+      "observed_aliases": [
+        "TownCannonTowerDead"
+      ],
+      "heldout_native_issues": 165
+    },
+    "TownCannonTowerL3": {
+      "link": 296,
+      "update_recordings": 9,
+      "selection_recordings": 0,
+      "native_issues": 367,
+      "native_dragon_exact_structure_issues": 47,
+      "observed_aliases": [
+        "TownCannonTowerDead"
+      ],
+      "heldout_native_issues": 68
+    },
+    "TownGateL215BLUR": {
+      "link": 264,
+      "update_recordings": 1,
+      "selection_recordings": 0,
+      "native_issues": 29,
+      "native_dragon_exact_structure_issues": 10,
+      "observed_aliases": [],
+      "heldout_native_issues": 0
+    },
+    "TownGateL215BRUL": {
+      "link": 267,
+      "update_recordings": 1,
+      "selection_recordings": 0,
+      "native_issues": 53,
+      "native_dragon_exact_structure_issues": 6,
+      "observed_aliases": [],
+      "heldout_native_issues": 17
+    },
+    "TownGateL3BRULTRVisionBlocked": {
+      "link": 281,
+      "update_recordings": 1,
+      "selection_recordings": 0,
+      "native_issues": 12,
+      "native_dragon_exact_structure_issues": 3,
+      "observed_aliases": [],
+      "heldout_native_issues": 0
+    },
+    "TownMoonwellL2": {
+      "link": 299,
+      "update_recordings": 9,
+      "selection_recordings": 0,
+      "native_issues": 929,
+      "native_dragon_exact_structure_issues": 117,
+      "observed_aliases": [],
+      "heldout_native_issues": 83
+    },
+    "TownMoonwellL3": {
+      "link": 300,
+      "update_recordings": 6,
+      "selection_recordings": 0,
+      "native_issues": 204,
+      "native_dragon_exact_structure_issues": 35,
+      "observed_aliases": [],
+      "heldout_native_issues": 22
+    },
+    "TownTownHallL2": {
+      "link": 324,
+      "update_recordings": 7,
+      "selection_recordings": 0,
+      "native_issues": 1190,
+      "native_dragon_exact_structure_issues": 207,
+      "observed_aliases": [],
+      "heldout_native_issues": 289
+    },
+    "TownTownHallL3": {
+      "link": 310,
+      "update_recordings": 5,
+      "selection_recordings": 0,
+      "native_issues": 418,
+      "native_dragon_exact_structure_issues": 21,
+      "observed_aliases": [],
+      "heldout_native_issues": 59
+    },
+    "TownWallRadial14L3": {
+      "link": 387,
+      "update_recordings": 2,
+      "selection_recordings": 0,
+      "native_issues": 16,
+      "native_dragon_exact_structure_issues": 8,
+      "observed_aliases": [],
+      "heldout_native_issues": 0
+    },
+    "TownWallRadial15L3": {
+      "link": 390,
+      "update_recordings": 1,
+      "selection_recordings": 0,
+      "native_issues": 21,
+      "native_dragon_exact_structure_issues": 15,
+      "observed_aliases": [],
+      "heldout_native_issues": 0
+    },
+    "TownWallRadial17L3": {
+      "link": 396,
+      "update_recordings": 1,
+      "selection_recordings": 0,
+      "native_issues": 7,
+      "native_dragon_exact_structure_issues": 1,
+      "observed_aliases": [],
+      "heldout_native_issues": 0
+    },
+    "TownWallRadial18L2": {
+      "link": 398,
+      "update_recordings": 1,
+      "selection_recordings": 0,
+      "native_issues": 47,
+      "native_dragon_exact_structure_issues": 19,
+      "observed_aliases": [],
+      "heldout_native_issues": 8
+    },
+    "TownWallRadial4L2": {
+      "link": 356,
+      "update_recordings": 1,
+      "selection_recordings": 0,
+      "native_issues": 13,
+      "native_dragon_exact_structure_issues": 2,
+      "observed_aliases": [],
+      "heldout_native_issues": 5
+    },
+    "TownWallRadial5L2": {
+      "link": 359,
+      "update_recordings": 4,
+      "selection_recordings": 0,
+      "native_issues": 35,
+      "native_dragon_exact_structure_issues": 3,
+      "observed_aliases": [],
+      "heldout_native_issues": 14
+    },
+    "TownWallRadial6L2": {
+      "link": 362,
+      "update_recordings": 3,
+      "selection_recordings": 0,
+      "native_issues": 14,
+      "native_dragon_exact_structure_issues": 0,
+      "observed_aliases": [],
+      "heldout_native_issues": 1
+    }
+  },
+  "current_symbiote_same_owner_target_cell_next_loop": 55,
+  "current_symbiote_target_roles": {
+    "hero/111/0": 19,
+    "other/111/0": 35,
+    "structure/111/0": 1
+  },
+  "source": {
+    "source_implicit": 740,
+    "source_explicit": 874,
+    "source_symbiote_exact_births": 54,
+    "accepted": {
+      "explicit/hero/HeroGreymane": 1,
+      "explicit/hero/HeroKaelthas": 2,
+      "explicit/structure/KingsCore": 1,
+      "explicit/structure/TownCannonTowerL2": 1,
+      "explicit/structure/TownCannonTowerL3": 2,
+      "explicit/structure/TownTownHallL2": 1,
+      "implicit/hero/HeroAnubarak": 6,
+      "implicit/hero/HeroGreymane": 1,
+      "implicit/hero/HeroKaelthas": 3,
+      "implicit/structure/KingsCore": 9,
+      "implicit/structure/TownCannonTowerL2": 19,
+      "implicit/structure/TownGateL215BLUR": 4,
+      "implicit/structure/TownGateL215BRUL": 1,
+      "implicit/structure/TownMoonwellL2": 6,
+      "implicit/structure/TownMoonwellL3": 1,
+      "implicit/structure/TownTownHallL2": 10,
+      "implicit/structure/TownTownHallL3": 8
+    },
+    "withheld": {
+      "explicit/current_type_link": 1,
+      "explicit/missing_same_loop_peer_position": 16,
+      "explicit/no_unique_matching_ability_effect": 820,
+      "explicit/other_target_or_ended_placement": 26,
+      "explicit/terrain_or_exact_elevation": 3,
+      "implicit/after_core": 2,
+      "implicit/current_type_link": 14,
+      "implicit/hero_lifetime": 3,
+      "implicit/independent_snapshot_disagrees": 3,
+      "implicit/missing_same_loop_peer_position": 299,
+      "implicit/other_target_or_ended_placement": 335,
+      "implicit/terrain_or_exact_elevation": 16
+    }
+  },
+  "game": {
+    "parent_rows": 20636,
+    "parent_sha256": "ce43e67536d87c50e6d57834ad414288cc8706b2acbb7d49970bdb766f34a678",
+    "new_issues": 76,
+    "projected_inputs": 20712,
+    "omitted_inputs": 83545,
+    "continuous_rows": 33,
+    "continuous_loop": 65,
+    "overlap": 0,
+    "files": {
+      "game-inputs.private.bin": {
+        "bytes": 180875,
+        "sha256": "33d1a3083cfb92db3458b8a3c8cbe4b6a57302c92e2d4d0986dc67064020cf33"
+      },
+      "ordinals.private.json": {
+        "bytes": 340508,
+        "sha256": "034f086a4351420b94783d2c95b55ea5235f8d455fd66b25a4945e608d158d52"
+      },
+      "additions.private.json": {
+        "bytes": 44057,
+        "sha256": "8db6d0903cb4f757796a678aa97f8ad4ce1fc812c59028ddb425dfa368d0fdf7"
+      }
+    }
+  },
+  "sync_records": 0,
+  "actual_target_lifetimes_and_execution_verified": false
+}
