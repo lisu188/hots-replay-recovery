@@ -1,0 +1,96 @@
+{
+  "build": 98785,
+  "target_root_key": "3df8639047d04a9cdb8b3afdae20a3d8",
+  "map": {
+    "bytes": 2226033,
+    "sha256": "7c9765847c1bbeacf6e2a4ec5591edfb4e064edb7c7b70c93191bbde48a64e79"
+  },
+  "map_transition": null,
+  "source": {
+    "bytes": 635140,
+    "sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824"
+  },
+  "branches": {
+    "followup": {
+      "rows": 20901,
+      "above_declared_parents": 20901,
+      "already_present": 0,
+      "new_to_union": 20901,
+      "wire": {
+        "bytes": 184544,
+        "sha256": "0a90401fd1fdc9a2612f55a851e12be697fa28d1ed10a9976963058cc00a3a60"
+      },
+      "ledger": {
+        "bytes": 343676,
+        "sha256": "d6eff66e647f1231dc4e9f7494e1c546ae84bbac34f4093f11302070dbcf90dc"
+      }
+    },
+    "release": {
+      "rows": 49,
+      "above_declared_parents": 49,
+      "already_present": 0,
+      "new_to_union": 49,
+      "wire": {
+        "bytes": 735,
+        "sha256": "2054b8072969a2e5634ffc80a3866e8c509abc8c63b85a4ab54c116b3abb4d36"
+      },
+      "ledger": {
+        "bytes": 796,
+        "sha256": "092ac958b1a6e89adbd21001e09610b1ec74ad7f3568ee69e51a770c08963b4a"
+      }
+    },
+    "stab": {
+      "rows": 102,
+      "above_declared_parents": 102,
+      "already_present": 0,
+      "new_to_union": 102,
+      "wire": {
+        "bytes": 2428,
+        "sha256": "ee9e562b5a373de862c27d545134b4625ced584ee40062688475948c315630cd"
+      },
+      "ledger": {
+        "bytes": 1661,
+        "sha256": "04d9b8cc1d0b464f469ee3d8244cd5220b613c8f85166cc34c4f58b7d9404397"
+      }
+    }
+  },
+  "talents": null,
+  "source_rows": 104257,
+  "game_rows": 21052,
+  "additional_rows_vs_baseline": 151,
+  "omitted_rows": 83205,
+  "continuous_rows": 33,
+  "continuous_last_loop": 65,
+  "first_missing": [
+    68,
+    46
+  ],
+  "by_event_id": {
+    "5": 2,
+    "7": 10,
+    "27": 1540,
+    "28": 4,
+    "32": 2,
+    "36": 72,
+    "39": 1702,
+    "49": 17593,
+    "56": 10,
+    "101": 2,
+    "103": 9,
+    "104": 64,
+    "105": 1,
+    "110": 41
+  },
+  "wire": {
+    "bytes": 187576,
+    "sha256": "c6de2d85c7628295ca5ccabc33cdd073310443c176ff6c224baad428590a0d3c"
+  },
+  "ledger": {
+    "bytes": 346131,
+    "sha256": "333b27c9c95572562d87ac36874ab7c72d81ddcc6c4640842a0a8d42fdd97ff6"
+  },
+  "zero_conflicting_ordinals": true,
+  "all_constituent_wires_recovered": true,
+  "verified_target_sync_records": 0,
+  "target_execution_verified": false
+}

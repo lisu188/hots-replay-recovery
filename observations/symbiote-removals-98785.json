@@ -1,0 +1,44 @@
+{
+  "parent_rows": 20901,
+  "parent_wire": {
+    "bytes": 184544,
+    "sha256": "0a90401fd1fdc9a2612f55a851e12be697fa28d1ed10a9976963058cc00a3a60"
+  },
+  "after_removing_stab": {
+    "rows": 20950,
+    "added_to_parent": 49,
+    "wire": {
+      "bytes": 185230,
+      "sha256": "f8fcb23ad1ef3083496e8e8bf4f5d3565c3ab862d4edf33d03580de0fc8c8e53"
+    }
+  },
+  "after_removing_release": {
+    "rows": 21003,
+    "added_to_parent": 102,
+    "wire": {
+      "bytes": 186890,
+      "sha256": "fd1b458790be1d21311be87f3f4386568241d020e198e53377270e43a05a04b3"
+    }
+  },
+  "shared_new_ordinals": 0,
+  "final_rows": 21052,
+  "final_wire": {
+    "bytes": 187576,
+    "sha256": "c6de2d85c7628295ca5ccabc33cdd073310443c176ff6c224baad428590a0d3c"
+  },
+  "all_three_removals_byte_exact": true,
+  "verified_producer_receipts": {
+    "followup": {
+      "bytes": 4818,
+      "sha256": "98e2ba0a78bdf176913249398bf5b3edcb8933e9606eb312f6371c2692f16f07"
+    },
+    "release": {
+      "bytes": 2649,
+      "sha256": "b90d987865fdfe354221d86c714ca1e7ac2c7b5cb05b01cc129b99a71b5348f5"
+    },
+    "stab": {
+      "bytes": 2130,
+      "sha256": "331789982ca1fdbfce565f642629590aa11e6299589d7ba14d1d41e484191486"
+    }
+  }
+}
