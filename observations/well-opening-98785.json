@@ -1,0 +1,71 @@
+{
+  "map_sha256": "3e76baaf8905017fc36a782a80fde8db620552d585ab0e2a0596cb9dd6ad489e",
+  "parent_sha256": "7c9765847c1bbeacf6e2a4ec5591edfb4e064edb7c7b70c93191bbde48a64e79",
+  "original_ten_sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "unchanged_map_members": 71,
+  "startup": {
+    "authored": 165,
+    "scripted": 7,
+    "startup_frames": {
+      "predicted": 172,
+      "observed": 172,
+      "ordered_exact_frames": 172,
+      "physical_exact_bytes": 9323,
+      "mismatch_counts": {}
+    },
+    "primary_heroes": {
+      "predicted": 10,
+      "observed": 10,
+      "ordered_exact_frames": 10,
+      "physical_exact_bytes": 434,
+      "mismatch_counts": {}
+    },
+    "visible_wells": {
+      "TownMoonwellL2": 6,
+      "TownMoonwellL3": 6
+    },
+    "first_slot": 0,
+    "last_slot": 181,
+    "sparse_named_birth_sha256": "b734159317370c86aee3561c319dd50b629b779612037036213f50d065a89dd4"
+  },
+  "group_dispatch": {
+    "physical_setup_participants": 10,
+    "recorded_inputs": 30,
+    "through_loop": 64,
+    "prefix_bytes": 671,
+    "group_assignment_trace_sha256": "2c225581de79221327a9c1a016939a702db8a8a3e4d5d18cddd8985b0a191ce4"
+  },
+  "structural_wave": {
+    "regular_templates": 42,
+    "first_spawn_loop": 691,
+    "pre_wave_visible_model": 182,
+    "source_visible": 183,
+    "source_pre_wave_death_types": {
+      "StormGameStartPathingBlocker": 30,
+      "StormGameStartPathingBlockerDiagonal": 24
+    },
+    "projected_first_tag_verified": false,
+    "identical_wave_callback_sha256": {
+      "gt_HistoricalWaveStart_Func": "fe4d8eb4fad8d5ea27078a5deb2435711856054cb515bc0aa8b933f7c17bd72d",
+      "gt_HistoricalMinionWave_Func": "5816b0b951b20fdfb187e45bcb7411c2fca1b5d3a4dfb5e7c0237a5bc649123a"
+    }
+  },
+  "changed_runtime_dependencies": {
+    "removed_trigger_objects": 1,
+    "removed_unit_death_subscriptions": 1,
+    "removed_routine": "libGame_gt_TownTownHallKilledMoonwellSearch",
+    "changed_well_fields": [
+      "BehaviorArray",
+      "FlagArray"
+    ],
+    "earliest_source_town_hall_death": 6397,
+    "removed_ordinal_one_based": 103,
+    "parent_named_init_calls": 175,
+    "candidate_named_init_calls": 174,
+    "following_named_init_calls": 72,
+    "subsequent_trigger_handle_values_verified": false,
+    "native_allocator_state_verified": false
+  },
+  "new_game_stream": false,
+  "verified_target_sync_records": 0
+}
