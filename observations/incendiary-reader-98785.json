@@ -1,0 +1,40 @@
+{
+  "reader_sha256": "4013071b5683ce8090096d84082879d34a30620ada741acc5841cb5bd89fa2ee",
+  "stock_catalog_sha256": "9747189f1c71e3fa92b0ee8ab7f9ce582d208a46cfa8241da9ee16fdfe4046df",
+  "maps": [
+    {
+      "map_sha256": "d01ac4fa183303b9b91481b7cff0849d26c5051db589476e3d9622346261bdc2",
+      "selector": 7,
+      "tier": 3,
+      "column": 2,
+      "primary_base": 59,
+      "spread_base": 177,
+      "direct_hit_caster_bonus_fraction": 0,
+      "quest_behavior": "GreymaneGilneanCocktailIncendiaryElixirQuestToken",
+      "quest_target_count": 15,
+      "rank_behaviors": 1,
+      "purchase_modification_groups": 1,
+      "default_quest_increment_chance": 0,
+      "base_cooldown": 8,
+      "projectile_arrival_effect": "StormSuicide"
+    },
+    {
+      "map_sha256": "0c1f0de76f321c0b810531558c9b09bfe6d29f12b939e4e6bcb3254662f339ea",
+      "selector": 7,
+      "tier": 3,
+      "column": 2,
+      "primary_base": 59,
+      "spread_base": 177,
+      "direct_hit_caster_bonus_fraction": 2,
+      "quest_behavior": "",
+      "quest_target_count": 0,
+      "rank_behaviors": 0,
+      "purchase_modification_groups": 0,
+      "default_quest_increment_chance": 0,
+      "base_cooldown": 8,
+      "projectile_arrival_effect": "StormSuicide"
+    }
+  ],
+  "verified_game_damage": false,
+  "verified_miss_explosion": false
+}

@@ -1,0 +1,59 @@
+{
+  "target_build": 98785,
+  "parent_sha256": "d01ac4fa183303b9b91481b7cff0849d26c5051db589476e3d9622346261bdc2",
+  "candidate_sha256": "0c1f0de76f321c0b810531558c9b09bfe6d29f12b939e4e6bcb3254662f339ea",
+  "candidate_bytes": 2209935,
+  "historical_catalog_sha256": "aaf264de6c3e31ce4bee1b1a5d658d695036393e4077e539630dd553698e9bbb",
+  "stock_greymane_sha256": "9747189f1c71e3fa92b0ee8ab7f9ce582d208a46cfa8241da9ee16fdfe4046df",
+  "stock_effects_sha256": "c248a15bcc5c6587a9dc8451bc9eebe754829e7a29518848987e5ef74df98160",
+  "target_tree_index": 7,
+  "caster_talent": "GreymaneGilneanCocktailIncendiaryElixir",
+  "primary_base": 59,
+  "direct_bonus_fraction": 2,
+  "spread_base": 177,
+  "changed_members": {
+    "Base.StormData\\GameData\\EffectData.xml": {
+      "before": "2f0348e73f19e49555ea6545eeae5557d0ccb0c4b04facebca8a602cf3258414",
+      "after": "830fe4da6b187ebc2e18bffe1a51e598c45513241927ac824813f3b713dde4e6"
+    },
+    "Base.StormData\\GameData\\TalentData.xml": {
+      "before": "87903f99e26168d2e794872b91319eadec127e2426246a507b6983421e1ceb94",
+      "after": "f3221c2f10e838146ffbfa7dbbebfe6e96d6da35893f5a3254d04df66fda449a"
+    }
+  },
+  "unchanged_members": 71,
+  "parent_checks": {
+    "content_members": 73,
+    "live_blocks": 75,
+    "raw_table_results": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "native_member_flags": {
+      "256": 1,
+      "336": 74
+    }
+  },
+  "candidate_checks": {
+    "content_members": 73,
+    "live_blocks": 75,
+    "raw_table_results": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "native_member_flags": {
+      "256": 1,
+      "336": 74
+    }
+  },
+  "miss_reconstructed": false,
+  "playback_verified": false
+}
