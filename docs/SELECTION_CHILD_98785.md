@@ -1,5 +1,7 @@
 # First Sonya selection on the 21,236-event parent
 
+The final Sonya producer writes a missing control-replay transition as JSON null. The composition manifest and audit bind that complete receipt. Rebuilding the producer and rechecking the original event, detached stream and protected parent reproduces all three wire hashes below.
+
 The sparse TEN stream now contains **21,237 of 104,257 recorded game events (20.37%)**, leaving 83,020 unprojected. The added event selects Sonya at original ordinal 421, loop 84. The genuine current control supplies the unit-type link 542. The projected TEN roster supplies the instance in slot 180, generation one. Its target packed tag is 754974721. The separate producer receipt records the physical selection and matching unit snapshots.
 
 The source audit reports 17,679 included events with the same decoded payload and 3,558 with changed payloads. Removing the one addition restores the complete 21,236-event parent byte for byte. Extracting only the new ordinal recovers the 16-byte detached branch. The first 33 events remain continuous through loop 65, with the first omission at ordinal 33, loop 68. All 308 target sync records remain unresolved.
