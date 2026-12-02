@@ -219,7 +219,7 @@ def control_case(args):
     return dict(sha256=fingerprint, physical_pairs=len(awards)), evidence
 
 
-def project(source, historical, trees, defined, references):
+def project(source, historical, trees, defined, references, aliases=ALIAS):
     pinned(source, 635140, SOURCE)
     protocol, raw, tracker, events = load_case(source, SOURCE, 41810)
     catalog = json.loads(pinned(historical, 417280, HISTORICAL))
@@ -238,7 +238,7 @@ def project(source, historical, trees, defined, references):
         tick, hero, old = row["_gameloop"], choice["hero"], choice["purchase"]
         player = setup[row["_userid"]["m_userId"]][1]
         original.append(stat(tick+1, player, old))
-        wanted = ALIAS.get(old, old)
+        wanted = aliases.get(old, old)
         tier = LEVELS.index(choice["catalog_level"])+1
         matches = [(i,c) for i,c in enumerate(trees[hero]) if c.talent == wanted]
         check(len(matches) <= 1, "Ambiguous named choice")
@@ -319,8 +319,21 @@ def join(parent, admitted, awards, output):
 
 
 def generate(source,historical,package,manifest,catalog_dir,script,controls,extra,parent,output,jobs,
-             reader=None,roster_catalogs=None,vikings=None):
+             reader=None,roster_catalogs=None,vikings=None,swarm=False,require_tier_order=False):
     stock, patched, defined = catalogs(package,manifest,catalog_dir,script,reader)
+    unordered = [name for name,rows in patched.items() if list(rows)!=sorted(rows,key=lambda c:(c.tier,c.column))]
+    check(not require_tier_order or not unordered, "Map has nonstandard flat talent order")
+    aliases = dict(ALIAS)
+    if swarm:
+        from build_locust_swarm_98785 import OLD, Q, plan
+        from build_greymane_talent_map import ABILITIES, EFFECTS
+        stock_xml = catalog_dir/"mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/anubarakdata/anubarakdata.xml"
+        plan(historical, stock_xml)
+        effects = {ABILITIES:"07c392ec4de38ef6be2800d63d8308c4e486e027c52a158b989e4575d9a79841",
+                   EFFECTS:"c31956bea2130248666fc3b8e1fcfe3a56c12b80b23f0984d479775bbd4bb788"}
+        with closing(MPQArchive(package)) as arc:
+            check(all(digest(read_member(arc,k))==v for k,v in effects.items()),"Different Locust Swarm effects")
+        aliases[OLD] = Q
     check(bool(roster_catalogs)==bool(vikings), "Supply both the roster catalog and the ninth recording")
     if roster_catalogs:
         from verify_fourth_column_98785 import FIXTURE, LENGTH
@@ -337,14 +350,15 @@ def generate(source,historical,package,manifest,catalog_dir,script,controls,extr
         with ProcessPoolExecutor(max_workers=jobs) as pool:
             results = list(pool.map(control_case, cases))
     references = {v for _, evidence in results for v in evidence}
-    admitted, awards, details = project(source,historical,patched,defined,references)
+    admitted, awards, details = project(source,historical,patched,defined,references,aliases)
     return dict(target_build=CURRENT,target_root_key=ROOT_KEY,source_sha256=SOURCE,map_sha256=digest(package.read_bytes()),
                 controls=[r for r,_ in results],physical_pairs=sum(len(e) for _,e in results),
-                witnessed_tier_columns=sorted({(t,c) for _,_,t,c,_ in references}),
+                witnessed_tier_columns=sorted({(t,c) for _,_,t,c,_ in references}),nonstandard_flat_order=unordered,
                 counts=dict(Counter(r["result"] for r in details)),purchases=details,
                 game=join(parent,admitted,awards,output),verified_target_sync_records=0,
                 conditional_on=["selected map, unchanged player ownership, recorded team levels and enabled tiers",
-                                "same award timing; game effect parity requires separate recovery"],
+                                "same award timing; game effect parity requires separate recovery"]+
+                               (["native index must follow the unsorted effective array"] if unordered else []),
                 target_simulation_verified=False)
 
 
@@ -356,4 +370,6 @@ if __name__ == "__main__":
     cli.add_argument("--reader",type=Path)
     cli.add_argument("--roster-catalogs",type=Path,nargs="+")
     cli.add_argument("--vikings",type=Path)
+    cli.add_argument("--swarm",action="store_true",help="Verify the restored Locust Swarm identity and enable its alias.")
+    cli.add_argument("--require-tier-order",action="store_true",help="Require stock tier and column order on all heroes.")
     print(json.dumps(generate(**vars(cli.parse_args())), indent=2))
