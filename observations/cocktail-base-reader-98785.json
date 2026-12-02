@@ -1,0 +1,31 @@
+{
+  "reader_sha256": "4013071b5683ce8090096d84082879d34a30620ada741acc5841cb5bd89fa2ee",
+  "stock_catalog_sha256": "9747189f1c71e3fa92b0ee8ab7f9ce582d208a46cfa8241da9ee16fdfe4046df",
+  "maps": [
+    {
+      "map_sha256": "0aecf5c80bce7b34581e0ba4665cd5cbfb76910d9f7bd3f546ef253efa1e4d35",
+      "primary": 55,
+      "spread": 220,
+      "base_mana": 55,
+      "cooldown_seconds": 8,
+      "effect_scaling": [
+        "0.04",
+        "0.04"
+      ],
+      "conditional_perfect_aim_refund": 50
+    },
+    {
+      "map_sha256": "d01ac4fa183303b9b91481b7cff0849d26c5051db589476e3d9622346261bdc2",
+      "primary": 59,
+      "spread": 177,
+      "base_mana": 70,
+      "cooldown_seconds": 8,
+      "effect_scaling": [
+        "0.04",
+        "0.04"
+      ],
+      "conditional_perfect_aim_refund": 50
+    }
+  ],
+  "engine_verified": false
+}

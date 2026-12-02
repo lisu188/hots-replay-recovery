@@ -1,0 +1,58 @@
+{
+  "target_build": 98785,
+  "parent_sha256": "0aecf5c80bce7b34581e0ba4665cd5cbfb76910d9f7bd3f546ef253efa1e4d35",
+  "candidate_sha256": "d01ac4fa183303b9b91481b7cff0849d26c5051db589476e3d9622346261bdc2",
+  "candidate_bytes": 2208125,
+  "historical_catalog_sha256": "aaf264de6c3e31ce4bee1b1a5d658d695036393e4077e539630dd553698e9bbb",
+  "target_catalog_sha256": "9747189f1c71e3fa92b0ee8ab7f9ce582d208a46cfa8241da9ee16fdfe4046df",
+  "base_primary_damage": 59,
+  "base_spread_damage": 177,
+  "level_scale_each": "0.040000",
+  "base_mana": 70,
+  "inherited_cooldown_seconds": 8,
+  "unchanged_members": 71,
+  "changed_members": {
+    "Base.StormData\\GameData\\AbilData.xml": {
+      "before": "b879594ad47825db3e349c0592add51a075cb524e87d4f9de21c2cc7b4092251",
+      "after": "d248bb4dce013606c3b2f0d9ff9557e07fd3d87284b1bb9a2bf1621d3b7fe3b2"
+    },
+    "Base.StormData\\GameData\\EffectData.xml": {
+      "before": "92ab82f724a8f7686d40c8cb29f79ddfd9b882f7d6161f2c2802e9e5658b5334",
+      "after": "2f0348e73f19e49555ea6545eeae5557d0ccb0c4b04facebca8a602cf3258414"
+    }
+  },
+  "parent_checks": {
+    "content_members": 73,
+    "live_blocks": 75,
+    "raw_table_results": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "native_member_flags": {
+      "256": 1,
+      "336": 74
+    }
+  },
+  "candidate_checks": {
+    "content_members": 73,
+    "live_blocks": 75,
+    "raw_table_results": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "native_member_flags": {
+      "256": 1,
+      "336": 74
+    }
+  },
+  "quest_and_miss_behavior_verified": false,
+  "engine_target_selection_and_damage_verified": false
+}
