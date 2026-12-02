@@ -1,0 +1,183 @@
+{
+  "target_build": 98785,
+  "map_sha256": "7c9765847c1bbeacf6e2a4ec5591edfb4e064edb7c7b70c93191bbde48a64e79",
+  "stock_xml_sha256": "757008e78542e0e291977695711a724b5811caba2a3328d66068f432dad2a9ea",
+  "stock_galaxy_sha256": "947590b406ae9e2b6af956976c444455d081964c79b6d49dff57ad034acdc6d0",
+  "historical_catalog_sha256": "aaf264de6c3e31ce4bee1b1a5d658d695036393e4077e539630dd553698e9bbb",
+  "source": {
+    "replay_sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+    "attached_instant_counts": {
+      "165": 49,
+      "170": 71,
+      "171": 95
+    },
+    "outside_selected_lifetimes": [
+      {
+        "link": 171,
+        "ordinal": 6148,
+        "loop": 1207,
+        "loops_since_previous_death": 0
+      }
+    ],
+    "cancel_link": 165,
+    "independent_killer_witnesses": [
+      {
+        "loop": 1308,
+        "born": 1299,
+        "link": 171,
+        "hostile_victims": [
+          "AnubarakBeetleSpitBeetle"
+        ],
+        "earlier_attachment_echo": false
+      },
+      {
+        "loop": 5990,
+        "born": 5980,
+        "link": 171,
+        "hostile_victims": [
+          "FootmanMinion"
+        ],
+        "earlier_attachment_echo": false
+      },
+      {
+        "loop": 9954,
+        "born": 9945,
+        "link": 171,
+        "hostile_victims": [
+          "FootmanMinion",
+          "RangedMinion"
+        ],
+        "earlier_attachment_echo": false
+      }
+    ],
+    "same_generation_kill_events": 40,
+    "remaining_ordinary_instant_link": 170
+  },
+  "current_controls": [
+    {
+      "replay_sha256": "4b7533cf38861a0990586a1dfcbf03d87a5473cd4d05d7eb956021e0000e4f7d",
+      "attached_instant_counts": {
+        "188": 54,
+        "200": 83,
+        "201": 82
+      },
+      "outside_selected_lifetimes": [
+        {
+          "link": 200,
+          "ordinal": 73227,
+          "loop": 9418,
+          "loops_since_previous_death": 0
+        }
+      ],
+      "cancel_link": 188,
+      "independent_killer_witnesses": [
+        {
+          "loop": 1457,
+          "born": 1447,
+          "link": 201,
+          "hostile_victims": [
+            "RangedMinion"
+          ],
+          "earlier_attachment_echo": false
+        },
+        {
+          "loop": 3705,
+          "born": 3695,
+          "link": 201,
+          "hostile_victims": [
+            "RangedMinion",
+            "RangedMinion"
+          ],
+          "earlier_attachment_echo": false
+        },
+        {
+          "loop": 4340,
+          "born": 4331,
+          "link": 201,
+          "hostile_victims": [
+            "RangedMinion"
+          ],
+          "earlier_attachment_echo": false
+        },
+        {
+          "loop": 6791,
+          "born": 6782,
+          "link": 201,
+          "hostile_victims": [
+            "RangedMinion"
+          ],
+          "earlier_attachment_echo": false
+        },
+        {
+          "loop": 9263,
+          "born": 9254,
+          "link": 201,
+          "hostile_victims": [
+            "WizardMinion"
+          ],
+          "earlier_attachment_echo": false
+        }
+      ],
+      "same_generation_kill_events": 34,
+      "remaining_ordinary_instant_link": 200
+    },
+    {
+      "replay_sha256": "9d043256a861b99564b0ae5bd80da495a1141144d2f0b2c698bd194f403abce1",
+      "attached_instant_counts": {
+        "188": 61,
+        "200": 122,
+        "201": 105
+      },
+      "outside_selected_lifetimes": [],
+      "cancel_link": 188,
+      "independent_killer_witnesses": [
+        {
+          "loop": 7230,
+          "born": 7220,
+          "link": 201,
+          "hostile_victims": [
+            "RangedMinion"
+          ],
+          "earlier_attachment_echo": true
+        }
+      ],
+      "same_generation_kill_events": 26,
+      "remaining_ordinary_instant_link": 200
+    }
+  ],
+  "source_links": {
+    "AbathurSymbioteSpikeBurst": 171,
+    "AbathurSymbioteCarapace": 170
+  },
+  "target_links": {
+    "AbathurSymbioteSpikeBurst": 201,
+    "AbathurSymbioteCarapace": 200
+  },
+  "source_flags": 1048832,
+  "target_flags": 34078976,
+  "outputs": {
+    "combined": {
+      "rows": 166,
+      "game_bytes": 2415,
+      "game_sha256": "bbfdfed280db54dff707168a4bb04c0785f224925f684f4730d95374c58c504e",
+      "ledger_bytes": 2707,
+      "ledger_sha256": "82eb8596ad90de0e1f3d97281ee092bafb23865dbf86ffa0ea942f4cf4812b17"
+    },
+    "AbathurSymbioteSpikeBurst": {
+      "rows": 95,
+      "game_bytes": 1421,
+      "game_sha256": "62713e47386a1ca0c760fb1617a6b2ebc85d4e7e554410322b3d1b90a4581b1f",
+      "ledger_bytes": 1552,
+      "ledger_sha256": "7eb26d26fbb55c2a0f38db679ef7a9a805fd900ad08efad1058f5cd337c525a1"
+    },
+    "AbathurSymbioteCarapace": {
+      "rows": 71,
+      "game_bytes": 1064,
+      "game_sha256": "214ef900adf3f5a39e72160210f72af0da3c70a23b9f9ddf0a8e93906bc6c9b8",
+      "ledger_bytes": 1156,
+      "ledger_sha256": "118cc0705ccee4c0cbe70031cb21d382ea816cbe87520de4f873c4c225817b2a"
+    }
+  },
+  "shield_assignment": "remaining ordinary hero-specific instant after damage and cancel anchors",
+  "per_cast_shield_or_damage_verified": false
+}
