@@ -1,0 +1,14 @@
+# Dragon Shire map references and the missing mod checksum
+
+The Envenomed Nest and Cocktail map candidates both declare **759447839** (`0x2d44411f`) as their map checksum. This field is the little-endian word at byte 28 of their version-8 DocumentHeader. All eight genuine 98785 replay setups, across five different map archives, use exactly the word from that offset. Reading byte 32 instead gives an incorrect word on each of the five archives. The native-layout setup writer and independent named-schema writer reproduced all eight complete recorded initData members. [Control measurements](../observations/resources-cocktail-98785.json) · [Earlier recovered map loader](DECLARED_MAP_CHECKSUM.md)
+
+The historical-layout map directly depends on HeroesData. TEN's details member retains the four shared EU resource handles for Core, Teams10, Heroes and HeroesData, followed by the selected custom map. The stock 98785 Dragon Shire package has a sixth handle for its intermediate map module. The two projections preserve each original player structure and omit the three empty legacy root fields that are absent from the eight 98785 controls. The 1,165-byte results differ only in the 32 bytes of the map digest. [Envenomed Nest details](../observations/custom-details-98785.json) · [Cocktail details](../observations/cocktail-details-98785.json)
+
+For each candidate the setup projection supplies the map's own checksum and these same five handles. It leaves the entire mod checksum open. In the 4,222-byte setup template this word begins at bit 4528 (byte 566). Independent writers verified the wire position of every bit. The private output represents the bytes before, around and after the missing field, plus its bit ordering. It preserves inherited R8 fields for further verification. The game state that supplied the mod checksum, the complete setup and battlelobby, custom package acceptance and playback remain unresolved. [Envenomed Nest setup](../observations/resources-nest-98785.json) · [Cocktail setup](../observations/resources-cocktail-98785.json)
+
+Run both scripts from the repository root with its pinned Python dependencies, the Blizzard depot cache, the original TEN replay, the protected R8 archive, the chosen derived map and the eight current-build controls. `DRAGON` is the recorded 98785 Dragon Shire control from match 27750. `CURRENT_CONTROLS` denotes the eight separate replay paths. Choose fresh private output filenames. The details and setup fragments contain the original participants' data. [Public fixture list](../research/public-replays-98785/verified-public-replays-98785.json)
+
+```text
+python project_custom_details_98785.py TEN R8 DRAGON CUSTOM_MAP CACHE PRIVATE_DETAILS
+python project_resource_setup_98785.py R8 PRIVATE_DETAILS CUSTOM_MAP CACHE CURRENT_CONTROLS --output PRIVATE_FRAGMENTS
+```

@@ -1,0 +1,42 @@
+{
+  "source_sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "r8_sha256": "4f2435e8cd678aeac16c0b1403cfdf67ab8e513b04f0f93e22d504c187bbaf19",
+  "stock_dragon_sha256": "5cb124138d8570dc016bb7d40bd8b9b7735b3e9e1e1526b1c37969fba3491436",
+  "custom_map_sha256": "0aecf5c80bce7b34581e0ba4665cd5cbfb76910d9f7bd3f546ef253efa1e4d35",
+  "source_details_sha256": "70431663598198a9eb9a6a7ad2cdf99616b6b251696bd4743542e19b6626a1bf",
+  "r8_details_sha256": "e27e13151259842b5bceb09b40ff9ab7507ec8d0689b952bacc74b2f503a2e0e",
+  "stock_details_sha256": "ac36bc2fdb90b1a88d01ebfff33eeaaf22d2be6935be133c193bcea75805a0f7",
+  "projected_details_sha256": "cd70b8bee8a2051fb54e98a834399ca320d8c314644c91586e3137a68b57cac8",
+  "projected_details_bytes": 1165,
+  "omitted_empty_legacy_fields": [
+    "m_campaignIndex",
+    "m_description",
+    "m_imageFilePath"
+  ],
+  "preserved_player_rows": 10,
+  "historical_map_metadata_matches_custom": {
+    "DocumentInfo": "9be26bf0683c7ee9db415c0ba7f60bff5ab2c6fbcc6ab22ee112fb9321d495f1",
+    "DocumentHeader": "dfa71d76f83f2562c7b5cd80f3875eb4107e26fa52a4ef0be1b7b4e45536524b",
+    "MapInfo": "ce391782dbafe292da064b6c33963f43e99d479551d14a67bf1a4ade12953d1b"
+  },
+  "standard_data_dependencies": [
+    "Core",
+    "Teams10",
+    "Heroes",
+    "HeroesData"
+  ],
+  "custom_dependency_count": 5,
+  "stock_dependency_count": 6,
+  "source_changes_in_r8": [
+    10
+  ],
+  "r8_already_sorted": true,
+  "default_encoder_reproduces_projection": false,
+  "conditional_on": [
+    "custom package resolution via the selected EU map handle",
+    "application of observed current field presence and retained flags to the custom game"
+  ],
+  "custom_checksum_computed": false,
+  "initdata_or_battlelobby_rewritten": false,
+  "replay_assembled": false
+}
