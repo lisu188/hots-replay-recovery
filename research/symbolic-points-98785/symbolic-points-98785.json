@@ -1,0 +1,376 @@
+{
+  "target_build": 98785,
+  "source": {
+    "replay_sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+    "game_sha256": "ea69dd77edd02f3ed2c42a2def1faab6dc4d0eb46da291c44f76bfb49a65eed6",
+    "point_pairs": 10495,
+    "update_and_manager_counts_by_wire_equality": {
+      "103/True": 10495,
+      "104/True": 10495
+    },
+    "dual_codec_compatible_frames": 20990,
+    "lookup_keys_with_any_source_issue": 0,
+    "first": {
+      "update_ordinal": 235,
+      "manager_ordinal": 236,
+      "loop": 69,
+      "user": 6,
+      "sequence": 2
+    },
+    "later_point_pairs": 13,
+    "later_point_target_differs": 13,
+    "recorded_z_compared_with_exact_bilinear_grid": {
+      "historical_or_custom/different": 10453,
+      "historical_or_custom/exact": 42,
+      "stock/different": 10402,
+      "stock/unsupported": 93
+    }
+  },
+  "historical_controls": [
+    {
+      "sha256": "2fca3c78d0e459d4452e3fb1f41ff3fce22b9c1f8f113019389195ff171bf618",
+      "game_sha256": "55d2cbddda60b683d07ed9a21ffe84ca55422ef9a8aa724969f9a359a6d65f28",
+      "symbolic_points": 9692,
+      "paired_numeric_points": {
+        "point/issued_later": 96,
+        "point/never_issued": 9692,
+        "unit/issued_later": 11,
+        "unit/never_issued": 4259
+      },
+      "later_target_comparison": {
+        "point/changed_point": 96,
+        "unit/different_target_kind": 4,
+        "unit/same_unit_tag": 7
+      },
+      "all_physical_state2_frames": 28116
+    },
+    {
+      "sha256": "7efa1c335816eebe802747ae4b16252ed22fcd8387b09d24b115b2917542b52a",
+      "game_sha256": "6267487f589c4db643ff4d3b7abc061af0b61552c7a2de9e86c8508406ca4daf",
+      "symbolic_points": 13093,
+      "paired_numeric_points": {
+        "point/issued_later": 14,
+        "point/never_issued": 13093,
+        "unit/issued_later": 31,
+        "unit/never_issued": 4380
+      },
+      "later_target_comparison": {
+        "point/changed_point": 12,
+        "point/identical_point": 2,
+        "unit/different_target_kind": 3,
+        "unit/same_unit_tag": 28
+      },
+      "all_physical_state2_frames": 35036
+    },
+    {
+      "sha256": "8c4fb83989b528ea3227f6c97758293d1f650e33caa3d38c6a2a84d27ab0850d",
+      "game_sha256": "541239128ab928fa794b083f997966fb2d56fe8e5972a88a0a9039ad501e4afb",
+      "symbolic_points": 8765,
+      "paired_numeric_points": {
+        "point/issued_later": 26,
+        "point/never_issued": 8765,
+        "unit/issued_later": 44,
+        "unit/never_issued": 2690
+      },
+      "later_target_comparison": {
+        "point/changed_point": 24,
+        "point/identical_point": 2,
+        "unit/changed_unit_tag": 3,
+        "unit/different_target_kind": 8,
+        "unit/same_unit_tag": 33
+      },
+      "all_physical_state2_frames": 23050
+    }
+  ],
+  "current_controls": [
+    {
+      "sha256": "15a6c8289223469540e2dc87ad7bffdb63fff4ab3c7e775f88fea6b7e20d745c",
+      "game_sha256": "38eab14afe62a1ab0fd8b6961f4af23f8a585307c89f63f3cab9aad48b08372f",
+      "manager_states": {
+        "0": 15702
+      },
+      "prior_same_user_issue": {
+        "103/one_earlier": 15702,
+        "104/one_earlier": 33110
+      },
+      "paired_point_manager": {
+        "0/different_or_absent": 55,
+        "0/same_numeric": 6065
+      },
+      "events_without_earlier_or_later_issue": {
+        "103": 0,
+        "104": 0
+      },
+      "first_points_linked_to_one_earlier_issue": {
+        "TargetPoint/changed_point/explicit": 600,
+        "TargetPoint/changed_point/implicit": 8811,
+        "TargetUnit/different_target_kind/implicit": 348
+      },
+      "dragon_point_z_compared_with_exact_stock_grid": {}
+    },
+    {
+      "sha256": "1cd9a1f8fc4d0186d7a82329c55e7d45670868fde78c01d6ea6b4b399f47693c",
+      "game_sha256": "bb6370d38c4f849c5018f30ccfa5926392c84d3f38aee16b176685ba6aa46569",
+      "manager_states": {
+        "0": 18382
+      },
+      "prior_same_user_issue": {
+        "103/one_earlier": 18382,
+        "104/one_earlier": 37731
+      },
+      "paired_point_manager": {
+        "0/different_or_absent": 69,
+        "0/same_numeric": 6996
+      },
+      "events_without_earlier_or_later_issue": {
+        "103": 0,
+        "104": 0
+      },
+      "first_points_linked_to_one_earlier_issue": {
+        "TargetPoint/changed_point/implicit": 10675,
+        "TargetUnit/different_target_kind/implicit": 360
+      },
+      "dragon_point_z_compared_with_exact_stock_grid": {}
+    },
+    {
+      "sha256": "373c6f94fcb443fb856104480db6cbb0c4805e122ea046f238ff289681f3204e",
+      "game_sha256": "5e5c321feed9d5a2d6d58afadc604f9d16ab10dbca97180e89a81c3e16222573",
+      "manager_states": {
+        "0": 15807
+      },
+      "prior_same_user_issue": {
+        "103/one_earlier": 15807,
+        "104/one_earlier": 33402
+      },
+      "paired_point_manager": {
+        "0/different_or_absent": 58,
+        "0/same_numeric": 4903
+      },
+      "events_without_earlier_or_later_issue": {
+        "103": 0,
+        "104": 0
+      },
+      "first_points_linked_to_one_earlier_issue": {
+        "TargetPoint/changed_point/explicit": 4,
+        "TargetPoint/changed_point/implicit": 7996,
+        "TargetUnit/different_target_kind/implicit": 216
+      },
+      "dragon_point_z_compared_with_exact_stock_grid": {}
+    },
+    {
+      "sha256": "5cb124138d8570dc016bb7d40bd8b9b7735b3e9e1e1526b1c37969fba3491436",
+      "game_sha256": "db2c75d764832642b51adbd916df23cc31e2891013249b4fde1c067e447dc8fd",
+      "manager_states": {
+        "0": 31804
+      },
+      "prior_same_user_issue": {
+        "103/one_earlier": 31804,
+        "104/one_earlier": 32426
+      },
+      "paired_point_manager": {
+        "0/different_or_absent": 113,
+        "0/same_numeric": 10375
+      },
+      "events_without_earlier_or_later_issue": {
+        "103": 0,
+        "104": 0
+      },
+      "first_points_linked_to_one_earlier_issue": {
+        "TargetPoint/changed_point/implicit": 16093,
+        "TargetUnit/different_target_kind/implicit": 383
+      },
+      "dragon_point_z_compared_with_exact_stock_grid": {
+        "different": 32341,
+        "exact": 47,
+        "unsupported": 38
+      }
+    },
+    {
+      "sha256": "6d807d51907a6b629a5d0d95048aaaf7ae591d206bb64556dbaf7fdc71819288",
+      "game_sha256": "ed221c66745603d6d83a23cfd64d8130f4eef9dab79ea5b79fea90976d2ae1d0",
+      "manager_states": {
+        "0": 25254
+      },
+      "prior_same_user_issue": {
+        "103/one_earlier": 25254,
+        "104/one_earlier": 49198
+      },
+      "paired_point_manager": {
+        "0/different_or_absent": 53,
+        "0/same_numeric": 10245
+      },
+      "events_without_earlier_or_later_issue": {
+        "103": 0,
+        "104": 0
+      },
+      "first_points_linked_to_one_earlier_issue": {
+        "TargetPoint/changed_point/explicit": 5,
+        "TargetPoint/changed_point/implicit": 15586,
+        "TargetUnit/different_target_kind/implicit": 421
+      },
+      "dragon_point_z_compared_with_exact_stock_grid": {}
+    },
+    {
+      "sha256": "7e4a58a27a7b365f369a841cd3609761483c4b9294319cfabb86dd566906f736",
+      "game_sha256": "d1c92cb856c25655057c608be609e60d89fedfae51023c83f03c3572db6e21d6",
+      "manager_states": {
+        "0": 37756
+      },
+      "prior_same_user_issue": {
+        "103/one_earlier": 37756,
+        "104/one_earlier": 50877
+      },
+      "paired_point_manager": {
+        "0/different_or_absent": 72,
+        "0/same_numeric": 11863
+      },
+      "events_without_earlier_or_later_issue": {
+        "103": 0,
+        "104": 0
+      },
+      "first_points_linked_to_one_earlier_issue": {
+        "TargetPoint/changed_point/explicit": 8,
+        "TargetPoint/changed_point/implicit": 20996,
+        "TargetUnit/different_target_kind/implicit": 549
+      },
+      "dragon_point_z_compared_with_exact_stock_grid": {}
+    },
+    {
+      "sha256": "9d043256a861b99564b0ae5bd80da495a1141144d2f0b2c698bd194f403abce1",
+      "game_sha256": "a46d20fb936e56bcbb598d9a45930a17851a256384caebb4d45f4c06fc99f096",
+      "manager_states": {
+        "0": 22103
+      },
+      "prior_same_user_issue": {
+        "103/one_earlier": 22103,
+        "104/one_earlier": 34993
+      },
+      "paired_point_manager": {
+        "0/different_or_absent": 41,
+        "0/same_numeric": 6357
+      },
+      "events_without_earlier_or_later_issue": {
+        "103": 0,
+        "104": 0
+      },
+      "first_points_linked_to_one_earlier_issue": {
+        "TargetPoint/changed_point/explicit": 673,
+        "TargetPoint/changed_point/implicit": 10294,
+        "TargetUnit/different_target_kind/implicit": 337
+      },
+      "dragon_point_z_compared_with_exact_stock_grid": {}
+    },
+    {
+      "sha256": "fcc27fd12e3bd59d18a87551dd0dee27b002ffbebf17d58edb0c64bdcb27ab59",
+      "game_sha256": "e83b66cb1c33dd4bdd5dac097493c125c62f893900524d342110bdb168abe991",
+      "manager_states": {
+        "0": 29716
+      },
+      "prior_same_user_issue": {
+        "103/one_earlier": 29716,
+        "104/one_earlier": 87154
+      },
+      "paired_point_manager": {
+        "0/different_or_absent": 117,
+        "0/same_numeric": 11252
+      },
+      "events_without_earlier_or_later_issue": {
+        "103": 0,
+        "104": 0
+      },
+      "first_points_linked_to_one_earlier_issue": {
+        "TargetPoint/changed_point/explicit": 43,
+        "TargetPoint/changed_point/implicit": 19357,
+        "TargetUnit/different_target_kind/implicit": 696
+      },
+      "dragon_point_z_compared_with_exact_stock_grid": {}
+    }
+  ],
+  "maps": [
+    {
+      "package_sha256": "e0a58745837b3b5351015c933560dbffb178d747009d2d57b4153ef425cf7250",
+      "terrain_sha256": "1e40648f6489f131dfac23717ae530fa32ca6858975e401c9f480df28b166c5f",
+      "objects_sha256": "5b1f268a147bc854a1d0321826f9e055f45aa690cb970f0e703c5e8cf01476a9",
+      "terrain_bytes": 208228,
+      "grid": [
+        249,
+        209
+      ]
+    },
+    {
+      "package_sha256": "f557190f8aaab160789272ce086b8b69d6a8037b152de150332603dae3dc098f",
+      "terrain_sha256": "15d75450a5740834f1b43910c7b968af7766fcb1c54e60e987b6dbdba5b381db",
+      "objects_sha256": "371d4c7a1ade868b4106d50926a47d50bb2b042a4558a66dab938c06f3cd7ecc",
+      "terrain_bytes": 208228,
+      "grid": [
+        249,
+        209
+      ]
+    },
+    {
+      "package_sha256": "0aecf5c80bce7b34581e0ba4665cd5cbfb76910d9f7bd3f546ef253efa1e4d35",
+      "terrain_sha256": "1e40648f6489f131dfac23717ae530fa32ca6858975e401c9f480df28b166c5f",
+      "objects_sha256": "5b1f268a147bc854a1d0321826f9e055f45aa690cb970f0e703c5e8cf01476a9",
+      "terrain_bytes": 208228,
+      "grid": [
+        249,
+        209
+      ]
+    },
+    {
+      "package_sha256": "d01ac4fa183303b9b91481b7cff0849d26c5051db589476e3d9622346261bdc2",
+      "terrain_sha256": "1e40648f6489f131dfac23717ae530fa32ca6858975e401c9f480df28b166c5f",
+      "objects_sha256": "5b1f268a147bc854a1d0321826f9e055f45aa690cb970f0e703c5e8cf01476a9",
+      "terrain_bytes": 208228,
+      "grid": [
+        249,
+        209
+      ]
+    }
+  ],
+  "manager": {
+    "build": 98348,
+    "new_executable_sha256": "e85cd9bd26746c0404956ccd187595dc5abfcb2c1a12c3c27ea06396ce360255",
+    "old_executable_sha256": "efdf5a2f13dfe4f66a63f525f4d4ae3c953064232c60da74b4e6540aa534dca9",
+    "old_verified_text_sha256": "3ef739d3cda2f8c592fcbeb3a2fdb690224458c13916f1abc8d525191a32df83",
+    "state_arguments": {
+      "0": [
+        0
+      ],
+      "1": [
+        1,
+        0
+      ],
+      "2": [
+        1
+      ]
+    },
+    "old_lookup_only_verified": true,
+    "new_lookup_implementation_proven": false,
+    "exact_anchor_counts": {
+      "object_lookup_head": {
+        "raw_98348": 0,
+        "verified_text_98348": 1,
+        "raw_98785": 0
+      },
+      "object_lookup_loop": {
+        "raw_98348": 0,
+        "verified_text_98348": 1,
+        "raw_98785": 0
+      },
+      "state_dispatch": {
+        "raw_98348": 0,
+        "verified_text_98348": 1,
+        "raw_98785": 0
+      },
+      "state_producer": {
+        "raw_98348": 0,
+        "verified_text_98348": 1,
+        "raw_98785": 0
+      }
+    }
+  },
+  "generated_issues": 0,
+  "admitted_target_pairs": 0,
+  "verified_target_sync_records": 0
+}
