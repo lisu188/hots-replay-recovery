@@ -1,0 +1,51 @@
+{
+  "target_build": 98785,
+  "parent_sha256": "fa349ed928b649ea203133237999e8d4202a6e13b328224619eb1399cff23d6c",
+  "map_bytes": 2205583,
+  "map_sha256": "14e5c1d281300c2947712a2e70e1335dadb977727ba24b329b434fb421ca21bf",
+  "changed_member": "Base.StormData\\GameData\\EffectData.xml",
+  "prior_member_sha256": "21d7ec8f9fc993edcb96662e28cbd0589320c92a103f346aec8df859d31cef34",
+  "new_member_sha256": "7e08905ee880b47fb086989c66166811a4439f559dd455cb576714c5080d0b0d",
+  "unchanged_members": 72,
+  "patched_cast_array_indices": {
+    "GreymaneGoForTheThroatCastSet": 0,
+    "GreymaneGoForTheThroatFreeCastCastSet": 1
+  },
+  "old_map_dispatch": "GreymaneDisengageHeroicUseSwitch",
+  "retail_dispatch": "GreymaneDisengageHeroicUseModifyCooldown",
+  "projected_dispatch": "TEN41810GreymaneHeroicDisengageCooldown",
+  "projected_cooldown_seconds": 5,
+  "parent_checks": {
+    "content_members": 73,
+    "live_blocks": 75,
+    "raw_table_results": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "native_member_flags": {
+      "256": 1,
+      "336": 74
+    }
+  },
+  "candidate_checks": {
+    "content_members": 73,
+    "live_blocks": 75,
+    "raw_table_results": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "native_member_flags": {
+      "256": 1,
+      "336": 74
+    }
+  },
+  "target_runtime_verified": false
+}

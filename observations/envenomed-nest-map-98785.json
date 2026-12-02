@@ -1,0 +1,56 @@
+{
+  "target_build": 98785,
+  "parent_sha256": "14e5c1d281300c2947712a2e70e1335dadb977727ba24b329b434fb421ca21bf",
+  "candidate_sha256": "0aecf5c80bce7b34581e0ba4665cd5cbfb76910d9f7bd3f546ef253efa1e4d35",
+  "candidate_bytes": 2206738,
+  "target_talent": "AbathurMasteryEnvenomedNestsToxicNest",
+  "source_selector": 3,
+  "target_selector": 1,
+  "retained_effects": [
+    "ToxicNestDamage",
+    "ToxicNestApplySlowBehavior",
+    "AbathurToxicNestApplyEnvenomedNestDamage",
+    "ToxicNestApplyVisionBehavior"
+  ],
+  "removed_armor_index": 4,
+  "base_direct_damage": 153,
+  "base_periodic_damage": "38.25",
+  "periods": 3,
+  "period_seconds": 1,
+  "changed_member": "Base.StormData\\GameData\\EffectData.xml",
+  "unchanged_members": 72,
+  "parent_checks": {
+    "content_members": 73,
+    "live_blocks": 75,
+    "raw_table_results": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "native_member_flags": {
+      "256": 1,
+      "336": 74
+    }
+  },
+  "candidate_checks": {
+    "content_members": 73,
+    "live_blocks": 75,
+    "raw_table_results": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "native_member_flags": {
+      "256": 1,
+      "336": 74
+    }
+  },
+  "source_level_scaling_proven": false,
+  "actual_hit_set_or_engine_state_verified": false
+}
