@@ -1,0 +1,940 @@
+{
+  "fixtures": [
+    {
+      "sha256": "15a6c8289223469540e2dc87ad7bffdb63fff4ab3c7e775f88fea6b7e20d745c",
+      "human_players": 10,
+      "missing_first_inputs": 0,
+      "purchases": [
+        {
+          "hero": "HeroJaina",
+          "player": 4,
+          "user": 3,
+          "selector": 2,
+          "selection_loop": 121,
+          "input_ordinal": 782,
+          "award_loop": 122,
+          "award": "JainaFingersOfFrost",
+          "tracker_ordinal": 264
+        },
+        {
+          "hero": "HeroAnduin",
+          "player": 9,
+          "user": 8,
+          "selector": 1,
+          "selection_loop": 125,
+          "input_ordinal": 833,
+          "award_loop": 126,
+          "award": "AnduinDivineStarPowerWordShield",
+          "tracker_ordinal": 265
+        },
+        {
+          "hero": "HeroFirebat",
+          "player": 7,
+          "user": 6,
+          "selector": 0,
+          "selection_loop": 192,
+          "input_ordinal": 1229,
+          "award_loop": 193,
+          "award": "FirebatAdrenalineStimpack",
+          "tracker_ordinal": 266
+        },
+        {
+          "hero": "HeroFalstad",
+          "player": 1,
+          "user": 0,
+          "selector": 2,
+          "selection_loop": 197,
+          "input_ordinal": 1242,
+          "award_loop": 198,
+          "award": "FalstadTailwindFrequentFlyer",
+          "tracker_ordinal": 267
+        },
+        {
+          "hero": "HeroTyrael",
+          "player": 3,
+          "user": 2,
+          "selector": 2,
+          "selection_loop": 222,
+          "input_ordinal": 1301,
+          "award_loop": 223,
+          "award": "TyraelArdentRestoration",
+          "tracker_ordinal": 268
+        },
+        {
+          "hero": "HeroDehaka",
+          "player": 2,
+          "user": 1,
+          "selector": 2,
+          "selection_loop": 238,
+          "input_ordinal": 1377,
+          "award_loop": 239,
+          "award": "DehakaEssenceCollectionTalentEnhancedAgility",
+          "tracker_ordinal": 269
+        },
+        {
+          "hero": "HeroGuldan",
+          "player": 8,
+          "user": 7,
+          "selector": 0,
+          "selection_loop": 285,
+          "input_ordinal": 1650,
+          "award_loop": 286,
+          "award": "GuldanFelFlamePursuitOfFlame",
+          "tracker_ordinal": 270
+        },
+        {
+          "hero": "HeroCrusader",
+          "player": 10,
+          "user": 9,
+          "selector": 0,
+          "selection_loop": 332,
+          "input_ordinal": 1788,
+          "award_loop": 333,
+          "award": "CrusaderZealousGlare",
+          "tracker_ordinal": 271
+        },
+        {
+          "hero": "HeroNexusHunter",
+          "player": 6,
+          "user": 5,
+          "selector": 0,
+          "selection_loop": 429,
+          "input_ordinal": 2041,
+          "award_loop": 430,
+          "award": "NexusHunterCarnageMaximumEffort",
+          "tracker_ordinal": 272
+        },
+        {
+          "hero": "HeroRehgar",
+          "player": 5,
+          "user": 4,
+          "selector": 1,
+          "selection_loop": 479,
+          "input_ordinal": 2191,
+          "award_loop": 480,
+          "award": "RehgarEarthbindTotemColossalTotem",
+          "tracker_ordinal": 273
+        }
+      ]
+    },
+    {
+      "sha256": "1cd9a1f8fc4d0186d7a82329c55e7d45670868fde78c01d6ea6b4b399f47693c",
+      "human_players": 10,
+      "missing_first_inputs": 0,
+      "purchases": [
+        {
+          "hero": "HeroKaelthas",
+          "player": 9,
+          "user": 8,
+          "selector": 2,
+          "selection_loop": 111,
+          "input_ordinal": 689,
+          "award_loop": 112,
+          "award": "KaelthasManaAddict",
+          "tracker_ordinal": 284
+        },
+        {
+          "hero": "HeroThrall",
+          "player": 3,
+          "user": 2,
+          "selector": 0,
+          "selection_loop": 144,
+          "input_ordinal": 1084,
+          "award_loop": 145,
+          "award": "ThrallEchooftheElements",
+          "tracker_ordinal": 285
+        },
+        {
+          "hero": "HeroOrphea",
+          "player": 6,
+          "user": 5,
+          "selector": 2,
+          "selection_loop": 156,
+          "input_ordinal": 1149,
+          "award_loop": 157,
+          "award": "OrpheaAncestralStrength",
+          "tracker_ordinal": 286
+        },
+        {
+          "hero": "HeroMaiev",
+          "player": 4,
+          "user": 3,
+          "selector": 2,
+          "selection_loop": 210,
+          "input_ordinal": 1559,
+          "award_loop": 211,
+          "award": "MaievFanOfKnivesNaishasMemento",
+          "tracker_ordinal": 287
+        },
+        {
+          "hero": "HeroAnduin",
+          "player": 10,
+          "user": 9,
+          "selector": 1,
+          "selection_loop": 217,
+          "input_ordinal": 1589,
+          "award_loop": 218,
+          "award": "AnduinDivineStarPowerWordShield",
+          "tracker_ordinal": 288
+        },
+        {
+          "hero": "HeroYrel",
+          "player": 2,
+          "user": 1,
+          "selector": 1,
+          "selection_loop": 537,
+          "input_ordinal": 2373,
+          "award_loop": 538,
+          "award": "YrelDauntless",
+          "tracker_ordinal": 290
+        },
+        {
+          "hero": "HeroL90ETC",
+          "player": 1,
+          "user": 0,
+          "selector": 1,
+          "selection_loop": 627,
+          "input_ordinal": 2665,
+          "award_loop": 628,
+          "award": "ETCMasteryProgRock",
+          "tracker_ordinal": 413
+        },
+        {
+          "hero": "HeroCrusader",
+          "player": 8,
+          "user": 7,
+          "selector": 0,
+          "selection_loop": 675,
+          "input_ordinal": 3397,
+          "award_loop": 676,
+          "award": "CrusaderZealousGlare",
+          "tracker_ordinal": 415
+        },
+        {
+          "hero": "HeroLeoric",
+          "player": 7,
+          "user": 6,
+          "selector": 1,
+          "selection_loop": 758,
+          "input_ordinal": 4002,
+          "award_loop": 759,
+          "award": "LeoricMasteryFealtyUntoDeathUndying",
+          "tracker_ordinal": 417
+        },
+        {
+          "hero": "HeroMalfurion",
+          "player": 5,
+          "user": 4,
+          "selector": 2,
+          "selection_loop": 832,
+          "input_ordinal": 4893,
+          "award_loop": 833,
+          "award": "MalfurionEntanglingRootsEmeraldDreams",
+          "tracker_ordinal": 419
+        }
+      ]
+    },
+    {
+      "sha256": "373c6f94fcb443fb856104480db6cbb0c4805e122ea046f238ff289681f3204e",
+      "human_players": 10,
+      "missing_first_inputs": 0,
+      "purchases": [
+        {
+          "hero": "HeroXalatath",
+          "player": 4,
+          "user": 3,
+          "selector": 1,
+          "selection_loop": 137,
+          "input_ordinal": 914,
+          "award_loop": 138,
+          "award": "XalatathAnchoredCore",
+          "tracker_ordinal": 265
+        },
+        {
+          "hero": "HeroIllidan",
+          "player": 3,
+          "user": 2,
+          "selector": 0,
+          "selection_loop": 147,
+          "input_ordinal": 979,
+          "award_loop": 148,
+          "award": "IllidanMasteryImmolationSweepingStrike",
+          "tracker_ordinal": 266
+        },
+        {
+          "hero": "HeroJaina",
+          "player": 5,
+          "user": 4,
+          "selector": 2,
+          "selection_loop": 162,
+          "input_ordinal": 1087,
+          "award_loop": 163,
+          "award": "JainaFingersOfFrost",
+          "tracker_ordinal": 267
+        },
+        {
+          "hero": "HeroSgtHammer",
+          "player": 7,
+          "user": 6,
+          "selector": 1,
+          "selection_loop": 271,
+          "input_ordinal": 1663,
+          "award_loop": 272,
+          "award": "SgtHammerSiegeModeAdvancedArtillery",
+          "tracker_ordinal": 268
+        },
+        {
+          "hero": "HeroAnduin",
+          "player": 8,
+          "user": 7,
+          "selector": 1,
+          "selection_loop": 346,
+          "input_ordinal": 1803,
+          "award_loop": 347,
+          "award": "AnduinDivineStarPowerWordShield",
+          "tracker_ordinal": 269
+        },
+        {
+          "hero": "HeroCrusader",
+          "player": 2,
+          "user": 1,
+          "selector": 0,
+          "selection_loop": 401,
+          "input_ordinal": 1883,
+          "award_loop": 402,
+          "award": "CrusaderZealousGlare",
+          "tracker_ordinal": 270
+        },
+        {
+          "hero": "HeroTyrael",
+          "player": 9,
+          "user": 8,
+          "selector": 2,
+          "selection_loop": 538,
+          "input_ordinal": 2122,
+          "award_loop": 539,
+          "award": "TyraelArdentRestoration",
+          "tracker_ordinal": 272
+        },
+        {
+          "hero": "HeroRagnaros",
+          "player": 6,
+          "user": 5,
+          "selector": 0,
+          "selection_loop": 582,
+          "input_ordinal": 2174,
+          "award_loop": 583,
+          "award": "RagnarosEmpowerSulfurasSulfurasHungers",
+          "tracker_ordinal": 274
+        },
+        {
+          "hero": "HeroGreymane",
+          "player": 10,
+          "user": 9,
+          "selector": 0,
+          "selection_loop": 606,
+          "input_ordinal": 2279,
+          "award_loop": 607,
+          "award": "GreymaneInnerBeastWolfheart",
+          "tracker_ordinal": 275
+        },
+        {
+          "hero": "HeroUther",
+          "player": 1,
+          "user": 0,
+          "selector": 0,
+          "selection_loop": 773,
+          "input_ordinal": 3736,
+          "award_loop": 774,
+          "award": "UtherHolyLightSilverTouch",
+          "tracker_ordinal": 369
+        }
+      ]
+    },
+    {
+      "sha256": "5cb124138d8570dc016bb7d40bd8b9b7735b3e9e1e1526b1c37969fba3491436",
+      "human_players": 10,
+      "missing_first_inputs": 0,
+      "purchases": [
+        {
+          "hero": "HeroWizard",
+          "player": 1,
+          "user": 0,
+          "selector": 1,
+          "selection_loop": 74,
+          "input_ordinal": 433,
+          "award_loop": 75,
+          "award": "WizardAetherWalker",
+          "tracker_ordinal": 283
+        },
+        {
+          "hero": "HeroLostVikingsController",
+          "player": 5,
+          "user": 5,
+          "selector": 0,
+          "selection_loop": 152,
+          "input_ordinal": 1530,
+          "award_loop": 153,
+          "award": "LostVikingsMasteryOlafTheStout",
+          "tracker_ordinal": 296
+        },
+        {
+          "hero": "HeroSgtHammer",
+          "player": 4,
+          "user": 4,
+          "selector": 1,
+          "selection_loop": 166,
+          "input_ordinal": 1662,
+          "award_loop": 167,
+          "award": "SgtHammerSiegeModeAdvancedArtillery",
+          "tracker_ordinal": 297
+        },
+        {
+          "hero": "HeroMonk",
+          "player": 7,
+          "user": 7,
+          "selector": 1,
+          "selection_loop": 170,
+          "input_ordinal": 1694,
+          "award_loop": 171,
+          "award": "MonkIronFists",
+          "tracker_ordinal": 298
+        },
+        {
+          "hero": "HeroAmazon",
+          "player": 10,
+          "user": 10,
+          "selector": 0,
+          "selection_loop": 201,
+          "input_ordinal": 1839,
+          "award_loop": 202,
+          "award": "AmazonThunderstroke",
+          "tracker_ordinal": 299
+        },
+        {
+          "hero": "HeroMalfurion",
+          "player": 2,
+          "user": 2,
+          "selector": 1,
+          "selection_loop": 217,
+          "input_ordinal": 1902,
+          "award_loop": 218,
+          "award": "MalfurionMasteryVengefulRoots",
+          "tracker_ordinal": 300
+        },
+        {
+          "hero": "HeroTyrael",
+          "player": 8,
+          "user": 8,
+          "selector": 1,
+          "selection_loop": 282,
+          "input_ordinal": 2120,
+          "award_loop": 283,
+          "award": "TyraelJusticeForAll",
+          "tracker_ordinal": 301
+        },
+        {
+          "hero": "HeroYrel",
+          "player": 6,
+          "user": 6,
+          "selector": 0,
+          "selection_loop": 289,
+          "input_ordinal": 2149,
+          "award_loop": 290,
+          "award": "YrelVindicationLightOfKarabor",
+          "tracker_ordinal": 302
+        },
+        {
+          "hero": "HeroTracer",
+          "player": 9,
+          "user": 9,
+          "selector": 1,
+          "selection_loop": 293,
+          "input_ordinal": 2171,
+          "award_loop": 294,
+          "award": "TracerPartingGift",
+          "tracker_ordinal": 303
+        },
+        {
+          "hero": "HeroCrusader",
+          "player": 3,
+          "user": 3,
+          "selector": 0,
+          "selection_loop": 331,
+          "input_ordinal": 2283,
+          "award_loop": 332,
+          "award": "CrusaderZealousGlare",
+          "tracker_ordinal": 304
+        }
+      ]
+    },
+    {
+      "sha256": "6d807d51907a6b629a5d0d95048aaaf7ae591d206bb64556dbaf7fdc71819288",
+      "human_players": 10,
+      "missing_first_inputs": 0,
+      "purchases": [
+        {
+          "hero": "HeroRehgar",
+          "player": 10,
+          "user": 9,
+          "selector": 1,
+          "selection_loop": 142,
+          "input_ordinal": 1147,
+          "award_loop": 143,
+          "award": "RehgarEarthbindTotemColossalTotem",
+          "tracker_ordinal": 320
+        },
+        {
+          "hero": "HeroFirebat",
+          "player": 8,
+          "user": 7,
+          "selector": 0,
+          "selection_loop": 147,
+          "input_ordinal": 1198,
+          "award_loop": 148,
+          "award": "FirebatAdrenalineStimpack",
+          "tracker_ordinal": 321
+        },
+        {
+          "hero": "HeroGreymane",
+          "player": 5,
+          "user": 4,
+          "selector": 1,
+          "selection_loop": 154,
+          "input_ordinal": 1324,
+          "award_loop": 155,
+          "award": "GreymaneGilneanCocktailPerfectAim",
+          "tracker_ordinal": 322
+        },
+        {
+          "hero": "HeroTyrael",
+          "player": 6,
+          "user": 5,
+          "selector": 2,
+          "selection_loop": 154,
+          "input_ordinal": 1325,
+          "award_loop": 155,
+          "award": "TyraelArdentRestoration",
+          "tracker_ordinal": 323
+        },
+        {
+          "hero": "HeroLeoric",
+          "player": 4,
+          "user": 3,
+          "selector": 1,
+          "selection_loop": 236,
+          "input_ordinal": 1874,
+          "award_loop": 237,
+          "award": "LeoricMasteryFealtyUntoDeathUndying",
+          "tracker_ordinal": 324
+        },
+        {
+          "hero": "HeroAnubarak",
+          "player": 3,
+          "user": 2,
+          "selector": 2,
+          "selection_loop": 248,
+          "input_ordinal": 1918,
+          "award_loop": 249,
+          "award": "GenericTalentRegenerationMaster",
+          "tracker_ordinal": 325
+        },
+        {
+          "hero": "HeroChromie",
+          "player": 9,
+          "user": 8,
+          "selector": 0,
+          "selection_loop": 445,
+          "input_ordinal": 2406,
+          "award_loop": 446,
+          "award": "ChromieSandBlastOnceAgainTheFirstTime",
+          "tracker_ordinal": 326
+        },
+        {
+          "hero": "HeroXalatath",
+          "player": 2,
+          "user": 1,
+          "selector": 1,
+          "selection_loop": 536,
+          "input_ordinal": 2523,
+          "award_loop": 537,
+          "award": "XalatathAnchoredCore",
+          "tracker_ordinal": 327
+        },
+        {
+          "hero": "HeroDeckard",
+          "player": 7,
+          "user": 6,
+          "selector": 2,
+          "selection_loop": 646,
+          "input_ordinal": 3344,
+          "award_loop": 647,
+          "award": "DeckardGemSapphire",
+          "tracker_ordinal": 473
+        },
+        {
+          "hero": "HeroSylvanas",
+          "player": 1,
+          "user": 0,
+          "selector": 2,
+          "selection_loop": 830,
+          "input_ordinal": 4882,
+          "award_loop": 831,
+          "award": "SylvanasTalentOverwhelmingAffliction",
+          "tracker_ordinal": 478
+        }
+      ]
+    },
+    {
+      "sha256": "7e4a58a27a7b365f369a841cd3609761483c4b9294319cfabb86dd566906f736",
+      "human_players": 10,
+      "missing_first_inputs": 0,
+      "purchases": [
+        {
+          "hero": "HeroRehgar",
+          "player": 6,
+          "user": 5,
+          "selector": 2,
+          "selection_loop": 129,
+          "input_ordinal": 1000,
+          "award_loop": 130,
+          "award": "RehgarFeralHeart",
+          "tracker_ordinal": 269
+        },
+        {
+          "hero": "HeroDiablo",
+          "player": 8,
+          "user": 7,
+          "selector": 2,
+          "selection_loop": 146,
+          "input_ordinal": 1066,
+          "award_loop": 147,
+          "award": "DiabloSoulShield",
+          "tracker_ordinal": 270
+        },
+        {
+          "hero": "HeroWizard",
+          "player": 3,
+          "user": 2,
+          "selector": 1,
+          "selection_loop": 153,
+          "input_ordinal": 1107,
+          "award_loop": 154,
+          "award": "WizardAetherWalker",
+          "tracker_ordinal": 271
+        },
+        {
+          "hero": "HeroCrusader",
+          "player": 9,
+          "user": 8,
+          "selector": 1,
+          "selection_loop": 167,
+          "input_ordinal": 1212,
+          "award_loop": 168,
+          "award": "CrusaderPassiveDivineFortress",
+          "tracker_ordinal": 272
+        },
+        {
+          "hero": "HeroHogger",
+          "player": 4,
+          "user": 3,
+          "selector": 2,
+          "selection_loop": 184,
+          "input_ordinal": 1310,
+          "award_loop": 185,
+          "award": "HoggerOnTheProwl",
+          "tracker_ordinal": 275
+        },
+        {
+          "hero": "HeroDehaka",
+          "player": 1,
+          "user": 0,
+          "selector": 2,
+          "selection_loop": 247,
+          "input_ordinal": 1680,
+          "award_loop": 248,
+          "award": "DehakaEssenceCollectionTalentEnhancedAgility",
+          "tracker_ordinal": 276
+        },
+        {
+          "hero": "HeroFaerieDragon",
+          "player": 7,
+          "user": 6,
+          "selector": 1,
+          "selection_loop": 285,
+          "input_ordinal": 1798,
+          "award_loop": 286,
+          "award": "BrightwingPhaseShiftHyperShift",
+          "tracker_ordinal": 277
+        },
+        {
+          "hero": "HeroGreymane",
+          "player": 5,
+          "user": 4,
+          "selector": 2,
+          "selection_loop": 330,
+          "input_ordinal": 2001,
+          "award_loop": 331,
+          "award": "GreymaneInnerBeastViciousness",
+          "tracker_ordinal": 280
+        },
+        {
+          "hero": "HeroHanzo",
+          "player": 2,
+          "user": 1,
+          "selector": 1,
+          "selection_loop": 453,
+          "input_ordinal": 2402,
+          "award_loop": 454,
+          "award": "HanzoSimpleGeometry",
+          "tracker_ordinal": 281
+        },
+        {
+          "hero": "HeroJunkrat",
+          "player": 10,
+          "user": 9,
+          "selector": 1,
+          "selection_loop": 590,
+          "input_ordinal": 2975,
+          "award_loop": 591,
+          "award": "JunkratFragLauncherExtraWoundTimers",
+          "tracker_ordinal": 284
+        }
+      ]
+    },
+    {
+      "sha256": "9d043256a861b99564b0ae5bd80da495a1141144d2f0b2c698bd194f403abce1",
+      "human_players": 10,
+      "missing_first_inputs": 0,
+      "purchases": [
+        {
+          "hero": "HeroTyrael",
+          "player": 8,
+          "user": 7,
+          "selector": 2,
+          "selection_loop": 94,
+          "input_ordinal": 473,
+          "award_loop": 95,
+          "award": "TyraelArdentRestoration",
+          "tracker_ordinal": 336
+        },
+        {
+          "hero": "HeroHanzo",
+          "player": 1,
+          "user": 0,
+          "selector": 1,
+          "selection_loop": 168,
+          "input_ordinal": 1041,
+          "award_loop": 169,
+          "award": "HanzoSimpleGeometry",
+          "tracker_ordinal": 337
+        },
+        {
+          "hero": "HeroOrphea",
+          "player": 10,
+          "user": 9,
+          "selector": 0,
+          "selection_loop": 270,
+          "input_ordinal": 1365,
+          "award_loop": 271,
+          "award": "OrpheaEnPointe",
+          "tracker_ordinal": 338
+        },
+        {
+          "hero": "HeroSamuro",
+          "player": 6,
+          "user": 5,
+          "selector": 2,
+          "selection_loop": 337,
+          "input_ordinal": 1444,
+          "award_loop": 338,
+          "award": "SamuroWayOfTheWind",
+          "tracker_ordinal": 339
+        },
+        {
+          "hero": "HeroL90ETC",
+          "player": 4,
+          "user": 3,
+          "selector": 2,
+          "selection_loop": 410,
+          "input_ordinal": 1599,
+          "award_loop": 411,
+          "award": "ETCBlockParty",
+          "tracker_ordinal": 340
+        },
+        {
+          "hero": "HeroRehgar",
+          "player": 5,
+          "user": 4,
+          "selector": 1,
+          "selection_loop": 573,
+          "input_ordinal": 2093,
+          "award_loop": 574,
+          "award": "RehgarEarthbindTotemColossalTotem",
+          "tracker_ordinal": 343
+        },
+        {
+          "hero": "HeroMephisto",
+          "player": 3,
+          "user": 2,
+          "selector": 0,
+          "selection_loop": 573,
+          "input_ordinal": 2110,
+          "award_loop": 574,
+          "award": "MephistoSkullMissileUnyieldingPower",
+          "tracker_ordinal": 344
+        },
+        {
+          "hero": "HeroDeathwing",
+          "player": 7,
+          "user": 6,
+          "selector": 0,
+          "selection_loop": 573,
+          "input_ordinal": 2111,
+          "award_loop": 574,
+          "award": "DeathwingDragonSoul",
+          "tracker_ordinal": 345
+        },
+        {
+          "hero": "HeroFirebat",
+          "player": 2,
+          "user": 1,
+          "selector": 0,
+          "selection_loop": 747,
+          "input_ordinal": 3514,
+          "award_loop": 748,
+          "award": "FirebatAdrenalineStimpack",
+          "tracker_ordinal": 495
+        },
+        {
+          "hero": "HeroAbathur",
+          "player": 9,
+          "user": 8,
+          "selector": 1,
+          "selection_loop": 1808,
+          "input_ordinal": 11443,
+          "award_loop": 1809,
+          "award": "AbathurMasteryEnvenomedNestsToxicNest",
+          "tracker_ordinal": 920
+        }
+      ]
+    },
+    {
+      "sha256": "fcc27fd12e3bd59d18a87551dd0dee27b002ffbebf17d58edb0c64bdcb27ab59",
+      "human_players": 10,
+      "missing_first_inputs": 0,
+      "purchases": [
+        {
+          "hero": "HeroFirebat",
+          "player": 6,
+          "user": 5,
+          "selector": 0,
+          "selection_loop": 92,
+          "input_ordinal": 518,
+          "award_loop": 93,
+          "award": "FirebatAdrenalineStimpack",
+          "tracker_ordinal": 400
+        },
+        {
+          "hero": "HeroCrusader",
+          "player": 7,
+          "user": 6,
+          "selector": 0,
+          "selection_loop": 158,
+          "input_ordinal": 1415,
+          "award_loop": 159,
+          "award": "CrusaderZealousGlare",
+          "tracker_ordinal": 401
+        },
+        {
+          "hero": "HeroJunkrat",
+          "player": 4,
+          "user": 3,
+          "selector": 1,
+          "selection_loop": 198,
+          "input_ordinal": 1879,
+          "award_loop": 199,
+          "award": "JunkratFragLauncherExtraWoundTimers",
+          "tracker_ordinal": 402
+        },
+        {
+          "hero": "HeroAlarak",
+          "player": 10,
+          "user": 9,
+          "selector": 0,
+          "selection_loop": 203,
+          "input_ordinal": 1950,
+          "award_loop": 204,
+          "award": "AlarakOverwhelmingPowerDiscordStrike",
+          "tracker_ordinal": 403
+        },
+        {
+          "hero": "HeroChromie",
+          "player": 9,
+          "user": 8,
+          "selector": 1,
+          "selection_loop": 211,
+          "input_ordinal": 2034,
+          "award_loop": 212,
+          "award": "ChromieDragonsBreathDeepBreathing",
+          "tracker_ordinal": 404
+        },
+        {
+          "hero": "HeroAnduin",
+          "player": 8,
+          "user": 7,
+          "selector": 1,
+          "selection_loop": 309,
+          "input_ordinal": 2494,
+          "award_loop": 310,
+          "award": "AnduinDivineStarPowerWordShield",
+          "tracker_ordinal": 405
+        },
+        {
+          "hero": "HeroGuldan",
+          "player": 5,
+          "user": 4,
+          "selector": 2,
+          "selection_loop": 320,
+          "input_ordinal": 2533,
+          "award_loop": 321,
+          "award": "GuldanCorruptionEchoedCorruption",
+          "tracker_ordinal": 406
+        },
+        {
+          "hero": "HeroXalatath",
+          "player": 2,
+          "user": 1,
+          "selector": 1,
+          "selection_loop": 460,
+          "input_ordinal": 3110,
+          "award_loop": 461,
+          "award": "XalatathAnchoredCore",
+          "tracker_ordinal": 407
+        },
+        {
+          "hero": "HeroMeiOW",
+          "player": 1,
+          "user": 0,
+          "selector": 2,
+          "selection_loop": 563,
+          "input_ordinal": 3491,
+          "award_loop": 564,
+          "award": "MeiOWHeatTransfer",
+          "tracker_ordinal": 408
+        },
+        {
+          "hero": "HeroMurky",
+          "player": 3,
+          "user": 2,
+          "selector": 2,
+          "selection_loop": 599,
+          "input_ordinal": 3666,
+          "award_loop": 600,
+          "award": "MurkyAFishyDeal",
+          "tracker_ordinal": 409
+        }
+      ]
+    }
+  ]
+}
