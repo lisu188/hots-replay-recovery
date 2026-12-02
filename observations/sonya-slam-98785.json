@@ -1,0 +1,137 @@
+{
+  "target_build": 98785,
+  "map_sha256": "7c9765847c1bbeacf6e2a4ec5591edfb4e064edb7c7b70c93191bbde48a64e79",
+  "route": {
+    "historical_catalog": "aaf264de6c3e31ce4bee1b1a5d658d695036393e4077e539630dd553698e9bbb",
+    "native_catalog": "1e4bc827d905d70772f6e3cd06707b147fa2e8349e94ae9c659b6aa91a79444f",
+    "terrain": {
+      "MapInfo": "ce391782dbafe292da064b6c33963f43e99d479551d14a67bf1a4ade12953d1b",
+      "t3SyncHeightMap": "1e40648f6489f131dfac23717ae530fa32ca6858975e401c9f480df28b166c5f"
+    },
+    "targeting_abilities": [
+      "BarbarianAncientSpear",
+      "BarbarianLeap",
+      "BarbarianSeismicSlam"
+    ],
+    "spear_cooldown_seconds": 13
+  },
+  "source": {
+    "build": 41810,
+    "replay_sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+    "sonyas_count": 1,
+    "target_types": {
+      "FootmanMinion": 3,
+      "HeroAnubarak": 28,
+      "HeroFaerieDragon": 4,
+      "HeroGreymane": 9,
+      "HeroKaelthas": 14,
+      "HeroNova": 3,
+      "MercDefenderMeleeKnight": 50,
+      "MercDefenderRangedMage": 14,
+      "MercDefenderSiegeGiant": 17,
+      "MercLanerSiegeGiant": 2,
+      "NovaHoloCloneCloaked": 2,
+      "RangedMinion": 9,
+      "TownMoonwellL2": 3,
+      "TownTownHallL2": 2,
+      "WizardMinion": 4
+    },
+    "direct_generation_kill_within_16_without_intervening_input": 7,
+    "rejected": {
+      "target_lifetime_or_owner": 18
+    },
+    "other_heroes": {},
+    "other_primary_sonya_typed_unit_links": {},
+    "signatures": {
+      "(2097408, 111, 0)": 182
+    }
+  },
+  "modern": {
+    "build": 98785,
+    "replay_sha256": "0ef4a186b74a127ad278612773af6abde0de018942d02d86f096bd69b9f321c1",
+    "sonyas_count": 1,
+    "target_types": {
+      "FootmanMinion": 23,
+      "HeroAuriel": 2,
+      "HeroDeathwing": 22,
+      "HeroKaelthas": 2,
+      "HeroSylvanas": 22,
+      "JungleGraveGolemDefender": 19,
+      "KingsCore": 1,
+      "MercDefenderMeleeKnight": 3,
+      "MercDefenderRangedMage": 1,
+      "MercDefenderSiegeGiant": 2,
+      "MercLanerMeleeKnight": 4,
+      "MercLanerSiegeGiant": 13,
+      "RangedMinion": 18,
+      "SoulEater": 6,
+      "SoulEaterMinion": 11,
+      "TownCannonTowerL2": 9,
+      "TownTownHallL2": 10,
+      "TownTownHallL3": 3,
+      "WizardMinion": 6
+    },
+    "direct_generation_kill_within_16_without_intervening_input": 4,
+    "rejected": {
+      "target_lifetime_or_owner": 5
+    },
+    "other_heroes": {},
+    "other_primary_sonya_typed_unit_links": {},
+    "signatures": {
+      "(1048832, 111, 0)": 182
+    }
+  },
+  "negative_controls": [
+    {
+      "build": 98785,
+      "replay_sha256": "15a6c8289223469540e2dc87ad7bffdb63fff4ab3c7e775f88fea6b7e20d745c",
+      "sonyas_count": 0,
+      "target_types": {},
+      "direct_generation_kill_within_16_without_intervening_input": 0,
+      "rejected": {},
+      "other_heroes": {},
+      "other_primary_sonya_typed_unit_links": {},
+      "signatures": {}
+    },
+    {
+      "build": 98785,
+      "replay_sha256": "373c6f94fcb443fb856104480db6cbb0c4805e122ea046f238ff289681f3204e",
+      "sonyas_count": 0,
+      "target_types": {},
+      "direct_generation_kill_within_16_without_intervening_input": 0,
+      "rejected": {},
+      "other_heroes": {},
+      "other_primary_sonya_typed_unit_links": {},
+      "signatures": {}
+    },
+    {
+      "build": 98785,
+      "replay_sha256": "fcc27fd12e3bd59d18a87551dd0dee27b002ffbebf17d58edb0c64bdcb27ab59",
+      "sonyas_count": 0,
+      "target_types": {},
+      "direct_generation_kill_within_16_without_intervening_input": 0,
+      "rejected": {},
+      "other_heroes": {},
+      "other_primary_sonya_typed_unit_links": {},
+      "signatures": {}
+    }
+  ],
+  "source_trackable_targets": 164,
+  "source_untrackable_targets": 18,
+  "source_remaining_by_first_failed_gate": {
+    "missing_peer_xyz": 53,
+    "native_permanent_invulnerable_target": 3,
+    "no_modeled_target": 101,
+    "terrain": 3
+  },
+  "admitted": {
+    "HeroAnubarak": 2,
+    "TownTownHallL2": 2
+  },
+  "game_bytes": 135,
+  "game_sha256": "9879ae70d630c15c95dba17945db0a338255471dc6abaf0f51cf244e54eab492",
+  "ledger_bytes": 69,
+  "ledger_sha256": "e3accc1222e3d68bdc781323ed9a08418353aa5aa55daedfe23af5459374a28e",
+  "sparse_rows": 4,
+  "simulation_acceptance_or_damage_proven": false
+}
