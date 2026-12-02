@@ -1,0 +1,65 @@
+{
+  "reader_sha256": "4013071b5683ce8090096d84082879d34a30620ada741acc5841cb5bd89fa2ee",
+  "stock_catalogs": {
+    "heroes/barbariandata/barbariandata.xml": "1e4bc827d905d70772f6e3cd06707b147fa2e8349e94ae9c659b6aa91a79444f",
+    "talentdata.xml": "c4fa092892a390b98d8e9d3df361b0eb6f9b73d13b6ad6de5cfde3ba8d518918",
+    "behaviordata.xml": "ad326522849b387aef954d3f1f80165d18d1fa0a6d212d29f07ec5b06daf6884",
+    "effectdata.xml": "c248a15bcc5c6587a9dc8451bc9eebe754829e7a29518848987e5ef74df98160",
+    "validatordata.xml": "6b489a399b643e3f3a5f622edacd6838a09f5e6e53bc8db8e4709404f3ae2b14"
+  },
+  "maps": [
+    {
+      "map_sha256": "b758f7822374fd0bf90ff46e7f13ecfbdc50dedcda38baf7aa7399aa031c2301",
+      "tree_length": 21,
+      "unchanged_options": 21,
+      "aura_period": "0.5",
+      "radius": 9,
+      "extend_by_unit_radius": true,
+      "buff_seconds": 2,
+      "outgoing": [
+        "Splash=0.5",
+        "Basic=0.5",
+        "Ability=0.5"
+      ],
+      "armor": [
+        "Merc/Basic=50",
+        "Merc/Ability=50",
+        "Minion/Basic=50",
+        "Minion/Ability=50"
+      ],
+      "excluded_boss_units": [
+        "JungleGraveGolemDefender",
+        "JungleGraveGolemLaner",
+        "UnderworldBoss",
+        "UnderworldSummonedBoss"
+      ]
+    },
+    {
+      "map_sha256": "1bf4d31a2e5994817c87ef15411cf40415673fa2dc4d66424bdf91b84d8f6af1",
+      "tree_length": 22,
+      "unchanged_options": 21,
+      "aura_period": "0.5",
+      "radius": 9,
+      "extend_by_unit_radius": true,
+      "buff_seconds": 2,
+      "outgoing": [
+        "Splash=0.5",
+        "Basic=0.5",
+        "Ability=0.5"
+      ],
+      "armor": [
+        "Merc/Basic=50",
+        "Merc/Ability=50",
+        "Minion/Basic=50",
+        "Minion/Ability=50"
+      ],
+      "excluded_boss_units": [
+        "JungleGraveGolemDefender",
+        "JungleGraveGolemLaner",
+        "UnderworldBoss",
+        "UnderworldSummonedBoss"
+      ]
+    }
+  ],
+  "target_simulation_verified": false
+}
