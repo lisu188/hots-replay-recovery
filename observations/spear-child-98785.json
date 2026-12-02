@@ -1,0 +1,82 @@
+{
+  "build": 98785,
+  "target_root_key": "3df8639047d04a9cdb8b3afdae20a3d8",
+  "map": {
+    "bytes": 2226033,
+    "sha256": "7c9765847c1bbeacf6e2a4ec5591edfb4e064edb7c7b70c93191bbde48a64e79"
+  },
+  "map_transition": null,
+  "source": {
+    "bytes": 635140,
+    "sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824"
+  },
+  "branches": {
+    "parent": {
+      "rows": 21237,
+      "above_declared_parents": 21237,
+      "already_present": 0,
+      "new_to_union": 21237,
+      "wire": {
+        "bytes": 190249,
+        "sha256": "7b09ddbf2c38b949a24d4499e9b38eb6bd1948b10ee77d730f2aa4dccf4ae756"
+      },
+      "ledger": {
+        "bytes": 349123,
+        "sha256": "26a4a05f20258e071ed58ac25ba4378011584744dd702d041bea18aa65ed9f2c"
+      }
+    },
+    "spear": {
+      "rows": 58,
+      "above_declared_parents": 58,
+      "already_present": 0,
+      "new_to_union": 58,
+      "wire": {
+        "bytes": 1380,
+        "sha256": "86ad459a5cd5eb9cea61abc7008aaa068d08032b585673dd486a28f91742a936"
+      },
+      "ledger": {
+        "bytes": 957,
+        "sha256": "9b54eda1619ef9c93c9167f80fb912597c19827cb50378e4c9a3ebf5e84b4880"
+      }
+    }
+  },
+  "talents": null,
+  "source_rows": 104257,
+  "game_rows": 21295,
+  "additional_rows_vs_baseline": 58,
+  "omitted_rows": 82962,
+  "continuous_rows": 33,
+  "continuous_last_loop": 65,
+  "first_missing": [
+    68,
+    46
+  ],
+  "by_event_id": {
+    "5": 2,
+    "7": 10,
+    "27": 1772,
+    "28": 15,
+    "32": 2,
+    "36": 72,
+    "39": 1702,
+    "49": 17593,
+    "56": 10,
+    "101": 2,
+    "103": 9,
+    "104": 64,
+    "105": 1,
+    "110": 41
+  },
+  "wire": {
+    "bytes": 191583,
+    "sha256": "b570f2c8ae512d3eab28904b2cab86f950291a86fbbb2e2923bcb48d9b376e58"
+  },
+  "ledger": {
+    "bytes": 350079,
+    "sha256": "a47ebe316966f4e46212284ccad91b18d8d68b88aec17d5b4c0419cf4da8396f"
+  },
+  "zero_conflicting_ordinals": true,
+  "all_constituent_wires_recovered": true,
+  "verified_target_sync_records": 0,
+  "target_execution_verified": false
+}
