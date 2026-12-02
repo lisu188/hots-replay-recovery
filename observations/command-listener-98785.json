@@ -1,0 +1,115 @@
+{
+  "prior": {
+    "bytes": 53573840,
+    "sha256": "efdf5a2f13dfe4f66a63f525f4d4ae3c953064232c60da74b4e6540aa534dca9",
+    "image_base": "0x140000000",
+    "listener_data_rva": "0x2f73050",
+    "table_rva": "0x26ec238",
+    "adjacent_pointer_rvas": [
+      "0xb5fad0",
+      "0xb58e70",
+      "0xb5fec0",
+      "0x99ec80"
+    ],
+    "callback_rva": "0xb58e70",
+    "callback_span": 27731,
+    "relocated_pointer_cells": [
+      "0x2f73050",
+      "0x26ec238",
+      "0x26ec240",
+      "0x26ec248",
+      "0x26ec250"
+    ]
+  },
+  "target": {
+    "bytes": 53571792,
+    "sha256": "e85cd9bd26746c0404956ccd187595dc5abfcb2c1a12c3c27ea06396ce360255",
+    "image_base": "0x140000000",
+    "listener_data_rva": "0x2f73050",
+    "table_rva": "0x26ec238",
+    "adjacent_pointer_rvas": [
+      "0xb5f700",
+      "0xb58dd0",
+      "0xb5f960",
+      "0x99eb40"
+    ],
+    "callback_rva": "0xb58dd0",
+    "callback_span": 26923,
+    "relocated_pointer_cells": [
+      "0x2f73050",
+      "0x26ec238",
+      "0x26ec240",
+      "0x26ec248",
+      "0x26ec250"
+    ]
+  },
+  "prior_text_sha256": "3ef739d3cda2f8c592fcbeb3a2fdb690224458c13916f1abc8d525191a32df83",
+  "candidate_sites": {
+    "command_issue": {
+      "prior_rva": "0xb60920",
+      "anchor": "function",
+      "matching_neighborhoods": 1,
+      "candidates": [
+        "0xb603c0"
+      ]
+    },
+    "update_point": {
+      "prior_rva": "0xb60a80",
+      "anchor": "function",
+      "matching_neighborhoods": 1,
+      "candidates": [
+        "0xb60520"
+      ]
+    },
+    "update_unit": {
+      "prior_rva": "0xb60b30",
+      "anchor": "function",
+      "matching_neighborhoods": 1,
+      "candidates": [
+        "0xb605d0"
+      ]
+    },
+    "update_manager": {
+      "prior_rva": "0xb60c00",
+      "anchor": "function",
+      "matching_neighborhoods": 1,
+      "candidates": [
+        "0xb606a0"
+      ]
+    },
+    "sequence_copy": {
+      "prior_rva": "0x202a897",
+      "anchor": "function",
+      "matching_neighborhoods": 1,
+      "candidates": [
+        "0x202a8d7"
+      ]
+    },
+    "find_or_create": {
+      "prior_rva": "0x2031640",
+      "anchor": "function",
+      "matching_neighborhoods": 1,
+      "candidates": [
+        "0x2031680"
+      ]
+    },
+    "lookup_leaf": {
+      "prior_rva": "0x2031bf0",
+      "anchor": "gap_after_function",
+      "matching_neighborhoods": 1,
+      "candidates": [
+        "0x2031c30"
+      ]
+    },
+    "manager_producer": {
+      "prior_rva": "0x6d45ab",
+      "anchor": "function",
+      "matching_neighborhoods": 1,
+      "candidates": [
+        "0x6d56cb"
+      ]
+    }
+  },
+  "target_handler_instructions_verified": false,
+  "target_manager_state_transitions_verified": false
+}
