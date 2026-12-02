@@ -1,0 +1,7 @@
+# Predeclared test for the common point order
+
+Discovery used TEN and the three original build-98785 controls (`15a6c828`, `373c6f94`, `fcc27fd1`). The predeclared current candidate is numeric link 26, command index zero, observed both on points and on unit targets. The source candidate is link 31, index zero. The most restrictive prediction is that link 26 avoids friendly and own unit snapshots, as source link 31 did. Owner 0 and unassigned owners stay separate from either faction.
+
+On the eleven other build-98785 recordings, count both target shapes and categorize every unit snapshot by the issuer's recorded team. For a separate physical consequence, join a unit-target issue's exact target generation to a tracker death where the killer is the issuer's exact tracked primary hero. Count a strict same-target last hit within 0–16 loops, discarding a later issue, user target update, or selection event between the input and death. This tests that the family occurs in combat.
+
+Test command flags independently. Record all reference flag words for matched point commands and group by actual hero and loop-zero user options. If identical observable setup/player-option classes yield different flag words, the group cannot determine a unique field for TEN. The observed target type and killer linkage do not by themselves distinguish an attack order from a move followed by automatic combat. A distinct named-order or class-specific witness is required for a named projection.

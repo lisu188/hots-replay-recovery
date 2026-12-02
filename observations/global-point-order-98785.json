@@ -1,0 +1,622 @@
+{
+  "map_inputs": {
+    "core_abilities": "661d172b19bb5e26fa1dae9aa10cc6697722ce77469ed83dd67f6a34c9cc628d",
+    "shared_abilities": "d46f3eb576f9672c4c7722e95d136b5327ea4745941299a54507f1a2175dc049",
+    "shared_units": "e313828c13bf3b053abd3d58e5d78da72b111202977f0873617eefbfadc61bd5",
+    "ai_script": "242adcfd949f3862582a09ae397fb1019458051269180014cdd06c2abcf47de9",
+    "map_sha256": "7c9765847c1bbeacf6e2a4ec5591edfb4e064edb7c7b70c93191bbde48a64e79",
+    "units_with_attack_and_acquire_move_on_same_slot": [
+      "StormHeroMounted",
+      "StormHeroMountedCustom",
+      "StormBossMercBase",
+      "StormMonsterMinorBase",
+      "StormMonsterMajorBase",
+      "TestHeroMelee",
+      "TestHeroMeleePredictive",
+      "TestHeroRanged",
+      "TestHeroRangedPredictive"
+    ]
+  },
+  "source": {
+    "replay_sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+    "build": 41810,
+    "link": 31,
+    "command_indices": {
+      "0": 253
+    },
+    "heroes": [
+      "Greymane",
+      "Kaelthas"
+    ],
+    "issue_flags_by_shape": {
+      "TargetPoint": {
+        "256": 129
+      },
+      "TargetUnit": {
+        "256": 124
+      }
+    },
+    "unit_snapshot_ownership": {
+      "opponent": 118,
+      "other": 6
+    },
+    "exact_target_primary_hero_kills": 7,
+    "exploratory_other_sub100_commands_index_two_or_above": [],
+    "players_with_multiple_point_flag_words": 0
+  },
+  "controls": [
+    {
+      "replay_sha256": "15a6c8289223469540e2dc87ad7bffdb63fff4ab3c7e775f88fea6b7e20d745c",
+      "build": 98785,
+      "link": 26,
+      "command_indices": {
+        "0": 3103
+      },
+      "heroes": [
+        "Crusader",
+        "Falstad",
+        "Firebat",
+        "Jaina",
+        "NexusHunter",
+        "Rehgar",
+        "Tyrael"
+      ],
+      "issue_flags_by_shape": {
+        "TargetPoint": {
+          "256": 64,
+          "1048832": 1047,
+          "34603264": 266
+        },
+        "TargetUnit": {
+          "256": 340,
+          "1048832": 968,
+          "34603264": 418
+        }
+      },
+      "unit_snapshot_ownership": {
+        "opponent": 1547,
+        "other": 179
+      },
+      "exact_target_primary_hero_kills": 47,
+      "exploratory_other_sub100_commands_index_two_or_above": [],
+      "players_with_multiple_point_flag_words": 0,
+      "partition": "discovery"
+    },
+    {
+      "replay_sha256": "373c6f94fcb443fb856104480db6cbb0c4805e122ea046f238ff289681f3204e",
+      "build": 98785,
+      "link": 26,
+      "command_indices": {
+        "0": 2185
+      },
+      "heroes": [
+        "Crusader",
+        "Illidan",
+        "Jaina",
+        "SgtHammer",
+        "Tyrael",
+        "Uther"
+      ],
+      "issue_flags_by_shape": {
+        "TargetPoint": {
+          "256": 33,
+          "1048832": 749
+        },
+        "TargetUnit": {
+          "256": 54,
+          "1048832": 1349
+        }
+      },
+      "unit_snapshot_ownership": {
+        "opponent": 1125,
+        "other": 278
+      },
+      "exact_target_primary_hero_kills": 48,
+      "exploratory_other_sub100_commands_index_two_or_above": [],
+      "players_with_multiple_point_flag_words": 0,
+      "partition": "discovery"
+    },
+    {
+      "replay_sha256": "fcc27fd12e3bd59d18a87551dd0dee27b002ffbebf17d58edb0c64bdcb27ab59",
+      "build": 98785,
+      "link": 26,
+      "command_indices": {
+        "0": 689
+      },
+      "heroes": [
+        "Alarak",
+        "Anduin",
+        "Firebat"
+      ],
+      "issue_flags_by_shape": {
+        "TargetPoint": {
+          "256": 12,
+          "1048832": 48,
+          "34603264": 188
+        },
+        "TargetUnit": {
+          "1048832": 13,
+          "34603264": 428
+        }
+      },
+      "unit_snapshot_ownership": {
+        "opponent": 361,
+        "other": 80
+      },
+      "exact_target_primary_hero_kills": 4,
+      "exploratory_other_sub100_commands_index_two_or_above": [],
+      "players_with_multiple_point_flag_words": 0,
+      "partition": "discovery"
+    },
+    {
+      "replay_sha256": "1cd9a1f8fc4d0186d7a82329c55e7d45670868fde78c01d6ea6b4b399f47693c",
+      "build": 98785,
+      "link": 26,
+      "command_indices": {
+        "0": 1949
+      },
+      "heroes": [
+        "Anduin",
+        "Crusader",
+        "Kaelthas",
+        "L90ETC",
+        "Leoric",
+        "Maiev",
+        "Malfurion",
+        "Orphea"
+      ],
+      "issue_flags_by_shape": {
+        "TargetPoint": {
+          "256": 99,
+          "1048832": 467,
+          "1081600": 1,
+          "34603264": 218
+        },
+        "TargetUnit": {
+          "256": 353,
+          "1048832": 375,
+          "34603264": 436
+        }
+      },
+      "unit_snapshot_ownership": {
+        "opponent": 1074,
+        "other": 90
+      },
+      "exact_target_primary_hero_kills": 54,
+      "exploratory_other_sub100_commands_index_two_or_above": [],
+      "players_with_multiple_point_flag_words": 1,
+      "partition": "held_out"
+    },
+    {
+      "replay_sha256": "23a579ac18ca28ef7db51ea7eaa54da0aec0259391bed59de99d90134025b5cb",
+      "build": 98785,
+      "link": 26,
+      "command_indices": {
+        "0": 6715
+      },
+      "heroes": [
+        "Chromie",
+        "Crusader",
+        "Dryad",
+        "Falstad",
+        "Genji",
+        "Hogger",
+        "MalGanis",
+        "Rexxar"
+      ],
+      "issue_flags_by_shape": {
+        "TargetPoint": {
+          "1048832": 2165,
+          "1081600": 2,
+          "34603264": 1271,
+          "34636032": 2
+        },
+        "TargetUnit": {
+          "1048832": 1418,
+          "34603264": 1857
+        }
+      },
+      "unit_snapshot_ownership": {
+        "opponent": 2162,
+        "other": 1113
+      },
+      "exact_target_primary_hero_kills": 26,
+      "exploratory_other_sub100_commands_index_two_or_above": [],
+      "players_with_multiple_point_flag_words": 2,
+      "partition": "held_out"
+    },
+    {
+      "replay_sha256": "43fcbbf825cfa696a3247895f0076dd86dfd0d0c5d0bdccea9966b043a0a4093",
+      "build": 98785,
+      "link": 26,
+      "command_indices": {
+        "0": 4898
+      },
+      "heroes": [
+        "Crusader",
+        "Dehaka",
+        "Firebat",
+        "Junkrat",
+        "SgtHammer",
+        "Stukov",
+        "Tyrande",
+        "Varian",
+        "WitchDoctor",
+        "Wizard"
+      ],
+      "issue_flags_by_shape": {
+        "TargetPoint": {
+          "256": 22,
+          "1048832": 882,
+          "1081600": 1,
+          "34603264": 975
+        },
+        "TargetUnit": {
+          "256": 95,
+          "1048832": 1577,
+          "34603264": 1346
+        }
+      },
+      "unit_snapshot_ownership": {
+        "opponent": 2726,
+        "other": 292
+      },
+      "exact_target_primary_hero_kills": 87,
+      "exploratory_other_sub100_commands_index_two_or_above": [],
+      "players_with_multiple_point_flag_words": 1,
+      "partition": "held_out"
+    },
+    {
+      "replay_sha256": "4b7533cf38861a0990586a1dfcbf03d87a5473cd4d05d7eb956021e0000e4f7d",
+      "build": 98785,
+      "link": 26,
+      "command_indices": {
+        "0": 3498
+      },
+      "heroes": [
+        "Abathur",
+        "Anduin",
+        "Arthas",
+        "Dehaka",
+        "DemonHunter",
+        "FaerieDragon",
+        "Falstad",
+        "Hogger",
+        "Muradin"
+      ],
+      "issue_flags_by_shape": {
+        "TargetPoint": {
+          "256": 10,
+          "1048832": 290,
+          "34603264": 1163,
+          "34636032": 1
+        },
+        "TargetUnit": {
+          "256": 73,
+          "1048832": 359,
+          "34603264": 1602
+        }
+      },
+      "unit_snapshot_ownership": {
+        "opponent": 1815,
+        "other": 219
+      },
+      "exact_target_primary_hero_kills": 49,
+      "exploratory_other_sub100_commands_index_two_or_above": [
+        {
+          "link": 22,
+          "index": 3,
+          "target": "None",
+          "rows": 3
+        }
+      ],
+      "players_with_multiple_point_flag_words": 1,
+      "partition": "held_out"
+    },
+    {
+      "replay_sha256": "52ce5ee255383b6d7c36919d2bc0cded5a6b0a785b8149aa4bcee7c3b03ee734",
+      "build": 98785,
+      "link": 26,
+      "command_indices": {
+        "0": 1610
+      },
+      "heroes": [
+        "Anubarak",
+        "Falstad",
+        "Greymane",
+        "Junkrat",
+        "Malfurion",
+        "Muradin",
+        "Yrel"
+      ],
+      "issue_flags_by_shape": {
+        "TargetPoint": {
+          "256": 152,
+          "1048832": 304,
+          "34603264": 178
+        },
+        "TargetUnit": {
+          "256": 359,
+          "1048832": 60,
+          "34603264": 557
+        }
+      },
+      "unit_snapshot_ownership": {
+        "opponent": 892,
+        "other": 84
+      },
+      "exact_target_primary_hero_kills": 4,
+      "exploratory_other_sub100_commands_index_two_or_above": [],
+      "players_with_multiple_point_flag_words": 0,
+      "partition": "held_out"
+    },
+    {
+      "replay_sha256": "5cb124138d8570dc016bb7d40bd8b9b7735b3e9e1e1526b1c37969fba3491436",
+      "build": 98785,
+      "link": 26,
+      "command_indices": {
+        "0": 3253
+      },
+      "heroes": [
+        "Amazon",
+        "Crusader",
+        "LostVikings",
+        "Malfurion",
+        "SgtHammer",
+        "Tyrael",
+        "Wizard",
+        "Yrel"
+      ],
+      "issue_flags_by_shape": {
+        "TargetPoint": {
+          "256": 32,
+          "1048832": 408,
+          "1081600": 1,
+          "34603264": 1080,
+          "34636032": 35
+        },
+        "TargetUnit": {
+          "256": 183,
+          "1048832": 576,
+          "34603264": 936,
+          "34636032": 2
+        }
+      },
+      "unit_snapshot_ownership": {
+        "opponent": 1453,
+        "other": 244
+      },
+      "exact_target_primary_hero_kills": 54,
+      "exploratory_other_sub100_commands_index_two_or_above": [],
+      "players_with_multiple_point_flag_words": 2,
+      "partition": "held_out"
+    },
+    {
+      "replay_sha256": "6d807d51907a6b629a5d0d95048aaaf7ae591d206bb64556dbaf7fdc71819288",
+      "build": 98785,
+      "link": 26,
+      "command_indices": {
+        "0": 1839
+      },
+      "heroes": [
+        "Anubarak",
+        "Chromie",
+        "Firebat",
+        "Greymane",
+        "Leoric",
+        "Rehgar",
+        "Sylvanas"
+      ],
+      "issue_flags_by_shape": {
+        "TargetPoint": {
+          "1048832": 260,
+          "33554688": 177,
+          "34603264": 616,
+          "34636032": 1
+        },
+        "TargetUnit": {
+          "1048832": 314,
+          "33554688": 147,
+          "34603264": 324
+        }
+      },
+      "unit_snapshot_ownership": {
+        "opponent": 605,
+        "other": 180
+      },
+      "exact_target_primary_hero_kills": 50,
+      "exploratory_other_sub100_commands_index_two_or_above": [],
+      "players_with_multiple_point_flag_words": 1,
+      "partition": "held_out"
+    },
+    {
+      "replay_sha256": "7e4a58a27a7b365f369a841cd3609761483c4b9294319cfabb86dd566906f736",
+      "build": 98785,
+      "link": 26,
+      "command_indices": {
+        "0": 4886
+      },
+      "heroes": [
+        "Crusader",
+        "Dehaka",
+        "Diablo",
+        "FaerieDragon",
+        "Greymane",
+        "Hanzo",
+        "Hogger",
+        "Junkrat",
+        "Rehgar",
+        "Wizard"
+      ],
+      "issue_flags_by_shape": {
+        "TargetPoint": {
+          "256": 97,
+          "1048832": 792,
+          "1081600": 1,
+          "33554688": 70,
+          "33587456": 1,
+          "34603264": 841,
+          "34636032": 5
+        },
+        "TargetUnit": {
+          "256": 194,
+          "1048832": 1132,
+          "33554688": 140,
+          "34603264": 1613
+        }
+      },
+      "unit_snapshot_ownership": {
+        "opponent": 2464,
+        "other": 615
+      },
+      "exact_target_primary_hero_kills": 113,
+      "exploratory_other_sub100_commands_index_two_or_above": [
+        {
+          "link": 22,
+          "index": 4,
+          "target": "None",
+          "rows": 3
+        }
+      ],
+      "players_with_multiple_point_flag_words": 3,
+      "partition": "held_out"
+    },
+    {
+      "replay_sha256": "9c4428f2fee3e1195a40001a52c77efde024220353e977b14c9064d5cff5c1aa",
+      "build": 98785,
+      "link": 26,
+      "command_indices": {
+        "0": 3183
+      },
+      "heroes": [
+        "Arthas",
+        "Dehaka",
+        "Hanzo",
+        "Junkrat",
+        "Malfurion",
+        "Raynor",
+        "Rehgar",
+        "Uther"
+      ],
+      "issue_flags_by_shape": {
+        "TargetPoint": {
+          "256": 26,
+          "1048832": 1215,
+          "34603264": 734,
+          "34636032": 1
+        },
+        "TargetUnit": {
+          "256": 67,
+          "1048832": 876,
+          "34603264": 264
+        }
+      },
+      "unit_snapshot_ownership": {
+        "opponent": 944,
+        "other": 263
+      },
+      "exact_target_primary_hero_kills": 35,
+      "exploratory_other_sub100_commands_index_two_or_above": [
+        {
+          "link": 22,
+          "index": 4,
+          "target": "None",
+          "rows": 1
+        }
+      ],
+      "players_with_multiple_point_flag_words": 1,
+      "partition": "held_out"
+    },
+    {
+      "replay_sha256": "9d043256a861b99564b0ae5bd80da495a1141144d2f0b2c698bd194f403abce1",
+      "build": 98785,
+      "link": 26,
+      "command_indices": {
+        "0": 5690
+      },
+      "heroes": [
+        "Abathur",
+        "Firebat",
+        "Hanzo",
+        "L90ETC",
+        "Mephisto",
+        "Orphea",
+        "Rehgar",
+        "Samuro",
+        "Tyrael"
+      ],
+      "issue_flags_by_shape": {
+        "TargetPoint": {
+          "256": 103,
+          "1048832": 625,
+          "34603264": 2252,
+          "34636032": 4
+        },
+        "TargetUnit": {
+          "256": 258,
+          "1048832": 513,
+          "34603264": 1935
+        }
+      },
+      "unit_snapshot_ownership": {
+        "opponent": 2053,
+        "other": 653
+      },
+      "exact_target_primary_hero_kills": 72,
+      "exploratory_other_sub100_commands_index_two_or_above": [],
+      "players_with_multiple_point_flag_words": 2,
+      "partition": "held_out"
+    },
+    {
+      "replay_sha256": "b00e19355789b907882858a13b8fcf980f859088e5a07ed6f84c9ce0051def18",
+      "build": 98785,
+      "link": 26,
+      "command_indices": {
+        "0": 876
+      },
+      "heroes": [
+        "Anduin",
+        "Dehaka",
+        "LostVikings",
+        "Sylvanas",
+        "Valeera",
+        "Zeratul"
+      ],
+      "issue_flags_by_shape": {
+        "TargetPoint": {
+          "256": 3,
+          "1048832": 262,
+          "34603264": 131
+        },
+        "TargetUnit": {
+          "256": 1,
+          "1048832": 136,
+          "34603264": 343
+        }
+      },
+      "unit_snapshot_ownership": {
+        "opponent": 346,
+        "other": 134
+      },
+      "exact_target_primary_hero_kills": 6,
+      "exploratory_other_sub100_commands_index_two_or_above": [],
+      "players_with_multiple_point_flag_words": 0,
+      "partition": "held_out"
+    }
+  ],
+  "source_hero_and_exact_options_with_current_player": 0,
+  "supported_current_point_words_for_these_source_classes": [],
+  "current_distinct_hero_and_complete_user_option_groups_by_point_word_count": {
+    "1": 91,
+    "2": 14
+  },
+  "current_flag_combinations_in_colliding_groups": {
+    "0x100100,0x108100": 5,
+    "0x2000100,0x2008100": 1,
+    "0x2100100,0x2108100": 8
+  },
+  "disclosure": "Private hotkey profile names enter exact equality checks and are omitted from this output",
+  "actual_symbolic_ability_resolved": false,
+  "actual_ten_target_flags_resolved": false,
+  "emitted_game_rows": 0
+}
