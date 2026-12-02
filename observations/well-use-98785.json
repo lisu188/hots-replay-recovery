@@ -1,0 +1,175 @@
+{
+  "source_sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "layout_sha256": "bda7aafd1d63c77b3b4d29ff2afee96da09a3104b54b4a1d625bb299607d9008",
+  "authored_well_count": 12,
+  "friendly_issues": [
+    {
+      "ordinal": 18225,
+      "loop": 3368,
+      "issuer": "HeroFaerieDragon",
+      "target": "TownMoonwellL2",
+      "generation": [
+        126,
+        1
+      ],
+      "command_sequence": 202,
+      "frame_sha256": "21862e3abcdf84704a7a27bec95fb6ee83e06d7cc7583634ce520f33e00fe131"
+    }
+  ],
+  "source_physical_qualifying_signatures": [
+    {
+      "relation": "ally",
+      "source": "implicit",
+      "command_flags": 1048840,
+      "target_flags": 111,
+      "timer": 0,
+      "count": 1
+    },
+    {
+      "relation": "ally",
+      "source": "update",
+      "command_flags": null,
+      "target_flags": 111,
+      "timer": 0,
+      "count": 327
+    },
+    {
+      "relation": "enemy",
+      "source": "explicit_261",
+      "command_flags": 2097408,
+      "target_flags": 111,
+      "timer": 0,
+      "count": 3
+    },
+    {
+      "relation": "enemy",
+      "source": "explicit_31",
+      "command_flags": 256,
+      "target_flags": 111,
+      "timer": 0,
+      "count": 2
+    },
+    {
+      "relation": "enemy",
+      "source": "explicit_572",
+      "command_flags": 256,
+      "target_flags": 111,
+      "timer": 0,
+      "count": 2
+    },
+    {
+      "relation": "enemy",
+      "source": "explicit_572",
+      "command_flags": 2097408,
+      "target_flags": 111,
+      "timer": 0,
+      "count": 1
+    },
+    {
+      "relation": "enemy",
+      "source": "implicit",
+      "command_flags": 1048840,
+      "target_flags": 111,
+      "timer": 0,
+      "count": 6
+    },
+    {
+      "relation": "enemy",
+      "source": "update",
+      "command_flags": null,
+      "target_flags": 111,
+      "timer": 0,
+      "count": 153
+    }
+  ],
+  "other_well_targets": {},
+  "ally_issue_actor_unit": {
+    "HeroFaerieDragon": 1
+  },
+  "ally_issue_well_types": {
+    "TownMoonwellL2": 1
+  },
+  "distinct_friendly_implicit_targets": 1,
+  "users_with_friendly_implicit_issues": 1,
+  "friendly_update_nearest_preceding_same_user_issue": {
+    "('implicit', 'TargetPoint')": 252,
+    "('implicit', 'TargetUnit')": 75
+  },
+  "friendly_update_same_user_gaps": {
+    "users": 9,
+    "total": 318,
+    "minimum_loops": 0,
+    "below_100_seconds": 297,
+    "from_100_to_before_120_seconds": 5,
+    "at_least_120_seconds": 16
+  },
+  "consecutive_friendly_implicit_issue_gaps": {
+    "count": 0,
+    "minimum_loops": null,
+    "below_100_seconds": 0,
+    "from_100_to_before_120_seconds": 0,
+    "at_least_120_seconds": 0,
+    "loops_in_discriminating_interval": {}
+  },
+  "stat_names_matching_heal_well_fountain_regen": {
+    "RegenGlobePickedUp": 220
+  },
+  "score_matching_names_and_sample_times": {
+    "Healing": [
+      1228
+    ],
+    "SelfHealing": [
+      1228
+    ]
+  },
+  "stock_xml_sha256": {
+    "abildata.xml": "d46f3eb576f9672c4c7722e95d136b5327ea4745941299a54507f1a2175dc049",
+    "effectdata.xml": "c248a15bcc5c6587a9dc8451bc9eebe754829e7a29518848987e5ef74df98160",
+    "behaviordata.xml": "ad326522849b387aef954d3f1f80165d18d1fa0a6d212d29f07ec5b06daf6884",
+    "validatordata.xml": "6b489a399b643e3f3a5f622edacd6838a09f5e6e53bc8db8e4709404f3ae2b14"
+  },
+  "smart_routes": {
+    "FountainDrink": [
+      "MoonwellDrinkStartingSet",
+      [
+        "IsMoonwellUnitTypeCombine",
+        "NoMoonwellCooldown"
+      ]
+    ],
+    "FountainDrinkOnCooldown": [
+      "HealingFountainErrorDummySet",
+      [
+        "IsMoonwellUnitTypeCombine",
+        "HasMoonwellCooldown"
+      ]
+    ]
+  },
+  "drink_effects": [
+    "FountainApplySet",
+    "FountainCooldownApplyBehavior"
+  ],
+  "drink_validators": [
+    "IsMoonwellUnitTypeCombine",
+    "NoMoonwellCooldown",
+    "CasterorMishaNotFullHealth",
+    "NotSindragosaStructureDebuff",
+    "LeoricDoesNotHaveUndying"
+  ],
+  "native_behaviors": {
+    "HealingFountainCooldown": {
+      "Duration": "120"
+    },
+    "HealingFountainRestoreL2": {
+      "Duration": "20",
+      "Period": "1",
+      "PeriodicEffect": "MoonwellDrinkL2ModifyHealthCreateHealer",
+      "xml_vital_fraction_per_tick": "0.0195"
+    },
+    "HealingFountainRestoreMana": {
+      "Duration": "20",
+      "Period": "1",
+      "PeriodicEffect": "FountainModifyEnergyCreateHealer",
+      "xml_vital_fraction_per_tick": "0.0156"
+    }
+  }
+}
