@@ -1,0 +1,365 @@
+{
+  "target_build": 98785,
+  "target_root_key": "3df8639047d04a9cdb8b3afdae20a3d8",
+  "source_sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "map_inputs": {
+    "maps": {
+      "bda7aafd1d63c77b3b4d29ff2afee96da09a3104b54b4a1d625bb299607d9008": {
+        "authored": 165,
+        "scripted": 7
+      },
+      "0aecf5c80bce7b34581e0ba4665cd5cbfb76910d9f7bd3f546ef253efa1e4d35": {
+        "authored": 165,
+        "scripted": 7
+      },
+      "d01ac4fa183303b9b91481b7cff0849d26c5051db589476e3d9622346261bdc2": {
+        "authored": 165,
+        "scripted": 7
+      }
+    },
+    "identical_inputs": {
+      "Objects": "5b1f268a147bc854a1d0321826f9e055f45aa690cb970f0e703c5e8cf01476a9",
+      "Regions": "38b9ffdede3a729297c22a3607f148b52d156391db3ff764ac939b231a672d59",
+      "MapInfo": "ce391782dbafe292da064b6c33963f43e99d479551d14a67bf1a4ade12953d1b",
+      "Base.StormData\\GameData\\UnitData.xml": "894bf4e9f02cb4b18a4ff53e9269fd1f54d5fafb3afc484fffd79734e0f78072",
+      "gt_HookupGlobalVariables_Func": "7efef7777731b5fbe549dfa0e7b2b6226d6b856a27e250f0540b7c0d7d523405",
+      "gt_HookupJungleCreepData_Func": "afda25473d9585d8ffacf6114ceeb355603da13a527428aa7a52acddd1d49f14",
+      "gt_InitializeMapMechanic_Func": "9abc245c2caf9cf30da8c88526db3451380523ca46bed2da7369f5fb2e598b0d",
+      "gt_HistoricalRespawnTimes_Func": "9b9ec2d5e7081fefa64940bf322be7c07318159eac4fc254f02080ffcdeef2fb"
+    },
+    "mechanics_sha256": "d49dbde21198963f953efa16c8d8bb6b035d2d8bd8f0d41b5989fecbb4e35b1f"
+  },
+  "catalogs": {
+    "direct_declarations": {
+      "mods/heroesdata.stormmod/base.stormdata/gamedata/unitdata.xml": [
+        "DragonShireShrineSun",
+        "KingsCore",
+        "TownCannonTowerL2",
+        "TownCannonTowerL2Standalone",
+        "TownCannonTowerL3",
+        "TownCannonTowerL3Standalone",
+        "TownGateL215BLUR",
+        "TownGateL215BRUL",
+        "TownGateL3BLURTLVisionBlocked",
+        "TownGateL3BRULTRVisionBlocked",
+        "TownGateL3VerticalRightVisionBlocked",
+        "TownMoonwellL2",
+        "TownTownHallL2",
+        "TownTownHallL3",
+        "TownWallRadial14L3",
+        "TownWallRadial15L3",
+        "TownWallRadial17L3",
+        "TownWallRadial18L2",
+        "TownWallRadial18L3",
+        "TownWallRadial4L2",
+        "TownWallRadial5L2",
+        "VehicleDragon"
+      ],
+      "mods/heroesmapmods/battlegroundmapmods/dragonshire.stormmod/base.stormdata/gamedata/unitdata.xml": [
+        "KingsCore",
+        "TownCannonTowerL2",
+        "TownCannonTowerL2Standalone",
+        "TownCannonTowerL3",
+        "TownCannonTowerL3Standalone",
+        "TownTownHallL2",
+        "TownTownHallL3"
+      ],
+      "mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/abathurdata/abathurdata.xml": [],
+      "mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/anubarakdata/anubarakdata.xml": [
+        "HeroAnubarak"
+      ],
+      "mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/barbariandata/barbariandata.xml": [
+        "HeroBarbarian"
+      ],
+      "mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/brightwingdata/brightwingdata.xml": [
+        "HeroFaerieDragon"
+      ],
+      "mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/genndata/genndata.xml": [
+        "HeroGreymane"
+      ],
+      "mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/kaelthasdata/kaelthasdata.xml": [
+        "HeroKaelthas"
+      ],
+      "mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/novadata/novadata.xml": [
+        "HeroNova"
+      ],
+      "mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/tyrandedata/tyrandedata.xml": [
+        "HeroTyrande"
+      ]
+    },
+    "applicable_unit_types": 29,
+    "stock_dragon_override_types": 7
+  },
+  "native_dragon_timer": {
+    "respawn_seconds": 90,
+    "warning_seconds": 30,
+    "loops": 1920
+  },
+  "controls": [
+    {
+      "sha256": "15a6c8289223469540e2dc87ad7bffdb63fff4ab3c7e775f88fea6b7e20d745c",
+      "bytes": 743279,
+      "clicks": 1575,
+      "enclosing_click_bytes": 11025,
+      "tag_split": 22,
+      "click_status": {
+        "prior_live": 1566,
+        "transition": 7,
+        "after_death": 2
+      },
+      "opening_units": 148,
+      "postzero_births_through_82": 10,
+      "retirements_through_82": 0,
+      "ordinary_hero_predictions": 10,
+      "ordinary_hero_predictions_matched": 10,
+      "exact_ordinary_lives": {},
+      "different_ordinary_lives": {}
+    },
+    {
+      "sha256": "373c6f94fcb443fb856104480db6cbb0c4805e122ea046f238ff289681f3204e",
+      "bytes": 799013,
+      "clicks": 628,
+      "enclosing_click_bytes": 4396,
+      "tag_split": 22,
+      "click_status": {
+        "prior_live": 623,
+        "transition": 4,
+        "after_death": 1
+      },
+      "opening_units": 148,
+      "postzero_births_through_82": 10,
+      "retirements_through_82": 0,
+      "ordinary_hero_predictions": 10,
+      "ordinary_hero_predictions_matched": 10,
+      "exact_ordinary_lives": {
+        "HeroGreymane": 1
+      },
+      "different_ordinary_lives": {}
+    },
+    {
+      "sha256": "fcc27fd12e3bd59d18a87551dd0dee27b002ffbebf17d58edb0c64bdcb27ab59",
+      "bytes": 1986358,
+      "clicks": 453,
+      "enclosing_click_bytes": 3171,
+      "tag_split": 22,
+      "click_status": {
+        "prior_live": 451,
+        "transition": 1,
+        "after_death": 1
+      },
+      "opening_units": 285,
+      "postzero_births_through_82": 11,
+      "retirements_through_82": 0,
+      "ordinary_hero_predictions": 10,
+      "ordinary_hero_predictions_matched": 6,
+      "exact_ordinary_lives": {},
+      "different_ordinary_lives": {}
+    },
+    {
+      "sha256": "1cd9a1f8fc4d0186d7a82329c55e7d45670868fde78c01d6ea6b4b399f47693c",
+      "bytes": 934020,
+      "clicks": 708,
+      "enclosing_click_bytes": 4956,
+      "tag_split": 22,
+      "click_status": {
+        "prior_live": 697,
+        "transition": 11
+      },
+      "opening_units": 170,
+      "postzero_births_through_82": 10,
+      "retirements_through_82": 1,
+      "ordinary_hero_predictions": 10,
+      "ordinary_hero_predictions_matched": 0,
+      "exact_ordinary_lives": {
+        "HeroKaelthas": 1
+      },
+      "different_ordinary_lives": {}
+    },
+    {
+      "sha256": "5cb124138d8570dc016bb7d40bd8b9b7735b3e9e1e1526b1c37969fba3491436",
+      "bytes": 1454835,
+      "clicks": 1037,
+      "enclosing_click_bytes": 7259,
+      "tag_split": 22,
+      "click_status": {
+        "prior_live": 1030,
+        "transition": 5,
+        "after_death": 2
+      },
+      "opening_units": 170,
+      "postzero_births_through_82": 14,
+      "retirements_through_82": 0,
+      "ordinary_hero_predictions": 10,
+      "ordinary_hero_predictions_matched": 5,
+      "exact_ordinary_lives": {},
+      "different_ordinary_lives": {},
+      "stock_dragon_placement_births": {
+        "predicted": 170,
+        "observed": 170,
+        "ordered_exact_frames": 170,
+        "physical_exact_bytes": 9198,
+        "mismatch_counts": {}
+      },
+      "stock_dragon_activations": 5
+    },
+    {
+      "sha256": "6d807d51907a6b629a5d0d95048aaaf7ae591d206bb64556dbaf7fdc71819288",
+      "bytes": 1148070,
+      "clicks": 2024,
+      "enclosing_click_bytes": 14168,
+      "tag_split": 22,
+      "click_status": {
+        "prior_live": 2005,
+        "transition": 13,
+        "after_death": 6
+      },
+      "opening_units": 200,
+      "postzero_births_through_82": 14,
+      "retirements_through_82": 2,
+      "ordinary_hero_predictions": 10,
+      "ordinary_hero_predictions_matched": 0,
+      "exact_ordinary_lives": {
+        "HeroGreymane": 1,
+        "HeroAnubarak": 1
+      },
+      "different_ordinary_lives": {}
+    },
+    {
+      "sha256": "7e4a58a27a7b365f369a841cd3609761483c4b9294319cfabb86dd566906f736",
+      "bytes": 1596557,
+      "clicks": 2757,
+      "enclosing_click_bytes": 19299,
+      "tag_split": 22,
+      "click_status": {
+        "prior_live": 2702,
+        "transition": 25,
+        "after_death": 30
+      },
+      "opening_units": 148,
+      "postzero_births_through_82": 10,
+      "retirements_through_82": 0,
+      "ordinary_hero_predictions": 10,
+      "ordinary_hero_predictions_matched": 10,
+      "exact_ordinary_lives": {
+        "HeroGreymane": 1,
+        "HeroFaerieDragon": 1
+      },
+      "different_ordinary_lives": {}
+    },
+    {
+      "sha256": "9d043256a861b99564b0ae5bd80da495a1141144d2f0b2c698bd194f403abce1",
+      "bytes": 971815,
+      "clicks": 41,
+      "enclosing_click_bytes": 287,
+      "tag_split": 22,
+      "click_status": {
+        "prior_live": 41
+      },
+      "opening_units": 200,
+      "postzero_births_through_82": 14,
+      "retirements_through_82": 2,
+      "ordinary_hero_predictions": 10,
+      "ordinary_hero_predictions_matched": 0,
+      "exact_ordinary_lives": {
+        "HeroAbathur": 1
+      },
+      "different_ordinary_lives": {}
+    }
+  ],
+  "physical_current_clicks": 9223,
+  "physical_current_click_bytes": 64561,
+  "current_prior_live_clicks_by_projected_type": {
+    "DragonShireShrineSun": 2,
+    "HeroAnubarak": 275,
+    "HeroBarbarian": 0,
+    "HeroFaerieDragon": 21,
+    "HeroGreymane": 294,
+    "HeroKaelthas": 29,
+    "HeroNova": 0,
+    "HeroTyrande": 0,
+    "KingsCore": 133,
+    "TownCannonTowerL2": 155,
+    "TownCannonTowerL2Standalone": 0,
+    "TownCannonTowerL3": 139,
+    "TownCannonTowerL3Standalone": 5,
+    "TownGateL215BLUR": 7,
+    "TownGateL215BRUL": 7,
+    "TownGateL3BLURTLVisionBlocked": 9,
+    "TownGateL3BRULTRVisionBlocked": 7,
+    "TownGateL3VerticalRightVisionBlocked": 11,
+    "TownMoonwellL2": 11,
+    "TownTownHallL2": 301,
+    "TownTownHallL3": 231,
+    "TownWallRadial14L3": 5,
+    "TownWallRadial15L3": 0,
+    "TownWallRadial17L3": 0,
+    "TownWallRadial18L2": 7,
+    "TownWallRadial18L3": 0,
+    "TownWallRadial4L2": 1,
+    "TownWallRadial5L2": 2,
+    "VehicleDragon": 38
+  },
+  "source_clicks": 2756,
+  "source_projection": {
+    "after_initial_placement_life": 24,
+    "first_dragon_vehicle": 13,
+    "historical_lifetime_boundary_or_inactive": 11,
+    "map_opening_generation": 333,
+    "postopening_allocation": 1019,
+    "primary_hero": 1356
+  },
+  "projected_by_type": {
+    "DragonShireShrineSun": 6,
+    "HeroAnubarak": 309,
+    "HeroBarbarian": 102,
+    "HeroFaerieDragon": 218,
+    "HeroGreymane": 393,
+    "HeroKaelthas": 214,
+    "HeroNova": 50,
+    "HeroTyrande": 70,
+    "KingsCore": 12,
+    "TownCannonTowerL2": 55,
+    "TownCannonTowerL2Standalone": 49,
+    "TownCannonTowerL3": 29,
+    "TownCannonTowerL3Standalone": 12,
+    "TownGateL215BLUR": 1,
+    "TownGateL215BRUL": 16,
+    "TownGateL3BLURTLVisionBlocked": 5,
+    "TownGateL3BRULTRVisionBlocked": 8,
+    "TownGateL3VerticalRightVisionBlocked": 19,
+    "TownMoonwellL2": 2,
+    "TownTownHallL2": 64,
+    "TownTownHallL3": 24,
+    "TownWallRadial14L3": 7,
+    "TownWallRadial15L3": 1,
+    "TownWallRadial17L3": 6,
+    "TownWallRadial18L2": 1,
+    "TownWallRadial18L3": 1,
+    "TownWallRadial4L2": 11,
+    "TownWallRadial5L2": 4,
+    "VehicleDragon": 13
+  },
+  "standalone_click_bytes": 11985,
+  "standalone_click_sha256": "a10254710ebbab120fd4111d7024133c4341294d96e7834a6d6b121b9d5e98fb",
+  "game": {
+    "parent_rows": 18907,
+    "parent_sha256": "803a6d2ea8f66b8eaa2777aa9ccf4678abceaa61934da2e5064c4e31c3c79cab",
+    "overlap": 0,
+    "new_clicks": 1702,
+    "projected_inputs": 20609,
+    "omitted_inputs": 83648,
+    "game_bytes": 178382,
+    "game_sha256": "1ee4171cca754fb2b3c56926815036da2485a2b60506195fb76b17f19791ded3",
+    "ledger_bytes": 338775,
+    "ledger_sha256": "27dff517ddf53c1625c1b82f7249a1544cb63aec37c3fe800e2d2703420a832c",
+    "continuous_game_rows": 33,
+    "continuous_loop": 65
+  },
+  "verified_target_sync_records": 0,
+  "conditions": [
+    "target opening placement order and TEN's ordinary ten-hero allocation",
+    "historical player-death inputs and respawn timing for selected hero lives",
+    "same placement lifetime, ownership and first Dragon Knight activation"
+  ],
+  "live_target_simulation_verified": false
+}
