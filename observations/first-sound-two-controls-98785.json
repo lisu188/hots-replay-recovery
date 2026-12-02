@@ -1,0 +1,99 @@
+{
+  "build": 98785,
+  "source_ordinal": 33,
+  "source_loop": 68,
+  "controls": [
+    {
+      "fixture": "4b7533cf38861a0990586a1dfcbf03d87a5473cd4d05d7eb956021e0000e4f7d",
+      "stock_dragon": false,
+      "first": {
+        "ordinal": 58,
+        "loop": 68,
+        "player": 1,
+        "word": 5263969
+      },
+      "sound_events_through_1024": 938,
+      "fitted_held_out_players": 0,
+      "reversed_held_out_players": 0,
+      "first_word_agrees_for_ten_players": true,
+      "first_cycle_until_common_word_repeats": {
+        "lengths": [
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          11,
+          11
+        ],
+        "held_out_with_an_independent_full_sequence": 10,
+        "held_out_matching_either_sequence": 10,
+        "full_sequence_players": [
+          3,
+          8
+        ]
+      },
+      "sync_record_types": {
+        "2": 195
+      },
+      "first_sync": [
+        64,
+        2
+      ],
+      "bytes": 666294,
+      "early_ordered_descriptors_match": false,
+      "early_descriptor_values_match": false,
+      "contains_old_first_word": false
+    },
+    {
+      "fixture": "b00e19355789b907882858a13b8fcf980f859088e5a07ed6f84c9ce0051def18",
+      "stock_dragon": false,
+      "first": {
+        "ordinal": 68,
+        "loop": 68,
+        "player": 2,
+        "word": 4149973
+      },
+      "sound_events_through_1024": 969,
+      "fitted_held_out_players": 10,
+      "reversed_held_out_players": 0,
+      "first_word_agrees_for_ten_players": true,
+      "common_word": 4149973,
+      "consecutive_g1_roles_6_through_10": true,
+      "minimum_allocations_if_98348_normal_allocator_applies": 21404,
+      "first_cycle_until_common_word_repeats": {
+        "lengths": [
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10
+        ],
+        "held_out_with_an_independent_full_sequence": 0,
+        "held_out_matching_either_sequence": 0,
+        "full_sequence_players": []
+      },
+      "sync_record_types": {
+        "2": 291
+      },
+      "first_sync": [
+        64,
+        2
+      ],
+      "bytes": 1191738,
+      "early_ordered_descriptors_match": false,
+      "early_descriptor_values_match": false,
+      "contains_old_first_word": false
+    }
+  ],
+  "direct_target_allocator_history_observed": false,
+  "verified_ten_target_handle": null
+}
