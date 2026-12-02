@@ -1,0 +1,72 @@
+{
+  "target_build": 98785,
+  "parent_bytes": 2210550,
+  "parent_sha256": "b099caf05554cc2ba8c28ca6e2fffb0c5bde7201a4eeaf7b9bbb802507bcce36",
+  "candidate_bytes": 2211210,
+  "candidate_sha256": "d05bf75cc5f3d636b3c25929f749a6e4375fa374c07743d54f567dc9d3cfa942",
+  "changed_member": "Base.StormData\\GameData\\HeroData.xml",
+  "before_member_sha256": "2fb9921f3151bef54fc1f13806d0cc87f2f8321cf9795a40270bdbe920d0b936",
+  "after_member_sha256": "5935a7bc75468157148828f2a841c0d5974791b290d18944fc7980701cfac89b",
+  "unchanged_members": 72,
+  "historical_catalog_sha256": "aaf264de6c3e31ce4bee1b1a5d658d695036393e4077e539630dd553698e9bbb",
+  "target_catalog_sha256": "721086138a01ff65659616556ea617c85f968d8bd28ec888fa6397bde0ce113a",
+  "corrected": [
+    {
+      "selector": 17,
+      "talent": "NovaMasteryLethalDecoy",
+      "tier": 6,
+      "column": 3,
+      "before": "NovaHeroicAbilityTripleTap",
+      "after": null
+    },
+    {
+      "selector": 18,
+      "talent": "NovaMasteryFastReload",
+      "tier": 7,
+      "column": 1,
+      "before": "NovaHeroicAbilityPrecisionStrike",
+      "after": "NovaHeroicAbilityTripleTap"
+    },
+    {
+      "selector": 19,
+      "talent": "NovaMasteryPrecisionBarrage",
+      "tier": 7,
+      "column": 2,
+      "before": null,
+      "after": "NovaHeroicAbilityPrecisionStrike"
+    }
+  ],
+  "parent_checks": {
+    "content_members": 73,
+    "live_blocks": 75,
+    "raw_table_results": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "native_member_flags": {
+      "256": 1,
+      "336": 74
+    }
+  },
+  "candidate_checks": {
+    "content_members": 73,
+    "live_blocks": 75,
+    "raw_table_results": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "native_member_flags": {
+      "256": 1,
+      "336": 74
+    }
+  },
+  "live_selection_verified": false
+}
