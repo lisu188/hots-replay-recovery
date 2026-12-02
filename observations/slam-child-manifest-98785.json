@@ -1,0 +1,80 @@
+{
+  "build": 98785,
+  "target_root_key": "3df8639047d04a9cdb8b3afdae20a3d8",
+  "map": {
+    "bytes": 2226033,
+    "sha256": "7c9765847c1bbeacf6e2a4ec5591edfb4e064edb7c7b70c93191bbde48a64e79"
+  },
+  "source": {
+    "bytes": 635140,
+    "sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824"
+  },
+  "source_rows": 104257,
+  "baseline": "parent",
+  "inputs": [
+    {
+      "name": "parent",
+      "parents": [],
+      "disjoint_from": [],
+      "rows": 21295,
+      "beyond_parents": 21295,
+      "added_types": null,
+      "wire": {
+        "bytes": 191583,
+        "sha256": "b570f2c8ae512d3eab28904b2cab86f950291a86fbbb2e2923bcb48d9b376e58"
+      },
+      "ledger": {
+        "bytes": 350079,
+        "sha256": "a47ebe316966f4e46212284ccad91b18d8d68b88aec17d5b4c0419cf4da8396f"
+      }
+    },
+    {
+      "name": "slam",
+      "parents": [],
+      "disjoint_from": [
+        "parent"
+      ],
+      "rows": 4,
+      "beyond_parents": 4,
+      "added_types": [
+        27
+      ],
+      "wire": {
+        "bytes": 135,
+        "sha256": "9879ae70d630c15c95dba17945db0a338255471dc6abaf0f51cf244e54eab492"
+      },
+      "ledger": {
+        "bytes": 69,
+        "sha256": "e3accc1222e3d68bdc781323ed9a08418353aa5aa55daedfe23af5459374a28e"
+      }
+    }
+  ],
+  "producer_evidence": {
+    "parent": {
+      "normalized_json": {
+        "bytes": 1539,
+        "sha256": "b37565a212d8b5ae6a9c037e19a35888b97aeb4bac0f9a4bb6ab40c6b1024aa1"
+      },
+      "identities": {
+        "/source/sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+        "/map/sha256": "7c9765847c1bbeacf6e2a4ec5591edfb4e064edb7c7b70c93191bbde48a64e79",
+        "/wire/sha256": "b570f2c8ae512d3eab28904b2cab86f950291a86fbbb2e2923bcb48d9b376e58",
+        "/ledger/sha256": "a47ebe316966f4e46212284ccad91b18d8d68b88aec17d5b4c0419cf4da8396f",
+        "/game_rows": 21295
+      }
+    },
+    "slam": {
+      "normalized_json": {
+        "bytes": 3370,
+        "sha256": "fbce121dc8b6c4c3f4209399acdb645d868e4493ba5139c2c622171bd729f037"
+      },
+      "identities": {
+        "/source/replay_sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+        "/map_sha256": "7c9765847c1bbeacf6e2a4ec5591edfb4e064edb7c7b70c93191bbde48a64e79",
+        "/game_sha256": "9879ae70d630c15c95dba17945db0a338255471dc6abaf0f51cf244e54eab492",
+        "/ledger_sha256": "e3accc1222e3d68bdc781323ed9a08418353aa5aa55daedfe23af5459374a28e",
+        "/sparse_rows": 4
+      }
+    }
+  }
+}

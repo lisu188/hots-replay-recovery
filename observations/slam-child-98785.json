@@ -1,0 +1,82 @@
+{
+  "build": 98785,
+  "target_root_key": "3df8639047d04a9cdb8b3afdae20a3d8",
+  "map": {
+    "bytes": 2226033,
+    "sha256": "7c9765847c1bbeacf6e2a4ec5591edfb4e064edb7c7b70c93191bbde48a64e79"
+  },
+  "map_transition": null,
+  "source": {
+    "bytes": 635140,
+    "sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824"
+  },
+  "branches": {
+    "parent": {
+      "rows": 21295,
+      "above_declared_parents": 21295,
+      "already_present": 0,
+      "new_to_union": 21295,
+      "wire": {
+        "bytes": 191583,
+        "sha256": "b570f2c8ae512d3eab28904b2cab86f950291a86fbbb2e2923bcb48d9b376e58"
+      },
+      "ledger": {
+        "bytes": 350079,
+        "sha256": "a47ebe316966f4e46212284ccad91b18d8d68b88aec17d5b4c0419cf4da8396f"
+      }
+    },
+    "slam": {
+      "rows": 4,
+      "above_declared_parents": 4,
+      "already_present": 0,
+      "new_to_union": 4,
+      "wire": {
+        "bytes": 135,
+        "sha256": "9879ae70d630c15c95dba17945db0a338255471dc6abaf0f51cf244e54eab492"
+      },
+      "ledger": {
+        "bytes": 69,
+        "sha256": "e3accc1222e3d68bdc781323ed9a08418353aa5aa55daedfe23af5459374a28e"
+      }
+    }
+  },
+  "talents": null,
+  "source_rows": 104257,
+  "game_rows": 21299,
+  "additional_rows_vs_baseline": 4,
+  "omitted_rows": 82958,
+  "continuous_rows": 33,
+  "continuous_last_loop": 65,
+  "first_missing": [
+    68,
+    46
+  ],
+  "by_event_id": {
+    "5": 2,
+    "7": 10,
+    "27": 1776,
+    "28": 15,
+    "32": 2,
+    "36": 72,
+    "39": 1702,
+    "49": 17593,
+    "56": 10,
+    "101": 2,
+    "103": 9,
+    "104": 64,
+    "105": 1,
+    "110": 41
+  },
+  "wire": {
+    "bytes": 191715,
+    "sha256": "0ec77ab6e1453ea8841dba8c02beef071d8763b47c5337323e4f9d44a10b291a"
+  },
+  "ledger": {
+    "bytes": 350147,
+    "sha256": "94538e73788190d0a1ec212d68fb40ba1745af1bea73a4e6cbabd3abefac6c07"
+  },
+  "zero_conflicting_ordinals": true,
+  "all_constituent_wires_recovered": true,
+  "verified_target_sync_records": 0,
+  "target_execution_verified": false
+}
