@@ -1,0 +1,35 @@
+{
+  "build_key": "a64c9b7ebf1c6a811ffefad97865ed80",
+  "root_ckey": "c3b3c8bc82e3a5a62e550fdde9a40c28",
+  "root_ekey": "a647535826a669648160075af7253ccc",
+  "decoded_root_bytes": 36553392,
+  "root_sha256": "03e146e49a7f509b0b189e428385b63659d646e5581a603a8356e44e86113d3d",
+  "encoding_ckey": "0fe63ea1a99c443078ea7d75d53acbae",
+  "encoding_ekey": "e6f9f577e9a8bbce335176984e911ce0",
+  "encoding_blte": {
+    "chunks": 7,
+    "modes": "NZ",
+    "header_md5_equals_ekey": true
+  },
+  "root_blte": {
+    "chunks": 558,
+    "modes": "Z",
+    "header_md5_equals_ekey": true
+  },
+  "requests": [
+    {
+      "url": "https://eu.cdn.blizzard.com/tpr/Hero-Live-a/data/e6/f9/e6f9f577e9a8bbce335176984e911ce0",
+      "range": null,
+      "status": 200,
+      "bytes": 92532104,
+      "sha256": "a84087272b914f214046fb9c3c3dd156d755f7eef9fbb81bece4b827492a6ce0"
+    },
+    {
+      "url": "https://eu.cdn.blizzard.com/tpr/Hero-Live-a/data/a6/47/a647535826a669648160075af7253ccc",
+      "range": null,
+      "status": 200,
+      "bytes": 23800578,
+      "sha256": "6d0c7c3c6a7f37d1d0bc3610513030e5ea0b85bbf69ce9b4945a2717b080cef8"
+    }
+  ]
+}

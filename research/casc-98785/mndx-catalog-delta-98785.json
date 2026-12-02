@@ -1,0 +1,428 @@
+{
+  "complete": {
+    "old_root_md5": "c3b3c8bc82e3a5a62e550fdde9a40c28",
+    "new_root_md5": "3df8639047d04a9cdb8b3afdae20a3d8",
+    "old_packages": 1556,
+    "old_visited": 1208637,
+    "new_packages": 1556,
+    "new_visited": 1208974,
+    "equal": 1208472,
+    "changed": 149,
+    "added": 353,
+    "removed": 16,
+    "tsv_sha256": "e8936ca6ad4c1d0132ff7cae9b4a05fa6e7ba57b3850b0af6584b17406f6ed39"
+  },
+  "scoped_old_paths": 5747,
+  "scoped_new_paths": 5753,
+  "scoped_equal": 5698,
+  "scoped_differences": {
+    "changed": 49,
+    "added": 6
+  },
+  "dragon_module_equal_paths": 29,
+  "changed_galaxy_files": [
+    "mods/heroesdata.stormmod/base.stormdata/triggerlibs/uilib.galaxy",
+    "mods/heromods/chogall.stormmod/base.stormdata/libhcho.galaxy",
+    "mods/heromods/xalatath.stormmod/base.stormdata/libhxal.galaxy",
+    "mods/heromods/xalatath.stormmod/base.stormdata/libhxal_h.galaxy"
+  ],
+  "added_depot_maps": [
+    {
+      "sha256": "508a474c3110c9ec6d73682d54fd65094b33613572910309ce9e65a2926020e8",
+      "bytes": 331631,
+      "enus_docinfo_name": "Trial Grounds (Mod)"
+    },
+    {
+      "sha256": "e6812155d7df3d65307785414805d4d06b62adfa93451a79f90171b9eb38d4fd",
+      "bytes": 171487,
+      "enus_docinfo_name": "Trial Grounds"
+    }
+  ],
+  "scoped_delta": [
+    {
+      "path": "mods/heroesdata.stormmod/base.stormdata/gamedata/bundledata.xml",
+      "old_ckey": "29b73f4dd2718507c4aecff71860b326",
+      "old_bytes": 136421,
+      "new_ckey": "057bc7fe091d67c0aa1c7404b6b581c4",
+      "new_bytes": 136701
+    },
+    {
+      "path": "mods/heroesdata.stormmod/base.stormdata/gamedata/configdata.xml",
+      "old_ckey": "f4772f0bb234d68e42dff0f6bf445241",
+      "old_bytes": 170805,
+      "new_ckey": "78a4364f7d2f6e14bec3e981909853f2",
+      "new_bytes": 170865
+    },
+    {
+      "path": "mods/heroesdata.stormmod/base.stormdata/gamedata/effectdata.xml",
+      "old_ckey": "8757affb8877120aadffcace6fbc4901",
+      "old_bytes": 331337,
+      "new_ckey": "6de0022521d14c9e0e7cd2f4c8d5593a",
+      "new_bytes": 331401
+    },
+    {
+      "path": "mods/heroesdata.stormmod/base.stormdata/gamedata/gameuidata.xml",
+      "old_ckey": "5eb105dd28f6d53e909436e2594e19e4",
+      "old_bytes": 94356,
+      "new_ckey": "f500ce5be06b52aa289aa985976aea6b",
+      "new_bytes": 94356
+    },
+    {
+      "path": "mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/abathurdata/abathurdata.xml",
+      "old_ckey": "2ad5c7a616c11f8fcf3b6a288bcd5637",
+      "old_bytes": 311994,
+      "new_ckey": "2f86e20e4f4f7007ec19b377ad4a77db",
+      "new_bytes": 309244
+    },
+    {
+      "path": "mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/anubarakdata/anubarakdata.xml",
+      "old_ckey": "40caab0344b725c490e62c3c3f3b91d7",
+      "old_bytes": 234204,
+      "new_ckey": "b63d15ac6b6fcbc3d5018331b0f7cb4b",
+      "new_bytes": 232462
+    },
+    {
+      "path": "mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/artanisdata/artanisdata.xml",
+      "old_ckey": "3f57be8d8a3b614df7cdf2b664f3e9f7",
+      "old_bytes": 195678,
+      "new_ckey": "c44b1266ec7ffc0dae4bdc29a120b387",
+      "new_bytes": 193830
+    },
+    {
+      "path": "mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/chendata/chendata.xml",
+      "old_ckey": "519e5b95b6151b492e448cecb72c0594",
+      "old_bytes": 269187,
+      "new_ckey": "670798cfe14057f80ede2409acf30685",
+      "new_bytes": 269707
+    },
+    {
+      "path": "mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/dryaddata/dryaddata.xml",
+      "old_ckey": "f8986f8b3524f6814f7552705e4ba759",
+      "old_bytes": 231942,
+      "new_ckey": "720eb873bda73401d0e53f9e183992d1",
+      "new_bytes": 232007
+    },
+    {
+      "path": "mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/genndata/genndata.xml",
+      "old_ckey": "802432b07137dff0895cc7b0396035f8",
+      "old_bytes": 224970,
+      "new_ckey": "ee0ea87f38ce91bcf50ae47c6b080b42",
+      "new_bytes": 224724
+    },
+    {
+      "path": "mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/jainadata/jainadata.xml",
+      "old_ckey": "211e311d337c2e44e2482c0bcf393075",
+      "old_bytes": 226680,
+      "new_ckey": "89e39f43ed079a24c68cd5b42d20d22d",
+      "new_bytes": 226716
+    },
+    {
+      "path": "mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/lilidata/lilidata.xml",
+      "old_ckey": "92e464f91496fe89f4e6502de90215fc",
+      "old_bytes": 180431,
+      "new_ckey": "1c31a50f8fd66752ac9c8b2564a57d66",
+      "new_bytes": 181099
+    },
+    {
+      "path": "mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/necromancerdata/necromancerdata.xml",
+      "old_ckey": "00e2674c639b00f5c289c650734e7bd2",
+      "old_bytes": 247263,
+      "new_ckey": "ecb10e0386d99cc72824961548333a6b",
+      "new_bytes": 247298
+    },
+    {
+      "path": "mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/tassadardata/tassadardata.xml",
+      "old_ckey": "6177b577fe8fb9d77d5cb7524eb14ad1",
+      "old_bytes": 287766,
+      "new_ckey": "c27588213660470ea9b42df1281e4ca8",
+      "new_bytes": 288547
+    },
+    {
+      "path": "mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/thralldata/thralldata.xml",
+      "old_ckey": "8e42413b53f8df957a17f0e04e46a930",
+      "old_bytes": 274117,
+      "new_ckey": "8e65b3714bfbbba2d825663db489eb27",
+      "new_bytes": 279947
+    },
+    {
+      "path": "mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/tinkerdata/tinkerdata.xml",
+      "old_ckey": "38709cd1d6f25bb16e4c81a0e6749737",
+      "old_bytes": 266756,
+      "new_ckey": "c6392256b64c48f9270fb12c00186ca0",
+      "new_bytes": 266804
+    },
+    {
+      "path": "mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/tyrandedata/tyrandedata.xml",
+      "old_ckey": "ac056b66906294b2c29d4f4d14b8b44e",
+      "old_bytes": 145741,
+      "new_ckey": "e94326ac98bcc836b3097fa6f0f07089",
+      "new_bytes": 145936
+    },
+    {
+      "path": "mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/utherdata/utherdata.xml",
+      "old_ckey": "103949e669f1619d2ce8351f3296dd52",
+      "old_bytes": 189431,
+      "new_ckey": "c1ac5626ba2ff6b377865eff1438dfb7",
+      "new_bytes": 189876
+    },
+    {
+      "path": "mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/zagaradata/zagaradata.xml",
+      "old_ckey": "3dbd685089ccd99d95a0f22936068a27",
+      "old_bytes": 249173,
+      "new_ckey": "a2b14d64d1b212c9caaf106c80b06bbc",
+      "new_bytes": 246270
+    },
+    {
+      "path": "mods/heroesdata.stormmod/base.stormdata/gamedata/mercenaries/sapper.xml",
+      "old_ckey": "41f8095ddc2ceb50b1afd6d681222833",
+      "old_bytes": 92304,
+      "new_ckey": "d70d874c7fa787e4e27e11bf24222916",
+      "new_bytes": 94188
+    },
+    {
+      "path": "mods/heroesdata.stormmod/base.stormdata/gamedata/mounts/mountdirewolfesport17epicdata/mount_ride_direwolfesport17epicvar1data.xml",
+      "old_ckey": "1db1b7f442e28324cb51543dd3da6ce8",
+      "old_bytes": 2058,
+      "new_ckey": "4693fa3fe604f8ec9c77d68e0ca287b0",
+      "new_bytes": 2058
+    },
+    {
+      "path": "mods/heroesdata.stormmod/base.stormdata/gamedata/portraitpackdata.xml",
+      "old_ckey": "031f7db67c04b9a3084f2dffd3c3d0c0",
+      "old_bytes": 130273,
+      "new_ckey": "46c83b0527bac1fb20a10c4098781b10",
+      "new_bytes": 130364
+    },
+    {
+      "path": "mods/heroesdata.stormmod/base.stormdata/gamedata/requirementnodedata.xml",
+      "old_ckey": "c6ee413ba8525709b56c89b362fb30eb",
+      "old_bytes": 29276,
+      "new_ckey": "14ca8b03496d73a1fbbf78bdb96482c9",
+      "new_bytes": 27484
+    },
+    {
+      "path": "mods/heroesdata.stormmod/base.stormdata/gamedata/rewarddata.xml",
+      "old_ckey": "de6d3f0c38f66e6f8f424f28dd18b85b",
+      "old_bytes": 497505,
+      "new_ckey": "2d0dadce639f4d1df19df138cb5fe130",
+      "new_bytes": 497869
+    },
+    {
+      "path": "mods/heroesdata.stormmod/base.stormdata/gamedata/talentdata.xml",
+      "old_ckey": "aaea4b284a80210a71632ba7bbd0beb9",
+      "old_bytes": 13112,
+      "new_ckey": "1bad3a83f351e84c7529623b0b79cac2",
+      "new_bytes": 12814
+    },
+    {
+      "path": "mods/heroesdata.stormmod/base.stormdata/triggerlibs/uilib.galaxy",
+      "old_ckey": "877f6f3fc5297b51fdaac5725625cb8e",
+      "old_bytes": 1011692,
+      "new_ckey": "badbf94e27336bad9d0c5e9ae6050e1e",
+      "new_bytes": 1011705
+    },
+    {
+      "path": "mods/heromods/alexstrasza.stormmod/base.stormdata/gamedata/alexstraszadata.xml",
+      "old_ckey": "10f102e36c2edffccaff7aba12f888a2",
+      "old_bytes": 343783,
+      "new_ckey": "c4289532574cc4c2397d1ca4abddae0f",
+      "new_bytes": 343632
+    },
+    {
+      "path": "mods/heromods/chogall.stormmod/base.stormdata/gamedata/chogalldata.xml",
+      "old_ckey": "3d3345188667c6a20ad0dfc2bb77982f",
+      "old_bytes": 430906,
+      "new_ckey": "6d62dccdfe0177a3c98790762b8fa08d",
+      "new_bytes": 431277
+    },
+    {
+      "path": "mods/heromods/chogall.stormmod/base.stormdata/libhcho.galaxy",
+      "old_ckey": "d763d5587fc48802d6f8cb3ad26b39b6",
+      "old_bytes": 140018,
+      "new_ckey": "0009aa7182043b455e66b146047841bf",
+      "new_bytes": 139745
+    },
+    {
+      "path": "mods/heromods/chromie.stormmod/base.stormdata/gamedata/chromiedata.xml",
+      "old_ckey": "fb3fe44ff6efa2896aad53c6c5569b50",
+      "old_bytes": 295320,
+      "new_ckey": "278588d0c9865ef19e1475eb6ef65105",
+      "new_bytes": 295664
+    },
+    {
+      "path": "mods/heromods/firebat.stormmod/base.stormdata/gamedata/firebatdata.xml",
+      "old_ckey": "22766577f8463da8749921e78468fac8",
+      "old_bytes": 291423,
+      "new_ckey": "d3589263e0478bbf147785124d989e8d",
+      "new_bytes": 291679
+    },
+    {
+      "path": "mods/heromods/genji.stormmod/base.stormdata/gamedata/genjidata.xml",
+      "old_ckey": "270536d120a4a92cccde1ef0f3783e69",
+      "old_bytes": 261127,
+      "new_ckey": "16b7961573dda91355816b06981231b8",
+      "new_bytes": 261542
+    },
+    {
+      "path": "mods/heromods/junkrat.stormmod/base.stormdata/gamedata/junkratdata.xml",
+      "old_ckey": "4ce2820349126a9e8c38a1551c75390d",
+      "old_bytes": 379735,
+      "new_ckey": "78b5f7685bafe32e1f9534d037677a2b",
+      "new_bytes": 379587
+    },
+    {
+      "path": "mods/heromods/lucio.stormmod/base.stormdata/gamedata/luciodata.xml",
+      "old_ckey": "53e6ae7e04abb93db7120245734c0cb6",
+      "old_bytes": 281807,
+      "new_ckey": "d960527e441882e78ad778957bfd5a5b",
+      "new_bytes": 283384
+    },
+    {
+      "path": "mods/heromods/medivh.stormmod/base.stormdata/gamedata/medivhdata.xml",
+      "old_ckey": "e64c513938081c6f1853a96f0a710c54",
+      "old_bytes": 257674,
+      "new_ckey": "7ae3d5ba2e8517b7eeaa049158afb787",
+      "new_bytes": 260364
+    },
+    {
+      "path": "mods/heromods/medivh.stormmod/base.stormdata/gamedata/medivhskindata/medivhbasedata/medivhbasedata.xml",
+      "old_ckey": "83290e2305a4392d6edfedc52c476094",
+      "old_bytes": 25321,
+      "new_ckey": "deb6ebfd19152daa776c41ff82b8927a",
+      "new_bytes": 25720
+    },
+    {
+      "path": "mods/heromods/meiow.stormmod/base.stormdata/gamedata/meiowdata.xml",
+      "old_ckey": "1e3e9b980021af1267d3dcbff57464d1",
+      "old_bytes": 216258,
+      "new_ckey": "a05219fe9a163313ba1c7b687589ba45",
+      "new_bytes": 216195
+    },
+    {
+      "path": "mods/heromods/mephisto.stormmod/base.stormdata/gamedata/mephistodata.xml",
+      "old_ckey": "96cfd9f41435e777af8c86c03546b1c9",
+      "old_bytes": 260578,
+      "new_ckey": "f50b64b6b7da2b4c47a928d333e1b95b",
+      "new_bytes": 260613
+    },
+    {
+      "path": "mods/heromods/mephisto.stormmod/base.stormdata/gamedata/mephistoskindata/mephistomoophistodata/mephistomoophistobasedata.xml",
+      "old_ckey": "132db001da33b81e22c340e55c85ef4b",
+      "old_bytes": 11875,
+      "new_ckey": "e383d976631c64214c65db0d9e754b23",
+      "new_bytes": 16448
+    },
+    {
+      "path": "mods/heromods/mephisto.stormmod/base.stormdata/gamedata/mephistoskindata/mephistomoophistodata/mephistomoophistovar1data.xml",
+      "old_ckey": null,
+      "old_bytes": null,
+      "new_ckey": "12202b3792b85e59a272ad2452004de0",
+      "new_bytes": 3622
+    },
+    {
+      "path": "mods/heromods/mephisto.stormmod/base.stormdata/gamedata/mephistoskindata/mephistomoophistodata/mephistomoophistovar2data.xml",
+      "old_ckey": null,
+      "old_bytes": null,
+      "new_ckey": "2ffc29dea1b459615cb184b15c4d5f7f",
+      "new_bytes": 3622
+    },
+    {
+      "path": "mods/heromods/mephisto.stormmod/base.stormdata/gamedata/mephistoskindata/mephistomoophistodata/mephistomoophistovar3data.xml",
+      "old_ckey": null,
+      "old_bytes": null,
+      "new_ckey": "4ce30e74cba0e01ddf6af52e4cec4a24",
+      "new_bytes": 3669
+    },
+    {
+      "path": "mods/heromods/mephisto.stormmod/base.stormdata/gamedata/mephistoskindata/mephistomoophistodata/mephistomoophistovar4data.xml",
+      "old_ckey": null,
+      "old_bytes": null,
+      "new_ckey": "584e42688c2a9a07e820a76f34af0e06",
+      "new_bytes": 3669
+    },
+    {
+      "path": "mods/heromods/mephisto.stormmod/base.stormdata/gamedata/mephistosounddata/mephistomoophistosounddata.xml",
+      "old_ckey": null,
+      "old_bytes": null,
+      "new_ckey": "e53333842cba50a785504271f05e57ab",
+      "new_bytes": 8463
+    },
+    {
+      "path": "mods/heromods/stukov.stormmod/base.stormdata/gamedata/stukovdata.xml",
+      "old_ckey": "b2ed32682023490c50c14bc714ce35d1",
+      "old_bytes": 308779,
+      "new_ckey": "7f0b2d644380c7214fba54f536ee76c5",
+      "new_bytes": 308858
+    },
+    {
+      "path": "mods/heromods/thefirelords.stormmod/base.stormdata/gamedata/thefirelordsdata.xml",
+      "old_ckey": "ad9805c7c234f6b4ce6f44b62db401d8",
+      "old_bytes": 268392,
+      "new_ckey": "763d4f9978f4d6e0f8b5211738ab0c86",
+      "new_bytes": 266901
+    },
+    {
+      "path": "mods/heromods/xalatath.stormmod/base.stormdata/gamedata/buttondata.xml",
+      "old_ckey": "b6d03c32b5878f7b26cac70bdf871553",
+      "old_bytes": 9833,
+      "new_ckey": "02c23459793211d57a3503831b8e9fd8",
+      "new_bytes": 8190
+    },
+    {
+      "path": "mods/heromods/xalatath.stormmod/base.stormdata/gamedata/xalatathdata.xml",
+      "old_ckey": "1f00075cac71a37d9a55e939175050f1",
+      "old_bytes": 302637,
+      "new_ckey": "ef8c7e93b260c2ee31f232f6211dda50",
+      "new_bytes": 303401
+    },
+    {
+      "path": "mods/heromods/xalatath.stormmod/base.stormdata/gamedata/xalatathskindata/xalatathbasedata/xalatathbasedata.xml",
+      "old_ckey": "9dd48148c359273413a8d68597dfaa36",
+      "old_bytes": 23523,
+      "new_ckey": "84d88f68488f591bc107570292f4c1c8",
+      "new_bytes": 23757
+    },
+    {
+      "path": "mods/heromods/xalatath.stormmod/base.stormdata/gamedata/xalatathvoideruptiondata.xml",
+      "old_ckey": "3e6436e94307f6c460ce17f2698d2324",
+      "old_bytes": 124226,
+      "new_ckey": "7926cc9297d3b86e88ea4f7419afa63c",
+      "new_bytes": 124231
+    },
+    {
+      "path": "mods/heromods/xalatath.stormmod/base.stormdata/gamedata/xalatathvoideruptionv2data.xml",
+      "old_ckey": null,
+      "old_bytes": null,
+      "new_ckey": "627a0ab3caa3afc0547a9482ac9307c7",
+      "new_bytes": 89323
+    },
+    {
+      "path": "mods/heromods/xalatath.stormmod/base.stormdata/gamedata/xalatathvoidvolley2data.xml",
+      "old_ckey": "b55fb1299ae17c6dfe9ae5fb3915a12d",
+      "old_bytes": 20902,
+      "new_ckey": "d3ab748f31c2e81a3d0b04ed08d012b4",
+      "new_bytes": 21039
+    },
+    {
+      "path": "mods/heromods/xalatath.stormmod/base.stormdata/libhxal.galaxy",
+      "old_ckey": "675ea0167099a4460ee09df203167d16",
+      "old_bytes": 15184,
+      "new_ckey": "f70a97a1ee679ab0ddcd52f002a236f9",
+      "new_bytes": 21668
+    },
+    {
+      "path": "mods/heromods/xalatath.stormmod/base.stormdata/libhxal_h.galaxy",
+      "old_ckey": "2615f099b1140e1f92e2ef66e92f72e6",
+      "old_bytes": 1012,
+      "new_ckey": "3e452eb590ce8eb8c6cf3f39f42971ba",
+      "new_bytes": 1266
+    },
+    {
+      "path": "mods/heromods/yrel.stormmod/base.stormdata/gamedata/yreldata.xml",
+      "old_ckey": "69773dfda5a621441e7ab08e098310c7",
+      "old_bytes": 229006,
+      "new_ckey": "2f14367cbb9517a8c9e0ef7f200dad6e",
+      "new_bytes": 229007
+    }
+  ]
+}
