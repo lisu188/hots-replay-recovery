@@ -318,6 +318,33 @@ def join(parent, admitted, awards, output):
                 ledger_bytes=len(index),ledger_sha256=digest(index),awards=len(awards),award_sha256=digest(stats))
 
 
+def verify_swarm_catalogs(catalog_files, stock):
+    from build_greymane_talent_map import ABILITIES, EFFECTS
+    from build_locust_swarm_98785 import Q, overrides
+
+    # Include every stock Swarm ability/effect and named dependency, plus damage's shared base.
+    # Comparing whole local subtrees catches unreviewed rates, targets, timing and extra validators.
+    protected = {"StormDamage"}
+    for node in stock:
+        if node.get("id","").startswith(Q) and node.tag.startswith(("CAbil","CEffect")):
+            protected.update(value for child in node.iter() for value in child.attrib.values() if value.isidentifier())
+
+    def swarm_nodes(files):
+        found = []
+        for path, data in files:
+            for node in ET.fromstring(data):
+                if not node.tag.startswith(("CAbil","CEffect")):
+                    continue
+                name = node.get("id", "")
+                if not name or node.get("default") or name.startswith(Q) or name in protected:
+                    xml = ET.canonicalize(ET.tostring(node, encoding="unicode"), strip_text=True)
+                    found.append((path, xml))
+        return sorted(found)
+
+    expected = overrides({ABILITIES:b"<Catalog></Catalog>", EFFECTS:b"<Catalog></Catalog>"})
+    check(swarm_nodes(catalog_files) == swarm_nodes(expected.items()), "Different Locust Swarm effects or ability")
+
+
 def generate(source,historical,package,manifest,catalog_dir,script,controls,extra,parent,output,jobs,
              reader=None,roster_catalogs=None,vikings=None,swarm=False,require_tier_order=False):
     stock, patched, defined = catalogs(package,manifest,catalog_dir,script,reader)
@@ -325,14 +352,14 @@ def generate(source,historical,package,manifest,catalog_dir,script,controls,extr
     check(not require_tier_order or not unordered, "Map has nonstandard flat talent order")
     aliases = dict(ALIAS)
     if swarm:
-        from build_locust_swarm_98785 import OLD, Q, plan
-        from build_greymane_talent_map import ABILITIES, EFFECTS
+        from build_locust_swarm_98785 import ANUB, OLD, Q, plan
         stock_xml = catalog_dir/"mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/anubarakdata/anubarakdata.xml"
         plan(historical, stock_xml)
-        effects = {ABILITIES:"07c392ec4de38ef6be2800d63d8308c4e486e027c52a158b989e4575d9a79841",
-                   EFFECTS:"c31956bea2130248666fc3b8e1fcfe3a56c12b80b23f0984d479775bbd4bb788"}
         with closing(MPQArchive(package)) as arc:
-            check(all(digest(read_member(arc,k))==v for k,v in effects.items()),"Different Locust Swarm effects")
+            names = read_member(arc, "(listfile)").decode("utf-8-sig").splitlines()
+            catalogs_in_map = ((name,read_member(arc,name)) for name in names
+                               if name.lower().startswith("base.stormdata\\gamedata\\") and name.lower().endswith(".xml"))
+            verify_swarm_catalogs(catalogs_in_map, ET.fromstring(pinned(stock_xml,232462,ANUB)))
         aliases[OLD] = Q
     check(bool(roster_catalogs)==bool(vikings), "Supply both the roster catalog and the ninth recording")
     if roster_catalogs:
