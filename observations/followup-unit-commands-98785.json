@@ -1,0 +1,182 @@
+{
+  "source_sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "map_sha256": "7c9765847c1bbeacf6e2a4ec5591edfb4e064edb7c7b70c93191bbde48a64e79",
+  "parent_sha256": "b132bd768b15134130b5f2bda98af2e3c9806c374e55cd6bc107f3274993a0f9",
+  "controls": [
+    {
+      "control": "15a6c8289223469540e2dc87ad7bffdb63fff4ab3c7e775f88fea6b7e20d745c",
+      "held_out": false,
+      "counts": {
+        "implicit/adjacent_close_only_before_successor/match": 12,
+        "implicit/next_loop_new_instance/match": 16
+      },
+      "first_counterexamples": [],
+      "same_instance_changed_fields": {},
+      "current_hall_changes": {}
+    },
+    {
+      "control": "373c6f94fcb443fb856104480db6cbb0c4805e122ea046f238ff289681f3204e",
+      "held_out": false,
+      "counts": {
+        "implicit/adjacent_close_only_before_successor/match": 19,
+        "implicit/next_loop_new_instance/match": 14
+      },
+      "first_counterexamples": [],
+      "same_instance_changed_fields": {},
+      "current_hall_changes": {
+        "TownTownHallL3/310/111/0": 1
+      }
+    },
+    {
+      "control": "fcc27fd12e3bd59d18a87551dd0dee27b002ffbebf17d58edb0c64bdcb27ab59",
+      "held_out": false,
+      "counts": {
+        "implicit/adjacent_close_only_before_successor/match": 4,
+        "implicit/next_loop_new_instance/match": 26
+      },
+      "first_counterexamples": [],
+      "same_instance_changed_fields": {},
+      "current_hall_changes": {}
+    },
+    {
+      "control": "1cd9a1f8fc4d0186d7a82329c55e7d45670868fde78c01d6ea6b4b399f47693c",
+      "held_out": false,
+      "counts": {
+        "implicit/adjacent_close_only_before_successor/match": 12,
+        "implicit/next_loop_new_instance/match": 22
+      },
+      "first_counterexamples": [],
+      "same_instance_changed_fields": {},
+      "current_hall_changes": {
+        "TownTownHallL2/324/111/0": 1
+      }
+    },
+    {
+      "control": "5cb124138d8570dc016bb7d40bd8b9b7735b3e9e1e1526b1c37969fba3491436",
+      "held_out": false,
+      "counts": {
+        "implicit/adjacent_close_only_before_successor/match": 22,
+        "implicit/next_loop_new_instance/match": 35
+      },
+      "first_counterexamples": [],
+      "same_instance_changed_fields": {},
+      "current_hall_changes": {}
+    },
+    {
+      "control": "6d807d51907a6b629a5d0d95048aaaf7ae591d206bb64556dbaf7fdc71819288",
+      "held_out": false,
+      "counts": {
+        "implicit/adjacent_close_only_before_successor/match": 23,
+        "implicit/next_loop_changed_snapshot/match": 1,
+        "implicit/next_loop_new_instance/match": 25
+      },
+      "first_counterexamples": [],
+      "same_instance_changed_fields": {
+        "m_snapshotUnitLink,m_snapshotPoint": 1
+      },
+      "current_hall_changes": {}
+    },
+    {
+      "control": "7e4a58a27a7b365f369a841cd3609761483c4b9294319cfabb86dd566906f736",
+      "held_out": false,
+      "counts": {
+        "implicit/adjacent_close_only_before_successor/match": 28,
+        "implicit/next_loop_new_instance/match": 32
+      },
+      "first_counterexamples": [],
+      "same_instance_changed_fields": {},
+      "current_hall_changes": {}
+    },
+    {
+      "control": "9d043256a861b99564b0ae5bd80da495a1141144d2f0b2c698bd194f403abce1",
+      "held_out": false,
+      "counts": {
+        "implicit/adjacent_close_only_before_successor/match": 30,
+        "implicit/next_loop_changed_snapshot/match": 1,
+        "implicit/next_loop_new_instance/match": 24
+      },
+      "first_counterexamples": [],
+      "same_instance_changed_fields": {
+        "m_snapshotUnitLink,m_snapshotPoint": 1
+      },
+      "current_hall_changes": {}
+    },
+    {
+      "control": "b00e19355789b907882858a13b8fcf980f859088e5a07ed6f84c9ce0051def18",
+      "held_out": true,
+      "counts": {
+        "implicit/adjacent_close_only_before_successor/match": 13,
+        "implicit/next_loop_new_instance/match": 58
+      },
+      "first_counterexamples": [],
+      "same_instance_changed_fields": {},
+      "current_hall_changes": {}
+    },
+    {
+      "control": "23a579ac18ca28ef7db51ea7eaa54da0aec0259391bed59de99d90134025b5cb",
+      "held_out": true,
+      "counts": {
+        "implicit/adjacent_close_only_before_successor/match": 9,
+        "implicit/next_loop_changed_snapshot/match": 1,
+        "implicit/next_loop_new_instance/match": 25
+      },
+      "first_counterexamples": [],
+      "same_instance_changed_fields": {
+        "m_snapshotPoint": 1
+      },
+      "current_hall_changes": {}
+    },
+    {
+      "control": "4b7533cf38861a0990586a1dfcbf03d87a5473cd4d05d7eb956021e0000e4f7d",
+      "held_out": true,
+      "counts": {
+        "implicit/adjacent_close_only_before_successor/match": 11,
+        "implicit/next_loop_new_instance/match": 13
+      },
+      "first_counterexamples": [],
+      "same_instance_changed_fields": {},
+      "current_hall_changes": {}
+    }
+  ],
+  "historical_candidates": {
+    "implicit/adjacent_identical/omitted": 13,
+    "implicit/next_loop_changed_snapshot/omitted": 2,
+    "implicit/next_loop_new_instance/omitted": 2
+  },
+  "withheld_changed_instance": {
+    "no_modeled_fixed_town_instance": 1
+  },
+  "preexisting_numeric_references_to_admitted_issuer": 0,
+  "added": [
+    {
+      "ordinal": 103563,
+      "issuer_ordinal": 103555,
+      "loop": 19406,
+      "sequence": 2387,
+      "unit": "TownTownHallL3",
+      "following_numeric_pair": 103576,
+      "old_unit_link": 548,
+      "current_unit_link": 310,
+      "source_frame_sha256": "8d8233c16adb0634d64fe67d31e2cd3f37edd69463c359a354b4fa00536fbd87"
+    }
+  ],
+  "game_rows": 20901,
+  "missing": 83356,
+  "files": {
+    "game-inputs.private.bin": {
+      "bytes": 184544,
+      "sha256": "0a90401fd1fdc9a2612f55a851e12be697fa28d1ed10a9976963058cc00a3a60"
+    },
+    "ordinals.private.json": {
+      "bytes": 343676,
+      "sha256": "d6eff66e647f1231dc4e9f7494e1c546ae84bbac34f4093f11302070dbcf90dc"
+    },
+    "additions.private.json": {
+      "bytes": 386,
+      "sha256": "b76f3cfce9bcf6cbe11c806952fa5578bdb1906e61ed93f72dfcd977a80e44b0"
+    }
+  },
+  "initial_contiguous_rows": 33,
+  "verified_target_sync_records": 0,
+  "target_execution_verified": false
+}
