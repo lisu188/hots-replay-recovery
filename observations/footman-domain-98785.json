@@ -1,0 +1,1440 @@
+{
+  "build": 98785,
+  "target_map_sha256": "7c9765847c1bbeacf6e2a4ec5591edfb4e064edb7c7b70c93191bbde48a64e79",
+  "game_sha256": "c6de2d85c7628295ca5ccabc33cdd073310443c176ff6c224baad428590a0d3c",
+  "domain": {
+    "complete_conditional_prefix_records": 349,
+    "partial_bytes": 19229,
+    "partial_sha256": "d61bdc39dcd255614372eec841a8ad19ac6b4924e3bab8be5e5b35ba30268fc5",
+    "slot_first_byte_offset_zero_based": 19229,
+    "observed_future_game_references": 1794,
+    "future_reference_event_types": {
+      "27": 76,
+      "36": 16,
+      "39": 1701,
+      "105": 1
+    },
+    "future_reference_generations": {
+      "1": 1794
+    },
+    "distinct_future_initial_slots": 65,
+    "future_only_exclusions": [
+      0,
+      2,
+      4,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      28,
+      29,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      40,
+      43,
+      44,
+      46,
+      47,
+      49,
+      51,
+      52,
+      53,
+      55,
+      57,
+      58,
+      59,
+      60,
+      66,
+      78,
+      79,
+      80,
+      81,
+      82,
+      86,
+      87,
+      124,
+      125,
+      126,
+      127,
+      130,
+      132,
+      157,
+      159,
+      160,
+      161,
+      162,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      179,
+      180,
+      181
+    ],
+    "future_only_slot_superset": 958,
+    "future_only_first_slot_byte": [
+      "00",
+      "01"
+    ],
+    "ordinary_first_slot_byte": [
+      "00",
+      "01"
+    ],
+    "ordinary_pool_slots": 1023,
+    "retained_initial_occupants": 128,
+    "retained_slots_possible": 895,
+    "minimum_retained_possible_slot": 88,
+    "fixed_slot_bytes": {
+      "value": "8000",
+      "mask": "81f0"
+    },
+    "first_generation_byte": {
+      "value": "00",
+      "mask": "01"
+    },
+    "fixed_field_marker_bytes": "0209",
+    "marker_offset_zero_based": 19231,
+    "right_aligned_suffix_bytes": 30,
+    "conditional_wave_record_lengths": [
+      45,
+      46,
+      47,
+      48
+    ],
+    "no_hidden_candidates": 55,
+    "no_hidden_unique_frame_lengths": [
+      45
+    ],
+    "no_hidden_known_bits": 350,
+    "no_hidden_frame_bits": 360,
+    "no_hidden_slot_generation_examples": [
+      [
+        88,
+        2
+      ],
+      [
+        89,
+        2
+      ],
+      [
+        90,
+        2
+      ],
+      [
+        91,
+        2
+      ],
+      [
+        92,
+        2
+      ],
+      [
+        93,
+        2
+      ],
+      [
+        94,
+        2
+      ],
+      [
+        95,
+        2
+      ],
+      [
+        96,
+        2
+      ],
+      [
+        97,
+        2
+      ],
+      [
+        98,
+        2
+      ],
+      [
+        99,
+        2
+      ],
+      [
+        100,
+        2
+      ],
+      [
+        101,
+        2
+      ],
+      [
+        102,
+        2
+      ],
+      [
+        103,
+        2
+      ],
+      [
+        104,
+        2
+      ],
+      [
+        105,
+        2
+      ],
+      [
+        106,
+        2
+      ],
+      [
+        107,
+        2
+      ],
+      [
+        113,
+        2
+      ],
+      [
+        114,
+        2
+      ],
+      [
+        115,
+        2
+      ],
+      [
+        116,
+        2
+      ],
+      [
+        117,
+        2
+      ],
+      [
+        118,
+        2
+      ],
+      [
+        119,
+        2
+      ],
+      [
+        120,
+        2
+      ],
+      [
+        121,
+        2
+      ],
+      [
+        122,
+        2
+      ],
+      [
+        133,
+        2
+      ],
+      [
+        134,
+        2
+      ],
+      [
+        135,
+        2
+      ],
+      [
+        136,
+        2
+      ],
+      [
+        137,
+        2
+      ],
+      [
+        138,
+        2
+      ],
+      [
+        139,
+        2
+      ],
+      [
+        140,
+        2
+      ],
+      [
+        141,
+        2
+      ],
+      [
+        142,
+        2
+      ],
+      [
+        143,
+        2
+      ],
+      [
+        144,
+        2
+      ],
+      [
+        145,
+        2
+      ],
+      [
+        146,
+        2
+      ],
+      [
+        147,
+        2
+      ],
+      [
+        148,
+        2
+      ],
+      [
+        149,
+        2
+      ],
+      [
+        150,
+        2
+      ],
+      [
+        151,
+        2
+      ],
+      [
+        152,
+        2
+      ],
+      [
+        153,
+        2
+      ],
+      [
+        154,
+        2
+      ],
+      [
+        155,
+        2
+      ],
+      [
+        156,
+        2
+      ],
+      [
+        182,
+        1
+      ]
+    ],
+    "prefix_bytes_before_slot": 10,
+    "actual_target_slot": null,
+    "actual_target_generation": null,
+    "additional_contiguous_complete_bytes": 0,
+    "first_unknown_byte_allocation_independent_known_bits": 1
+  },
+  "controls": [
+    {
+      "build": 41810,
+      "sha256": "2fca3c78d0e459d4452e3fb1f41ff3fce22b9c1f8f113019389195ff171bf618",
+      "first_loop": 691,
+      "first_tag": [
+        98,
+        2
+      ],
+      "first_six": [
+        [
+          98,
+          2
+        ],
+        [
+          113,
+          2
+        ],
+        [
+          145,
+          2
+        ],
+        [
+          99,
+          2
+        ],
+        [
+          121,
+          2
+        ],
+        [
+          101,
+          2
+        ]
+      ],
+      "previous_visible_high_water": 182,
+      "first_is_next_clean": false,
+      "first_wave_gen2_blockers": 42,
+      "prior_same_slot_type": "StormGameStartPathingBlocker",
+      "first_death_loop": 1140,
+      "next_visible_birth_loop": 1172,
+      "next_visible_tag": [
+        98,
+        6
+      ],
+      "intermediate_unobserved_generations": 3
+    },
+    {
+      "build": 98348,
+      "sha256": "4732077e899f6894c29586795a01e2a27fba622dbf22b5d29c7b30d57e3ce4fc",
+      "first_loop": 612,
+      "first_tag": [
+        181,
+        1
+      ],
+      "first_six": [
+        [
+          181,
+          1
+        ],
+        [
+          182,
+          1
+        ],
+        [
+          183,
+          1
+        ],
+        [
+          184,
+          1
+        ],
+        [
+          185,
+          1
+        ],
+        [
+          186,
+          1
+        ]
+      ],
+      "previous_visible_high_water": 180,
+      "first_is_next_clean": true,
+      "first_wave_gen2_blockers": 36,
+      "prior_same_slot_type": null,
+      "first_death_loop": 1092,
+      "next_visible_birth_loop": 1094,
+      "next_visible_tag": [
+        181,
+        2
+      ],
+      "intermediate_unobserved_generations": 0
+    },
+    {
+      "build": 98348,
+      "sha256": "59bea7829e0ae19e0fc7eccd540c9541589aaafe6c2930ac3b7d5cbfcfa164c7",
+      "first_loop": 612,
+      "first_tag": [
+        180,
+        1
+      ],
+      "first_six": [
+        [
+          180,
+          1
+        ],
+        [
+          181,
+          1
+        ],
+        [
+          182,
+          1
+        ],
+        [
+          183,
+          1
+        ],
+        [
+          184,
+          1
+        ],
+        [
+          185,
+          1
+        ]
+      ],
+      "previous_visible_high_water": 179,
+      "first_is_next_clean": true,
+      "first_wave_gen2_blockers": 36,
+      "prior_same_slot_type": null,
+      "first_death_loop": 1373,
+      "next_visible_birth_loop": 1402,
+      "next_visible_tag": [
+        180,
+        2
+      ],
+      "intermediate_unobserved_generations": 0
+    },
+    {
+      "build": 98348,
+      "sha256": "6050999619a7d6732765025f2bc55b487bc5f1c3f6a511d500c4ad270ce8eed4",
+      "first_loop": 612,
+      "first_tag": [
+        180,
+        1
+      ],
+      "first_six": [
+        [
+          180,
+          1
+        ],
+        [
+          181,
+          1
+        ],
+        [
+          182,
+          1
+        ],
+        [
+          183,
+          1
+        ],
+        [
+          184,
+          1
+        ],
+        [
+          185,
+          1
+        ]
+      ],
+      "previous_visible_high_water": 179,
+      "first_is_next_clean": true,
+      "first_wave_gen2_blockers": 36,
+      "prior_same_slot_type": null,
+      "first_death_loop": 1154,
+      "next_visible_birth_loop": 1289,
+      "next_visible_tag": [
+        180,
+        13
+      ],
+      "intermediate_unobserved_generations": 11
+    },
+    {
+      "build": 98348,
+      "sha256": "6753244ac500b071916b00bf9e498d99a67fd6aa2950e67bd6c46a04cfedf39e",
+      "first_loop": 612,
+      "first_tag": [
+        180,
+        2
+      ],
+      "first_six": [
+        [
+          180,
+          2
+        ],
+        [
+          181,
+          1
+        ],
+        [
+          182,
+          1
+        ],
+        [
+          183,
+          1
+        ],
+        [
+          184,
+          1
+        ],
+        [
+          185,
+          1
+        ]
+      ],
+      "previous_visible_high_water": 180,
+      "first_is_next_clean": false,
+      "first_wave_gen2_blockers": 36,
+      "prior_same_slot_type": "ChromieTimeTrap",
+      "first_death_loop": 1091,
+      "next_visible_birth_loop": 1094,
+      "next_visible_tag": [
+        180,
+        3
+      ],
+      "intermediate_unobserved_generations": 0
+    },
+    {
+      "build": 98348,
+      "sha256": "72c43e7e28920acc3866b925768e6e6c5273b303eb455a85925ceb1e1146f2bd",
+      "first_loop": 612,
+      "first_tag": [
+        180,
+        1
+      ],
+      "first_six": [
+        [
+          180,
+          1
+        ],
+        [
+          181,
+          1
+        ],
+        [
+          182,
+          1
+        ],
+        [
+          183,
+          1
+        ],
+        [
+          184,
+          1
+        ],
+        [
+          185,
+          1
+        ]
+      ],
+      "previous_visible_high_water": 179,
+      "first_is_next_clean": true,
+      "first_wave_gen2_blockers": 36,
+      "prior_same_slot_type": null,
+      "first_death_loop": 1085,
+      "next_visible_birth_loop": 1097,
+      "next_visible_tag": [
+        180,
+        3
+      ],
+      "intermediate_unobserved_generations": 1
+    },
+    {
+      "build": 98348,
+      "sha256": "742c87226b179fcb187998c561f160e806d3f4b9648f9f0dd3167466448ed9db",
+      "first_loop": 612,
+      "first_tag": [
+        181,
+        1
+      ],
+      "first_six": [
+        [
+          181,
+          1
+        ],
+        [
+          182,
+          1
+        ],
+        [
+          183,
+          1
+        ],
+        [
+          184,
+          1
+        ],
+        [
+          185,
+          1
+        ],
+        [
+          186,
+          1
+        ]
+      ],
+      "previous_visible_high_water": 180,
+      "first_is_next_clean": true,
+      "first_wave_gen2_blockers": 36,
+      "prior_same_slot_type": null,
+      "first_death_loop": 1170,
+      "next_visible_birth_loop": 2119,
+      "next_visible_tag": [
+        181,
+        9
+      ],
+      "intermediate_unobserved_generations": 7
+    },
+    {
+      "build": 98348,
+      "sha256": "78d20d5f3cbeb85843420e9bc058fa0873d246c74224732e7cdaee5a138bf85a",
+      "first_loop": 612,
+      "first_tag": [
+        180,
+        2
+      ],
+      "first_six": [
+        [
+          180,
+          2
+        ],
+        [
+          181,
+          2
+        ],
+        [
+          182,
+          1
+        ],
+        [
+          183,
+          1
+        ],
+        [
+          184,
+          1
+        ],
+        [
+          185,
+          1
+        ]
+      ],
+      "previous_visible_high_water": 179,
+      "first_is_next_clean": false,
+      "first_wave_gen2_blockers": 36,
+      "prior_same_slot_type": null,
+      "first_death_loop": 1154,
+      "next_visible_birth_loop": 1206,
+      "next_visible_tag": [
+        180,
+        5
+      ],
+      "intermediate_unobserved_generations": 2
+    },
+    {
+      "build": 41810,
+      "sha256": "7efa1c335816eebe802747ae4b16252ed22fcd8387b09d24b115b2917542b52a",
+      "first_loop": 691,
+      "first_tag": [
+        117,
+        3
+      ],
+      "first_six": [
+        [
+          117,
+          3
+        ],
+        [
+          99,
+          2
+        ],
+        [
+          114,
+          2
+        ],
+        [
+          136,
+          2
+        ],
+        [
+          113,
+          2
+        ],
+        [
+          151,
+          2
+        ]
+      ],
+      "previous_visible_high_water": 182,
+      "first_is_next_clean": false,
+      "first_wave_gen2_blockers": 41,
+      "prior_same_slot_type": "StormGameStartPathingBlocker",
+      "first_death_loop": 1154,
+      "next_visible_birth_loop": 1661,
+      "next_visible_tag": [
+        117,
+        13
+      ],
+      "intermediate_unobserved_generations": 9
+    },
+    {
+      "build": 98348,
+      "sha256": "882f4895651799f7cc42c6b48dd4452f33408a147e6bc9c15c142e36ad77e21c",
+      "first_loop": 612,
+      "first_tag": [
+        180,
+        1
+      ],
+      "first_six": [
+        [
+          180,
+          1
+        ],
+        [
+          181,
+          1
+        ],
+        [
+          182,
+          1
+        ],
+        [
+          183,
+          1
+        ],
+        [
+          184,
+          1
+        ],
+        [
+          185,
+          1
+        ]
+      ],
+      "previous_visible_high_water": 179,
+      "first_is_next_clean": true,
+      "first_wave_gen2_blockers": 36,
+      "prior_same_slot_type": null,
+      "first_death_loop": 1085,
+      "next_visible_birth_loop": 1098,
+      "next_visible_tag": [
+        180,
+        3
+      ],
+      "intermediate_unobserved_generations": 1
+    },
+    {
+      "build": 98348,
+      "sha256": "889b1d8f2ef029abdc691fce6d52c20489c0cab2fe1220c1003d30608fdcd78e",
+      "first_loop": 612,
+      "first_tag": [
+        180,
+        1
+      ],
+      "first_six": [
+        [
+          180,
+          1
+        ],
+        [
+          181,
+          1
+        ],
+        [
+          182,
+          1
+        ],
+        [
+          183,
+          1
+        ],
+        [
+          184,
+          1
+        ],
+        [
+          185,
+          1
+        ]
+      ],
+      "previous_visible_high_water": 179,
+      "first_is_next_clean": true,
+      "first_wave_gen2_blockers": 36,
+      "prior_same_slot_type": null,
+      "first_death_loop": 1203,
+      "next_visible_birth_loop": 1328,
+      "next_visible_tag": [
+        180,
+        10
+      ],
+      "intermediate_unobserved_generations": 8
+    },
+    {
+      "build": 41810,
+      "sha256": "8c4fb83989b528ea3227f6c97758293d1f650e33caa3d38c6a2a84d27ab0850d",
+      "first_loop": 691,
+      "first_tag": [
+        141,
+        2
+      ],
+      "first_six": [
+        [
+          141,
+          2
+        ],
+        [
+          88,
+          2
+        ],
+        [
+          104,
+          2
+        ],
+        [
+          99,
+          2
+        ],
+        [
+          90,
+          2
+        ],
+        [
+          133,
+          2
+        ]
+      ],
+      "previous_visible_high_water": 182,
+      "first_is_next_clean": false,
+      "first_wave_gen2_blockers": 42,
+      "prior_same_slot_type": "StormGameStartPathingBlockerDiagonal",
+      "first_death_loop": 1221,
+      "next_visible_birth_loop": 2140,
+      "next_visible_tag": [
+        141,
+        13
+      ],
+      "intermediate_unobserved_generations": 10
+    },
+    {
+      "build": 98348,
+      "sha256": "a956b186a0459a47d9b0fdd8af4ccb65c437f11926186471c434e543e218b2d7",
+      "first_loop": 612,
+      "first_tag": [
+        180,
+        1
+      ],
+      "first_six": [
+        [
+          180,
+          1
+        ],
+        [
+          181,
+          1
+        ],
+        [
+          182,
+          1
+        ],
+        [
+          183,
+          1
+        ],
+        [
+          184,
+          1
+        ],
+        [
+          185,
+          1
+        ]
+      ],
+      "previous_visible_high_water": 179,
+      "first_is_next_clean": true,
+      "first_wave_gen2_blockers": 36,
+      "prior_same_slot_type": null,
+      "first_death_loop": 1222,
+      "next_visible_birth_loop": 1225,
+      "next_visible_tag": [
+        180,
+        2
+      ],
+      "intermediate_unobserved_generations": 0
+    },
+    {
+      "build": 98348,
+      "sha256": "b1520f5a6950d83deb84356478d6f148ed4eff6939ca524c4a0b632082214c3f",
+      "first_loop": 612,
+      "first_tag": [
+        180,
+        1
+      ],
+      "first_six": [
+        [
+          180,
+          1
+        ],
+        [
+          181,
+          1
+        ],
+        [
+          182,
+          1
+        ],
+        [
+          183,
+          1
+        ],
+        [
+          184,
+          1
+        ],
+        [
+          185,
+          1
+        ]
+      ],
+      "previous_visible_high_water": 179,
+      "first_is_next_clean": true,
+      "first_wave_gen2_blockers": 36,
+      "prior_same_slot_type": null,
+      "first_death_loop": 1244,
+      "next_visible_birth_loop": 1349,
+      "next_visible_tag": [
+        180,
+        11
+      ],
+      "intermediate_unobserved_generations": 9
+    },
+    {
+      "build": 98348,
+      "sha256": "bc16af7f68496cddc4698f70b3853402a0f30aa37951aec3a6b555ed703879e8",
+      "first_loop": 612,
+      "first_tag": [
+        180,
+        1
+      ],
+      "first_six": [
+        [
+          180,
+          1
+        ],
+        [
+          181,
+          1
+        ],
+        [
+          182,
+          1
+        ],
+        [
+          183,
+          1
+        ],
+        [
+          184,
+          1
+        ],
+        [
+          185,
+          1
+        ]
+      ],
+      "previous_visible_high_water": 179,
+      "first_is_next_clean": true,
+      "first_wave_gen2_blockers": 36,
+      "prior_same_slot_type": null,
+      "first_death_loop": 1133,
+      "next_visible_birth_loop": 1577,
+      "next_visible_tag": [
+        180,
+        3
+      ],
+      "intermediate_unobserved_generations": 1
+    },
+    {
+      "build": 98348,
+      "sha256": "ce9c2b6160f5b6154abe8cbcecae982dc00c61910bee691627c3a57c8c99dc77",
+      "first_loop": 612,
+      "first_tag": [
+        180,
+        2
+      ],
+      "first_six": [
+        [
+          180,
+          2
+        ],
+        [
+          181,
+          1
+        ],
+        [
+          182,
+          1
+        ],
+        [
+          183,
+          1
+        ],
+        [
+          184,
+          1
+        ],
+        [
+          185,
+          1
+        ]
+      ],
+      "previous_visible_high_water": 179,
+      "first_is_next_clean": false,
+      "first_wave_gen2_blockers": 36,
+      "prior_same_slot_type": null,
+      "first_death_loop": 1125,
+      "next_visible_birth_loop": 1268,
+      "next_visible_tag": [
+        180,
+        5
+      ],
+      "intermediate_unobserved_generations": 2
+    },
+    {
+      "build": 41810,
+      "sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+      "first_loop": 691,
+      "first_tag": [
+        102,
+        2
+      ],
+      "first_six": [
+        [
+          102,
+          2
+        ],
+        [
+          143,
+          2
+        ],
+        [
+          148,
+          2
+        ],
+        [
+          107,
+          2
+        ],
+        [
+          135,
+          2
+        ],
+        [
+          116,
+          2
+        ]
+      ],
+      "previous_visible_high_water": 182,
+      "first_is_next_clean": false,
+      "first_wave_gen2_blockers": 42,
+      "prior_same_slot_type": "StormGameStartPathingBlocker",
+      "first_death_loop": 1175,
+      "next_visible_birth_loop": 1178,
+      "next_visible_tag": [
+        102,
+        3
+      ],
+      "intermediate_unobserved_generations": 0
+    },
+    {
+      "build": 98348,
+      "sha256": "eba0a8353d6fd4d19363267f7164b8a9d8a0dfd6f2974583f7403fc49760661c",
+      "first_loop": 612,
+      "first_tag": [
+        180,
+        1
+      ],
+      "first_six": [
+        [
+          180,
+          1
+        ],
+        [
+          181,
+          1
+        ],
+        [
+          182,
+          1
+        ],
+        [
+          183,
+          1
+        ],
+        [
+          184,
+          1
+        ],
+        [
+          185,
+          1
+        ]
+      ],
+      "previous_visible_high_water": 179,
+      "first_is_next_clean": true,
+      "first_wave_gen2_blockers": 36,
+      "prior_same_slot_type": null,
+      "first_death_loop": 1304,
+      "next_visible_birth_loop": 1575,
+      "next_visible_tag": [
+        180,
+        13
+      ],
+      "intermediate_unobserved_generations": 11
+    },
+    {
+      "build": 98348,
+      "sha256": "fc85db148697edec3488605f13591275d3b46b362009089584697249491df76c",
+      "first_loop": 612,
+      "first_tag": [
+        180,
+        1
+      ],
+      "first_six": [
+        [
+          180,
+          1
+        ],
+        [
+          181,
+          1
+        ],
+        [
+          182,
+          1
+        ],
+        [
+          183,
+          1
+        ],
+        [
+          184,
+          1
+        ],
+        [
+          185,
+          1
+        ]
+      ],
+      "previous_visible_high_water": 179,
+      "first_is_next_clean": true,
+      "first_wave_gen2_blockers": 36,
+      "prior_same_slot_type": null,
+      "first_death_loop": 1126,
+      "next_visible_birth_loop": 1577,
+      "next_visible_tag": [
+        180,
+        10
+      ],
+      "intermediate_unobserved_generations": 8
+    },
+    {
+      "build": 98785,
+      "sha256": "5cb124138d8570dc016bb7d40bd8b9b7735b3e9e1e1526b1c37969fba3491436",
+      "first_loop": 612,
+      "first_tag": [
+        184,
+        1
+      ],
+      "first_six": [
+        [
+          184,
+          1
+        ],
+        [
+          185,
+          1
+        ],
+        [
+          186,
+          1
+        ],
+        [
+          187,
+          1
+        ],
+        [
+          188,
+          1
+        ],
+        [
+          189,
+          1
+        ]
+      ],
+      "previous_visible_high_water": 183,
+      "first_is_next_clean": true,
+      "first_wave_gen2_blockers": 36,
+      "prior_same_slot_type": null,
+      "first_death_loop": 1126,
+      "next_visible_birth_loop": 1580,
+      "next_visible_tag": [
+        184,
+        3
+      ],
+      "intermediate_unobserved_generations": 1
+    },
+    {
+      "build": 98785,
+      "sha256": "43fcbbf825cfa696a3247895f0076dd86dfd0d0c5d0bdccea9966b043a0a4093",
+      "first_loop": 612,
+      "first_tag": [
+        180,
+        1
+      ],
+      "first_six": [
+        [
+          180,
+          1
+        ],
+        [
+          181,
+          1
+        ],
+        [
+          182,
+          1
+        ],
+        [
+          183,
+          1
+        ],
+        [
+          184,
+          1
+        ],
+        [
+          185,
+          1
+        ]
+      ],
+      "previous_visible_high_water": 179,
+      "first_is_next_clean": true,
+      "first_wave_gen2_blockers": 36,
+      "prior_same_slot_type": null,
+      "first_death_loop": 1153,
+      "next_visible_birth_loop": 1437,
+      "next_visible_tag": [
+        180,
+        18
+      ],
+      "intermediate_unobserved_generations": 16
+    },
+    {
+      "build": 98785,
+      "sha256": "52ce5ee255383b6d7c36919d2bc0cded5a6b0a785b8149aa4bcee7c3b03ee734",
+      "first_loop": 612,
+      "first_tag": [
+        181,
+        1
+      ],
+      "first_six": [
+        [
+          181,
+          1
+        ],
+        [
+          182,
+          1
+        ],
+        [
+          183,
+          1
+        ],
+        [
+          184,
+          1
+        ],
+        [
+          185,
+          1
+        ],
+        [
+          186,
+          1
+        ]
+      ],
+      "previous_visible_high_water": 180,
+      "first_is_next_clean": true,
+      "first_wave_gen2_blockers": 36,
+      "prior_same_slot_type": null,
+      "first_death_loop": 1150,
+      "next_visible_birth_loop": 1153,
+      "next_visible_tag": [
+        181,
+        2
+      ],
+      "intermediate_unobserved_generations": 0
+    },
+    {
+      "build": 98785,
+      "sha256": "9c4428f2fee3e1195a40001a52c77efde024220353e977b14c9064d5cff5c1aa",
+      "first_loop": 612,
+      "first_tag": [
+        180,
+        1
+      ],
+      "first_six": [
+        [
+          180,
+          1
+        ],
+        [
+          181,
+          1
+        ],
+        [
+          182,
+          1
+        ],
+        [
+          183,
+          1
+        ],
+        [
+          184,
+          1
+        ],
+        [
+          185,
+          1
+        ]
+      ],
+      "previous_visible_high_water": 179,
+      "first_is_next_clean": true,
+      "first_wave_gen2_blockers": 36,
+      "prior_same_slot_type": null,
+      "first_death_loop": 1154,
+      "next_visible_birth_loop": 1580,
+      "next_visible_tag": [
+        180,
+        4
+      ],
+      "intermediate_unobserved_generations": 2
+    }
+  ],
+  "masks": {
+    "nonnegative-prefix.value.private.bin": {
+      "bytes": 11,
+      "sha256": "19000a2c2dabf2d6f4a6f788da7bd902e76cdefc15777b339af6db5862c7ab7f"
+    },
+    "nonnegative-prefix.mask.private.bin": {
+      "bytes": 11,
+      "sha256": "71c85e95083a589be3ffa3c255494a5df9832df2dfe6acef49d341a58be39032"
+    },
+    "small-model.value.private.bin": {
+      "bytes": 45,
+      "sha256": "ae16bf7b29a1c715feaa5c7a37b68760ff0267e7c8895f81d74468138a30b30c"
+    },
+    "small-model.mask.private.bin": {
+      "bytes": 45,
+      "sha256": "52704ea402c1493976dfe1f23e466ef89c36274771779e2167894c71ab70d380"
+    },
+    "retained-prefix.value.private.bin": {
+      "bytes": 15,
+      "sha256": "3cb3c6dc29f9dc7a10995315a998987f9286b769c657d492d5a96948bba38508"
+    },
+    "retained-prefix.mask.private.bin": {
+      "bytes": 15,
+      "sha256": "24082d4cf3d40376830e35ac0ea72e04a5c27f74cf60cab7ca40a1bb99125ef8"
+    }
+  },
+  "verified_target_sync_records": 0,
+  "actual_target_simulation_verified": false
+}
