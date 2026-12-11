@@ -94,10 +94,10 @@ def map_binding(gate,nest,cocktail,mechanics,curve,stock_curve):
     return dict(maps=results,identical_inputs={k:digest(v) for k,v in parent_data.items()},mechanics_sha256=MECHANICS_SHA)
 
 
-def current_case(args):
+def current_case(args,build=CURRENT,additional_dragon_controls=()):
     path,h,size,stock,mechanics,stock_curve= args
     target=target_protocol()
-    game,_,_,map_id=read_case(path,h,size,CURRENT,target)
+    game,_,_,map_id=read_case(path,h,size,build,target)
     with closing(MPQArchive(path)) as arc:
         wire=arc.read_file("replay.tracker.events")
         slots=target.decode_replay_initdata(arc.read_file("replay.initData"))["m_syncLobbyState"]["m_lobbyState"]["m_slots"]
@@ -145,7 +145,7 @@ def current_case(args):
                  retirements_through_82=len(retired),ordinary_hero_predictions=len(pred),
                  ordinary_hero_predictions_matched=sum(row in observed for row in pred),
                  exact_ordinary_lives=dict(life_ok),different_ordinary_lives=dict(life_different))
-    if h==DRAGON:
+    if h==DRAGON or h in additional_dragon_controls:
         check(map_id==DRAGON_PACKAGE,"Native Dragon map differs")
         pinned(stock,2228175,DRAGON_PACKAGE)
         with closing(MPQArchive(stock)) as arc:
@@ -158,7 +158,7 @@ def current_case(args):
         by_player={p:(slot-1)//5+1 for p,slot in team_slots(path,target).items()}
         cycles=vehicle_cycles(tracker,(dragon["m_x"],dragon["m_y"]),by_player,end)
         check(cycles[0].tag==(dragon["m_unitTagIndex"],dragon["m_unitTagRecycle"]) and
-              cycles[0].activated is not None and not activation_owners(cycles,tracker,CURRENT)["different"],
+              cycles[0].activated is not None and not activation_owners(cycles,tracker,build)["different"],
               "Placed stock Dragon or ownership transition differs")
         details["stock_dragon_placement_births"]=exact
         details["stock_dragon_activations"]=sum(c.activated is not None for c in cycles)

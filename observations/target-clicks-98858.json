@@ -1,0 +1,69 @@
+{
+  "build": 98858,
+  "root": "38e51a5494abb1b49d61d36343cf9ec3",
+  "source_sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "map": {
+    "map_sha256": "3e76baaf8905017fc36a782a80fde8db620552d585ab0e2a0596cb9dd6ad489e",
+    "predicted_placements": 172,
+    "map_and_routine_hashes": {
+      "Objects": "5b1f268a147bc854a1d0321826f9e055f45aa690cb970f0e703c5e8cf01476a9",
+      "Regions": "38b9ffdede3a729297c22a3607f148b52d156391db3ff764ac939b231a672d59",
+      "MapInfo": "ce391782dbafe292da064b6c33963f43e99d479551d14a67bf1a4ade12953d1b",
+      "gt_HookupGlobalVariables_Func": "7efef7777731b5fbe549dfa0e7b2b6226d6b856a27e250f0540b7c0d7d523405",
+      "gt_HookupJungleCreepData_Func": "afda25473d9585d8ffacf6114ceeb355603da13a527428aa7a52acddd1d49f14",
+      "gt_InitializeMapMechanic_Func": "9abc245c2caf9cf30da8c88526db3451380523ca46bed2da7369f5fb2e598b0d",
+      "gt_HistoricalRespawnTimes_Func": "9b9ec2d5e7081fefa64940bf322be7c07318159eac4fc254f02080ffcdeef2fb"
+    },
+    "changed_unit_types": [
+      "TownMoonwellL2",
+      "TownMoonwellL3"
+    ]
+  },
+  "physical_evidence_sha256": "00d262b81b1e6c29a851f4ba999d10cc4fdec63aed5f0635bef9794498dafd03",
+  "source_clicks": 2756,
+  "source_candidates": 1702,
+  "projected_inputs": 1494,
+  "retained_by_unit": {
+    "DragonShireShrineSun": 6,
+    "HeroAnubarak": 309,
+    "HeroBarbarian": 102,
+    "HeroFaerieDragon": 218,
+    "HeroGreymane": 393,
+    "HeroKaelthas": 214,
+    "KingsCore": 12,
+    "TownCannonTowerL2": 55,
+    "TownCannonTowerL3": 29,
+    "TownCannonTowerL3Standalone": 12,
+    "TownGateL215BLUR": 1,
+    "TownGateL215BRUL": 16,
+    "TownGateL3BLURTLVisionBlocked": 5,
+    "TownMoonwellL2": 2,
+    "TownTownHallL2": 64,
+    "TownTownHallL3": 24,
+    "TownWallRadial14L3": 7,
+    "TownWallRadial15L3": 1,
+    "TownWallRadial17L3": 6,
+    "TownWallRadial18L2": 1,
+    "TownWallRadial5L2": 4,
+    "VehicleDragon": 13
+  },
+  "withheld_candidates_by_unit": {
+    "HeroNova": 50,
+    "HeroTyrande": 70,
+    "TownCannonTowerL2Standalone": 49,
+    "TownGateL3BRULTRVisionBlocked": 8,
+    "TownGateL3VerticalRightVisionBlocked": 19,
+    "TownWallRadial18L3": 1,
+    "TownWallRadial4L2": 11
+  },
+  "wire_bytes": 10529,
+  "wire_sha256": "24b7611fa725dba2ea66e3416b25dc4f88ed49e2cc37f7d836d3a611f377afb1",
+  "ledger_sha256": "bb87275aa957e93c7448ca30063980552185e803b0287b2b98541bb0b019bd89",
+  "source_cutoff": 19521,
+  "target_sync_verified": 0,
+  "conditional_assumptions": [
+    "TEN opening allocation",
+    "TEN player deaths and historically modeled respawn timing",
+    "TEN object lifetimes, ownership and first Dragon Knight activation"
+  ]
+}
