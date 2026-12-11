@@ -68,6 +68,8 @@ BRANCHES = {
                     (2383, "0146824e904d51103c9eda556c3480f7d6adb1263370de202c4743c51254598e")),
     "manager_closes": ((675, "1203338de45c6de5c4a3b7131a8808ad17fe3cc98bea11a1bf0f4f1fbe269026"),
                        (1509, "4269180f419d365dfe1ec823d7bece2020b3048f62a13982d14b34acb94385a4")),
+    "brightwing_support": ((1253, "525f3b4ac87ea0ec3518bccdd1e135c61d3c168c1eb50b72168fe8a9212e671a"),
+                          (698, "c0353fffc27eea7eb826e9d1182ded6a80049e518c7915de5968a5389c170521")),
 }
 
 
@@ -223,6 +225,7 @@ if __name__ == "__main__":
     cli.add_argument("--selections", type=Path, help="Primary-hero and first Dragon Knight selection deltas")
     cli.add_argument("--anub-orders", type=Path, help="Anub'arak Impale, Harden Carapace and Burrow Charge orders")
     cli.add_argument("--manager-closes", type=Path, help="State-zero closes from bounded command and point-update sequences")
+    cli.add_argument("--brightwing-support", type=Path, help="Brightwing's recorded Pixie Dust, Polymorph and Phase Shift attempts")
     args = cli.parse_args()
     report = generate(args.source, {k:getattr(args,k) for k in BRANCHES if getattr(args,k) is not None}, args.output)
     print(json.dumps({k:report[k] for k in ("projected","missing","first_gap","wire_sha256","accounting_sha256")}))
