@@ -1,0 +1,784 @@
+[
+  {
+    "sha256": "0a6580361c326ab91001e221d2ca1ce94ef36ed5d9136bcf8ec261c73bf183e2",
+    "build": 98858,
+    "counts": {
+      "explicit_updates": 191,
+      "any_prior_same_number": 191,
+      "any_future_same_number": 0,
+      "next_issue_same_number": 0,
+      "next_two_ascending/different": 164,
+      "next_two_ascending_matching_snapshot/different": 24
+    },
+    "later_shapes": {},
+    "manager_states_with_reuse": {},
+    "examples": {},
+    "offsets_of_intervening_issue_keys": {},
+    "previous_numbered_marker_delta": {}
+  },
+  {
+    "sha256": "111471de14fec653217a19f7e985324ff4948f4cfc249b440fd81bbcafb9f99f",
+    "build": 98858,
+    "counts": {
+      "explicit_updates": 102,
+      "any_prior_same_number": 102,
+      "any_future_same_number": 0,
+      "next_issue_same_number": 0,
+      "next_two_ascending/different": 94,
+      "next_two_ascending_matching_snapshot/different": 12
+    },
+    "later_shapes": {},
+    "manager_states_with_reuse": {},
+    "examples": {},
+    "offsets_of_intervening_issue_keys": {},
+    "previous_numbered_marker_delta": {}
+  },
+  {
+    "sha256": "23094c5a9e42b543758cef251aa732b3d718852c8c3270af1502bd891f162447",
+    "build": 98858,
+    "counts": {
+      "explicit_updates": 54,
+      "any_prior_same_number": 54,
+      "any_future_same_number": 0,
+      "next_issue_same_number": 0,
+      "next_two_ascending/different": 50,
+      "next_two_ascending_matching_snapshot/different": 3
+    },
+    "later_shapes": {},
+    "manager_states_with_reuse": {},
+    "examples": {},
+    "offsets_of_intervening_issue_keys": {},
+    "previous_numbered_marker_delta": {}
+  },
+  {
+    "sha256": "2fca3c78d0e459d4452e3fb1f41ff3fce22b9c1f8f113019389195ff171bf618",
+    "build": 41810,
+    "counts": {
+      "explicit_updates": 4681,
+      "any_prior_same_number": 0,
+      "any_future_same_number": 11,
+      "next_issue_same_number": 0,
+      "next_two_ascending/different": 2831,
+      "next_two_ascending_state_two/different": 2754,
+      "direct_previous_issue_plus_one/different": 4292,
+      "previous_issue_plus_count/match": 2476,
+      "direct_future_issue_minus_one/different": 4201,
+      "future_issue_minus_count/match": 2828,
+      "one_based_marker_rank/match": 36,
+      "prior_marker_high_water_plus_one/match": 3819,
+      "isolated_blind_gap/match": 2683,
+      "preceding_marker_plus_one/match": 3797,
+      "following_marker_minus_one/match": 3811,
+      "direct_previous_issue_plus_one/match": 389,
+      "direct_future_issue_minus_one/match": 444,
+      "one_based_marker_rank/different": 4645,
+      "single_missing_number/match": 570,
+      "previous_issue_plus_count/different": 2205,
+      "future_issue_minus_count/different": 1817,
+      "prior_marker_high_water_plus_one/different": 862,
+      "preceding_marker_plus_one/different": 884,
+      "following_marker_minus_one/different": 866,
+      "next_two_ascending_matching_snapshot/different": 462,
+      "next_two_ascending_state_two_matching_snapshot/different": 450,
+      "next_two_descending/match": 11,
+      "next_two_descending_matching_snapshot/match": 6,
+      "next_two_descending_state_two/match": 11,
+      "next_two_descending_state_two_matching_snapshot/match": 6,
+      "unique_future_same_number": 11,
+      "first_next_user_record_after_manager": 0,
+      "first_next_user_marker_after_manager": 0,
+      "future_issue_same_loop": 1,
+      "future_issue_same_snapshot": 6,
+      "future_issue_same_tag": 7,
+      "next_two_descending/different": 256,
+      "next_two_descending_state_two/different": 256,
+      "next_two_descending_matching_snapshot/different": 41,
+      "next_two_descending_state_two_matching_snapshot/different": 41
+    },
+    "later_shapes": {
+      "TargetPoint/implicit/0x100108": 4,
+      "TargetUnit/implicit/0x100108": 7
+    },
+    "manager_states_with_reuse": {
+      "2": 11
+    },
+    "examples": {
+      "TargetUnit/same_snapshot": {
+        "update": 18714,
+        "manager": 18715,
+        "order": 18730,
+        "loop_delta": 1,
+        "intervening_user_records": 1,
+        "source_frame_sha256": "7ca6dd809663fdc68c17bac12c42ea90194e51bf2e50fdf8fe7603ed1e1b66b7",
+        "later_frame_sha256": "6141ba999bf02c7382df3eac6186a04137b8e7ca6f7df2b98813633f6fa12be2"
+      },
+      "TargetPoint/different_snapshot": {
+        "update": 71499,
+        "manager": 71500,
+        "order": 71508,
+        "loop_delta": 4,
+        "intervening_user_records": 3,
+        "source_frame_sha256": "d7905c41c9d193802505965cf1436e79ee4f4dea2b489ec205de19b8506504d4",
+        "later_frame_sha256": "7d72d0ce0071823b493a4b61f6af6da0658d81d89a950457f48efd385ef2d6d1"
+      },
+      "TargetUnit/different_snapshot": {
+        "update": 29308,
+        "manager": 29309,
+        "order": 29320,
+        "loop_delta": 2,
+        "intervening_user_records": 2,
+        "source_frame_sha256": "4c0a7db311f02cb4bc81e58ac0471ca8694c253ef74dda67ea98f33d8e5c6172",
+        "later_frame_sha256": "ac61356bdf593baace7e4231f1956902a76f44fb677602f66f18acd59401f7e8"
+      }
+    },
+    "offsets_of_intervening_issue_keys": {
+      "1": 11
+    },
+    "previous_numbered_marker_delta": {
+      "1": 3797,
+      "2": 738,
+      "3": 101,
+      "5": 5,
+      "6": 4,
+      "4": 27,
+      "7": 3,
+      "8": 2,
+      "10": 1,
+      "28": 1,
+      "78": 1,
+      "14": 1
+    }
+  },
+  {
+    "sha256": "4420b31e760c5f7b84be9a13b3482cff782443b79e7cb1312e68947071b18430",
+    "build": 98858,
+    "counts": {
+      "explicit_updates": 174,
+      "any_prior_same_number": 174,
+      "any_future_same_number": 0,
+      "next_issue_same_number": 0,
+      "next_two_ascending/different": 153,
+      "next_two_ascending_matching_snapshot/different": 21
+    },
+    "later_shapes": {},
+    "manager_states_with_reuse": {},
+    "examples": {},
+    "offsets_of_intervening_issue_keys": {},
+    "previous_numbered_marker_delta": {}
+  },
+  {
+    "sha256": "4dc5914f8f6ee3d8a2d12617aeac7430e01932442c29ce49731bf94eddce4afd",
+    "build": 98858,
+    "counts": {
+      "explicit_updates": 217,
+      "any_prior_same_number": 217,
+      "any_future_same_number": 0,
+      "next_issue_same_number": 0,
+      "next_two_ascending/different": 187,
+      "next_two_ascending_matching_snapshot/different": 15
+    },
+    "later_shapes": {},
+    "manager_states_with_reuse": {},
+    "examples": {},
+    "offsets_of_intervening_issue_keys": {},
+    "previous_numbered_marker_delta": {}
+  },
+  {
+    "sha256": "7419ed4915d7e5212383239721923fa31be2bd9f9f5f2d8904642ed4a66017c5",
+    "build": 98858,
+    "counts": {
+      "explicit_updates": 121,
+      "any_prior_same_number": 121,
+      "any_future_same_number": 0,
+      "next_issue_same_number": 0,
+      "next_two_ascending/different": 98,
+      "next_two_ascending_matching_snapshot/different": 16
+    },
+    "later_shapes": {},
+    "manager_states_with_reuse": {},
+    "examples": {},
+    "offsets_of_intervening_issue_keys": {},
+    "previous_numbered_marker_delta": {}
+  },
+  {
+    "sha256": "7efa1c335816eebe802747ae4b16252ed22fcd8387b09d24b115b2917542b52a",
+    "build": 41810,
+    "counts": {
+      "explicit_updates": 5761,
+      "any_prior_same_number": 0,
+      "any_future_same_number": 31,
+      "next_issue_same_number": 0,
+      "direct_previous_issue_plus_one/different": 5240,
+      "previous_issue_plus_count/match": 4496,
+      "direct_future_issue_minus_one/different": 5155,
+      "future_issue_minus_count/match": 4545,
+      "one_based_marker_rank/match": 327,
+      "prior_marker_high_water_plus_one/match": 5485,
+      "isolated_blind_gap/match": 4604,
+      "single_missing_number/match": 699,
+      "preceding_marker_plus_one/match": 5448,
+      "following_marker_minus_one/match": 5417,
+      "direct_future_issue_minus_one/match": 582,
+      "direct_previous_issue_plus_one/match": 521,
+      "next_two_ascending/different": 3538,
+      "next_two_ascending_state_two/different": 3156,
+      "previous_issue_plus_count/different": 1265,
+      "one_based_marker_rank/different": 5434,
+      "prior_marker_high_water_plus_one/different": 276,
+      "preceding_marker_plus_one/different": 312,
+      "future_issue_minus_count/different": 1192,
+      "following_marker_minus_one/different": 342,
+      "next_two_ascending_matching_snapshot/different": 326,
+      "next_two_ascending_state_two_matching_snapshot/different": 256,
+      "next_two_descending/different": 68,
+      "next_two_descending_state_two/different": 68,
+      "next_two_descending_matching_snapshot/different": 39,
+      "next_two_descending_state_two_matching_snapshot/different": 39,
+      "next_two_descending/match": 30,
+      "next_two_descending_matching_snapshot/match": 20,
+      "next_two_descending_state_two/match": 30,
+      "next_two_descending_state_two_matching_snapshot/match": 20,
+      "unique_future_same_number": 31,
+      "first_next_user_record_after_manager": 0,
+      "first_next_user_marker_after_manager": 0,
+      "future_issue_same_loop": 1,
+      "future_issue_same_snapshot": 21,
+      "future_issue_same_tag": 28,
+      "next_two_ascending/match": 1,
+      "next_two_ascending_matching_snapshot/match": 1,
+      "next_two_ascending_state_two/match": 1,
+      "next_two_ascending_state_two_matching_snapshot/match": 1
+    },
+    "later_shapes": {
+      "TargetPoint/implicit/0x100108": 3,
+      "TargetUnit/implicit/0x100108": 28
+    },
+    "manager_states_with_reuse": {
+      "2": 31
+    },
+    "examples": {
+      "TargetUnit/same_snapshot": {
+        "update": 55711,
+        "manager": 55712,
+        "order": 55722,
+        "loop_delta": 2,
+        "intervening_user_records": 1,
+        "source_frame_sha256": "ee0f45413377f296c4314df35b2ba1153076ec5aa0aed6347f5c0fbd302d2c11",
+        "later_frame_sha256": "43665696ba16ad7f56c3bdd94b046e23641afe3657fe15e37fed7937d1fe6d1d"
+      },
+      "TargetPoint/different_snapshot": {
+        "update": 69783,
+        "manager": 69784,
+        "order": 69807,
+        "loop_delta": 3,
+        "intervening_user_records": 2,
+        "source_frame_sha256": "c44ad5f1bdd9768ded0e05d6d40bfa39bd30836b5d2ae292f9fe6575965a818d",
+        "later_frame_sha256": "8e30af55f134599ce3b07b8554101a37c39226d6d0d0e1726dbe540e2b27106b"
+      },
+      "TargetUnit/different_snapshot": {
+        "update": 46170,
+        "manager": 46171,
+        "order": 46189,
+        "loop_delta": 2,
+        "intervening_user_records": 2,
+        "source_frame_sha256": "9dae9d00eb1add2c05638ef4fbf065c299d07a76ce43afa35759502ac1bde70e",
+        "later_frame_sha256": "733078c521abb92c7d518709988e4e6145bf8e5251865311855e14856a1d6217"
+      }
+    },
+    "offsets_of_intervening_issue_keys": {
+      "1": 30,
+      "-1": 1
+    },
+    "previous_numbered_marker_delta": {
+      "1": 5448,
+      "5": 4,
+      "3": 28,
+      "2": 271,
+      "4": 6,
+      "9": 1,
+      "14": 1,
+      "10": 1
+    }
+  },
+  {
+    "sha256": "8c4fb83989b528ea3227f6c97758293d1f650e33caa3d38c6a2a84d27ab0850d",
+    "build": 41810,
+    "counts": {
+      "explicit_updates": 2797,
+      "any_prior_same_number": 0,
+      "any_future_same_number": 44,
+      "next_issue_same_number": 0,
+      "next_two_ascending/different": 1899,
+      "next_two_ascending_state_two/different": 1879,
+      "direct_previous_issue_plus_one/different": 2569,
+      "previous_issue_plus_count/match": 1494,
+      "direct_future_issue_minus_one/different": 2395,
+      "future_issue_minus_count/match": 1999,
+      "one_based_marker_rank/match": 62,
+      "prior_marker_high_water_plus_one/match": 2434,
+      "isolated_blind_gap/match": 1779,
+      "single_missing_number/match": 445,
+      "preceding_marker_plus_one/match": 2395,
+      "following_marker_minus_one/match": 2451,
+      "direct_future_issue_minus_one/match": 375,
+      "one_based_marker_rank/different": 2735,
+      "direct_previous_issue_plus_one/match": 228,
+      "future_issue_minus_count/different": 771,
+      "following_marker_minus_one/different": 344,
+      "previous_issue_plus_count/different": 1303,
+      "prior_marker_high_water_plus_one/different": 363,
+      "preceding_marker_plus_one/different": 402,
+      "next_two_ascending_matching_snapshot/different": 253,
+      "next_two_ascending_state_two_matching_snapshot/different": 253,
+      "next_two_descending/match": 44,
+      "next_two_descending_state_two/match": 44,
+      "unique_future_same_number": 44,
+      "first_next_user_record_after_manager": 0,
+      "first_next_user_marker_after_manager": 0,
+      "future_issue_same_loop": 1,
+      "future_issue_same_snapshot": 21,
+      "future_issue_same_tag": 33,
+      "next_two_descending/different": 201,
+      "next_two_descending_state_two/different": 201,
+      "next_two_descending_matching_snapshot/different": 31,
+      "next_two_descending_state_two_matching_snapshot/different": 31,
+      "next_two_descending_matching_snapshot/match": 21,
+      "next_two_descending_state_two_matching_snapshot/match": 21
+    },
+    "later_shapes": {
+      "TargetPoint/implicit/0x100108": 8,
+      "TargetUnit/implicit/0x100108": 36
+    },
+    "manager_states_with_reuse": {
+      "2": 44
+    },
+    "examples": {
+      "TargetPoint/different_snapshot": {
+        "update": 6337,
+        "manager": 6338,
+        "order": 6346,
+        "loop_delta": 1,
+        "intervening_user_records": 1,
+        "source_frame_sha256": "e5d7069d4f0d5f4431dd20e74b3a03c434c79f6e7e41cf6c4c8012bec0d719b7",
+        "later_frame_sha256": "a7726164ab6f2b5a9776b8e6cc8cb5d45874acb505619f0b12965f6db2ca1787"
+      },
+      "TargetUnit/different_snapshot": {
+        "update": 8794,
+        "manager": 8795,
+        "order": 8800,
+        "loop_delta": 1,
+        "intervening_user_records": 1,
+        "source_frame_sha256": "180e72d6d784a75f747a42a1b0a36049db0246dd9ffdd1aed94f26860500df62",
+        "later_frame_sha256": "6c5da2a2a643701dbbfb22342e7f298a96c9406899fff158f4827731247051de"
+      },
+      "TargetUnit/same_snapshot": {
+        "update": 29382,
+        "manager": 29383,
+        "order": 29389,
+        "loop_delta": 1,
+        "intervening_user_records": 2,
+        "source_frame_sha256": "5c85c609dde9eb8620399940eff0104f6b2aea747da7927ca221a07a6ec50a91",
+        "later_frame_sha256": "031fb111a26006bcc30f1b60361bf285b3a1b7140e42a7bc6e17018b97cee9e4"
+      }
+    },
+    "offsets_of_intervening_issue_keys": {
+      "1": 44
+    },
+    "previous_numbered_marker_delta": {
+      "1": 2395,
+      "2": 364,
+      "4": 2,
+      "3": 35,
+      "7": 1
+    }
+  },
+  {
+    "sha256": "98186e9a3511794a9b9ee2f1e85451ab160b7be1f5389a7672bdfdd4ded5c1b5",
+    "build": 98858,
+    "counts": {
+      "explicit_updates": 122,
+      "any_prior_same_number": 122,
+      "any_future_same_number": 0,
+      "next_issue_same_number": 0,
+      "next_two_ascending/different": 112,
+      "next_two_ascending_matching_snapshot/different": 25
+    },
+    "later_shapes": {},
+    "manager_states_with_reuse": {},
+    "examples": {},
+    "offsets_of_intervening_issue_keys": {},
+    "previous_numbered_marker_delta": {}
+  },
+  {
+    "sha256": "9fe40a6e9ce43228d1b3a3004c3a6a23dac5069f07bcfe2ceefdadc686e6105a",
+    "build": 41810,
+    "counts": {
+      "explicit_updates": 566,
+      "any_prior_same_number": 0,
+      "any_future_same_number": 6,
+      "next_issue_same_number": 0,
+      "next_two_ascending/different": 358,
+      "next_two_ascending_state_two/different": 347,
+      "direct_previous_issue_plus_one/different": 520,
+      "previous_issue_plus_count/match": 176,
+      "direct_future_issue_minus_one/different": 413,
+      "future_issue_minus_count/different": 287,
+      "one_based_marker_rank/match": 4,
+      "prior_marker_high_water_plus_one/match": 262,
+      "preceding_marker_plus_one/match": 246,
+      "following_marker_minus_one/match": 320,
+      "following_marker_minus_one/different": 246,
+      "future_issue_minus_count/match": 279,
+      "one_based_marker_rank/different": 562,
+      "isolated_blind_gap/match": 189,
+      "direct_future_issue_minus_one/match": 153,
+      "single_missing_number/match": 59,
+      "next_two_ascending_matching_snapshot/different": 93,
+      "next_two_ascending_state_two_matching_snapshot/different": 92,
+      "direct_previous_issue_plus_one/match": 46,
+      "previous_issue_plus_count/different": 390,
+      "prior_marker_high_water_plus_one/different": 304,
+      "preceding_marker_plus_one/different": 320,
+      "next_two_descending/match": 5,
+      "next_two_descending_state_two/match": 5,
+      "unique_future_same_number": 6,
+      "first_next_user_record_after_manager": 0,
+      "first_next_user_marker_after_manager": 0,
+      "future_issue_same_loop": 0,
+      "future_issue_same_snapshot": 3,
+      "future_issue_same_tag": 5,
+      "next_two_descending_matching_snapshot/match": 2,
+      "next_two_descending_state_two_matching_snapshot/match": 2,
+      "next_two_descending/different": 6,
+      "next_two_descending_state_two/different": 6,
+      "next_two_ascending/match": 1,
+      "next_two_ascending_matching_snapshot/match": 1,
+      "next_two_ascending_state_two/match": 1,
+      "next_two_ascending_state_two_matching_snapshot/match": 1
+    },
+    "later_shapes": {
+      "TargetPoint/implicit/0x100108": 1,
+      "TargetUnit/implicit/0x100108": 5
+    },
+    "manager_states_with_reuse": {
+      "2": 6
+    },
+    "examples": {
+      "TargetPoint/different_snapshot": {
+        "update": 1253,
+        "manager": 1254,
+        "order": 1257,
+        "loop_delta": 2,
+        "intervening_user_records": 2,
+        "source_frame_sha256": "6001264a4f11262d40a9cf3d21ea840af22763cf65580631d63f7b4a3ec60129",
+        "later_frame_sha256": "6f69315b70c728bcd8a30f2e358e9b8ca995d8da76f33ee2625178643004c077"
+      },
+      "TargetUnit/same_snapshot": {
+        "update": 2284,
+        "manager": 2285,
+        "order": 2288,
+        "loop_delta": 2,
+        "intervening_user_records": 2,
+        "source_frame_sha256": "2d771f6909251135d28f4ebfef872add15338e9a01cd1f29091909a30d83c286",
+        "later_frame_sha256": "76e61d67c82d845fcac6bddf04789d9b29f6c1ea5815923c6046efc5a1a9b285"
+      },
+      "TargetUnit/different_snapshot": {
+        "update": 2497,
+        "manager": 2498,
+        "order": 2503,
+        "loop_delta": 2,
+        "intervening_user_records": 2,
+        "source_frame_sha256": "4bb85d4f42e62932c7615930f6543a12da034b62219c09617669f28b210401af",
+        "later_frame_sha256": "751129132f16cad77a0573f18f382941ba41f94420b7f6c98a6fc4a456119564"
+      }
+    },
+    "offsets_of_intervening_issue_keys": {
+      "1": 5,
+      "-1": 1
+    },
+    "previous_numbered_marker_delta": {
+      "1": 246,
+      "2": 288,
+      "3": 26,
+      "5": 2,
+      "4": 2,
+      "6": 2
+    }
+  },
+  {
+    "sha256": "a5a1ea962634a363637ca4188646f4f749a548221b20b337e68abdea536eba2c",
+    "build": 98858,
+    "counts": {
+      "explicit_updates": 90,
+      "any_prior_same_number": 90,
+      "any_future_same_number": 0,
+      "next_issue_same_number": 0,
+      "next_two_ascending/different": 83,
+      "next_two_ascending_matching_snapshot/different": 11
+    },
+    "later_shapes": {},
+    "manager_states_with_reuse": {},
+    "examples": {},
+    "offsets_of_intervening_issue_keys": {},
+    "previous_numbered_marker_delta": {}
+  },
+  {
+    "sha256": "a89abbacc66e7e3af95b221e0c728c8270a22b2ed93cba7e1675ae86c5a4f621",
+    "build": 98858,
+    "counts": {
+      "explicit_updates": 70,
+      "any_prior_same_number": 70,
+      "any_future_same_number": 0,
+      "next_issue_same_number": 0,
+      "next_two_ascending/different": 61,
+      "next_two_ascending_matching_snapshot/different": 7
+    },
+    "later_shapes": {},
+    "manager_states_with_reuse": {},
+    "examples": {},
+    "offsets_of_intervening_issue_keys": {},
+    "previous_numbered_marker_delta": {}
+  },
+  {
+    "sha256": "ba284ffc26a961d55723e67302a040b04c8d776bc81de4639538a58e64edfb36",
+    "build": 98858,
+    "counts": {
+      "explicit_updates": 68,
+      "any_prior_same_number": 68,
+      "any_future_same_number": 0,
+      "next_issue_same_number": 0,
+      "next_two_ascending/different": 64,
+      "next_two_ascending_matching_snapshot/different": 12
+    },
+    "later_shapes": {},
+    "manager_states_with_reuse": {},
+    "examples": {},
+    "offsets_of_intervening_issue_keys": {},
+    "previous_numbered_marker_delta": {}
+  },
+  {
+    "sha256": "cf8c4408bdbb199efc8d9e9a7c2275d102af6c1bc5e5f938a7e2e5a689e923e0",
+    "build": 98858,
+    "counts": {
+      "explicit_updates": 118,
+      "any_prior_same_number": 118,
+      "any_future_same_number": 0,
+      "next_issue_same_number": 0,
+      "next_two_ascending/different": 102,
+      "next_two_ascending_matching_snapshot/different": 17
+    },
+    "later_shapes": {},
+    "manager_states_with_reuse": {},
+    "examples": {},
+    "offsets_of_intervening_issue_keys": {},
+    "previous_numbered_marker_delta": {}
+  },
+  {
+    "sha256": "d7f881b8a8970faa9db1564af454470bf960e08a0f5739c32b4e6c19722b743c",
+    "build": 98858,
+    "counts": {
+      "explicit_updates": 90,
+      "any_prior_same_number": 90,
+      "any_future_same_number": 0,
+      "next_issue_same_number": 0,
+      "next_two_ascending/different": 83,
+      "next_two_ascending_matching_snapshot/different": 12
+    },
+    "later_shapes": {},
+    "manager_states_with_reuse": {},
+    "examples": {},
+    "offsets_of_intervening_issue_keys": {},
+    "previous_numbered_marker_delta": {}
+  },
+  {
+    "sha256": "d8e531923e8e9c91773085c1dcda6ef404a81503a21ce1d41032d591b3ab942e",
+    "build": 98858,
+    "counts": {
+      "explicit_updates": 191,
+      "any_prior_same_number": 191,
+      "any_future_same_number": 0,
+      "next_issue_same_number": 0,
+      "next_two_ascending/different": 171,
+      "next_two_ascending_matching_snapshot/different": 32
+    },
+    "later_shapes": {},
+    "manager_states_with_reuse": {},
+    "examples": {},
+    "offsets_of_intervening_issue_keys": {},
+    "previous_numbered_marker_delta": {}
+  },
+  {
+    "sha256": "dab7290da3e39a7e74b8ff5a356ddcaba81b7f77863911afb440a9b909a9489e",
+    "build": 98858,
+    "counts": {
+      "explicit_updates": 154,
+      "any_prior_same_number": 154,
+      "any_future_same_number": 0,
+      "next_issue_same_number": 0,
+      "next_two_ascending/different": 139,
+      "next_two_ascending_matching_snapshot/different": 12
+    },
+    "later_shapes": {},
+    "manager_states_with_reuse": {},
+    "examples": {},
+    "offsets_of_intervening_issue_keys": {},
+    "previous_numbered_marker_delta": {}
+  },
+  {
+    "sha256": "dc3d6545812d8566745026d8e4fa8474d20d77b2c6735afdcd2fa1a7d92fffb4",
+    "build": 98858,
+    "counts": {
+      "explicit_updates": 172,
+      "any_prior_same_number": 172,
+      "any_future_same_number": 0,
+      "next_issue_same_number": 0,
+      "next_two_ascending/different": 148,
+      "next_two_ascending_matching_snapshot/different": 19
+    },
+    "later_shapes": {},
+    "manager_states_with_reuse": {},
+    "examples": {},
+    "offsets_of_intervening_issue_keys": {},
+    "previous_numbered_marker_delta": {}
+  },
+  {
+    "sha256": "e0e0a0294059514fbc56f59a1fc3355c5354c1569e151619bd65f50707dc013a",
+    "build": 98858,
+    "counts": {
+      "explicit_updates": 133,
+      "any_prior_same_number": 133,
+      "any_future_same_number": 0,
+      "next_issue_same_number": 0,
+      "next_two_ascending/different": 119,
+      "next_two_ascending_matching_snapshot/different": 10
+    },
+    "later_shapes": {},
+    "manager_states_with_reuse": {},
+    "examples": {},
+    "offsets_of_intervening_issue_keys": {},
+    "previous_numbered_marker_delta": {}
+  },
+  {
+    "sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+    "build": 41810,
+    "counts": {
+      "explicit_updates": 4579,
+      "any_prior_same_number": 0,
+      "any_future_same_number": 26,
+      "next_issue_same_number": 0,
+      "next_two_ascending/different": 2840,
+      "next_two_ascending_state_two/different": 2581,
+      "direct_previous_issue_plus_one/match": 596,
+      "previous_issue_plus_count/match": 2812,
+      "direct_future_issue_minus_one/different": 3968,
+      "future_issue_minus_count/match": 2708,
+      "one_based_marker_rank/match": 22,
+      "prior_marker_high_water_plus_one/match": 3904,
+      "isolated_blind_gap/match": 2553,
+      "preceding_marker_plus_one/match": 3871,
+      "following_marker_minus_one/match": 3818,
+      "direct_previous_issue_plus_one/different": 3983,
+      "direct_future_issue_minus_one/match": 606,
+      "single_missing_number/match": 511,
+      "previous_issue_plus_count/different": 1767,
+      "one_based_marker_rank/different": 4557,
+      "prior_marker_high_water_plus_one/different": 675,
+      "preceding_marker_plus_one/different": 708,
+      "future_issue_minus_count/different": 1866,
+      "following_marker_minus_one/different": 761,
+      "next_two_ascending_matching_snapshot/different": 401,
+      "next_two_ascending_state_two_matching_snapshot/different": 371,
+      "next_two_descending/match": 25,
+      "next_two_descending_state_two/match": 25,
+      "unique_future_same_number": 26,
+      "first_next_user_record_after_manager": 0,
+      "first_next_user_marker_after_manager": 0,
+      "future_issue_same_loop": 1,
+      "future_issue_same_snapshot": 12,
+      "future_issue_same_tag": 21,
+      "future_issue_in_projection": 4,
+      "projected_future_issue_same_snapshot": 1,
+      "next_two_descending_matching_snapshot/match": 12,
+      "next_two_descending_state_two_matching_snapshot/match": 12,
+      "next_two_descending/different": 115,
+      "next_two_descending_state_two/different": 114,
+      "next_two_descending_matching_snapshot/different": 16,
+      "next_two_descending_state_two_matching_snapshot/different": 16,
+      "next_two_ascending/match": 1,
+      "next_two_ascending_state_two/match": 1
+    },
+    "later_shapes": {
+      "TargetPoint/implicit/0x100108": 2,
+      "TargetUnit/implicit/0x100108": 24
+    },
+    "manager_states_with_reuse": {
+      "2": 26
+    },
+    "examples": {
+      "TargetUnit/different_snapshot": {
+        "update": 12877,
+        "manager": 12878,
+        "order": 12897,
+        "loop_delta": 2,
+        "intervening_user_records": 2,
+        "source_frame_sha256": "e6661f80cfa10df397f83a256530ed690568e9b01fb0350f8803b64f94abf25a",
+        "later_frame_sha256": "f1a9405c9ba6dc5c740a30806042ae908225fdaa7aa4d29e71e5d9da66cc4542"
+      },
+      "TargetUnit/same_snapshot": {
+        "update": 14906,
+        "manager": 14907,
+        "order": 14913,
+        "loop_delta": 2,
+        "intervening_user_records": 1,
+        "source_frame_sha256": "006c883d099b69d5c586e87491d4e0a7a5332b4c29c83d34378a487dbe47d5bf",
+        "later_frame_sha256": "85e7bbbb5019bae3791e85b061cd90a3199e272756241d882f8235c397faa53a"
+      },
+      "TargetPoint/different_snapshot": {
+        "update": 17686,
+        "manager": 17687,
+        "order": 17728,
+        "loop_delta": 5,
+        "intervening_user_records": 6,
+        "source_frame_sha256": "5863d62129987f7a22d9a2b54dd1a5af57ff42f3939a6f1d6f6fa23bfc24216a",
+        "later_frame_sha256": "fcb435c1ff9732fa91a44f522a45ff3763a7b63d27e1b91b694648728a626d09"
+      }
+    },
+    "offsets_of_intervening_issue_keys": {
+      "1": 25,
+      "-1": 1
+    },
+    "previous_numbered_marker_delta": {
+      "1": 3871,
+      "2": 535,
+      "4": 37,
+      "12": 1,
+      "3": 98,
+      "7": 4,
+      "6": 8,
+      "5": 14,
+      "15": 1,
+      "11": 3,
+      "9": 4,
+      "18": 1,
+      "13": 1,
+      "8": 1
+    }
+  },
+  {
+    "sha256": "efae33cc2b3e66afc3cff542c37613a80b6e6380a9a8ba5f19ca137c5a8e3892",
+    "build": 98858,
+    "counts": {
+      "explicit_updates": 157,
+      "any_prior_same_number": 157,
+      "any_future_same_number": 0,
+      "next_issue_same_number": 0,
+      "next_two_ascending/different": 137,
+      "next_two_ascending_matching_snapshot/different": 24
+    },
+    "later_shapes": {},
+    "manager_states_with_reuse": {},
+    "examples": {},
+    "offsets_of_intervening_issue_keys": {},
+    "previous_numbered_marker_delta": {}
+  }
+]

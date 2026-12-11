@@ -1,0 +1,17 @@
+# Future orders using a recorded unit-update number
+
+Only 26 of TEN's 4,579 explicitly numbered unit updates share a number with a future order from the same user. The next order always has a different number. All 26 updates have an intervening state-two manager at the same loop. Twenty-four future orders target units, two target points, and all are implicit orders with source flags `0x100108`. Twenty-one preserve the target tag and twelve preserve the complete snapshot. Four of the 26 future orders already occur in the 21,338-input projection. Only one of those four carries an identical historical snapshot. [Full-match comparison](../observations/future-unit-sequences-98858.json)
+
+The four independent 41810 recordings have 92 future reuses among 13,805 explicitly numbered unit updates. None of those 92 reuses is the next order. The seventeen 98858 recordings contain 2,224 explicitly numbered unit updates. All 2,224 refer to an earlier order and none shares its number with a future order. An earlier historical update and a later historical order can therefore provide evidence for repeated target fields in 41810. A target-format update still requires the live command object at the time of the update. [Command-object lookup](COMMAND_MANAGER_LOOKUP.md)
+
+In all 26 TEN reuses, the matching order was the second later order from that user. The intervening order used the update's number plus one in 25 cases and minus one in one case. The four historical controls reproduced the same one-intervening-order arrangement in all 92 reuses, with 90 increases and two decreases.
+
+The reverse prediction is ambiguous. For a state-two update followed eventually by two orders with successive descending numbers, guessing the second order's key gives 25 matches and 114 wrong values in TEN. Requiring that the second order carries the identical complete target snapshot still gives twelve matches and sixteen wrong values. The equivalent check in the other 41810 recordings gives 49 matches and 111 wrong values. No contemporary update reused a future order's number; even requiring an identical snapshot and ascending consecutive orders gives zero successes in 272 current examples.
+
+An independent blind check masks the numbers on *all* same-loop unit-update/manager pairs in the match. The remaining numbered operations are orders and managers in states one or two outside those pairs. Consider a run of masked pairs bounded on both sides by independent numbered operations. If the increase between the bounding numbers equals the number of intervening steps, successive integers predict the hidden numbers. This reproduced 2,553 TEN numbers across qualifying runs and 9,255 more in the four historical controls. There were zero mismatches. Assuming the previous observed high-water mark plus one for every TEN update produced 675 mistakes. The blind check recovers the historical numeric field for qualifying rows. It supplies no contemporary command object.
+
+One original counterexample occurs at source ordinal 17,686. The same number reappears five loops and six intervening same-user command-related events later. That order targets a point, while the initial update targets a unit. The original source frames and the 26 future order frames were re-encoded and checked against the replay bytes. No reconstructed input stream changes in this analysis.
+
+```text
+python future_unit_sequences_98858.py INTERVAL_RECEIPT TEN_ORIGINAL PARENT_21338_LEDGER REF1 ... REF17 --history OLD1 OLD2 OLD3 OLD4 --out future-unit-sequences-98858.json
+```
