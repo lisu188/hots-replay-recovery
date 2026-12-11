@@ -1,0 +1,146 @@
+"""Merge source-ordinal streams and account for every original TEN game event."""
+import argparse
+from collections import Counter
+import json
+from pathlib import Path
+from tempfile import TemporaryDirectory
+
+from first_sync_game import game
+from literal_inputs_98785 import SOURCE, SOURCE_GAME_SHA256, check, digest, native_row, named_encode, native_encode, pinned
+from native_game_events import iter_game_events
+from opening_birth_wire import target_protocol
+from well_resources_98785 import WELLS
+
+BUILD = 98858
+ROOT = "38e51a5494abb1b49d61d36343cf9ec3"
+BRANCHES = {
+    "point": ((167150, "9999d38bc814c30cae907b2782eda0747e083f9300ecc75e46040c14acc5ec31"),
+              (311544, "67a9874dfbe6a410020f7ee74b8e22a8175450a43c95c24dc84b823672bfe8ab")),
+    "phoenix": ((192, "e158d356c6d273d2bd47f3869c2ef2e4b16aad3588ab3b0777c7f5eb4add3f6a"),
+                (134, "fcd6737e172dc6375ddc0119a6a670efc003bcc58931f2391ff8b0658a39f549")),
+}
+
+
+def fields(row):
+    return {k:v for k,v in row.items() if not k.startswith("_")}
+
+
+def field_delta(a, b, path=""):
+    if isinstance(a, dict) and isinstance(b, dict):
+        for key in sorted(a.keys() | b.keys()):
+            where = path+"."+key if path else key
+            if key not in a:
+                yield [where, "added", b[key]]
+            elif key not in b:
+                yield [where, "removed", a[key]]
+            else:
+                yield from field_delta(a[key], b[key], where)
+    elif isinstance(a, list) and isinstance(b, list) and len(a) == len(b):
+        for index, (left,right) in enumerate(zip(a,b)):
+            yield from field_delta(left,right,f"{path}[{index}]")
+    elif a != b:
+        yield [path, "changed", a, b]
+
+
+def encode_bytes(value):
+    if isinstance(value, bytes):
+        return {"hex":value.hex()}
+    raise TypeError(type(value).__name__)
+
+
+def read_branch(name, directory, protocol):
+    wire_pin, ledger_pin = BRANCHES[name]
+    raw = pinned(directory/"game-inputs.private.bin", *wire_pin)
+    ledger = json.loads(pinned(directory/"ordinals.private.json", *ledger_pin))
+    rows = {}
+    previous = 0
+    for (ordinal, tick, kind), row, frame in zip(ledger, protocol.decode_replay_game_events(raw),
+                                               iter_game_events(raw), strict=True):
+        check(ordinal not in rows and (tick,kind) == (row["_gameloop"],row["_eventid"]) and
+              frame.event == native_row(row, previous, protocol), "Branch data and ledger differ")
+        previous = tick
+        rows[ordinal] = {k:v for k,v in row.items() if k != "_bits"}
+    check(list(rows) == sorted(rows), "Disordered branch")
+    return rows
+
+
+def generate(source, branches, output):
+    check(not output.exists() and set(branches) == set(BRANCHES), "Fresh output and complete branches required")
+    source_codec, raw = game(source, SOURCE, 41810)
+    check(digest(raw) == SOURCE_GAME_SHA256, "Different TEN game member")
+    target = target_protocol()
+    rows, proven = {}, {}
+    for name, directory in branches.items():
+        for ordinal, row in read_branch(name, directory, target).items():
+            check(rows.setdefault(ordinal, row) == row, "Sources disagree on an overlapping input")
+            proven.setdefault(ordinal, []).append(name)
+    order = sorted(rows)
+    wire = named_encode([rows[i] for i in order], target)
+    target_rows = target.decode_replay_game_events(wire)
+    target_frames = iter_game_events(wire)
+    ledger = []
+    emitted, missing, changes = Counter(), Counter(), Counter()
+    first_gap = None
+    source_count = previous = offset = original_end = 0
+    with TemporaryDirectory(dir=output.parent) as tmp:
+        stage = Path(tmp)/"checkpoint"
+        stage.mkdir()
+        with (stage/"source-accounting.private.jsonl").open("wb") as stream:
+            for ordinal, old in enumerate(source_codec.decode_replay_game_events(raw)):
+                source_count += 1
+                size, tail = divmod(old["_bits"], 8)
+                check(size and not tail, "Invalid source frame")
+                original_end += size
+                tick, uid, kind = old["_gameloop"], old["_userid"]["m_userId"], old["_eventid"]
+                entry = [ordinal, tick, uid, kind]
+                if ordinal in rows:
+                    row, frame = next(target_rows), next(target_frames)
+                    check(rows[ordinal] == {k:v for k,v in row.items() if k != "_bits"} and
+                          (row["_gameloop"],row["_userid"]["m_userId"],row["_eventid"],row["_event"]) ==
+                          (tick,uid,kind,old["_event"]), "Source or target identity differs")
+                    native = native_row(row, previous, target)
+                    size, tail = divmod(row["_bits"], 8)
+                    check(not tail and native == frame.event and
+                          native_encode([native]) == wire[offset:offset+size], "Different physical target frame")
+                    delta = list(field_delta(fields(old), fields(row)))
+                    for diff in delta:
+                        changes[f"{kind} {diff[0]} {diff[1]}"] += 1
+                    entry.extend([proven[ordinal], delta])
+                    emitted[kind] += 1
+                    previous, offset = tick, offset+size
+                    ledger.append([ordinal,tick,kind])
+                else:
+                    if first_gap is None:
+                        first_gap = dict(ordinal=ordinal, loop=tick, kind=kind, prefix_bytes=offset)
+                    missing[kind] += 1
+                    entry.append(None)
+                stream.write((json.dumps(entry, separators=(",", ":"), default=encode_bytes)+"\n").encode())
+        check(source_count == 104257 and original_end == len(raw) and len(ledger) == len(rows) and
+              offset == len(wire) and next(target_rows,None) is None and next(target_frames,None) is None,
+              "Incomplete accounting")
+        ledger_raw = json.dumps(ledger, separators=(",", ":")).encode()
+        (stage/"ordinals.private.json").write_bytes(ledger_raw)
+        (stage/"game-inputs.private.bin").write_bytes(wire)
+        audit = (stage/"source-accounting.private.jsonl").read_bytes()
+        summary = dict(build=BUILD, root=ROOT, source_sha256=SOURCE, source_game_sha256=digest(raw),
+                       map_sha256=WELLS, branches={k:BRANCHES[k] for k in sorted(branches)},
+                       source_inputs=source_count, projected=len(ledger), missing=sum(missing.values()),
+                       emitted_by_kind=dict(sorted(emitted.items())), missing_by_kind=dict(sorted(missing.items())),
+                       field_changes=dict(sorted(changes.items())), first_gap=first_gap,
+                       wire_bytes=len(wire), wire_sha256=digest(wire), ledger_sha256=digest(ledger_raw),
+                       accounting_bytes=len(audit), accounting_sha256=digest(audit),
+                       native_playback_verified=False, target_sync_records_verified=0)
+        (stage/"receipt.json").write_text(json.dumps(summary, indent=2)+"\n", encoding="utf-8")
+        stage.rename(output)
+    return summary
+
+
+if __name__ == "__main__":
+    cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("source", type=Path)
+    for name in BRANCHES:
+        cli.add_argument(name, type=Path)
+    cli.add_argument("output", type=Path)
+    args = cli.parse_args()
+    report = generate(args.source, {k:getattr(args,k) for k in BRANCHES}, args.output)
+    print(json.dumps({k:report[k] for k in ("projected","missing","first_gap","wire_sha256","accounting_sha256")}))

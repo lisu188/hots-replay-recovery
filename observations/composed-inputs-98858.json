@@ -1,0 +1,84 @@
+{
+  "build": 98858,
+  "root": "38e51a5494abb1b49d61d36343cf9ec3",
+  "source_sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "source_game_sha256": "ea69dd77edd02f3ed2c42a2def1faab6dc4d0eb46da291c44f76bfb49a65eed6",
+  "map_sha256": "3e76baaf8905017fc36a782a80fde8db620552d585ab0e2a0596cb9dd6ad489e",
+  "branches": {
+    "phoenix": [
+      [
+        192,
+        "e158d356c6d273d2bd47f3869c2ef2e4b16aad3588ab3b0777c7f5eb4add3f6a"
+      ],
+      [
+        134,
+        "fcd6737e172dc6375ddc0119a6a670efc003bcc58931f2391ff8b0658a39f549"
+      ]
+    ],
+    "point": [
+      [
+        167150,
+        "9999d38bc814c30cae907b2782eda0747e083f9300ecc75e46040c14acc5ec31"
+      ],
+      [
+        311544,
+        "67a9874dfbe6a410020f7ee74b8e22a8175450a43c95c24dc84b823672bfe8ab"
+      ]
+    ]
+  },
+  "source_inputs": 104257,
+  "projected": 18952,
+  "missing": 85305,
+  "emitted_by_kind": {
+    "5": 2,
+    "7": 10,
+    "27": 1256,
+    "28": 4,
+    "32": 2,
+    "49": 17593,
+    "56": 10,
+    "101": 2,
+    "103": 9,
+    "104": 64
+  },
+  "missing_by_kind": {
+    "27": 3302,
+    "28": 154,
+    "36": 81,
+    "39": 2756,
+    "46": 998,
+    "47": 51,
+    "48": 181,
+    "55": 313,
+    "64": 46,
+    "98": 121,
+    "103": 33537,
+    "104": 32844,
+    "105": 10851,
+    "110": 70
+  },
+  "field_changes": {
+    "103 m_sequence changed": 9,
+    "104 m_sequence changed": 64,
+    "27 m_abil.m_abilLink changed": 8,
+    "27 m_cmdFlags changed": 1249,
+    "27 m_vector added": 1256,
+    "28 m_delta.m_addSubgroups[0].m_unitLink changed": 4,
+    "28 m_delta.m_addUnitTags[0] changed": 4,
+    "7 m_baseBuildNum changed": 10,
+    "7 m_buildNum changed": 10
+  },
+  "first_gap": {
+    "ordinal": 33,
+    "loop": 68,
+    "kind": 46,
+    "prefix_bytes": 701
+  },
+  "wire_bytes": 167334,
+  "wire_sha256": "9b1e018ac761278f4690883407e317fc4eed7a89b14a3bc63c584eca7bbf958e",
+  "ledger_sha256": "d794205183ccd08fdb1c97e86b48c869c53ce6935b407b42cc4dcd6d115b2714",
+  "accounting_bytes": 2746974,
+  "accounting_sha256": "1e515b903c60b499a0f80428aa8610aa7d46f227f97461abd9b99945bb1957da",
+  "native_playback_verified": false,
+  "target_sync_records_verified": 0
+}
