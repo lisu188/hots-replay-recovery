@@ -14,6 +14,10 @@ from well_resources_98785 import WELLS
 BUILD = 98858
 ROOT = "38e51a5494abb1b49d61d36343cf9ec3"
 BRANCHES = {
+    "gate_wall_clicks": ((278, "e9a26f47c70b8532dbc919713eecba334b69ddc7e6f5f0b4f8db3af194af5950"),
+                         (666, "00eb602211c8e6676caa0b874b7a88651315e24af22d022704317459791b683a")),
+    "greymane_units": ((876, "3ef90aa4dd43f7e8b52f9ee1fed0a7b06c708f72ae1afb5c33dab08951b3cba8"),
+                       (431, "8662bb53801c7fdec6eea55ed469981a7eeced61af03740d5ab86f519f54c764")),
     "point": ((167150, "9999d38bc814c30cae907b2782eda0747e083f9300ecc75e46040c14acc5ec31"),
               (311544, "67a9874dfbe6a410020f7ee74b8e22a8175450a43c95c24dc84b823672bfe8ab")),
     "phoenix": ((192, "e158d356c6d273d2bd47f3869c2ef2e4b16aad3588ab3b0777c7f5eb4add3f6a"),
@@ -226,6 +230,8 @@ if __name__ == "__main__":
     cli.add_argument("--anub-orders", type=Path, help="Anub'arak Impale, Harden Carapace and Burrow Charge orders")
     cli.add_argument("--manager-closes", type=Path, help="State-zero closes from bounded command and point-update sequences")
     cli.add_argument("--brightwing-support", type=Path, help="Brightwing's recorded Pixie Dust, Polymorph and Phase Shift attempts")
+    cli.add_argument("--gate-wall-clicks", type=Path, help="Recorded clicks on four Dragon Shire gate and wall types")
+    cli.add_argument("--greymane-units", type=Path, help="Darkflight and Go for the Throat attempts with unit snapshots")
     args = cli.parse_args()
     report = generate(args.source, {k:getattr(args,k) for k in BRANCHES if getattr(args,k) is not None}, args.output)
     print(json.dumps({k:report[k] for k in ("projected","missing","first_gap","wire_sha256","accounting_sha256")}))

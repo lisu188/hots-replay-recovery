@@ -19,7 +19,7 @@ def digest(raw):
 def seal(projection, original, message_dir, message_receipt, tracker, tracker_receipt, wells,
          setup, opening, output, talent_awards=None, talent_receipt=None, lobby_projection=None,
          dialog_projection=None, loadout_projection=None, match_objectives=None, match_scores=None,
-         match_end_score=None):
+         match_end_score=None, terminal_players=None, input_life_windows=None):
     if output.exists():
         raise ValueError("Choose a fresh backup name")
     paths = {}
@@ -138,6 +138,24 @@ def seal(projection, original, message_dir, message_receipt, tracker, tracker_re
         if (dispatch["original"], dispatch["root"], dispatch["build"]) != (
                 receipt["source_sha256"], receipt["root"], receipt["build"]):
             raise ValueError("Terminal score timing belongs to a different match or target")
+    if terminal_players is not None:
+        terminal = json.loads(add("tracker/terminal/receipt.json", terminal_players/"receipt.json",
+                                  "e11388be575a9588886366cd64dc216bdb8f311df7c66a65b8b662e4e8c8fa0f"))
+        if (terminal["original"],terminal["root"],terminal["build"]) != (
+                receipt["source_sha256"],receipt["root"],receipt["build"]):
+            raise ValueError("Terminal player statistics belong to a different match or target")
+        for file, member in (("terminal.private.bin","sparse.bin"), ("wire-index.private.json","wire-index.json"),
+                             ("partial-talents.private.json","partial-talents.json"),
+                             ("time-spent-dead-score.private.json","time-spent-dead-score.json")):
+            add("tracker/terminal/"+member,terminal_players/file,terminal["files"][file]["sha256"])
+    if input_life_windows is not None:
+        from input_revive_windows_98858 import inspect as verify_windows
+        with TemporaryDirectory(dir=output.parent) as tmp:
+            rebuilt=Path(tmp)/"verified"
+            life=verify_windows(original,input_life_windows/"intervals.private.json",projection,rebuilt)
+            for file,member in (("affected.private.jsonl","affected.jsonl"), ("intervals.private.json","intervals.json"),
+                                ("receipt.json","receipt.json")):
+                add("game/hero-revival/"+member,input_life_windows/file,digest((rebuilt/file).read_bytes()))
     if "talents" in receipt["branches"]:
         if talent_awards is None or talent_receipt is None:
             raise ValueError("Provide the award stream and receipt for the selected talents")
@@ -186,6 +204,14 @@ def seal(projection, original, message_dir, message_receipt, tracker, tracker_re
             conditional_loop=dispatch["conditional_terminal_dispatch_loop"],
             qualified_sample_time=dispatch["qualified_target_sample_time"],
             complete_frames=dispatch["complete_target_score_frames"])
+    if terminal_players is not None:
+        manifest["terminal_players"] = dict(conditional_records=terminal["tracker_records"],
+                                            conditional_score_cells=terminal["score_cells"],
+                                            complete_batch=terminal["complete_terminal_batch"])
+    if input_life_windows is not None:
+        manifest["hero_revival_windows"] = dict(represented_inputs=life["represented_unique"],
+                                                all_affected_inputs=life["source_unique"],
+                                                target_execution_verified=False)
     paths["manifest.json"] = (json.dumps(manifest, indent=2)+"\n").encode()
     with TemporaryDirectory(dir=output.parent) as tmp:
         archive = Path(tmp)/"checkpoint.zip"
@@ -218,4 +244,6 @@ if __name__ == "__main__":
     cli.add_argument("--match-objectives", type=Path, help="Sparse statistics on the original match timeline")
     cli.add_argument("--match-scores", type=Path, help="Partial end-of-match score values")
     cli.add_argument("--match-end-score", type=Path, help="Terminal score timing conditional on the original core death")
+    cli.add_argument("--terminal-players", type=Path, help="Terminal death and talent digests on the original match timeline")
+    cli.add_argument("--input-life-windows", type=Path, help="Input ordinals affected by changed normal revival timing")
     print(json.dumps(seal(**vars(cli.parse_args()))))
