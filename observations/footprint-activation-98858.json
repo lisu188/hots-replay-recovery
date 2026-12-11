@@ -1,0 +1,188 @@
+{
+  "build": 98858,
+  "semantic_reference": 98348,
+  "binary_sha256": [
+    "efdf5a2f13dfe4f66a63f525f4d4ae3c953064232c60da74b4e6540aa534dca9",
+    "3ef739d3cda2f8c592fcbeb3a2fdb690224458c13916f1abc8d525191a32df83",
+    "979c24d87e60a40c36d540bbe39a926bfa55497ffc3dd6ef1bf5991b70fbf3e1"
+  ],
+  "current_flag_table_rva": "0x2f739d0",
+  "flags": [
+    "UnitNoCreate",
+    "PointHidden",
+    "HeightOffset",
+    "HeightAbsolute",
+    "UnitHidden",
+    "ForcePlacement",
+    "DeferModelLoad",
+    "CameraLockSource",
+    "NoDoodadFootprint",
+    "CameraHidden",
+    "NoSoundEmitters",
+    "DisableNoFlyZone",
+    "ForceOcclusionHide",
+    "SoundFogVisible"
+  ],
+  "current_height_offset_index": 2,
+  "current_height_absolute_index": 3,
+  "map_sha256": "3e76baaf8905017fc36a782a80fde8db620552d585ab0e2a0596cb9dd6ad489e",
+  "objects_sha256": "5b1f268a147bc854a1d0321826f9e055f45aa690cb970f0e703c5e8cf01476a9",
+  "placed": 165,
+  "authored_positive_flags": {
+    "ForcePlacement": 107
+  },
+  "placed_nonzero_authored_z": 0,
+  "unknown_footprint_placements": 154,
+  "height_offset_requests": 0,
+  "named_live_and_dead_same_slots": 24,
+  "named_live_only_slots": 130,
+  "first_tower": {
+    "type": "TownCannonTowerL3",
+    "slots": 12,
+    "parent": "StormBaseTownStructure",
+    "live": "Footprint2x2ContourBlockLOS",
+    "dead": "",
+    "declared_behavior_links": [
+      "TowerAttackUnitTracker",
+      "TownCannonTowerNoDeath",
+      "BuildingLightDamage",
+      "BuildingHeavyDamage",
+      "TowerHitDetection"
+    ],
+    "footprint_layers": [
+      "Check",
+      "Place"
+    ],
+    "shape_children": 3,
+    "member_sha256": [
+      "e313828c13bf3b053abd3d58e5d78da72b111202977f0873617eefbfadc61bd5",
+      "27c1faadf9776d18b5157e089749d8aef8aed5f52148d1b3c1f50b3c4709dff3"
+    ]
+  },
+  "native_windows": {
+    "0xa2df22": {
+      "candidate": "0xa2d432",
+      "span": [
+        "0xa2cf1c",
+        "0xa2db2c"
+      ],
+      "bytes": 7,
+      "identical_current_raw_bytes": false
+    },
+    "0xa2df50": {
+      "candidate": "0xa2d460",
+      "span": [
+        "0xa2cf1c",
+        "0xa2db2c"
+      ],
+      "bytes": 2,
+      "identical_current_raw_bytes": false
+    },
+    "0xa2dfb7": {
+      "candidate": "0xa2d4c7",
+      "span": [
+        "0xa2cf1c",
+        "0xa2db2c"
+      ],
+      "bytes": 11,
+      "identical_current_raw_bytes": false
+    },
+    "0xa2e454": {
+      "candidate": "0xa2d964",
+      "span": [
+        "0xa2cf1c",
+        "0xa2db2c"
+      ],
+      "bytes": 26,
+      "identical_current_raw_bytes": false
+    },
+    "0x996dac": {
+      "candidate": "0x9962bc",
+      "span": [
+        "0x9962a0",
+        "0x996577"
+      ],
+      "bytes": 7,
+      "identical_current_raw_bytes": false
+    },
+    "0x997054": {
+      "candidate": "0x996564",
+      "span": [
+        "0x9962a0",
+        "0x996577"
+      ],
+      "bytes": 11,
+      "identical_current_raw_bytes": false
+    },
+    "0x9baf19": {
+      "candidate": "0x9ba429",
+      "span": [
+        "0x9ba400",
+        "0x9bb348"
+      ],
+      "bytes": 3,
+      "identical_current_raw_bytes": false
+    },
+    "0x9bb0f3": {
+      "candidate": "0x9ba603",
+      "span": [
+        "0x9ba400",
+        "0x9bb348"
+      ],
+      "bytes": 12,
+      "identical_current_raw_bytes": false
+    },
+    "0x9bb1e9": {
+      "candidate": "0x9ba6f9",
+      "span": [
+        "0x9ba400",
+        "0x9bb348"
+      ],
+      "bytes": 35,
+      "identical_current_raw_bytes": false
+    },
+    "0x9bb2b9": {
+      "candidate": "0x9ba7c9",
+      "span": [
+        "0x9ba400",
+        "0x9bb348"
+      ],
+      "bytes": 9,
+      "identical_current_raw_bytes": false
+    },
+    "0x9bb2cf": {
+      "candidate": "0x9ba7df",
+      "span": [
+        "0x9ba400",
+        "0x9bb348"
+      ],
+      "bytes": 11,
+      "identical_current_raw_bytes": false
+    },
+    "0x99ac8f": {
+      "candidate": "0x99a19f",
+      "span": [
+        "0x99a110",
+        "0x99a1f3"
+      ],
+      "bytes": 37,
+      "identical_current_raw_bytes": false
+    },
+    "0x9900b5": {
+      "candidate": "0x98f5c5",
+      "span": [
+        "0x98f530",
+        "0x98f87d"
+      ],
+      "bytes": 10,
+      "identical_current_raw_bytes": false
+    }
+  },
+  "initial_height_comparator_equal_if_base_unchanged": true,
+  "threshold_byte_initial_value": 0,
+  "threshold_byte_reinitialized_value": 0,
+  "threshold_byte_rejection_minimum": 9,
+  "unobserved_after_initialization": true,
+  "new_live_activation_bits_verified": 0,
+  "new_target_markers_verified": 0
+}

@@ -1,0 +1,203 @@
+{
+  "build": 98858,
+  "historical_semantics": 98348,
+  "tower": "TownCannonTowerL3",
+  "tower_count": 12,
+  "target_controls": [
+    {
+      "sha256": "24227a6540853e7b2ec21a1b5bcf22708fb4d8aeeb0f0d5ed87ef2a03454e27a",
+      "placed_towers": 12,
+      "observed_slots": 6,
+      "matching_snapshots": 39
+    },
+    {
+      "sha256": "a5a1ea962634a363637ca4188646f4f749a548221b20b337e68abdea536eba2c",
+      "placed_towers": 12,
+      "observed_slots": 4,
+      "matching_snapshots": 50
+    }
+  ],
+  "terrain_map_sha256": "1e40648f6489f131dfac23717ae530fa32ca6858975e401c9f480df28b166c5f",
+  "stored_terrain_dimensions": [
+    249,
+    209
+  ],
+  "slot_zero_static_xyz_fixed4096": [
+    720896,
+    458752,
+    32464
+  ],
+  "observed_tower_slots": 5,
+  "matching_source_snapshots": 40,
+  "matching_slot_zero_snapshots": 4,
+  "first_slot_zero_snapshot_loop": 12740,
+  "last_slot_zero_snapshot_loop": 13090,
+  "native_windows": {
+    "0x99024a": {
+      "candidate": "0x98f75a",
+      "span": [
+        "0x98f530",
+        "0x98f87d"
+      ],
+      "bytes": 18,
+      "current_raw_bytes_match": false
+    },
+    "0x9bb3d8": {
+      "candidate": "0x9ba8e8",
+      "span": [
+        "0x9ba400",
+        "0x9bb348"
+      ],
+      "bytes": 8,
+      "current_raw_bytes_match": false
+    },
+    "0xb7e410": {
+      "candidate": "0xb7c340",
+      "span": [
+        "0xb7c340",
+        "0xb7c3bb"
+      ],
+      "bytes": 112,
+      "current_raw_bytes_match": false
+    },
+    "0xb88450": {
+      "candidate": "0xb86380",
+      "span": [
+        "0xb86380",
+        "0xb863d5"
+      ],
+      "bytes": 83,
+      "current_raw_bytes_match": false
+    },
+    "0xb884cd": {
+      "candidate": "0xb863fd",
+      "span": [
+        "0xb863eb",
+        "0xb865c6"
+      ],
+      "bytes": 39,
+      "current_raw_bytes_match": false
+    },
+    "0xb88625": {
+      "candidate": "0xb86555",
+      "span": [
+        "0xb863eb",
+        "0xb865c6"
+      ],
+      "bytes": 22,
+      "current_raw_bytes_match": false
+    },
+    "0xb88659": {
+      "candidate": "0xb86589",
+      "span": [
+        "0xb863eb",
+        "0xb865c6"
+      ],
+      "bytes": 61,
+      "current_raw_bytes_match": false
+    },
+    "0xb887a6": {
+      "candidate": "0xb866d6",
+      "span": [
+        "0xb865c6",
+        "0xb866fe"
+      ],
+      "bytes": 25,
+      "current_raw_bytes_match": false
+    },
+    "0x9bb46d": {
+      "candidate": "0x9ba97d",
+      "span": [
+        "0x9ba400",
+        "0x9bb348"
+      ],
+      "bytes": 11,
+      "current_raw_bytes_match": false
+    },
+    "0x998714": {
+      "candidate": "0x997c24",
+      "span": [
+        "0x997b39",
+        "0x997c3a"
+      ],
+      "bytes": 58,
+      "current_raw_bytes_match": false
+    },
+    "0x99874e": {
+      "candidate": "0x997c5e",
+      "span": [
+        "0x997c3a",
+        "0x997d50"
+      ],
+      "bytes": 242,
+      "current_raw_bytes_match": false
+    },
+    "0x998840": {
+      "candidate": "0x997d50",
+      "span": [
+        "0x997d50",
+        "0x997e06"
+      ],
+      "bytes": 8,
+      "current_raw_bytes_match": false
+    },
+    "0x99b4ac": {
+      "candidate": "0x99a9bc",
+      "span": [
+        "0x99a9b0",
+        "0x99a9e2"
+      ],
+      "bytes": 28,
+      "current_raw_bytes_match": false
+    },
+    "0x99b5c0": {
+      "candidate": "0x99aad0",
+      "span": [
+        "0x99a9e2",
+        "0x99ad19"
+      ],
+      "bytes": 284,
+      "current_raw_bytes_match": false
+    },
+    "0x99b6e0": {
+      "candidate": "0x99abf0",
+      "span": [
+        "0x99a9e2",
+        "0x99ad19"
+      ],
+      "bytes": 219,
+      "current_raw_bytes_match": false
+    },
+    "0x99b7bb": {
+      "candidate": "0x99accb",
+      "span": [
+        "0x99a9e2",
+        "0x99ad19"
+      ],
+      "bytes": 78,
+      "current_raw_bytes_match": false
+    }
+  },
+  "initial_layer_handle_after_mask": 0,
+  "initial_controller_pointer": 0,
+  "conditional_row_layer_binding": [
+    "0x9bb3db",
+    "0xb7e410",
+    "0xb7e47b",
+    "0xb88450"
+  ],
+  "fresh_no_old_layer_skips_relative_height_adjustment": "0xb88690",
+  "recovered_direct_call_chain": [
+    "0x9bb473",
+    "0x998610",
+    "0x998843",
+    "0x99b4a0"
+  ],
+  "ordinary_final_relative_height_write": "0x99b806",
+  "layer_size_bytes": 132116,
+  "missing_layer_pointer_fallback": 2,
+  "comparison_cases": 27,
+  "raw_sync_grid_to_engine_all_layers_proven": false,
+  "slot_zero_current_runtime_layer_proven": false,
+  "new_live_activation_bits_verified": 0
+}
