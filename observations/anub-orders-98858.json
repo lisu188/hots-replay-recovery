@@ -1,0 +1,73 @@
+{
+  "rows": 146,
+  "game_bytes": 2761,
+  "game_sha256": "5aac5e0eae7990ca1ffd406df64d5c265f1715347beb4858436da4ea43ee2983",
+  "ledger_sha256": "0146824e904d51103c9eda556c3480f7d6adb1263370de202c4743c51254598e",
+  "source": {
+    "build": 41810,
+    "replay_sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+    "physical_selected": {
+      "BurrowCharge/256": 32,
+      "BurrowChargeCancel/1048832": 26,
+      "LocustSwarm/1048832": 6,
+      "HardenCarapace/1048832": 47,
+      "Impale/256": 41
+    },
+    "excluded_selection": {},
+    "before_heroic": {
+      "Impale": 18,
+      "BurrowCharge": 13,
+      "BurrowChargeCancel": 11,
+      "HardenCarapace": 20
+    },
+    "cancel_count": 26,
+    "within_20_loops_after_burrow": 26,
+    "within_20_loops_after_impale": 1
+  },
+  "controls": [
+    {
+      "build": 98858,
+      "replay_sha256": "24227a6540853e7b2ec21a1b5bcf22708fb4d8aeeb0f0d5ed87ef2a03454e27a",
+      "physical_selected": {
+        "BurrowCharge/256": 37,
+        "BurrowChargeCancel/524544": 38,
+        "HardenCarapace/524544": 113,
+        "Impale/256": 64
+      },
+      "excluded_selection": {},
+      "before_heroic": {
+        "Impale": 11,
+        "HardenCarapace": 19,
+        "BurrowCharge": 6,
+        "BurrowChargeCancel": 7
+      },
+      "cancel_count": 38,
+      "within_20_loops_after_burrow": 37,
+      "within_20_loops_after_impale": 0
+    },
+    {
+      "build": 98858,
+      "replay_sha256": "2b50eb34c9c090401330c699a3a89662bcc24eaab3e10c33a95dd56e04936172",
+      "physical_selected": {
+        "BurrowCharge/256": 32,
+        "BurrowChargeCancel/524544": 35,
+        "HardenCarapace/524544": 102,
+        "Impale/256": 37
+      },
+      "excluded_selection": {},
+      "before_heroic": {
+        "BurrowCharge": 10,
+        "BurrowChargeCancel": 13,
+        "HardenCarapace": 37,
+        "Impale": 13
+      },
+      "cancel_count": 35,
+      "within_20_loops_after_burrow": 35,
+      "within_20_loops_after_impale": 0
+    }
+  ],
+  "baseline_rows": 22092,
+  "original_swarm_orders_omitted": 6,
+  "source_swarm_bugs": 30,
+  "sync_records_added": 0
+}
