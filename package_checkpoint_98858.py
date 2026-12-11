@@ -19,7 +19,7 @@ def digest(raw):
 def seal(projection, original, message_dir, message_receipt, tracker, tracker_receipt, wells,
          setup, opening, output, talent_awards=None, talent_receipt=None, lobby_projection=None,
          dialog_projection=None, loadout_projection=None, match_objectives=None, match_scores=None,
-         match_end_score=None, terminal_players=None, input_life_windows=None):
+         match_end_score=None, terminal_players=None, input_life_windows=None, unit_target_fields=None):
     if output.exists():
         raise ValueError("Choose a fresh backup name")
     paths = {}
@@ -156,6 +156,30 @@ def seal(projection, original, message_dir, message_receipt, tracker, tracker_re
             for file,member in (("affected.private.jsonl","affected.jsonl"), ("intervals.private.json","intervals.json"),
                                 ("receipt.json","receipt.json")):
                 add("game/hero-revival/"+member,input_life_windows/file,digest((rebuilt/file).read_bytes()))
+    if unit_target_fields is not None:
+        from heroprotocol.decoders import BitPackedDecoder
+        from opening_birth_wire import target_protocol
+        field_report = json.loads(add("game/unit-targets/receipt.json", unit_target_fields/"report.json",
+                                      "d477163ac1974d96f04950cd73dded113e5255a699f4c2d3d9491664af6d362c"))
+        if (field_report["source"],field_report["build"],field_report["root"]) != (
+                receipt["source_sha256"],receipt["build"],receipt["root"]):
+            raise ValueError("Detached targets belong to a different match or build")
+        encoded = add("game/unit-targets/fields.bin",unit_target_fields/"unit-targets.private.bin",field_report["wire_sha256"])
+        targets = add("game/unit-targets/source-index.jsonl",unit_target_fields/"unit-targets.private.jsonl",field_report["index_sha256"])
+        fields = {r["ordinal"]:r for r in map(json.loads,targets.splitlines())}
+        p = target_protocol()
+        outer,_ = p.game_event_types[105]
+        child, = [c for name,c,_ in p.typeinfos[outer][1][0] if name=="m_target"]
+        complete_with_field = 0
+        for (i,t,k),row in zip(json.loads(paths["game/source-ordinals.json"]),
+                               p.decode_replay_game_events(paths["game/sparse-game-inputs.bin"]),strict=True):
+            if i in fields:
+                loc = fields[i]
+                start = loc["offset"]
+                decoder = BitPackedDecoder(encoded[start:start+(loc["bits"]+7)//8],p.typeinfos)
+                if (k,t)!=(105,loc["loop"]) or row["m_target"]!=decoder.instance(child) or decoder.used_bits()!=loc["bits"]:
+                    raise ValueError("Complete event and detached target disagree")
+                complete_with_field += 1
     if "talents" in receipt["branches"]:
         if talent_awards is None or talent_receipt is None:
             raise ValueError("Provide the award stream and receipt for the selected talents")
@@ -212,6 +236,10 @@ def seal(projection, original, message_dir, message_receipt, tracker, tracker_re
         manifest["hero_revival_windows"] = dict(represented_inputs=life["represented_unique"],
                                                 all_affected_inputs=life["source_unique"],
                                                 target_execution_verified=False)
+    if unit_target_fields is not None:
+        manifest["unit_target_fields"] = dict(fields=len(fields), part_of_complete_input=complete_with_field,
+                                              outside_projected_inputs=len(fields)-complete_with_field,
+                                              complete_inputs_added=0)
     paths["manifest.json"] = (json.dumps(manifest, indent=2)+"\n").encode()
     with TemporaryDirectory(dir=output.parent) as tmp:
         archive = Path(tmp)/"checkpoint.zip"
@@ -246,4 +274,5 @@ if __name__ == "__main__":
     cli.add_argument("--match-end-score", type=Path, help="Terminal score timing conditional on the original core death")
     cli.add_argument("--terminal-players", type=Path, help="Terminal death and talent digests on the original match timeline")
     cli.add_argument("--input-life-windows", type=Path, help="Input ordinals affected by changed normal revival timing")
+    cli.add_argument("--unit-target-fields",type=Path,help="Detached unit-update targets bound to original ordinals")
     print(json.dumps(seal(**vars(cli.parse_args()))))
