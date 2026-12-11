@@ -1,0 +1,100 @@
+{
+  "build": 98858,
+  "map": "3e76baaf8905017fc36a782a80fde8db620552d585ab0e2a0596cb9dd6ad489e",
+  "explicit_source_orders": 182,
+  "original_target_lifetime_or_owner_unverified": 18,
+  "source_target_classes": {
+    "FootmanMinion": 3,
+    "HeroAnubarak": 28,
+    "HeroFaerieDragon": 4,
+    "HeroGreymane": 9,
+    "HeroKaelthas": 14,
+    "HeroNova": 3,
+    "MercDefenderMeleeKnight": 50,
+    "MercDefenderRangedMage": 14,
+    "MercDefenderSiegeGiant": 17,
+    "MercLanerSiegeGiant": 2,
+    "NovaHoloCloneCloaked": 2,
+    "RangedMinion": 9,
+    "TownMoonwellL2": 3,
+    "TownTownHallL2": 2,
+    "WizardMinion": 4
+  },
+  "files": {
+    "anchored": {
+      "rows": 7,
+      "game_bytes": 235,
+      "game_sha256": "5cbacfdd2f4ae684ccec06cd249ac3e1c51d52b591ce27e3367028164281656d",
+      "ledger_sha256": "6c122b94b7706e3d03c44d102cce83626a27d36c2c4be67727c64c66ac681794"
+    },
+    "recorded": {
+      "rows": 25,
+      "game_bytes": 834,
+      "game_sha256": "bb7042f2db65203004635b1fa0a4ac39262f0817b348759e8b503583c05254a1",
+      "ledger_sha256": "15a4684d7a78c2a507680d71c5e287bf79cc60b5b583e6a975ced8c15e1b27f0"
+    }
+  },
+  "projected_positions": {
+    "source_snapshot_xyz": {
+      "HeroKaelthas": 7,
+      "HeroAnubarak": 13,
+      "HeroGreymane": 5
+    },
+    "authored_xyz": {
+      "TownMoonwellL2": 3,
+      "TownTownHallL2": 2
+    },
+    "same_loop_peer_xyz": {
+      "HeroAnubarak": 2
+    }
+  },
+  "withheld": {
+    "no_current_life_model_witness": {
+      "HeroNova": 3
+    },
+    "target_instance_not_projected": {
+      "WizardMinion": 4,
+      "RangedMinion": 9,
+      "FootmanMinion": 3,
+      "MercDefenderRangedMage": 14,
+      "MercDefenderMeleeKnight": 50,
+      "MercDefenderSiegeGiant": 17,
+      "MercLanerSiegeGiant": 2,
+      "NovaHoloCloneCloaked": 2
+    },
+    "terrain_height_not_corroborated": {
+      "HeroKaelthas": 7,
+      "HeroAnubarak": 12,
+      "HeroFaerieDragon": 4,
+      "HeroGreymane": 4
+    },
+    "conflicting_same_loop_position": {
+      "HeroAnubarak": 1
+    }
+  },
+  "target_filter": "-;Player,Ally,Missile,Item,Stasis,Dead,Hidden,Invulnerable",
+  "native_slam_target_classes": {
+    "CatapultMinion": 8,
+    "FootmanMinion": 31,
+    "HeroCrusader": 32,
+    "HeroHogger": 40,
+    "HeroRehgar": 11,
+    "HeroSylvanas": 10,
+    "HeroYrel": 56,
+    "KingsCore": 4,
+    "MercPunisherLaner": 1,
+    "MercSiegeTrooperDefender": 7,
+    "MercSiegeTrooperLaner": 6,
+    "MercSummonerDefender": 9,
+    "MercSummonerDefenderMinion": 2,
+    "MercSummonerLaner": 2,
+    "MercSummonerLanerMinion": 9,
+    "RangedMinion": 34,
+    "RehgarEarthbindTotem": 7,
+    "WizardMinion": 8
+  },
+  "snapshot_witness_sha256": "20c9e6668e8fcb350a925481a43de750065de2fc132354d72948c209d9b340c7",
+  "click_and_life_witness_sha256": "00d262b81b1e6c29a851f4ba999d10cc4fdec63aed5f0635bef9794498dafd03",
+  "target_sync_records_derived": 0,
+  "target_unit_actual_position_health_visibility_or_success_proven": false
+}
