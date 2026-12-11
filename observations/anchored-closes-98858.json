@@ -1,0 +1,2007 @@
+{
+  "build": 98858,
+  "source": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "root": "38e51a5494abb1b49d61d36343cf9ec3",
+  "parents": [
+    21338,
+    26
+  ],
+  "rules": {
+    "ordinary_TargetPoint/point/closed_previous_and_next": {
+      "accepted": false,
+      "older_controls": {
+        "matches": 0,
+        "differences": 0,
+        "absent": 64,
+        "witnesses": 0
+      },
+      "modern": [
+        {
+          "matches": 145818,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 14
+        },
+        {
+          "matches": 73973,
+          "differences": 1,
+          "absent": 0,
+          "witnesses": 7
+        },
+        {
+          "matches": 78969,
+          "differences": 1,
+          "absent": 0,
+          "witnesses": 10
+        }
+      ],
+      "counterexamples": [
+        null,
+        {
+          "replay_sha256": "d7f881b8a8970faa9db1564af454470bf960e08a0f5739c32b4e6c19722b743c",
+          "issuer": 37191,
+          "anchor": 37234,
+          "ordinal": 37240,
+          "loop": 5069,
+          "proposed": 621,
+          "recorded": 592,
+          "frame_sha256": "99bbb7fd43c42cb6d0ecc4e9fc6b91137a91117cb2d3cdd637939898400431a4"
+        },
+        {
+          "replay_sha256": "23094c5a9e42b543758cef251aa732b3d718852c8c3270af1502bd891f162447",
+          "issuer": 37342,
+          "anchor": 37383,
+          "ordinal": 37385,
+          "loop": 3643,
+          "proposed": 377,
+          "recorded": 374,
+          "frame_sha256": "ef38856158ed370af2650caf9518247af10d25ca5dd1d79ea67774808c9bc479"
+        }
+      ]
+    },
+    "ordinary_TargetPoint/point/contiguous": {
+      "accepted": false,
+      "older_controls": {
+        "matches": 0,
+        "differences": 0,
+        "absent": 621,
+        "witnesses": 0
+      },
+      "modern": [
+        {
+          "matches": 188118,
+          "differences": 4,
+          "absent": 0,
+          "witnesses": 14
+        },
+        {
+          "matches": 95840,
+          "differences": 2,
+          "absent": 0,
+          "witnesses": 7
+        },
+        {
+          "matches": 106797,
+          "differences": 2,
+          "absent": 0,
+          "witnesses": 10
+        }
+      ],
+      "counterexamples": [
+        {
+          "replay_sha256": "1cd9a1f8fc4d0186d7a82329c55e7d45670868fde78c01d6ea6b4b399f47693c",
+          "issuer": 50229,
+          "anchor": 50231,
+          "ordinal": 50233,
+          "loop": 6114,
+          "proposed": 1619,
+          "recorded": 1617,
+          "frame_sha256": "12aa8e6ee15a6929df6d0910cafe9d47ef713e01f8d481c1895a07ec7209b07f"
+        },
+        {
+          "replay_sha256": "4dc5914f8f6ee3d8a2d12617aeac7430e01932442c29ce49731bf94eddce4afd",
+          "issuer": 120737,
+          "anchor": 120747,
+          "ordinal": 120749,
+          "loop": 15630,
+          "proposed": 2774,
+          "recorded": 2773,
+          "frame_sha256": "a2b700e7d699f6e73f86ca433fc8a22ccb00bc7ede1996bb43a2a04e3d773f19"
+        },
+        {
+          "replay_sha256": "23094c5a9e42b543758cef251aa732b3d718852c8c3270af1502bd891f162447",
+          "issuer": 37342,
+          "anchor": 37383,
+          "ordinal": 37385,
+          "loop": 3643,
+          "proposed": 377,
+          "recorded": 374,
+          "frame_sha256": "ef38856158ed370af2650caf9518247af10d25ca5dd1d79ea67774808c9bc479"
+        }
+      ]
+    },
+    "ordinary_TargetPoint/point/first_close_after_initial_pair": {
+      "accepted": false,
+      "older_controls": {
+        "matches": 0,
+        "differences": 0,
+        "absent": 1081,
+        "witnesses": 0
+      },
+      "modern": [
+        {
+          "matches": 7388,
+          "differences": 19,
+          "absent": 0,
+          "witnesses": 14
+        },
+        {
+          "matches": 3071,
+          "differences": 2,
+          "absent": 0,
+          "witnesses": 7
+        },
+        {
+          "matches": 3758,
+          "differences": 9,
+          "absent": 0,
+          "witnesses": 10
+        }
+      ],
+      "counterexamples": [
+        {
+          "replay_sha256": "1cd9a1f8fc4d0186d7a82329c55e7d45670868fde78c01d6ea6b4b399f47693c",
+          "issuer": 115894,
+          "anchor": 115895,
+          "ordinal": 115907,
+          "loop": 14318,
+          "proposed": 3559,
+          "recorded": 3558,
+          "frame_sha256": "276427ddf1b52f73597f0e532bb0a9e1911da23ae5c4f7cebf483b8a15a99615"
+        },
+        {
+          "replay_sha256": "e0e0a0294059514fbc56f59a1fc3355c5354c1569e151619bd65f50707dc013a",
+          "issuer": 102876,
+          "anchor": 102889,
+          "ordinal": 102890,
+          "loop": 13208,
+          "proposed": 3286,
+          "recorded": 3284,
+          "frame_sha256": "4ed148f843b0b894cf79b0d9790f270cdfa9f330d51c667b15484dc2c86abb33"
+        },
+        {
+          "replay_sha256": "23094c5a9e42b543758cef251aa732b3d718852c8c3270af1502bd891f162447",
+          "issuer": 76904,
+          "anchor": 77124,
+          "ordinal": 77136,
+          "loop": 7183,
+          "proposed": 850,
+          "recorded": 848,
+          "frame_sha256": "b96db28608fccb7267e93701017adfbcc313c43e7f0f0ef4f004eb14a0d1c483"
+        }
+      ]
+    },
+    "ordinary_TargetPoint/point/first_close_after_updates": {
+      "accepted": false,
+      "older_controls": {
+        "matches": 0,
+        "differences": 0,
+        "absent": 4274,
+        "witnesses": 0
+      },
+      "modern": [
+        {
+          "matches": 188240,
+          "differences": 267,
+          "absent": 0,
+          "witnesses": 14
+        },
+        {
+          "matches": 95941,
+          "differences": 181,
+          "absent": 0,
+          "witnesses": 7
+        },
+        {
+          "matches": 106889,
+          "differences": 181,
+          "absent": 0,
+          "witnesses": 10
+        }
+      ],
+      "counterexamples": [
+        {
+          "replay_sha256": "15a6c8289223469540e2dc87ad7bffdb63fff4ab3c7e775f88fea6b7e20d745c",
+          "issuer": 108525,
+          "anchor": 108537,
+          "ordinal": 108539,
+          "loop": 12911,
+          "proposed": 2320,
+          "recorded": 2319,
+          "frame_sha256": "0897e0ded90fcfcafcac4c4134381a8a9494c059ee38c4fcf03bb910f74a0936"
+        },
+        {
+          "replay_sha256": "4420b31e760c5f7b84be9a13b3482cff782443b79e7cb1312e68947071b18430",
+          "issuer": 88233,
+          "anchor": 88243,
+          "ordinal": 88245,
+          "loop": 11159,
+          "proposed": 2369,
+          "recorded": 2368,
+          "frame_sha256": "228b88908e2fdffe69e729074e812d6d3dbd630167348beb4eb97a022af09e60"
+        },
+        {
+          "replay_sha256": "0a6580361c326ab91001e221d2ca1ce94ef36ed5d9136bcf8ec261c73bf183e2",
+          "issuer": 124489,
+          "anchor": 124504,
+          "ordinal": 124506,
+          "loop": 15072,
+          "proposed": 1203,
+          "recorded": 1202,
+          "frame_sha256": "204223299ec4d42f2a68ec458136dae06a997d59c65e51541dc1ca34b51e3abb"
+        }
+      ]
+    },
+    "ordinary_TargetPoint/point/first_close_isolated_ends": {
+      "accepted": false,
+      "older_controls": {
+        "matches": 0,
+        "differences": 0,
+        "absent": 1028,
+        "witnesses": 0
+      },
+      "modern": [
+        {
+          "matches": 6955,
+          "differences": 5,
+          "absent": 0,
+          "witnesses": 14
+        },
+        {
+          "matches": 2811,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 7
+        },
+        {
+          "matches": 3450,
+          "differences": 3,
+          "absent": 0,
+          "witnesses": 10
+        }
+      ],
+      "counterexamples": [
+        {
+          "replay_sha256": "7e4a58a27a7b365f369a841cd3609761483c4b9294319cfabb86dd566906f736",
+          "issuer": 235609,
+          "anchor": 235610,
+          "ordinal": 235619,
+          "loop": 24140,
+          "proposed": 4307,
+          "recorded": 4306,
+          "frame_sha256": "8b09cbccbd5a51fc9e510658d8195e21f0849e91aa1e72ec06601b503769f71b"
+        },
+        null,
+        {
+          "replay_sha256": "cf8c4408bdbb199efc8d9e9a7c2275d102af6c1bc5e5f938a7e2e5a689e923e0",
+          "issuer": 67562,
+          "anchor": 67563,
+          "ordinal": 67577,
+          "loop": 9067,
+          "proposed": 1828,
+          "recorded": 1827,
+          "frame_sha256": "e417f4b538614b2b45a110995a20657715e77da8266adc4f4a89e0f6705902b6"
+        }
+      ]
+    },
+    "ordinary_TargetPoint/point/first_close_paired": {
+      "accepted": false,
+      "older_controls": {
+        "matches": 0,
+        "differences": 0,
+        "absent": 2433,
+        "witnesses": 0
+      },
+      "modern": [
+        {
+          "matches": 109601,
+          "differences": 111,
+          "absent": 0,
+          "witnesses": 14
+        },
+        {
+          "matches": 57334,
+          "differences": 73,
+          "absent": 0,
+          "witnesses": 7
+        },
+        {
+          "matches": 62543,
+          "differences": 65,
+          "absent": 0,
+          "witnesses": 10
+        }
+      ],
+      "counterexamples": [
+        {
+          "replay_sha256": "15a6c8289223469540e2dc87ad7bffdb63fff4ab3c7e775f88fea6b7e20d745c",
+          "issuer": 108525,
+          "anchor": 108537,
+          "ordinal": 108539,
+          "loop": 12911,
+          "proposed": 2320,
+          "recorded": 2319,
+          "frame_sha256": "0897e0ded90fcfcafcac4c4134381a8a9494c059ee38c4fcf03bb910f74a0936"
+        },
+        {
+          "replay_sha256": "4420b31e760c5f7b84be9a13b3482cff782443b79e7cb1312e68947071b18430",
+          "issuer": 88233,
+          "anchor": 88243,
+          "ordinal": 88245,
+          "loop": 11159,
+          "proposed": 2369,
+          "recorded": 2368,
+          "frame_sha256": "228b88908e2fdffe69e729074e812d6d3dbd630167348beb4eb97a022af09e60"
+        },
+        {
+          "replay_sha256": "0a6580361c326ab91001e221d2ca1ce94ef36ed5d9136bcf8ec261c73bf183e2",
+          "issuer": 105224,
+          "anchor": 105244,
+          "ordinal": 105246,
+          "loop": 12749,
+          "proposed": 2168,
+          "recorded": 2166,
+          "frame_sha256": "8fffa060d8d21de6d147c4a6429626cf8c1f5f1d37ad1c0b53f3925e2142e742"
+        }
+      ]
+    },
+    "ordinary_TargetPoint/point/first_close_single_update": {
+      "accepted": false,
+      "older_controls": {
+        "matches": 0,
+        "differences": 0,
+        "absent": 1581,
+        "witnesses": 0
+      },
+      "modern": [
+        {
+          "matches": 122322,
+          "differences": 126,
+          "absent": 0,
+          "witnesses": 14
+        },
+        {
+          "matches": 64100,
+          "differences": 66,
+          "absent": 0,
+          "witnesses": 7
+        },
+        {
+          "matches": 64629,
+          "differences": 51,
+          "absent": 0,
+          "witnesses": 10
+        }
+      ],
+      "counterexamples": [
+        {
+          "replay_sha256": "15a6c8289223469540e2dc87ad7bffdb63fff4ab3c7e775f88fea6b7e20d745c",
+          "issuer": 108525,
+          "anchor": 108537,
+          "ordinal": 108539,
+          "loop": 12911,
+          "proposed": 2320,
+          "recorded": 2319,
+          "frame_sha256": "0897e0ded90fcfcafcac4c4134381a8a9494c059ee38c4fcf03bb910f74a0936"
+        },
+        {
+          "replay_sha256": "4420b31e760c5f7b84be9a13b3482cff782443b79e7cb1312e68947071b18430",
+          "issuer": 88233,
+          "anchor": 88243,
+          "ordinal": 88245,
+          "loop": 11159,
+          "proposed": 2369,
+          "recorded": 2368,
+          "frame_sha256": "228b88908e2fdffe69e729074e812d6d3dbd630167348beb4eb97a022af09e60"
+        },
+        {
+          "replay_sha256": "0a6580361c326ab91001e221d2ca1ce94ef36ed5d9136bcf8ec261c73bf183e2",
+          "issuer": 105224,
+          "anchor": 105244,
+          "ordinal": 105246,
+          "loop": 12749,
+          "proposed": 2168,
+          "recorded": 2166,
+          "frame_sha256": "8fffa060d8d21de6d147c4a6429626cf8c1f5f1d37ad1c0b53f3925e2142e742"
+        }
+      ]
+    },
+    "ordinary_TargetPoint/point/first_close_solitary": {
+      "accepted": false,
+      "older_controls": {
+        "matches": 0,
+        "differences": 0,
+        "absent": 1440,
+        "witnesses": 0
+      },
+      "modern": [
+        {
+          "matches": 66881,
+          "differences": 21,
+          "absent": 0,
+          "witnesses": 14
+        },
+        {
+          "matches": 31362,
+          "differences": 48,
+          "absent": 0,
+          "witnesses": 7
+        },
+        {
+          "matches": 35616,
+          "differences": 25,
+          "absent": 0,
+          "witnesses": 10
+        }
+      ],
+      "counterexamples": [
+        {
+          "replay_sha256": "15a6c8289223469540e2dc87ad7bffdb63fff4ab3c7e775f88fea6b7e20d745c",
+          "issuer": 37957,
+          "anchor": 37971,
+          "ordinal": 37981,
+          "loop": 4779,
+          "proposed": 773,
+          "recorded": 772,
+          "frame_sha256": "04622ccf26462c3be1244294ef2798cc94ad763d84c9e1aaf9d7d14bfa3ea960"
+        },
+        {
+          "replay_sha256": "4420b31e760c5f7b84be9a13b3482cff782443b79e7cb1312e68947071b18430",
+          "issuer": 210308,
+          "anchor": 210309,
+          "ordinal": 210326,
+          "loop": 25792,
+          "proposed": 1437,
+          "recorded": 1436,
+          "frame_sha256": "4922b5dec48b1fce1220d62ff5ee5683bed947a4e8266fdd5e5f693be3d0d565"
+        },
+        {
+          "replay_sha256": "111471de14fec653217a19f7e985324ff4948f4cfc249b440fd81bbcafb9f99f",
+          "issuer": 14777,
+          "anchor": 14836,
+          "ordinal": 14849,
+          "loop": 1729,
+          "proposed": 183,
+          "recorded": 182,
+          "frame_sha256": "8c7f8a674926c6164e96c76a27d51d277637d9c25f14b70d6152b236649e135b"
+        }
+      ]
+    },
+    "ordinary_TargetPoint/point/next_and_closing_pair": {
+      "accepted": false,
+      "older_controls": {
+        "matches": 0,
+        "differences": 0,
+        "absent": 304,
+        "witnesses": 0
+      },
+      "modern": [
+        {
+          "matches": 105805,
+          "differences": 3,
+          "absent": 0,
+          "witnesses": 14
+        },
+        {
+          "matches": 55081,
+          "differences": 1,
+          "absent": 0,
+          "witnesses": 7
+        },
+        {
+          "matches": 60815,
+          "differences": 1,
+          "absent": 0,
+          "witnesses": 10
+        }
+      ],
+      "counterexamples": [
+        {
+          "replay_sha256": "23a579ac18ca28ef7db51ea7eaa54da0aec0259391bed59de99d90134025b5cb",
+          "issuer": 68505,
+          "anchor": 68515,
+          "ordinal": 68517,
+          "loop": 7809,
+          "proposed": 2168,
+          "recorded": 2166,
+          "frame_sha256": "8fffa060d8d21de6d147c4a6429626cf8c1f5f1d37ad1c0b53f3925e2142e742"
+        },
+        {
+          "replay_sha256": "4dc5914f8f6ee3d8a2d12617aeac7430e01932442c29ce49731bf94eddce4afd",
+          "issuer": 120737,
+          "anchor": 120747,
+          "ordinal": 120749,
+          "loop": 15630,
+          "proposed": 2774,
+          "recorded": 2773,
+          "frame_sha256": "a2b700e7d699f6e73f86ca433fc8a22ccb00bc7ede1996bb43a2a04e3d773f19"
+        },
+        {
+          "replay_sha256": "dab7290da3e39a7e74b8ff5a356ddcaba81b7f77863911afb440a9b909a9489e",
+          "issuer": 20035,
+          "anchor": 20106,
+          "ordinal": 20108,
+          "loop": 2182,
+          "proposed": 166,
+          "recorded": 165,
+          "frame_sha256": "f719dfa10c6350d28dabcb53302fdfa4888ca76990ca18255358540b1afc6e9f"
+        }
+      ]
+    },
+    "ordinary_TargetPoint/point/next_and_first_pair": {
+      "accepted": true,
+      "older_controls": {
+        "matches": 0,
+        "differences": 0,
+        "absent": 135,
+        "witnesses": 0
+      },
+      "modern": [
+        {
+          "matches": 7135,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 14
+        },
+        {
+          "matches": 2973,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 7
+        },
+        {
+          "matches": 3659,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 10
+        }
+      ],
+      "counterexamples": [
+        null,
+        null,
+        null
+      ]
+    },
+    "ordinary_TargetPoint/point/next_and_isolated_ends": {
+      "accepted": true,
+      "older_controls": {
+        "matches": 0,
+        "differences": 0,
+        "absent": 127,
+        "witnesses": 0
+      },
+      "modern": [
+        {
+          "matches": 6720,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 14
+        },
+        {
+          "matches": 2718,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 7
+        },
+        {
+          "matches": 3359,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 10
+        }
+      ],
+      "counterexamples": [
+        null,
+        null,
+        null
+      ]
+    },
+    "ordinary_TargetPoint/point/next_and_solitary_close": {
+      "accepted": false,
+      "older_controls": {
+        "matches": 0,
+        "differences": 0,
+        "absent": 182,
+        "witnesses": 0
+      },
+      "modern": [
+        {
+          "matches": 64296,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 14
+        },
+        {
+          "matches": 30126,
+          "differences": 1,
+          "absent": 0,
+          "witnesses": 7
+        },
+        {
+          "matches": 34310,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 10
+        }
+      ],
+      "counterexamples": [
+        null,
+        {
+          "replay_sha256": "d7f881b8a8970faa9db1564af454470bf960e08a0f5739c32b4e6c19722b743c",
+          "issuer": 37191,
+          "anchor": 37234,
+          "ordinal": 37240,
+          "loop": 5069,
+          "proposed": 621,
+          "recorded": 592,
+          "frame_sha256": "99bbb7fd43c42cb6d0ecc4e9fc6b91137a91117cb2d3cdd637939898400431a4"
+        },
+        null
+      ]
+    },
+    "ordinary_TargetPoint/point/next_consecutive": {
+      "accepted": false,
+      "older_controls": {
+        "matches": 0,
+        "differences": 0,
+        "absent": 549,
+        "witnesses": 0
+      },
+      "modern": [
+        {
+          "matches": 181355,
+          "differences": 4,
+          "absent": 0,
+          "witnesses": 14
+        },
+        {
+          "matches": 92169,
+          "differences": 2,
+          "absent": 0,
+          "witnesses": 7
+        },
+        {
+          "matches": 103643,
+          "differences": 2,
+          "absent": 0,
+          "witnesses": 10
+        }
+      ],
+      "counterexamples": [
+        {
+          "replay_sha256": "1cd9a1f8fc4d0186d7a82329c55e7d45670868fde78c01d6ea6b4b399f47693c",
+          "issuer": 50229,
+          "anchor": 50231,
+          "ordinal": 50233,
+          "loop": 6114,
+          "proposed": 1619,
+          "recorded": 1617,
+          "frame_sha256": "12aa8e6ee15a6929df6d0910cafe9d47ef713e01f8d481c1895a07ec7209b07f"
+        },
+        {
+          "replay_sha256": "4dc5914f8f6ee3d8a2d12617aeac7430e01932442c29ce49731bf94eddce4afd",
+          "issuer": 120737,
+          "anchor": 120747,
+          "ordinal": 120749,
+          "loop": 15630,
+          "proposed": 2774,
+          "recorded": 2773,
+          "frame_sha256": "a2b700e7d699f6e73f86ca433fc8a22ccb00bc7ede1996bb43a2a04e3d773f19"
+        },
+        {
+          "replay_sha256": "23094c5a9e42b543758cef251aa732b3d718852c8c3270af1502bd891f162447",
+          "issuer": 37342,
+          "anchor": 37383,
+          "ordinal": 37385,
+          "loop": 3643,
+          "proposed": 377,
+          "recorded": 374,
+          "frame_sha256": "ef38856158ed370af2650caf9518247af10d25ca5dd1d79ea67774808c9bc479"
+        }
+      ]
+    },
+    "ordinary_TargetPoint/point/next_single_update_isolated_close": {
+      "accepted": false,
+      "older_controls": {
+        "matches": 0,
+        "differences": 0,
+        "absent": 99,
+        "witnesses": 0
+      },
+      "modern": [
+        {
+          "matches": 118163,
+          "differences": 3,
+          "absent": 0,
+          "witnesses": 14
+        },
+        {
+          "matches": 61915,
+          "differences": 1,
+          "absent": 0,
+          "witnesses": 7
+        },
+        {
+          "matches": 62896,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 10
+        }
+      ],
+      "counterexamples": [
+        {
+          "replay_sha256": "23a579ac18ca28ef7db51ea7eaa54da0aec0259391bed59de99d90134025b5cb",
+          "issuer": 68505,
+          "anchor": 68515,
+          "ordinal": 68517,
+          "loop": 7809,
+          "proposed": 2168,
+          "recorded": 2166,
+          "frame_sha256": "8fffa060d8d21de6d147c4a6429626cf8c1f5f1d37ad1c0b53f3925e2142e742"
+        },
+        {
+          "replay_sha256": "4dc5914f8f6ee3d8a2d12617aeac7430e01932442c29ce49731bf94eddce4afd",
+          "issuer": 120737,
+          "anchor": 120747,
+          "ordinal": 120749,
+          "loop": 15630,
+          "proposed": 2774,
+          "recorded": 2773,
+          "frame_sha256": "a2b700e7d699f6e73f86ca433fc8a22ccb00bc7ede1996bb43a2a04e3d773f19"
+        },
+        null
+      ]
+    },
+    "ordinary_TargetPoint/point/previous_closed": {
+      "accepted": false,
+      "older_controls": {
+        "matches": 0,
+        "differences": 0,
+        "absent": 68,
+        "witnesses": 0
+      },
+      "modern": [
+        {
+          "matches": 148769,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 14
+        },
+        {
+          "matches": 75750,
+          "differences": 1,
+          "absent": 0,
+          "witnesses": 7
+        },
+        {
+          "matches": 80261,
+          "differences": 1,
+          "absent": 0,
+          "witnesses": 10
+        }
+      ],
+      "counterexamples": [
+        null,
+        {
+          "replay_sha256": "d7f881b8a8970faa9db1564af454470bf960e08a0f5739c32b4e6c19722b743c",
+          "issuer": 37191,
+          "anchor": 37234,
+          "ordinal": 37240,
+          "loop": 5069,
+          "proposed": 621,
+          "recorded": 592,
+          "frame_sha256": "99bbb7fd43c42cb6d0ecc4e9fc6b91137a91117cb2d3cdd637939898400431a4"
+        },
+        {
+          "replay_sha256": "23094c5a9e42b543758cef251aa732b3d718852c8c3270af1502bd891f162447",
+          "issuer": 37342,
+          "anchor": 37383,
+          "ordinal": 37385,
+          "loop": 3643,
+          "proposed": 377,
+          "recorded": 374,
+          "frame_sha256": "ef38856158ed370af2650caf9518247af10d25ca5dd1d79ea67774808c9bc479"
+        }
+      ]
+    },
+    "ordinary_TargetUnit/point/contiguous": {
+      "accepted": true,
+      "older_controls": {
+        "matches": 0,
+        "differences": 0,
+        "absent": 37,
+        "witnesses": 0
+      },
+      "modern": [
+        {
+          "matches": 5753,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 14
+        },
+        {
+          "matches": 2648,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 7
+        },
+        {
+          "matches": 3383,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 10
+        }
+      ],
+      "counterexamples": [
+        null,
+        null,
+        null
+      ]
+    },
+    "ordinary_TargetUnit/point/first_close_after_initial_pair": {
+      "accepted": false,
+      "older_controls": {
+        "matches": 0,
+        "differences": 0,
+        "absent": 66,
+        "witnesses": 0
+      },
+      "modern": [
+        {
+          "matches": 167,
+          "differences": 3,
+          "absent": 0,
+          "witnesses": 14
+        },
+        {
+          "matches": 58,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 7
+        },
+        {
+          "matches": 77,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 10
+        }
+      ],
+      "counterexamples": [
+        {
+          "replay_sha256": "6d807d51907a6b629a5d0d95048aaaf7ae591d206bb64556dbaf7fdc71819288",
+          "issuer": 52354,
+          "anchor": 52355,
+          "ordinal": 52363,
+          "loop": 6651,
+          "proposed": 1208,
+          "recorded": 1207,
+          "frame_sha256": "c687f044d88a69034bbdcb263d4482392d0d1183e34aa1ba5b445394af20f365"
+        },
+        null,
+        null
+      ]
+    },
+    "ordinary_TargetUnit/point/first_close_after_updates": {
+      "accepted": false,
+      "older_controls": {
+        "matches": 0,
+        "differences": 0,
+        "absent": 246,
+        "witnesses": 0
+      },
+      "modern": [
+        {
+          "matches": 5763,
+          "differences": 12,
+          "absent": 0,
+          "witnesses": 14
+        },
+        {
+          "matches": 2656,
+          "differences": 7,
+          "absent": 0,
+          "witnesses": 7
+        },
+        {
+          "matches": 3388,
+          "differences": 8,
+          "absent": 0,
+          "witnesses": 10
+        }
+      ],
+      "counterexamples": [
+        {
+          "replay_sha256": "23a579ac18ca28ef7db51ea7eaa54da0aec0259391bed59de99d90134025b5cb",
+          "issuer": 184604,
+          "anchor": 184612,
+          "ordinal": 184614,
+          "loop": 20129,
+          "proposed": 2764,
+          "recorded": 2763,
+          "frame_sha256": "3ddb614fefee0e8b07582423ef522ab3d77b66ca077f91d8889aaa9572f2f97c"
+        },
+        {
+          "replay_sha256": "4420b31e760c5f7b84be9a13b3482cff782443b79e7cb1312e68947071b18430",
+          "issuer": 69992,
+          "anchor": 69999,
+          "ordinal": 70008,
+          "loop": 8853,
+          "proposed": 1709,
+          "recorded": 1705,
+          "frame_sha256": "0d4cf1d22034c0af5089bfc4dfca350f7f1defb6606a10c488ed88e71fcee894"
+        },
+        {
+          "replay_sha256": "0a6580361c326ab91001e221d2ca1ce94ef36ed5d9136bcf8ec261c73bf183e2",
+          "issuer": 98155,
+          "anchor": 98175,
+          "ordinal": 98177,
+          "loop": 11885,
+          "proposed": 2899,
+          "recorded": 2898,
+          "frame_sha256": "4f6914ec152e0b8a90836db90e1776a7c6de21ce805e49a05ff490412bbe6e19"
+        }
+      ]
+    },
+    "ordinary_TargetUnit/point/first_close_isolated_ends": {
+      "accepted": false,
+      "older_controls": {
+        "matches": 0,
+        "differences": 0,
+        "absent": 63,
+        "witnesses": 0
+      },
+      "modern": [
+        {
+          "matches": 152,
+          "differences": 1,
+          "absent": 0,
+          "witnesses": 14
+        },
+        {
+          "matches": 55,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 7
+        },
+        {
+          "matches": 70,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 10
+        }
+      ],
+      "counterexamples": [
+        {
+          "replay_sha256": "fcc27fd12e3bd59d18a87551dd0dee27b002ffbebf17d58edb0c64bdcb27ab59",
+          "issuer": 133061,
+          "anchor": 133062,
+          "ordinal": 133078,
+          "loop": 12046,
+          "proposed": 2480,
+          "recorded": 2479,
+          "frame_sha256": "f842f647b72c446fa78f78546b777ecf97e5e0cf6880c1a0bf839f702a7e8d64"
+        },
+        null,
+        null
+      ]
+    },
+    "ordinary_TargetUnit/point/first_close_paired": {
+      "accepted": false,
+      "older_controls": {
+        "matches": 0,
+        "differences": 0,
+        "absent": 153,
+        "witnesses": 0
+      },
+      "modern": [
+        {
+          "matches": 3422,
+          "differences": 4,
+          "absent": 0,
+          "witnesses": 14
+        },
+        {
+          "matches": 1703,
+          "differences": 4,
+          "absent": 0,
+          "witnesses": 7
+        },
+        {
+          "matches": 1999,
+          "differences": 2,
+          "absent": 0,
+          "witnesses": 10
+        }
+      ],
+      "counterexamples": [
+        {
+          "replay_sha256": "23a579ac18ca28ef7db51ea7eaa54da0aec0259391bed59de99d90134025b5cb",
+          "issuer": 184604,
+          "anchor": 184612,
+          "ordinal": 184614,
+          "loop": 20129,
+          "proposed": 2764,
+          "recorded": 2763,
+          "frame_sha256": "3ddb614fefee0e8b07582423ef522ab3d77b66ca077f91d8889aaa9572f2f97c"
+        },
+        {
+          "replay_sha256": "4dc5914f8f6ee3d8a2d12617aeac7430e01932442c29ce49731bf94eddce4afd",
+          "issuer": 179837,
+          "anchor": 179846,
+          "ordinal": 179848,
+          "loop": 23509,
+          "proposed": 1442,
+          "recorded": 1441,
+          "frame_sha256": "ce307ececd48eae5ebc9e24a87931f218486927033c2c3273fd820619ab3c9c0"
+        },
+        {
+          "replay_sha256": "111471de14fec653217a19f7e985324ff4948f4cfc249b440fd81bbcafb9f99f",
+          "issuer": 26937,
+          "anchor": 27009,
+          "ordinal": 27011,
+          "loop": 2998,
+          "proposed": 364,
+          "recorded": 363,
+          "frame_sha256": "b7469e3c71226b449f840f4b5f2c70e29e9b11f18a17089717a1d383856a7b98"
+        }
+      ]
+    },
+    "ordinary_TargetUnit/point/first_close_single_update": {
+      "accepted": false,
+      "older_controls": {
+        "matches": 0,
+        "differences": 0,
+        "absent": 76,
+        "witnesses": 0
+      },
+      "modern": [
+        {
+          "matches": 3863,
+          "differences": 5,
+          "absent": 0,
+          "witnesses": 14
+        },
+        {
+          "matches": 1814,
+          "differences": 3,
+          "absent": 0,
+          "witnesses": 7
+        },
+        {
+          "matches": 2178,
+          "differences": 1,
+          "absent": 0,
+          "witnesses": 10
+        }
+      ],
+      "counterexamples": [
+        {
+          "replay_sha256": "23a579ac18ca28ef7db51ea7eaa54da0aec0259391bed59de99d90134025b5cb",
+          "issuer": 184604,
+          "anchor": 184612,
+          "ordinal": 184614,
+          "loop": 20129,
+          "proposed": 2764,
+          "recorded": 2763,
+          "frame_sha256": "3ddb614fefee0e8b07582423ef522ab3d77b66ca077f91d8889aaa9572f2f97c"
+        },
+        {
+          "replay_sha256": "4dc5914f8f6ee3d8a2d12617aeac7430e01932442c29ce49731bf94eddce4afd",
+          "issuer": 179837,
+          "anchor": 179846,
+          "ordinal": 179848,
+          "loop": 23509,
+          "proposed": 1442,
+          "recorded": 1441,
+          "frame_sha256": "ce307ececd48eae5ebc9e24a87931f218486927033c2c3273fd820619ab3c9c0"
+        },
+        {
+          "replay_sha256": "111471de14fec653217a19f7e985324ff4948f4cfc249b440fd81bbcafb9f99f",
+          "issuer": 45214,
+          "anchor": 45232,
+          "ordinal": 45234,
+          "loop": 4871,
+          "proposed": 753,
+          "recorded": 750,
+          "frame_sha256": "88660375f30882f2b9e5910cad6133f2abcd329a4e3a266762ec6eee72181636"
+        }
+      ]
+    },
+    "ordinary_TargetUnit/point/first_close_solitary": {
+      "accepted": false,
+      "older_controls": {
+        "matches": 0,
+        "differences": 0,
+        "absent": 62,
+        "witnesses": 0
+      },
+      "modern": [
+        {
+          "matches": 1887,
+          "differences": 1,
+          "absent": 0,
+          "witnesses": 14
+        },
+        {
+          "matches": 704,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 7
+        },
+        {
+          "matches": 1053,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 10
+        }
+      ],
+      "counterexamples": [
+        {
+          "replay_sha256": "fcc27fd12e3bd59d18a87551dd0dee27b002ffbebf17d58edb0c64bdcb27ab59",
+          "issuer": 133061,
+          "anchor": 133062,
+          "ordinal": 133078,
+          "loop": 12046,
+          "proposed": 2480,
+          "recorded": 2479,
+          "frame_sha256": "f842f647b72c446fa78f78546b777ecf97e5e0cf6880c1a0bf839f702a7e8d64"
+        },
+        null,
+        null
+      ]
+    },
+    "ordinary_TargetUnit/point/next_and_closing_pair": {
+      "accepted": true,
+      "older_controls": {
+        "matches": 0,
+        "differences": 0,
+        "absent": 17,
+        "witnesses": 0
+      },
+      "modern": [
+        {
+          "matches": 3162,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 14
+        },
+        {
+          "matches": 1566,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 7
+        },
+        {
+          "matches": 1862,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 10
+        }
+      ],
+      "counterexamples": [
+        null,
+        null,
+        null
+      ]
+    },
+    "ordinary_TargetUnit/point/next_and_first_pair": {
+      "accepted": true,
+      "older_controls": {
+        "matches": 0,
+        "differences": 0,
+        "absent": 6,
+        "witnesses": 0
+      },
+      "modern": [
+        {
+          "matches": 155,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 14
+        },
+        {
+          "matches": 56,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 7
+        },
+        {
+          "matches": 69,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 10
+        }
+      ],
+      "counterexamples": [
+        null,
+        null,
+        null
+      ]
+    },
+    "ordinary_TargetUnit/point/next_and_isolated_ends": {
+      "accepted": true,
+      "older_controls": {
+        "matches": 0,
+        "differences": 0,
+        "absent": 6,
+        "witnesses": 0
+      },
+      "modern": [
+        {
+          "matches": 141,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 14
+        },
+        {
+          "matches": 53,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 7
+        },
+        {
+          "matches": 62,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 10
+        }
+      ],
+      "counterexamples": [
+        null,
+        null,
+        null
+      ]
+    },
+    "ordinary_TargetUnit/point/next_and_solitary_close": {
+      "accepted": true,
+      "older_controls": {
+        "matches": 0,
+        "differences": 0,
+        "absent": 7,
+        "witnesses": 0
+      },
+      "modern": [
+        {
+          "matches": 1747,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 14
+        },
+        {
+          "matches": 655,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 7
+        },
+        {
+          "matches": 993,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 10
+        }
+      ],
+      "counterexamples": [
+        null,
+        null,
+        null
+      ]
+    },
+    "ordinary_TargetUnit/point/next_consecutive": {
+      "accepted": true,
+      "older_controls": {
+        "matches": 0,
+        "differences": 0,
+        "absent": 32,
+        "witnesses": 0
+      },
+      "modern": [
+        {
+          "matches": 5324,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 14
+        },
+        {
+          "matches": 2443,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 7
+        },
+        {
+          "matches": 3180,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 10
+        }
+      ],
+      "counterexamples": [
+        null,
+        null,
+        null
+      ]
+    },
+    "ordinary_TargetUnit/point/next_single_update_isolated_close": {
+      "accepted": true,
+      "older_controls": {
+        "matches": 0,
+        "differences": 0,
+        "absent": 6,
+        "witnesses": 0
+      },
+      "modern": [
+        {
+          "matches": 3553,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 14
+        },
+        {
+          "matches": 1681,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 7
+        },
+        {
+          "matches": 2051,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 10
+        }
+      ],
+      "counterexamples": [
+        null,
+        null,
+        null
+      ]
+    },
+    "ordinary_TargetUnit/unit/closed_previous_and_next": {
+      "accepted": true,
+      "older_controls": {
+        "matches": 0,
+        "differences": 0,
+        "absent": 16,
+        "witnesses": 0
+      },
+      "modern": [
+        {
+          "matches": 755,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 14
+        },
+        {
+          "matches": 375,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 7
+        },
+        {
+          "matches": 391,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 10
+        }
+      ],
+      "counterexamples": [
+        null,
+        null,
+        null
+      ]
+    },
+    "ordinary_TargetUnit/unit/contiguous": {
+      "accepted": true,
+      "older_controls": {
+        "matches": 0,
+        "differences": 0,
+        "absent": 382,
+        "witnesses": 0
+      },
+      "modern": [
+        {
+          "matches": 1108,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 14
+        },
+        {
+          "matches": 549,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 7
+        },
+        {
+          "matches": 593,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 10
+        }
+      ],
+      "counterexamples": [
+        null,
+        null,
+        null
+      ]
+    },
+    "ordinary_TargetUnit/unit/first_close_after_initial_pair": {
+      "accepted": true,
+      "older_controls": {
+        "matches": 0,
+        "differences": 0,
+        "absent": 433,
+        "witnesses": 0
+      },
+      "modern": [
+        {
+          "matches": 27,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 13
+        },
+        {
+          "matches": 10,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 4
+        },
+        {
+          "matches": 9,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 7
+        }
+      ],
+      "counterexamples": [
+        null,
+        null,
+        null
+      ]
+    },
+    "ordinary_TargetUnit/unit/first_close_after_updates": {
+      "accepted": false,
+      "older_controls": {
+        "matches": 0,
+        "differences": 0,
+        "absent": 1680,
+        "witnesses": 0
+      },
+      "modern": [
+        {
+          "matches": 1110,
+          "differences": 3,
+          "absent": 0,
+          "witnesses": 14
+        },
+        {
+          "matches": 550,
+          "differences": 7,
+          "absent": 0,
+          "witnesses": 7
+        },
+        {
+          "matches": 596,
+          "differences": 1,
+          "absent": 0,
+          "witnesses": 10
+        }
+      ],
+      "counterexamples": [
+        {
+          "replay_sha256": "52ce5ee255383b6d7c36919d2bc0cded5a6b0a785b8149aa4bcee7c3b03ee734",
+          "issuer": 120978,
+          "anchor": 120986,
+          "ordinal": 120988,
+          "loop": 13980,
+          "proposed": 1824,
+          "recorded": 1823,
+          "frame_sha256": "149cf968a0b818bdf70274255a586406c98d7db8cc33bbfcc623cc4c57df94b6"
+        },
+        {
+          "replay_sha256": "4420b31e760c5f7b84be9a13b3482cff782443b79e7cb1312e68947071b18430",
+          "issuer": 157137,
+          "anchor": 157164,
+          "ordinal": 157166,
+          "loop": 19640,
+          "proposed": 1342,
+          "recorded": 1341,
+          "frame_sha256": "fac7abd04653bed9af26006395484966f0b293778f737bffcaaac0d66d5144fc"
+        },
+        {
+          "replay_sha256": "a89abbacc66e7e3af95b221e0c728c8270a22b2ed93cba7e1675ae86c5a4f621",
+          "issuer": 78488,
+          "anchor": 78509,
+          "ordinal": 78512,
+          "loop": 9105,
+          "proposed": 530,
+          "recorded": 529,
+          "frame_sha256": "03110af39c28f8629c2fcebe852fc91e46c965e852cb3eaa845f2fbde25d854a"
+        }
+      ]
+    },
+    "ordinary_TargetUnit/unit/first_close_isolated_ends": {
+      "accepted": true,
+      "older_controls": {
+        "matches": 0,
+        "differences": 0,
+        "absent": 386,
+        "witnesses": 0
+      },
+      "modern": [
+        {
+          "matches": 24,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 12
+        },
+        {
+          "matches": 10,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 4
+        },
+        {
+          "matches": 8,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 6
+        }
+      ],
+      "counterexamples": [
+        null,
+        null,
+        null
+      ]
+    },
+    "ordinary_TargetUnit/unit/first_close_paired": {
+      "accepted": false,
+      "older_controls": {
+        "matches": 0,
+        "differences": 0,
+        "absent": 965,
+        "witnesses": 0
+      },
+      "modern": [
+        {
+          "matches": 605,
+          "differences": 2,
+          "absent": 0,
+          "witnesses": 14
+        },
+        {
+          "matches": 322,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 7
+        },
+        {
+          "matches": 323,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 10
+        }
+      ],
+      "counterexamples": [
+        {
+          "replay_sha256": "52ce5ee255383b6d7c36919d2bc0cded5a6b0a785b8149aa4bcee7c3b03ee734",
+          "issuer": 120978,
+          "anchor": 120986,
+          "ordinal": 120988,
+          "loop": 13980,
+          "proposed": 1824,
+          "recorded": 1823,
+          "frame_sha256": "149cf968a0b818bdf70274255a586406c98d7db8cc33bbfcc623cc4c57df94b6"
+        },
+        null,
+        null
+      ]
+    },
+    "ordinary_TargetUnit/unit/first_close_single_update": {
+      "accepted": false,
+      "older_controls": {
+        "matches": 0,
+        "differences": 0,
+        "absent": 669,
+        "witnesses": 0
+      },
+      "modern": [
+        {
+          "matches": 956,
+          "differences": 2,
+          "absent": 0,
+          "witnesses": 14
+        },
+        {
+          "matches": 480,
+          "differences": 1,
+          "absent": 0,
+          "witnesses": 7
+        },
+        {
+          "matches": 522,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 10
+        }
+      ],
+      "counterexamples": [
+        {
+          "replay_sha256": "52ce5ee255383b6d7c36919d2bc0cded5a6b0a785b8149aa4bcee7c3b03ee734",
+          "issuer": 120978,
+          "anchor": 120986,
+          "ordinal": 120988,
+          "loop": 13980,
+          "proposed": 1824,
+          "recorded": 1823,
+          "frame_sha256": "149cf968a0b818bdf70274255a586406c98d7db8cc33bbfcc623cc4c57df94b6"
+        },
+        {
+          "replay_sha256": "d8e531923e8e9c91773085c1dcda6ef404a81503a21ce1d41032d591b3ab942e",
+          "issuer": 62459,
+          "anchor": 62475,
+          "ordinal": 62497,
+          "loop": 7734,
+          "proposed": 441,
+          "recorded": 440,
+          "frame_sha256": "21c93af3df843d5ab75bf2c47c5748f3c6daa8fa13057bec6bdf7027de90ea66"
+        },
+        null
+      ]
+    },
+    "ordinary_TargetUnit/unit/first_close_solitary": {
+      "accepted": false,
+      "older_controls": {
+        "matches": 0,
+        "differences": 0,
+        "absent": 399,
+        "witnesses": 0
+      },
+      "modern": [
+        {
+          "matches": 400,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 14
+        },
+        {
+          "matches": 181,
+          "differences": 1,
+          "absent": 0,
+          "witnesses": 7
+        },
+        {
+          "matches": 222,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 10
+        }
+      ],
+      "counterexamples": [
+        null,
+        {
+          "replay_sha256": "d8e531923e8e9c91773085c1dcda6ef404a81503a21ce1d41032d591b3ab942e",
+          "issuer": 62459,
+          "anchor": 62475,
+          "ordinal": 62497,
+          "loop": 7734,
+          "proposed": 441,
+          "recorded": 440,
+          "frame_sha256": "21c93af3df843d5ab75bf2c47c5748f3c6daa8fa13057bec6bdf7027de90ea66"
+        },
+        null
+      ]
+    },
+    "ordinary_TargetUnit/unit/next_and_closing_pair": {
+      "accepted": true,
+      "older_controls": {
+        "matches": 0,
+        "differences": 0,
+        "absent": 137,
+        "witnesses": 0
+      },
+      "modern": [
+        {
+          "matches": 529,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 14
+        },
+        {
+          "matches": 288,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 7
+        },
+        {
+          "matches": 285,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 10
+        }
+      ],
+      "counterexamples": [
+        null,
+        null,
+        null
+      ]
+    },
+    "ordinary_TargetUnit/unit/next_and_first_pair": {
+      "accepted": true,
+      "older_controls": {
+        "matches": 0,
+        "differences": 0,
+        "absent": 65,
+        "witnesses": 0
+      },
+      "modern": [
+        {
+          "matches": 26,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 13
+        },
+        {
+          "matches": 10,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 4
+        },
+        {
+          "matches": 6,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 5
+        }
+      ],
+      "counterexamples": [
+        null,
+        null,
+        null
+      ]
+    },
+    "ordinary_TargetUnit/unit/next_and_isolated_ends": {
+      "accepted": true,
+      "older_controls": {
+        "matches": 0,
+        "differences": 0,
+        "absent": 38,
+        "witnesses": 0
+      },
+      "modern": [
+        {
+          "matches": 23,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 12
+        },
+        {
+          "matches": 10,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 4
+        },
+        {
+          "matches": 5,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 4
+        }
+      ],
+      "counterexamples": [
+        null,
+        null,
+        null
+      ]
+    },
+    "ordinary_TargetUnit/unit/next_and_solitary_close": {
+      "accepted": true,
+      "older_controls": {
+        "matches": 0,
+        "differences": 0,
+        "absent": 47,
+        "witnesses": 0
+      },
+      "modern": [
+        {
+          "matches": 361,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 14
+        },
+        {
+          "matches": 165,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 7
+        },
+        {
+          "matches": 197,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 10
+        }
+      ],
+      "counterexamples": [
+        null,
+        null,
+        null
+      ]
+    },
+    "ordinary_TargetUnit/unit/next_consecutive": {
+      "accepted": true,
+      "older_controls": {
+        "matches": 0,
+        "differences": 0,
+        "absent": 343,
+        "witnesses": 0
+      },
+      "modern": [
+        {
+          "matches": 978,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 14
+        },
+        {
+          "matches": 494,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 7
+        },
+        {
+          "matches": 529,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 10
+        }
+      ],
+      "counterexamples": [
+        null,
+        null,
+        null
+      ]
+    },
+    "ordinary_TargetUnit/unit/next_single_update_isolated_close": {
+      "accepted": true,
+      "older_controls": {
+        "matches": 0,
+        "differences": 0,
+        "absent": 115,
+        "witnesses": 0
+      },
+      "modern": [
+        {
+          "matches": 844,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 14
+        },
+        {
+          "matches": 432,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 7
+        },
+        {
+          "matches": 462,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 10
+        }
+      ],
+      "counterexamples": [
+        null,
+        null,
+        null
+      ]
+    },
+    "ordinary_TargetUnit/unit/previous_closed": {
+      "accepted": true,
+      "older_controls": {
+        "matches": 0,
+        "differences": 0,
+        "absent": 20,
+        "witnesses": 0
+      },
+      "modern": [
+        {
+          "matches": 788,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 14
+        },
+        {
+          "matches": 394,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 7
+        },
+        {
+          "matches": 404,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 10
+        }
+      ],
+      "counterexamples": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "control_groups": [
+    [
+      "15a6c8289223469540e2dc87ad7bffdb63fff4ab3c7e775f88fea6b7e20d745c",
+      "1cd9a1f8fc4d0186d7a82329c55e7d45670868fde78c01d6ea6b4b399f47693c",
+      "23a579ac18ca28ef7db51ea7eaa54da0aec0259391bed59de99d90134025b5cb",
+      "373c6f94fcb443fb856104480db6cbb0c4805e122ea046f238ff289681f3204e",
+      "43fcbbf825cfa696a3247895f0076dd86dfd0d0c5d0bdccea9966b043a0a4093",
+      "4b7533cf38861a0990586a1dfcbf03d87a5473cd4d05d7eb956021e0000e4f7d",
+      "52ce5ee255383b6d7c36919d2bc0cded5a6b0a785b8149aa4bcee7c3b03ee734",
+      "5cb124138d8570dc016bb7d40bd8b9b7735b3e9e1e1526b1c37969fba3491436",
+      "6d807d51907a6b629a5d0d95048aaaf7ae591d206bb64556dbaf7fdc71819288",
+      "7e4a58a27a7b365f369a841cd3609761483c4b9294319cfabb86dd566906f736",
+      "9c4428f2fee3e1195a40001a52c77efde024220353e977b14c9064d5cff5c1aa",
+      "9d043256a861b99564b0ae5bd80da495a1141144d2f0b2c698bd194f403abce1",
+      "b00e19355789b907882858a13b8fcf980f859088e5a07ed6f84c9ce0051def18",
+      "fcc27fd12e3bd59d18a87551dd0dee27b002ffbebf17d58edb0c64bdcb27ab59"
+    ],
+    [
+      "4420b31e760c5f7b84be9a13b3482cff782443b79e7cb1312e68947071b18430",
+      "4dc5914f8f6ee3d8a2d12617aeac7430e01932442c29ce49731bf94eddce4afd",
+      "a5a1ea962634a363637ca4188646f4f749a548221b20b337e68abdea536eba2c",
+      "d7f881b8a8970faa9db1564af454470bf960e08a0f5739c32b4e6c19722b743c",
+      "d8e531923e8e9c91773085c1dcda6ef404a81503a21ce1d41032d591b3ab942e",
+      "e0e0a0294059514fbc56f59a1fc3355c5354c1569e151619bd65f50707dc013a",
+      "efae33cc2b3e66afc3cff542c37613a80b6e6380a9a8ba5f19ca137c5a8e3892"
+    ],
+    [
+      "0a6580361c326ab91001e221d2ca1ce94ef36ed5d9136bcf8ec261c73bf183e2",
+      "111471de14fec653217a19f7e985324ff4948f4cfc249b440fd81bbcafb9f99f",
+      "23094c5a9e42b543758cef251aa732b3d718852c8c3270af1502bd891f162447",
+      "7419ed4915d7e5212383239721923fa31be2bd9f9f5f2d8904642ed4a66017c5",
+      "98186e9a3511794a9b9ee2f1e85451ab160b7be1f5389a7672bdfdd4ded5c1b5",
+      "a89abbacc66e7e3af95b221e0c728c8270a22b2ed93cba7e1675ae86c5a4f621",
+      "ba284ffc26a961d55723e67302a040b04c8d776bc81de4639538a58e64edfb36",
+      "cf8c4408bdbb199efc8d9e9a7c2275d102af6c1bc5e5f938a7e2e5a689e923e0",
+      "dab7290da3e39a7e74b8ff5a356ddcaba81b7f77863911afb440a9b909a9489e",
+      "dc3d6545812d8566745026d8e4fa8474d20d77b2c6735afdcd2fa1a7d92fffb4"
+    ],
+    [
+      "2fca3c78d0e459d4452e3fb1f41ff3fce22b9c1f8f113019389195ff171bf618",
+      "7efa1c335816eebe802747ae4b16252ed22fcd8387b09d24b115b2917542b52a",
+      "8c4fb83989b528ea3227f6c97758293d1f650e33caa3d38c6a2a84d27ab0850d",
+      "9fe40a6e9ce43228d1b3a3004c3a6a23dac5069f07bcfe2ceefdadc686e6105a"
+    ]
+  ],
+  "source_proposals": 1491,
+  "withheld": {
+    "no_accepted_native_pattern": 1264,
+    "missing_verified_issuer": 186,
+    "exact_existing": 11,
+    "missing_verified_anchor": 15
+  },
+  "added": 15,
+  "added_by_shape": {
+    "ordinary_TargetPoint": 9,
+    "ordinary_TargetUnit": 6
+  },
+  "added_by_anchor": {
+    "104": 9,
+    "105": 6
+  },
+  "wire_bytes": 118,
+  "wire_sha256": "50902e36b242a1e212f6cddd742de1a7b3b02120b3b693d0fe403232730dd09e",
+  "ordinal_bytes": 263,
+  "ordinal_sha256": "001acbb753847b9afbf7fdec69b76ca05c58f14d8cb6dc82f8af36494e801fc4",
+  "verified_target_sync_records": 0
+}
