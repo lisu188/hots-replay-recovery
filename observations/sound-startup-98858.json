@@ -1,0 +1,168 @@
+{
+  "all_report_deadlines": {
+    "67": 1,
+    "68": 6
+  },
+  "build": 98858,
+  "controls": {
+    "24227a6540853e7b2ec21a1b5bcf22708fb4d8aeeb0f0d5ed87ef2a03454e27a": {
+      "all_eleven_reported_by": 68,
+      "common_word": 676557,
+      "different_words_in_these_pairs": 1,
+      "first_loop": 68,
+      "own_report_minus_first_peer": [
+        48,
+        47
+      ],
+      "recipient_roles_using_map_pack": 2,
+      "same_cue_role_pairs": 1,
+      "spectators": 0
+    },
+    "4420b31e760c5f7b84be9a13b3482cff782443b79e7cb1312e68947071b18430": {
+      "all_eleven_reported_by": 68,
+      "common_word": 2052852,
+      "different_words_in_these_pairs": 3,
+      "first_loop": 67,
+      "own_report_minus_first_peer": [
+        49,
+        48,
+        49
+      ],
+      "recipient_roles_using_map_pack": 3,
+      "same_cue_role_pairs": 3,
+      "spectators": 0
+    },
+    "4dc5914f8f6ee3d8a2d12617aeac7430e01932442c29ce49731bf94eddce4afd": {
+      "all_eleven_reported_by": 68,
+      "common_word": 6377900,
+      "different_words_in_these_pairs": 3,
+      "first_loop": 67,
+      "own_report_minus_first_peer": [
+        49,
+        33,
+        48
+      ],
+      "recipient_roles_using_map_pack": 3,
+      "same_cue_role_pairs": 3,
+      "spectators": 0
+    },
+    "a5a1ea962634a363637ca4188646f4f749a548221b20b337e68abdea536eba2c": {
+      "all_eleven_reported_by": 68,
+      "common_word": 217842,
+      "different_words_in_these_pairs": 0,
+      "first_loop": 68,
+      "own_report_minus_first_peer": [
+        48
+      ],
+      "recipient_roles_using_map_pack": 1,
+      "same_cue_role_pairs": 0,
+      "spectators": 0
+    },
+    "d8e531923e8e9c91773085c1dcda6ef404a81503a21ce1d41032d591b3ab942e": {
+      "all_eleven_reported_by": 68,
+      "common_word": 479981,
+      "different_words_in_these_pairs": 0,
+      "first_loop": 68,
+      "own_report_minus_first_peer": [
+        48
+      ],
+      "recipient_roles_using_map_pack": 1,
+      "same_cue_role_pairs": 0,
+      "spectators": 0
+    },
+    "e0e0a0294059514fbc56f59a1fc3355c5354c1569e151619bd65f50707dc013a": {
+      "all_eleven_reported_by": 67,
+      "common_word": 8868415,
+      "different_words_in_these_pairs": 3,
+      "first_loop": 67,
+      "own_report_minus_first_peer": [
+        48,
+        49,
+        49
+      ],
+      "recipient_roles_using_map_pack": 3,
+      "same_cue_role_pairs": 3,
+      "spectators": 0
+    },
+    "e4ea38615186e82141a1baebee46f3cf27d6613f385754ae24483b74eb0b9ca8": {
+      "all_eleven_reported_by": 68,
+      "common_word": 4018917,
+      "different_words_in_these_pairs": 3,
+      "first_loop": 67,
+      "own_report_minus_first_peer": [
+        49,
+        50,
+        48
+      ],
+      "recipient_roles_using_map_pack": 3,
+      "same_cue_role_pairs": 3,
+      "spectators": 1
+    }
+  },
+  "creation_time_contradictions": 15,
+  "eligible_recipients": 16,
+  "en_us_audio_loops_ceil": 46,
+  "native_constructor_implementation_build": 98348,
+  "original": {
+    "all_eleven_reported_by": 68,
+    "common_word": 4197455,
+    "different_words_in_these_pairs": 0,
+    "first_loop": 68,
+    "own_report_minus_first_peer": [],
+    "recipient_roles_using_map_pack": 0,
+    "same_cue_role_pairs": 0,
+    "spectators": 0
+  },
+  "recovered_target_sound_handle": null,
+  "same_cue_pairs": 13,
+  "startup": {
+    "by_library": {
+      "ailib": {
+        "PlayerGroupEmpty": 9,
+        "TimerCreate": 1,
+        "UnitGroupEmpty": 402
+      },
+      "gamedatahelperlib": {
+        "TimerCreate": 122,
+        "UnitGroupEmpty": 100
+      },
+      "gamelib": {
+        "PlayerGroupEmpty": 253,
+        "TimerCreate": 215,
+        "UnitGroupEmpty": 125
+      },
+      "heroeslib": {
+        "PlayerGroupEmpty": 19
+      },
+      "mapmechanicslib": {
+        "TimerCreate": 65,
+        "UnitGroupEmpty": 82
+      },
+      "soundlib": {
+        "PlayerGroupEmpty": 22,
+        "TimerCreate": 78
+      },
+      "startingexperiencelib": {
+        "PlayerGroupEmpty": 2,
+        "TimerCreate": 2,
+        "UnitGroupEmpty": 2
+      },
+      "supportlib": {
+        "TimerCreate": 3,
+        "UnitGroupEmpty": 2
+      },
+      "uilib": {
+        "TimerCreate": 227
+      }
+    },
+    "constructor_calls": {
+      "PlayerGroupEmpty": 305,
+      "TimerCreate": 713,
+      "UnitGroupEmpty": 713
+    },
+    "default_assignment_group_constructor": 1,
+    "retained_singleton_constructors": 16,
+    "selected_initializers": 1731,
+    "selected_successful_calls_before_sound": 1748
+  }
+}
