@@ -1,0 +1,20 @@
+# First synchronization inputs on TEN's attackable-wells map
+
+The recovered full vector builder hashes the saved context frame as its first four input bytes for **slot 2**. The map also supplies a specific four-byte script digest for **slot 46** if the loader accepts its root script verbatim. Neither value appears as a four-byte field in the recorded type-2 marker. All 308 physical markers in original TEN omit the simulation vector. [Reproduction results](../observations/sync-vector-map-98858.json)
+
+| World state on the recovered 98348 path | Bytes supported at loop 64 | Conditions |
+|---|---|---|
+| Slot 2, input bytes 0–3 | `40 00 00 00` | Full builder samples the world after the ordinary tick copies frame 64 from the same context. A previously built pregame entry can contain a different frame. |
+| Slot 2, input bytes 16–19 | `00 00 00 00` | Fresh native visibility type 0 stays enabled through the sample. The constructor writes zero. The only direct visibility calls in the map's 22-library closure change the mask and fog together. A restore, another native writer or a sample taken between the two calls falls outside this case. |
+| Slot 46, one input to the script accumulator | `03 c4 ed b1` | CRC-32 of the map's 98,267-byte root script is `0xb1edc403`. The loader accepts the archived bytes verbatim. The other accepted buffers and this buffer's position remain unknown. |
+| Slot 68, 72-word payload bytes 273–276 including count at offset zero | `99 f8 b8 79` on a clean full build, `00 00 00 00` on a fast build | Full build uses the enabled leader-panel state. The map's Galaxy root has no setter and its dependency closure has one external tutorial-wrapper call, with argument false. A hydrated vector or unobserved writer may supply another value. |
+
+At `0x9707cd–0x9707e6`, the full builder seeds the CRC, invokes `0x975540`, complements the result and stores it in the third DWORD. Its first five little-endian inputs, in order, are the saved frame, world flags at offset 4, the DWORD at offset 8, the spatial accumulator at offset 12 and visibility type 0 at offset 16. The function then calls another helper beginning at world offset 20 and continues processing fields. On the ordinary tick, `0x132ddd2` increments the context frame before advancing the world. The world reads virtual slot `+0xc8` and stores its result at `0x983ca8`. At setup/reset other paths explicitly write zero or the all-ones sentinel to the same global. A fast world sample clears slot 2 without invoking this producer. [Publication and sampling order](SYNC_HISTORY_CADENCE.md)
+
+The verifier compared both entire official Windows executables and authenticated the previous 98348 instruction reference. In the 98858 original, unique data neighborhoods of 196 and 84 bytes locate the saved-frame initial value `0xffffffff` and the panel initial value 1 at `0x2f40130` and `0x2f7592c`. The 98858 context table points to the independently mapped frame-getter candidate at `0x13256b0`. Five successive unwind entries locate the candidate slot-2 producer at `0x974080`. Current native instructions for these locations remain unverified. [Prior native metadata](DISPATCH_LAYOUT_98858.md)
+
+The package declares HeroesData as its only direct dependency. All 215 named current Galaxy files, totaling 14,639,893 bytes, matched their CASC content keys and sizes. The map's 22 included libraries accounted for 5,914,201 of those bytes. The separately selected mod entry is validated before the map loader runs on the recovered retained-owner path. The current map script digest therefore supplies no missing pre-map mod word on that path. The next required evidence for the actual vector is the selected history record and its sampling frame, followed by the world fields including the ordered spatial updates. The verified numerical prefix above applies to the **input of a full builder at that frame**. It leaves the proposed target marker unset. [Mod and gameplay selectors](NATIVE_RESOURCE_CHECKSUMS.md)
+
+```sh
+python sync_vector_map_98858.py PE_98348 PE_98858 STATIC_98348 WELLS_MAP CASC_98858_TSV CURRENT_GALAXY_MEMBER_ROOT ORIGINAL_TEN
+```
