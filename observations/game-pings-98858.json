@@ -1,0 +1,94 @@
+{
+  "build": 98858,
+  "source_sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "ordered_map": "3e76baaf8905017fc36a782a80fde8db620552d585ab0e2a0596cb9dd6ad489e",
+  "gate_map": "bda7aafd1d63c77b3b4d29ff2afee96da09a3104b54b4a1d625bb299607d9008",
+  "map_inputs": {
+    "Objects": "5b1f268a147bc854a1d0321826f9e055f45aa690cb970f0e703c5e8cf01476a9",
+    "Regions": "38b9ffdede3a729297c22a3607f148b52d156391db3ff764ac939b231a672d59",
+    "MapInfo": "ce391782dbafe292da064b6c33963f43e99d479551d14a67bf1a4ade12953d1b",
+    "t3SyncHeightMap": "1e40648f6489f131dfac23717ae530fa32ca6858975e401c9f480df28b166c5f",
+    "gt_HookupGlobalVariables_Func": "7efef7777731b5fbe549dfa0e7b2b6226d6b856a27e250f0540b7c0d7d523405",
+    "gt_HookupJungleCreepData_Func": "afda25473d9585d8ffacf6114ceeb355603da13a527428aa7a52acddd1d49f14",
+    "gt_InitializeMapMechanic_Func": "9abc245c2caf9cf30da8c88526db3451380523ca46bed2da7369f5fb2e598b0d",
+    "gt_HistoricalRespawnTimes_Func": "9b9ec2d5e7081fefa64940bf322be7c07318159eac4fc254f02080ffcdeef2fb"
+  },
+  "ui_library_sha256": "b4de4a0a747098ea0537bef604cb751664f56e410e16659c5d363ee9c103b132",
+  "timer_reference_sha256": [
+    "7efa1c335816eebe802747ae4b16252ed22fcd8387b09d24b115b2917542b52a",
+    "2fca3c78d0e459d4452e3fb1f41ff3fce22b9c1f8f113019389195ff171bf618",
+    "8c4fb83989b528ea3227f6c97758293d1f650e33caa3d38c6a2a84d27ab0850d"
+  ],
+  "native_references": [
+    "4420b31e760c5f7b84be9a13b3482cff782443b79e7cb1312e68947071b18430",
+    "4dc5914f8f6ee3d8a2d12617aeac7430e01932442c29ce49731bf94eddce4afd",
+    "a5a1ea962634a363637ca4188646f4f749a548221b20b337e68abdea536eba2c",
+    "cf8c4408bdbb199efc8d9e9a7c2275d102af6c1bc5e5f938a7e2e5a689e923e0",
+    "d7f881b8a8970faa9db1564af454470bf960e08a0f5739c32b4e6c19722b743c",
+    "d8e531923e8e9c91773085c1dcda6ef404a81503a21ce1d41032d591b3ab942e",
+    "dab7290da3e39a7e74b8ff5a356ddcaba81b7f77863911afb440a9b909a9489e",
+    "e0e0a0294059514fbc56f59a1fc3355c5354c1569e151619bd65f50707dc013a",
+    "efae33cc2b3e66afc3cff542c37613a80b6e6380a9a8ba5f19ca137c5a8e3892"
+  ],
+  "source_pings": 81,
+  "projected": 72,
+  "categories": {
+    "no_explicit_unit": 56,
+    "opening_primary_hero": 13,
+    "opening_placement": 3
+  },
+  "hero_phases": {
+    "alive_after_revive": 12,
+    "first_life": 1
+  },
+  "withheld": {
+    "FootmanMinion": 1,
+    "VehicleDragon": 5,
+    "RangedMinion": 1,
+    "AbathurEvolvedMonstrosity": 1,
+    "MercLanerMeleeKnight": 1
+  },
+  "cue_rows_projected": 0,
+  "sparse_bytes": 1409,
+  "sparse_sha256": "508fe29ab13ab7857790a571f897d1530f1147e5bddc570c26eb8a38adee01d3",
+  "ledger_bytes": 1200,
+  "ledger_sha256": "0b953fb6b47f4fe2e2680605a249876372295e917e2d6402b9b12ec415bf45d1",
+  "live_target_simulation_verified": false,
+  "root": "38e51a5494abb1b49d61d36343cf9ec3",
+  "physical_current_ping_frames": 635,
+  "physical_current_explicit_targets": 138,
+  "physical_current_frame_bytes": 12065,
+  "current_witness_recordings_per_source_shape": {
+    "-1/0/0": 9,
+    "-1/0/1": 9,
+    "-1/1/0": 7,
+    "0/0/0": 9,
+    "0/0/1": 6,
+    "1/0/0": 8,
+    "1/0/1": 7,
+    "2/0/0": 9,
+    "2/0/1": 6,
+    "3/0/0": 3,
+    "3/0/1": 2,
+    "5/0/0": 4,
+    "5/0/1": 2
+  },
+  "heldout_cohorts_covering_all_source_shapes": 9,
+  "paired_source_message_pings": 49,
+  "placeholders_are_complete_events": false,
+  "all_ping_only_bytes": 1586,
+  "known_bits": 12400,
+  "total_bits": 12688,
+  "unresolved_32bit_occurrences": 9,
+  "distinct_source_generations": 6,
+  "unknown_target_occurrences_by_unit": {
+    "FootmanMinion": 1,
+    "VehicleDragon": 5,
+    "RangedMinion": 1,
+    "AbathurEvolvedMonstrosity": 1,
+    "MercLanerMeleeKnight": 1
+  },
+  "unresolved_tag_mask_sha256": "d409cd9c1451c805148360aee63ab22a7b15b1b11aa75438a76018ebcc95f9d7",
+  "masked_values_sha256": "ffbe26d6175345d554684c66f4120b695ec4b2bf09cf8f7b74c68b41df623ed8",
+  "verified_target_sync_records": 0
+}

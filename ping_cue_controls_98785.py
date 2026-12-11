@@ -45,9 +45,9 @@ def paired_offsets(messages,points):
     return dict(unique_by_game_minus_message_loop=dict(sorted(deltas.items())),unmatched=dict(status))
 
 
-def measure(case):
+def measure(case,target_build=CURRENT):
     path, fingerprint, size, build = case
-    proto = target_protocol() if build == CURRENT else load_protocol(41810)
+    proto = target_protocol() if build == target_build else load_protocol(41810)
     raw, users, dims, map_hash = read_case(path, fingerprint, size, build, proto)
     with closing(MPQArchive(path)) as arc:
         tracker = list(proto.decode_replay_tracker_events(arc.read_file("replay.tracker.events")))
@@ -73,7 +73,7 @@ def measure(case):
         user = row["_userid"]["m_userId"]
         if event in (36,98):
             check(user in users, "Report outside playing users")
-            if build == CURRENT:
+            if build == target_build:
                 physical = raw[offset:offset+length]
                 projected = dict(row, _gameloop=tick-previous)
                 check(encode_game_events([native_row(row,previous,proto)]) == physical ==

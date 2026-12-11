@@ -39,9 +39,9 @@ EXPECTED_REFS = set(BASE_CONTROLS) | set(MORE) | {
 }
 
 
-def bind_maps(gate,ordered,mechanics,ui):
+def bind_maps(gate,ordered,mechanics,ui,candidate_key=ORDERED):
     maps = {}
-    for path, key in [(gate,GATE_MAP),(ordered,ORDERED)]:
+    for path, key in [(gate,GATE_MAP),(ordered,candidate_key)]:
         check(digest(path.read_bytes())==key,"Unexpected layout")
         with closing(MPQArchive(path)) as arc:
             parts={k:read_member(arc,k) for k in ("Objects","Regions","MapInfo","t3SyncHeightMap","MapScript.galaxy")}
@@ -55,7 +55,7 @@ def bind_maps(gate,ordered,mechanics,ui):
               init.index(install)<init.index("TriggerExecute(libCore_gt_InitializeStormMod, true, true);"),
               "Historical death-time handler not installed at expected point")
         maps[key]=(parts,table)
-    check(maps[GATE_MAP]==maps[ORDERED] and len(table)==172,"Physical opening or coordinate inputs diverge")
+    check(maps[GATE_MAP]==maps[candidate_key] and len(table)==172,"Physical opening or coordinate inputs diverge")
     ui_raw=ui.read_bytes()
     check(digest(ui_raw)==UI,"Unexpected current UI library")
     ui_text=ui_raw.decode("utf-8-sig").replace("\r\n","\n")
@@ -67,9 +67,10 @@ def bind_maps(gate,ordered,mechanics,ui):
     return {k:digest(v) for k,v in parts.items()}
 
 
-def generate(source,gate,ordered,library_dir,old_references,controls,output):
+def generate(source,gate,ordered,library_dir,old_references,controls,output,target_build=CURRENT,
+             candidate_key=ORDERED,expected_refs=EXPECTED_REFS):
     mechanics=library_dir/"mapmechanicslib.galaxy"
-    binding=bind_maps(gate,ordered,mechanics,library_dir/"uilib.galaxy")
+    binding=bind_maps(gate,ordered,mechanics,library_dir/"uilib.galaxy",candidate_key)
     source_proto=load_protocol(41810)
     target=target_protocol()
     game,users,dims,_=read_case(source,SOURCE,source.stat().st_size,41810,source_proto)
@@ -96,10 +97,10 @@ def generate(source,gate,ordered,library_dir,old_references,controls,output):
           h[2]==[x for x in actual[k][2] if x[0]<=cutoff] for k,h in lives.items()),"Hero lives differ")
     supported=Counter()
     cohort=json.loads(controls.read_text(encoding="utf-8-sig"))
-    refs_98785=[r for r in cohort if r["build"]==CURRENT]
+    refs_98785=[r for r in cohort if r["build"]==target_build]
     src,=[r for r in cohort if r["sha256"]==SOURCE and r["build"]==41810]
     check(src["message_pairs"]=={"unique_by_game_minus_message_loop":{"0":5,"1":28,"2":16},"unmatched":{}} and
-          {r["sha256"] for r in refs_98785}==EXPECTED_REFS and len(refs_98785)==11 and all(
+          {r["sha256"] for r in refs_98785}==expected_refs and len(refs_98785)==len(expected_refs) and all(
           r["in_bounds"]==r["pings"] and r["seen_before_ping_by_shift"]["22"]==r["explicit"] for r in refs_98785),
           "Incomplete 98785 game-ping reference evidence")
     for case in refs_98785:
@@ -149,7 +150,7 @@ def generate(source,gate,ordered,library_dir,old_references,controls,output):
         (out/"game-inputs.private.bin").write_bytes(raw)
         (out/"ordinals.private.json").write_bytes(ledger)
         out.rename(output)
-    return dict(build=CURRENT,source_sha256=SOURCE,ordered_map=ORDERED,gate_map=GATE_MAP,map_inputs=binding,
+    return dict(build=target_build,source_sha256=SOURCE,ordered_map=candidate_key,gate_map=GATE_MAP,map_inputs=binding,
                 ui_library_sha256=UI,timer_reference_sha256=list(CONTROLS),native_references=[r["sha256"] for r in refs_98785],
                 source_pings=len(source_pings),projected=len(selected),categories=dict(claimed),hero_phases=dict(phases),
                 withheld=dict(withheld),cue_rows_projected=0,sparse_bytes=len(raw),sparse_sha256=digest(raw),
