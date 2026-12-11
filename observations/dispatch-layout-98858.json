@@ -1,0 +1,365 @@
+{
+  "build_order": [
+    98348,
+    98785,
+    98858
+  ],
+  "original_sha256": [
+    "efdf5a2f13dfe4f66a63f525f4d4ae3c953064232c60da74b4e6540aa534dca9",
+    "e85cd9bd26746c0404956ccd187595dc5abfcb2c1a12c3c27ea06396ce360255",
+    "979c24d87e60a40c36d540bbe39a926bfa55497ffc3dd6ef1bf5991b70fbf3e1"
+  ],
+  "verified_98348_static_text_sha256": "3ef739d3cda2f8c592fcbeb3a2fdb690224458c13916f1abc8d525191a32df83",
+  "sites": {
+    "initial_seed": {
+      "old_rva": "0x1320ff4",
+      "current_candidate": "0x13214a4",
+      "location": "unwind_span",
+      "prior_span": [
+        "0x1320de0",
+        "0x1321733"
+      ],
+      "current_span": [
+        "0x1321290",
+        "0x1321be3"
+      ],
+      "neighboring_lengths": [
+        741,
+        498,
+        2387,
+        53,
+        48
+      ]
+    },
+    "user_map_getter": {
+      "old_rva": "0x1324e20",
+      "current_candidate": "0x13252d0",
+      "location": "following_gap",
+      "prior_span": [
+        "0x1324c60",
+        "0x1324e11"
+      ],
+      "current_span": [
+        "0x1325110",
+        "0x13252c1"
+      ],
+      "neighboring_lengths": [
+        54,
+        54,
+        433,
+        273,
+        92
+      ]
+    },
+    "user_map_initialization": {
+      "old_rva": "0x13389c0",
+      "current_candidate": "0x1339e90",
+      "location": "following_gap",
+      "prior_span": [
+        "0x1338910",
+        "0x13389bc"
+      ],
+      "current_span": [
+        "0x1339de0",
+        "0x1339e8c"
+      ],
+      "neighboring_lengths": [
+        55,
+        50,
+        172,
+        152,
+        63
+      ]
+    },
+    "dispatch_crc": {
+      "old_rva": "0x132b960",
+      "current_candidate": "0x132be10",
+      "location": "unwind_span",
+      "prior_span": [
+        "0x132b8c0",
+        "0x132bc09"
+      ],
+      "current_span": [
+        "0x132bd70",
+        "0x132c0b9"
+      ],
+      "neighboring_lengths": [
+        3499,
+        298,
+        841,
+        23,
+        97
+      ]
+    },
+    "frame_update_call": {
+      "old_rva": "0x132b3b4",
+      "current_candidate": "0x132b864",
+      "location": "unwind_span",
+      "prior_span": [
+        "0x132a9c0",
+        "0x132b76b"
+      ],
+      "current_span": [
+        "0x132ae70",
+        "0x132bc1b"
+      ],
+      "neighboring_lengths": [
+        200,
+        18,
+        3499,
+        298,
+        841
+      ]
+    },
+    "record_call": {
+      "old_rva": "0x132b3be",
+      "current_candidate": "0x132b86e",
+      "location": "unwind_span",
+      "prior_span": [
+        "0x132a9c0",
+        "0x132b76b"
+      ],
+      "current_span": [
+        "0x132ae70",
+        "0x132bc1b"
+      ],
+      "neighboring_lengths": [
+        200,
+        18,
+        3499,
+        298,
+        841
+      ]
+    },
+    "frame_accumulator": {
+      "old_rva": "0x132cc20",
+      "current_candidate": "0x132d0d0",
+      "location": "unwind_span",
+      "prior_span": [
+        "0x132cc20",
+        "0x132cee2"
+      ],
+      "current_span": [
+        "0x132d0d0",
+        "0x132d392"
+      ],
+      "neighboring_lengths": [
+        12,
+        159,
+        706,
+        79,
+        194
+      ]
+    },
+    "sync_record_producer": {
+      "old_rva": "0x132d300",
+      "current_candidate": "0x132d7b0",
+      "location": "unwind_span",
+      "prior_span": [
+        "0x132d300",
+        "0x132d47e"
+      ],
+      "current_span": [
+        "0x132d7b0",
+        "0x132d92e"
+      ],
+      "neighboring_lengths": [
+        144,
+        77,
+        382,
+        88,
+        652
+      ]
+    },
+    "serialize_payload": {
+      "old_rva": "0x1351cb0",
+      "current_candidate": "0x1353180",
+      "location": "unwind_span",
+      "prior_span": [
+        "0x1351cb0",
+        "0x1351d71"
+      ],
+      "current_span": [
+        "0x1353180",
+        "0x1353241"
+      ],
+      "neighboring_lengths": [
+        54,
+        54,
+        193,
+        68,
+        54
+      ]
+    },
+    "finalize_payload": {
+      "old_rva": "0x134eae0",
+      "current_candidate": "0x134ffb0",
+      "location": "unwind_span",
+      "prior_span": [
+        "0x134eae0",
+        "0x134eb2c"
+      ],
+      "current_span": [
+        "0x134ffb0",
+        "0x134fffc"
+      ],
+      "neighboring_lengths": [
+        54,
+        54,
+        76,
+        43,
+        43
+      ]
+    },
+    "resize_vector": {
+      "old_rva": "0x97d7f0",
+      "current_candidate": "0x97c140",
+      "location": "unwind_span",
+      "prior_span": [
+        "0x97d7f0",
+        "0x97da79"
+      ],
+      "current_span": [
+        "0x97c140",
+        "0x97c3c9"
+      ],
+      "neighboring_lengths": [
+        259,
+        6834,
+        649,
+        229,
+        52
+      ]
+    },
+    "build_vector": {
+      "old_rva": "0x9708a0",
+      "current_candidate": "0x96f2e0",
+      "location": "unwind_span",
+      "prior_span": [
+        "0x9708a0",
+        "0x970fe4"
+      ],
+      "current_span": [
+        "0x96f2e0",
+        "0x96fa24"
+      ],
+      "neighboring_lengths": [
+        10,
+        71,
+        1860,
+        5779,
+        19
+      ]
+    },
+    "fill_mode_zero": {
+      "old_rva": "0x987bd0",
+      "current_candidate": "0x987220",
+      "location": "unwind_span",
+      "prior_span": [
+        "0x987bd0",
+        "0x987c70"
+      ],
+      "current_span": [
+        "0x987220",
+        "0x9872c0"
+      ],
+      "neighboring_lengths": [
+        262,
+        256,
+        160,
+        101,
+        605
+      ]
+    },
+    "fetch_vector": {
+      "old_rva": "0x986de0",
+      "current_candidate": "0x986430",
+      "location": "unwind_span",
+      "prior_span": [
+        "0x986de0",
+        "0x986e1a"
+      ],
+      "current_span": [
+        "0x986430",
+        "0x98646a"
+      ],
+      "neighboring_lengths": [
+        62,
+        902,
+        58,
+        154,
+        93
+      ]
+    },
+    "vector_entry": {
+      "old_rva": "0x977dc0",
+      "current_candidate": "0x976710",
+      "location": "unwind_span",
+      "prior_span": [
+        "0x977dc0",
+        "0x977de8"
+      ],
+      "current_span": [
+        "0x976710",
+        "0x976738"
+      ],
+      "neighboring_lengths": [
+        57,
+        57,
+        40,
+        63,
+        62
+      ]
+    }
+  },
+  "unresolved": {},
+  "crc_table": {
+    "rvas": [
+      "0x2648210",
+      "0x2648210",
+      "0x264b210"
+    ],
+    "current": "0x264b210",
+    "words": 1024,
+    "sha256": "2606aebba613b64d6300f15a1206b22fb405c96769e6377b4fef9a5ca0ab31fa",
+    "copies": [
+      3,
+      3,
+      3
+    ],
+    "right_pointer_relative_offsets": [
+      4320,
+      4360,
+      4400,
+      4448,
+      4480,
+      4512
+    ]
+  },
+  "context_table": {
+    "rvas": [
+      "0x27bc518",
+      "0x27bc628",
+      "0x27bf518"
+    ],
+    "current": "0x27bf518",
+    "prefix_pointers": [
+      "0x133ae60",
+      "0x133ae00",
+      "0x133aeb0",
+      "0x133adc0",
+      "0x132bc20",
+      "0x13224f0",
+      "0x132ae70"
+    ],
+    "at_plus_110": "0x13252d0"
+  },
+  "current_exception_rows": {
+    "build_vector": "0x430831c",
+    "dispatch_crc": "0x43a0da0",
+    "frame_accumulator": "0x43a0eb4",
+    "sync_record_producer": "0x43a0f14"
+  },
+  "current_instruction_identity_verified": false,
+  "verified_target_sync_records": 0
+}

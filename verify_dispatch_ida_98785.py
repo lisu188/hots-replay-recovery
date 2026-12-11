@@ -10,8 +10,8 @@ from lift_protocol_98785 import Image, NEW_PE, pinned
 from literal_inputs_98785 import check
 
 
-def verify(pe, layout, log):
-    image = Image(pinned(pe, NEW_PE))
+def verify(pe, layout, log, pin=NEW_PE):
+    image = Image(pinned(pe, pin))
     expected = json.loads(layout.read_bytes())
     text = log.read_text(encoding="utf-8", errors="replace")
     crc = re.findall(r"^SYNC_LAYOUT_CRC (\d+) ([0-9A-Fa-f]+)$", text, re.M)
@@ -35,7 +35,7 @@ def verify(pe, layout, log):
               [hex(start), hex(end)] == expected["sites"][role]["current_span"],
               "IDA exception entry disagrees with structural mapping")
         spans[role] = {"start": hex(start), "end": hex(end), "unwind_rva": hex(unwind)}
-    return dict(target_sha256=NEW_PE[1], bytes=NEW_PE[0], context_getter=ctx["at_plus_110"],
+    return dict(target_sha256=pin[1], bytes=pin[0], context_getter=ctx["at_plus_110"],
                 context_prefix_pointers=len(observed), crc_table_sha256=sha256(table).hexdigest(),
                 crc_table_words=len(crc), exception_entries=spans, target_executed=False)
 

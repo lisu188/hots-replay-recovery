@@ -1,0 +1,31 @@
+{
+  "target_sha256": "979c24d87e60a40c36d540bbe39a926bfa55497ffc3dd6ef1bf5991b70fbf3e1",
+  "bytes": 53588176,
+  "context_getter": "0x13252d0",
+  "context_prefix_pointers": 7,
+  "crc_table_sha256": "2606aebba613b64d6300f15a1206b22fb405c96769e6377b4fef9a5ca0ab31fa",
+  "crc_table_words": 1024,
+  "exception_entries": {
+    "build_vector": {
+      "start": "0x96f2e0",
+      "end": "0x96fa24",
+      "unwind_rva": "0x2cb66a8"
+    },
+    "dispatch_crc": {
+      "start": "0x132bd70",
+      "end": "0x132c0b9",
+      "unwind_rva": "0x2d8a4ac"
+    },
+    "frame_accumulator": {
+      "start": "0x132d0d0",
+      "end": "0x132d392",
+      "unwind_rva": "0x2d8a250"
+    },
+    "sync_record_producer": {
+      "start": "0x132d7b0",
+      "end": "0x132d92e",
+      "unwind_rva": "0x2d8a648"
+    }
+  },
+  "target_executed": false
+}

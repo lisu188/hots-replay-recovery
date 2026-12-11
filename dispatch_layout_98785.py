@@ -42,9 +42,9 @@ def locate_unique(raw, image, data, section):
     return rva
 
 
-def fingerprints(old_path, new_path):
-    old, before, _ = load(old_path, OLD_PE)
-    new, after, _ = load(new_path, NEW_PE)
+def fingerprints(old_path, new_path, old_pin=OLD_PE, new_pin=NEW_PE):
+    old, before, _ = load(old_path, old_pin)
+    new, after, _ = load(new_path, new_pin)
     left = list(map(before, old))
     right = list(map(after, new))
     starts = [row[0] for row in old]
