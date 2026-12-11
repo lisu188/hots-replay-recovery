@@ -1,0 +1,275 @@
+{
+  "original": {
+    "build": 41810,
+    "replay_sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+    "game_sha256": "ea69dd77edd02f3ed2c42a2def1faab6dc4d0eb46da291c44f76bfb49a65eed6",
+    "state": {
+      "0": 17111,
+      "2": 14989,
+      "1": 1446
+    },
+    "missing": {
+      "2": 14989,
+      "0": 17102,
+      "1": 1446
+    },
+    "adjacent": {
+      "104_to_103_state_0_equal": 6350,
+      "104_to_103_state_2_equal": 10508,
+      "104_to_103_state_1_equal": 382,
+      "105_to_103_state_2_equal": 3515,
+      "105_to_103_state_0_equal": 2200,
+      "105_to_103_state_1_equal": 1064
+    },
+    "references": {
+      "absent_manager_sequence": 17112,
+      "explicit_manager_without_earlier_same_user_issue": 16434
+    },
+    "state_and_key": {
+      "state_0_absent": 17111,
+      "state_2_explicit": 14988,
+      "state_1_explicit": 1446,
+      "state_2_absent": 1
+    },
+    "examples": {
+      "historical_active_pair": {
+        "tick": 69,
+        "user": 6,
+        "update_kind": 104,
+        "update_ordinal": 235,
+        "update_key": 2,
+        "update_prior_issue": null,
+        "manager_ordinal": 236,
+        "manager_state": 2,
+        "manager_key": 2,
+        "manager_prior_issue": null
+      }
+    },
+    "missing_ordinal_loop_state_sha256": "2efe2a857260e4f0749c16d6c367704bd8ddefe51de851b3d3e94fa44cd04af4"
+  },
+  "ledger_sha256": "67a9874dfbe6a410020f7ee74b8e22a8175450a43c95c24dc84b823672bfe8ab",
+  "current": [
+    {
+      "build": 98858,
+      "replay_sha256": "4420b31e760c5f7b84be9a13b3482cff782443b79e7cb1312e68947071b18430",
+      "game_sha256": "308788d999b69760794d05ce6225f14e6368884e33ed98e289919d6d6a187ada",
+      "state": {
+        "0": 33536
+      },
+      "missing": {},
+      "adjacent": {
+        "104_to_103_state_0_equal": 9779,
+        "104_to_103_state_0_different": 144,
+        "105_to_103_state_0_equal": 80,
+        "105_to_103_state_0_different": 2
+      },
+      "references": {
+        "manager_has_earlier_same_user_issue": 33536
+      },
+      "state_and_key": {
+        "state_0_explicit": 33536
+      },
+      "examples": {
+        "different_issued_keys": {
+          "tick": 943,
+          "user": 8,
+          "update_kind": 104,
+          "update_ordinal": 5384,
+          "update_key": 11,
+          "update_prior_issue": 4659,
+          "manager_ordinal": 5386,
+          "manager_state": 0,
+          "manager_key": 12,
+          "manager_prior_issue": 5204
+        }
+      }
+    },
+    {
+      "build": 98858,
+      "replay_sha256": "4dc5914f8f6ee3d8a2d12617aeac7430e01932442c29ce49731bf94eddce4afd",
+      "game_sha256": "0a085c8fe44f637aeb632c8acbfa4f0f38654923da9b41c823f7817ec005beaf",
+      "state": {
+        "0": 27857
+      },
+      "missing": {},
+      "adjacent": {
+        "104_to_103_state_0_equal": 10479,
+        "104_to_103_state_0_different": 45,
+        "105_to_103_state_0_equal": 103
+      },
+      "references": {
+        "manager_has_earlier_same_user_issue": 27857
+      },
+      "state_and_key": {
+        "state_0_explicit": 27857
+      },
+      "examples": {
+        "different_issued_keys": {
+          "tick": 874,
+          "user": 7,
+          "update_kind": 104,
+          "update_ordinal": 5127,
+          "update_key": 32,
+          "update_prior_issue": 5120,
+          "manager_ordinal": 5129,
+          "manager_state": 0,
+          "manager_key": 31,
+          "manager_prior_issue": 5119
+        }
+      }
+    },
+    {
+      "build": 98858,
+      "replay_sha256": "a5a1ea962634a363637ca4188646f4f749a548221b20b337e68abdea536eba2c",
+      "game_sha256": "994e999a3f70a58e7fb6ac9b7070458ef269e1569c559b45690f037d9c233632",
+      "state": {
+        "0": 22353
+      },
+      "missing": {},
+      "adjacent": {
+        "104_to_103_state_0_equal": 7902,
+        "104_to_103_state_0_different": 56,
+        "105_to_103_state_0_equal": 52
+      },
+      "references": {
+        "manager_has_earlier_same_user_issue": 22353
+      },
+      "state_and_key": {
+        "state_0_explicit": 22353
+      },
+      "examples": {
+        "different_issued_keys": {
+          "tick": 944,
+          "user": 2,
+          "update_kind": 104,
+          "update_ordinal": 6257,
+          "update_key": 34,
+          "update_prior_issue": 5929,
+          "manager_ordinal": 6259,
+          "manager_state": 0,
+          "manager_key": 35,
+          "manager_prior_issue": 6248
+        }
+      }
+    },
+    {
+      "build": 98858,
+      "replay_sha256": "d8e531923e8e9c91773085c1dcda6ef404a81503a21ce1d41032d591b3ab942e",
+      "game_sha256": "5fc6f326d6615eb7d150d5901afbc81f555a38d8a635af34d6f21b5f1de60c29",
+      "state": {
+        "0": 23748
+      },
+      "missing": {},
+      "adjacent": {
+        "104_to_103_state_0_equal": 9575,
+        "104_to_103_state_0_different": 88,
+        "105_to_103_state_0_equal": 100,
+        "105_to_103_state_0_different": 1
+      },
+      "references": {
+        "manager_has_earlier_same_user_issue": 23746,
+        "explicit_manager_without_earlier_same_user_issue": 2
+      },
+      "state_and_key": {
+        "state_0_explicit": 23748
+      },
+      "examples": {
+        "different_issued_keys": {
+          "tick": 147,
+          "user": 0,
+          "update_kind": 104,
+          "update_ordinal": 840,
+          "update_key": 1,
+          "update_prior_issue": 509,
+          "manager_ordinal": 842,
+          "manager_state": 0,
+          "manager_key": 3,
+          "manager_prior_issue": 832
+        }
+      }
+    },
+    {
+      "build": 98858,
+      "replay_sha256": "e0e0a0294059514fbc56f59a1fc3355c5354c1569e151619bd65f50707dc013a",
+      "game_sha256": "e7e5c36f45aa57a26d1642da7562a8336efbf05a23dbcd06074f3a63b3b530e9",
+      "state": {
+        "0": 28795
+      },
+      "missing": {},
+      "adjacent": {
+        "104_to_103_state_0_equal": 9564,
+        "104_to_103_state_0_different": 87,
+        "105_to_103_state_0_equal": 67,
+        "105_to_103_state_0_different": 1
+      },
+      "references": {
+        "manager_has_earlier_same_user_issue": 28795
+      },
+      "state_and_key": {
+        "state_0_explicit": 28795
+      },
+      "examples": {
+        "different_issued_keys": {
+          "tick": 300,
+          "user": 6,
+          "update_kind": 104,
+          "update_ordinal": 1367,
+          "update_key": 17,
+          "update_prior_issue": 1353,
+          "manager_ordinal": 1369,
+          "manager_state": 0,
+          "manager_key": 18,
+          "manager_prior_issue": 1366
+        }
+      }
+    },
+    {
+      "build": 98858,
+      "replay_sha256": "efae33cc2b3e66afc3cff542c37613a80b6e6380a9a8ba5f19ca137c5a8e3892",
+      "game_sha256": "196bfab8f6e074d28d9193af18f32d47a6c7f7065b5cc8e501182c9500ea09eb",
+      "state": {
+        "0": 24746
+      },
+      "missing": {},
+      "adjacent": {
+        "104_to_103_state_0_equal": 8072,
+        "104_to_103_state_0_different": 131,
+        "105_to_103_state_0_equal": 80,
+        "105_to_103_state_0_different": 1
+      },
+      "references": {
+        "manager_has_earlier_same_user_issue": 24746
+      },
+      "state_and_key": {
+        "state_0_explicit": 24746
+      },
+      "examples": {
+        "different_issued_keys": {
+          "tick": 563,
+          "user": 7,
+          "update_kind": 104,
+          "update_ordinal": 1720,
+          "update_key": 9,
+          "update_prior_issue": 1615,
+          "manager_ordinal": 1722,
+          "manager_state": 0,
+          "manager_key": 10,
+          "manager_prior_issue": 1719
+        }
+      }
+    }
+  ],
+  "current_states": {
+    "0": 161035
+  },
+  "current_references": {
+    "manager_has_earlier_same_user_issue": 161033,
+    "explicit_manager_without_earlier_same_user_issue": 2
+  },
+  "current_adjacent": {
+    "104_to_103_state_0_equal": 55371,
+    "104_to_103_state_0_different": 551,
+    "105_to_103_state_0_equal": 482,
+    "105_to_103_state_0_different": 5
+  }
+}
