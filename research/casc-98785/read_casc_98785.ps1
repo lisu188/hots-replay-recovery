@@ -4,6 +4,7 @@ param(
     [Parameter(Mandatory)][string]$CascLib,
     [Parameter(Mandatory)][string]$Installed,
     [string]$HistoricalConfigSource,
+    [ValidateSet('98348','98785','98858')][string]$TargetBuild,
     [switch]$CatalogInventory,
     [switch]$SaveDecodedRoot
 )
@@ -31,8 +32,17 @@ $rootKey = '3df8639047d04a9cdb8b3afdae20a3d8'
 $configSource = $storage
 $version = '2.57.1.98785'
 $buildName = 'B98785'
-if ($HistoricalConfigSource) {
-    $configSource = (Get-Item -LiteralPath $HistoricalConfigSource).FullName
+if (-not $TargetBuild) {$TargetBuild = if ($HistoricalConfigSource) {'98348'} else {'98785'}}
+if ($HistoricalConfigSource) {$configSource = (Get-Item -LiteralPath $HistoricalConfigSource).FullName}
+if ($TargetBuild -eq '98858') {
+    if ($HistoricalConfigSource) {throw 'Use installed 98858 storage for this target'}
+    $buildKey = '6771afb0d195e1fc304d352fb00613c9'
+    $cdnKey = 'c4c30858ae105b3787872d17410004e0'
+    $rootKey = '38e51a5494abb1b49d61d36343cf9ec3'
+    $version = '2.57.1.98858'
+    $buildName = 'B98858'
+}
+if ($TargetBuild -eq '98348') {
     $buildKey = 'a64c9b7ebf1c6a811ffefad97865ed80'
     $cdnKey = '5146a61f539c29687d886efcc8de1e2d'
     $rootKey = 'c3b3c8bc82e3a5a62e550fdde9a40c28'

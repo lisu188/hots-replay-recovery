@@ -1,0 +1,270 @@
+{
+  "builds": [
+    98785,
+    98858
+  ],
+  "roots": [
+    {
+      "bytes": 36565480,
+      "sha256": "869380c17dafcc90ef7bfb55f2f53a9299eb546d442b073de290a1011e0aaaa1",
+      "content_md5": "3df8639047d04a9cdb8b3afdae20a3d8"
+    },
+    {
+      "bytes": 36569760,
+      "sha256": "350b2a1a9e80f9ddcf45cde2a07c07d8ee90832fb7f6832b15b94ce46f4201b0",
+      "content_md5": "38e51a5494abb1b49d61d36343cf9ec3"
+    }
+  ],
+  "index_sha256": [
+    "7b7ecab66a4a3bfc5fd18384a1eb557d7e1bdbb74a8fe9bb37585c646b46c253",
+    "d8774f6488b50ce60ac2648ab84adace098b42f03f4f9d8248c47cdb0ae8afe5"
+  ],
+  "full_delta_sha256": "3e97a58372866559350396bd00b40902e4a83c06e05be4d052d8cad76e91ef71",
+  "full_delta": {
+    "changed": 22,
+    "added": 133,
+    "removed": 1
+  },
+  "scoped_names": 5753,
+  "galaxy": 215,
+  "gamedata_xml": 5518,
+  "dragon_module": 29,
+  "changed_paths": {
+    "mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/kerrigandata/kerrigandata.xml": {
+      "old_ckey": "3cd49f9759d9f69fe740f7e8256c42f4",
+      "old_bytes": 198520,
+      "new_ckey": "54143cbc3e8b5557a3ff5ea631dd88a8",
+      "new_bytes": 198748
+    },
+    "mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/tinkerdata/tinkerdata.xml": {
+      "old_ckey": "c6392256b64c48f9270fb12c00186ca0",
+      "old_bytes": 266804,
+      "new_ckey": "2d042c910373c91f7703a28e4c1075df",
+      "new_bytes": 266804
+    },
+    "mods/heromods/medivh.stormmod/base.stormdata/gamedata/medivhdata.xml": {
+      "old_ckey": "7ae3d5ba2e8517b7eeaa049158afb787",
+      "old_bytes": 260364,
+      "new_ckey": "f1c4fc9ecf9cfa795b73f9a801aa439b",
+      "new_bytes": 260366
+    },
+    "mods/heromods/mephisto.stormmod/base.stormdata/gamedata/mephistoskindata/mephistomoophistodata/mephistomoophistobasedata.xml": {
+      "old_ckey": "e383d976631c64214c65db0d9e754b23",
+      "old_bytes": 16448,
+      "new_ckey": "f2d6ccd729e7bd33d20e42655a759452",
+      "new_bytes": 16677
+    },
+    "mods/heromods/xalatath.stormmod/base.stormdata/gamedata/xalatathdata.xml": {
+      "old_ckey": "ef8c7e93b260c2ee31f232f6211dda50",
+      "old_bytes": 303401,
+      "new_ckey": "557cc22d8fc5b207fd2655b2627fdf46",
+      "new_bytes": 303888
+    },
+    "mods/heromods/xalatath.stormmod/base.stormdata/gamedata/xalatathvoideruptionv2data.xml": {
+      "old_ckey": "627a0ab3caa3afc0547a9482ac9307c7",
+      "old_bytes": 89323,
+      "new_ckey": "80f8c6fe16f35387b181f6ce02fa77c3",
+      "new_bytes": 93958
+    },
+    "mods/heromods/xalatath.stormmod/base.stormdata/gamedata/xalatathvoidvolley2data.xml": {
+      "old_ckey": "d3ab748f31c2e81a3d0b04ed08d012b4",
+      "old_bytes": 21039,
+      "new_ckey": "b75abe12511c902da3370cdc03217420",
+      "new_bytes": 22405
+    },
+    "mods/heromods/zarya.stormmod/base.stormdata/gamedata/zaryadata.xml": {
+      "old_ckey": "9c7eb0049a05671c3707b731fc088f52",
+      "old_bytes": 191130,
+      "new_ckey": "88e0a3f46dac8c43042d7eba8c67ad15",
+      "new_bytes": 191548
+    }
+  },
+  "physical_members": {
+    "mods/core.stormmod/base.stormdata/gamedata/herodata.xml": {
+      "bytes": 2251,
+      "sha256": "8a0a8f48d4608cfbcd46f1881395100ad240fedbd790479e3023069d8e9056b8"
+    },
+    "mods/core.stormmod/base.stormdata/gamedata/unitdata.xml": {
+      "bytes": 17250,
+      "sha256": "22ea89bb0e94448ed19e7c4621880712b7872693a42b93d03947620f70a70e62"
+    },
+    "mods/heroesbrawlmods/brawlmapmods/coop/deadmansstand.stormmod/base.stormdata/gamedata/unitdata.xml": {
+      "bytes": 23209,
+      "sha256": "fd263a6d3d8489c0b6dc8ee034c86f16dda4febc513cd9a9f9718b759cb5c65d"
+    },
+    "mods/heroesdata.stormmod/base.stormdata/gamedata/accumulatordata.xml": {
+      "bytes": 14515,
+      "sha256": "d38ea76ec5be05546af8a693760a99dc3d7f7b2b46bfbb545b3cdf303e5ea9dc"
+    },
+    "mods/heroesdata.stormmod/base.stormdata/gamedata/behaviordata.xml": {
+      "bytes": 496334,
+      "sha256": "ad326522849b387aef954d3f1f80165d18d1fa0a6d212d29f07ec5b06daf6884"
+    },
+    "mods/heroesdata.stormmod/base.stormdata/gamedata/buttondata.xml": {
+      "bytes": 24483,
+      "sha256": "e01af7d7417a31996cfecdf65dd341fde6293e143dfb816166967bc780cce5e4"
+    },
+    "mods/heroesdata.stormmod/base.stormdata/gamedata/herodata.xml": {
+      "bytes": 15256,
+      "sha256": "f39bc54277cec03c773bffb8cb2c183a69b96c75884937937e4d60b04733adad"
+    },
+    "mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/abathurdata/abathurdata.xml": {
+      "bytes": 309244,
+      "sha256": "757008e78542e0e291977695711a724b5811caba2a3328d66068f432dad2a9ea"
+    },
+    "mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/anubarakdata/anubarakdata.xml": {
+      "bytes": 232462,
+      "sha256": "dc93090a22364084ffdbdfe1186af51efa5bca6fa0bec9ee6b98705a753acd9f"
+    },
+    "mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/barbariandata/barbariandata.xml": {
+      "bytes": 157999,
+      "sha256": "1e4bc827d905d70772f6e3cd06707b147fa2e8349e94ae9c659b6aa91a79444f"
+    },
+    "mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/brightwingdata/brightwingdata.xml": {
+      "bytes": 218336,
+      "sha256": "0331a785983525abcbd58d95159ce4b12d8652c8a7294967e1231b30f5053064"
+    },
+    "mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/genndata/genndata.xml": {
+      "bytes": 224724,
+      "sha256": "9747189f1c71e3fa92b0ee8ab7f9ce582d208a46cfa8241da9ee16fdfe4046df"
+    },
+    "mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/kaelthasdata/kaelthasdata.xml": {
+      "bytes": 276044,
+      "sha256": "39cf6954288e32edd73dfed13f82e45ab5f944a54f9f3fa9adaf2aacc7ffc13b"
+    },
+    "mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/kerrigandata/kerrigandata.xml": {
+      "bytes": 198748,
+      "sha256": "24578091f9fadb10ce29a9228d93619dfb513835f4377bc18057bb8b53ced040"
+    },
+    "mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/novadata/novadata.xml": {
+      "bytes": 185225,
+      "sha256": "721086138a01ff65659616556ea617c85f968d8bd28ec888fa6397bde0ce113a"
+    },
+    "mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/tinkerdata/tinkerdata.xml": {
+      "bytes": 266804,
+      "sha256": "48ecf5e66e85ff27fc34ede25e5e95c49f228f7049747ab4fed53a2a09ab9488"
+    },
+    "mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/tyrandedata/tyrandedata.xml": {
+      "bytes": 145936,
+      "sha256": "13782a68b8966eb57122e1b30a776cac7dae514b7d39011061b4fdfd783a7bc0"
+    },
+    "mods/heroesdata.stormmod/base.stormdata/gamedata/requirementdata.xml": {
+      "bytes": 10113,
+      "sha256": "42b79d7aae2a023f037b20b32f7532ebe4f304a300bc64d86e004ed203b633ca"
+    },
+    "mods/heroesdata.stormmod/base.stormdata/gamedata/talentdata.xml": {
+      "bytes": 12814,
+      "sha256": "c4fa092892a390b98d8e9d3df361b0eb6f9b73d13b6ad6de5cfde3ba8d518918"
+    },
+    "mods/heroesdata.stormmod/base.stormdata/gamedata/unitdata.xml": {
+      "bytes": 188555,
+      "sha256": "e313828c13bf3b053abd3d58e5d78da72b111202977f0873617eefbfadc61bd5"
+    },
+    "mods/heroesdata.stormmod/base.stormdata/gamedata/validatordata.xml": {
+      "bytes": 330385,
+      "sha256": "6b489a399b643e3f3a5f622edacd6838a09f5e6e53bc8db8e4709404f3ae2b14"
+    },
+    "mods/heroesdata.stormmod/base.stormdata/triggerlibs/gamelib.galaxy": {
+      "bytes": 1179642,
+      "sha256": "a6384749fbe8f676cbd6ccb9ec1aeac004815d37a8e1c2f8f9f8f176b2bfca09"
+    },
+    "mods/heroesdata.stormmod/base.stormdata/triggerlibs/mapmechanicslib.galaxy": {
+      "bytes": 428149,
+      "sha256": "d49dbde21198963f953efa16c8d8bb6b035d2d8bd8f0d41b5989fecbb4e35b1f"
+    },
+    "mods/heroesmapmods/battlegroundmapmods/dragonshire.stormmod/base.stormdata/gamedata/unitdata.xml": {
+      "bytes": 1462,
+      "sha256": "871c23230d951d1fd7bf61e57b51cf0d3e0e275c85a00a3bcd794223d9cf4217"
+    },
+    "mods/heroesmapmods/battlegroundmapmods/dragonshire.stormmod/componentlist.stormcomponents": {
+      "bytes": 1040,
+      "sha256": "0686ae8f21934555d26bd29cf5f3b37162ad76794e16e10a7a26d5edb8b38461"
+    },
+    "mods/heroesmapmods/battlegroundmapmods/dragonshire.stormmod/documentheader": {
+      "bytes": 1069,
+      "sha256": "c28505f68837fd30a8cdb0baa2a73706752d083953823d0eef1e72431945fa21"
+    },
+    "mods/heroesmapmods/battlegroundmapmods/dragonshire.stormmod/documentinfo": {
+      "bytes": 202,
+      "sha256": "14011927f94f9fb7531bc2f7ec533fd00881eba9a2c34b01e21a7049c0a48056"
+    },
+    "mods/heromods/medivh.stormmod/base.stormdata/gamedata/medivhdata.xml": {
+      "bytes": 260366,
+      "sha256": "a7c6648f03747edd4c0fc96a0578bf6448187aa92120fd7af2d661d55bd8517b"
+    },
+    "mods/heromods/mephisto.stormmod/base.stormdata/gamedata/mephistoskindata/mephistomoophistodata/mephistomoophistobasedata.xml": {
+      "bytes": 16677,
+      "sha256": "80621366a3701347e86b783b5dc7d34c5554e935a0891cb1b06bf48638577bd5"
+    },
+    "mods/heromods/xalatath.stormmod/base.stormdata/gamedata/xalatathdata.xml": {
+      "bytes": 303888,
+      "sha256": "0b76012605bd95126e9c50128abc37ca64c02db258c0620a44ac29347cbdf986"
+    },
+    "mods/heromods/xalatath.stormmod/base.stormdata/gamedata/xalatathvoideruptionv2data.xml": {
+      "bytes": 93958,
+      "sha256": "feedfbdae97ef8c5478dc4711b9933c5060749232141cf0e10d0886290d52a3d"
+    },
+    "mods/heromods/xalatath.stormmod/base.stormdata/gamedata/xalatathvoidvolley2data.xml": {
+      "bytes": 22405,
+      "sha256": "ff9d3e074c87364e29c85a5d756c8f10fd7b4367fa2a2aeb8acb6ca81fcc1ffe"
+    },
+    "mods/heromods/zarya.stormmod/base.stormdata/gamedata/zaryadata.xml": {
+      "bytes": 191548,
+      "sha256": "b7f7f3e5b3175f52420b020b1604900af4b84c8df8c025ddbf02b238c355b118"
+    }
+  },
+  "identical_ten_inputs": [
+    "mods/core.stormmod/base.stormdata/gamedata/herodata.xml",
+    "mods/heroesdata.stormmod/base.stormdata/gamedata/accumulatordata.xml",
+    "mods/heroesdata.stormmod/base.stormdata/gamedata/buttondata.xml",
+    "mods/heroesdata.stormmod/base.stormdata/gamedata/herodata.xml",
+    "mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/abathurdata/abathurdata.xml",
+    "mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/anubarakdata/anubarakdata.xml",
+    "mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/barbariandata/barbariandata.xml",
+    "mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/brightwingdata/brightwingdata.xml",
+    "mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/genndata/genndata.xml",
+    "mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/kaelthasdata/kaelthasdata.xml",
+    "mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/novadata/novadata.xml",
+    "mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/tyrandedata/tyrandedata.xml",
+    "mods/heroesdata.stormmod/base.stormdata/gamedata/requirementdata.xml",
+    "mods/heroesdata.stormmod/base.stormdata/gamedata/talentdata.xml",
+    "mods/heroesdata.stormmod/base.stormdata/gamedata/validatordata.xml"
+  ],
+  "well_model": {
+    "stock_records": {
+      "TownMoonwellL2": {
+        "stock_well_life_start": 550,
+        "stock_well_life_max": 550,
+        "shield_fields_on_checked_chain": [],
+        "kept_behaviors": [
+          "StatusBarController",
+          "BuildingMediumDamage",
+          "ImmunetoSylvanasBlackArrowStructureDebuff"
+        ],
+        "removed_behaviors": [
+          "StructureInvulnerability",
+          "PermaInvulnerable"
+        ]
+      },
+      "TownMoonwellL3": {
+        "stock_well_life_start": 700,
+        "stock_well_life_max": 700,
+        "shield_fields_on_checked_chain": [],
+        "kept_behaviors": [
+          "StatusBarController",
+          "BuildingMediumDamage",
+          "ImmunetoSylvanasBlackArrowStructureDebuff"
+        ],
+        "removed_behaviors": [
+          "StructureInvulnerability",
+          "PermaInvulnerable"
+        ]
+      }
+    },
+    "candidate_sha256": "3e76baaf8905017fc36a782a80fde8db620552d585ab0e2a0596cb9dd6ad489e",
+    "unit_member_sha256": "d9324f0ab75d2341be3c9e0aeb2c04396d65da1235e25274eae2bc07782c8e07",
+    "map_script_sha256": "aba0c84432c32cb565e02011deb2265f1a380930859f51ec45d2fe3fbd4073ff"
+  },
+  "native_playback_verified": false,
+  "target_sync_records_derived_here": 0
+}

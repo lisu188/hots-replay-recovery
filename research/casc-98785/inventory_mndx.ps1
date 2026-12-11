@@ -10,7 +10,7 @@ $dll=(Get-Item -LiteralPath $CascLib).FullName
 $out=$ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($OutputTsv)
 if ((Get-FileHash -LiteralPath $dll).Hash.ToLowerInvariant() -ne '8be4b72776a3a4eca6708cc204860c51592c8f886224dd6ccbdec03b6fa82a11') {throw 'Wrong CascLib'}
 $rootHash=(Get-FileHash -LiteralPath $file -Algorithm MD5).Hash.ToLowerInvariant()
-if ($rootHash -notin @('c3b3c8bc82e3a5a62e550fdde9a40c28','3df8639047d04a9cdb8b3afdae20a3d8')) {throw 'Unknown MNDX root'}
+if ($rootHash -notin @('c3b3c8bc82e3a5a62e550fdde9a40c28','3df8639047d04a9cdb8b3afdae20a3d8','38e51a5494abb1b49d61d36343cf9ec3')) {throw 'Unknown MNDX root'}
 if (Test-Path -LiteralPath $out) {throw 'Use a new private inventory file'}
 $null=[Reflection.Assembly]::LoadFrom($dll)
 $src=@'
@@ -99,10 +99,11 @@ public static class RootCatalogIndex {
 Add-Type -TypeDefinition $src -ReferencedAssemblies @($dll,'System.Collections.dll','System.Threading.dll')
 if($CompareTo){
     $current=(Get-Item -LiteralPath $CompareTo).FullName
-    if($rootHash -ne 'c3b3c8bc82e3a5a62e550fdde9a40c28' -or
-       (Get-FileHash -LiteralPath $current -Algorithm MD5).Hash.ToLowerInvariant() -ne '3df8639047d04a9cdb8b3afdae20a3d8') {throw 'Expected old and new roots in build order'}
+    $nextByRoot=@{'c3b3c8bc82e3a5a62e550fdde9a40c28'='3df8639047d04a9cdb8b3afdae20a3d8';'3df8639047d04a9cdb8b3afdae20a3d8'='38e51a5494abb1b49d61d36343cf9ec3'}
+    $actual=(Get-FileHash -LiteralPath $current -Algorithm MD5).Hash.ToLowerInvariant()
+    if($nextByRoot[$rootHash] -ne $actual){throw 'Expected adjacent supported roots in build order'}
     $v=[RootCatalogIndex]::Compare($file,$current,$out)
-    [ordered]@{old_root_md5=$rootHash;new_root_md5='3df8639047d04a9cdb8b3afdae20a3d8';old_packages=$v[0];old_visited=$v[1];
+    [ordered]@{old_root_md5=$rootHash;new_root_md5=$actual;old_packages=$v[0];old_visited=$v[1];
         new_packages=$v[2];new_visited=$v[3];equal=$v[4];changed=$v[5];added=$v[6];removed=$v[7];
         tsv_sha256=(Get-FileHash -LiteralPath $out).Hash.ToLowerInvariant()}|ConvertTo-Json
 }else{
