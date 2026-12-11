@@ -1,0 +1,16 @@
+# TEN's first 33 game inputs on 98858
+
+The original build-41810 match supplies the order, player, timestamp and command arguments of each projected event. Four single-unit selections and seven point-command events extend the 17,619-event literal projection to 17,630 of 104,257 source inputs. The first 30 events span loops 0–64 and encode to 671 bytes. The next three are at loop 65, yielding a 701-byte consecutive prefix. The next source event is type 46 at loop 68, zero-based ordinal 33. The named and independent native-derived writers agree. Dropping the eleven additional rows restores the literal baseline. [Opening receipt](../observations/opening-inputs-98858.json)
+
+For each of TEN's four heroes, a physical 98858 reference records a single-unit selection strictly later than the tracker birth, with matching tag, owner and subgroup. Historical links become Greymane 807 → 614, Brightwing 64 → 470, Anub'arak 739 → 468 and Kael'thas 827 → 632. The target tagging uses TEN's projected slot and generation. Those four birth slots and ticks remain conditional on the custom map reproducing the allocation in the pinned tracker model. The sixth control is a 1,246,978-byte Infernal Shrines recording with SHA-256 `efae33cc2b3e66afc3cff542c37613a80b6e6380a9a8ba5f19ca137c5a8e3892`. Across all six controls, 60 opening point-command issues, 726 updates and 59 closes matched their physical encodings. [Sixth recording](https://heroeslounge.gg/storage/app/uploads/public/6b1/b1f/45f/6b1b1f45f4042911030740.stormreplay)
+
+With the initial raw CRC register set to `0xffffffff`, a model admitting all 30 TEN input records through loop 64 processes 270 bytes. Each contribution holds the loop, player group and CRC of the standalone payload. Independent CRC calculations give register `0xdd0bb8e0`, folding to `0x65eb`. The inputs, group assignments and model output are reproducible. Admission, initial runtime state and simulated-state contributions to TEN's actual first sync marker remain unresolved. The original source has 308 physical markers. Target values independently reconstructed for TEN remain at zero. [Dispatch receipt](../observations/opening-dispatch-98858.json)
+
+Five independent Dragon Shire recordings each supplied ten players and no observers. For each of four variants, the dispatch fold predicted zero of five first native sync markers. The variants combine a cutoff at loop 63 or 64 with admission of all file events or just TEN's six event classes. For each variant, none of the ten same-map pairs had the same XOR correction. [Native controls](../observations/native-controls-98858.json)
+
+Use the recovery repository and its pinned dependencies on PYTHONPATH. OPENING_TRACKER is the 14,612-byte conditional tracker prefix with SHA-256 `4fb2990a2c35b1199fca861e86bbc98ed4e1d1abd01d1791d8d06ad6e462efce`. LITERAL is the output directory from the build-98858 literal projection. Supply the five Dragon Shire controls and the sixth Kael'thas recording.
+
+```text
+python opening_inputs_98858.py TEN_ORIGINAL OPENING_TRACKER LITERAL REF1 REF2 REF3 REF4 REF5 REF6 --private-output PRIVATE_DIR --report opening-inputs-98858.json
+python opening_dispatch_98858.py TEN_ORIGINAL GATE_MAP WELLS_MAP PRIVATE_DIR/TEN.game-through-loop64.private.bin REF1 REF2 REF3 REF4 REF5 --report opening-dispatch-98858.json
+```

@@ -46,10 +46,10 @@ def births(protocol,data,limit):
     return alive,invalid
 
 
-def refs(path,h,size,target):
+def refs(path,h,size,target,build=CURRENT):
     # Verified native header root and build; the init-data player mapping is independent of tracker births.
-    raw,_,_,_=read_case(path,h,size,CURRENT,target)
-    humans,other,tracker=opening_members(path,target,CURRENT)
+    raw,_,_,_=read_case(path,h,size,build,target)
+    humans,other,tracker=opening_members(path,target,build)
     check(raw==other,"Game member read methods disagree")
     limit=1500
     live,invalid=births(target,tracker,limit)
@@ -99,10 +99,16 @@ def refs(path,h,size,target):
 
 def generate(source,tracker_prefix,baseline,controls,extra,output):
     check(not output.exists(),"Use a new private output directory")
-    old,raw=game(source,SOURCE,41810)
     target=target_protocol()
     references=[refs(controls/(h+".StormReplay"),h,n,target) for h,n in sorted(CONTROLS.items())]
     references.extend(refs(extra/(h+".private.StormReplay"),h,n,target) for h,n in sorted(MORE.items()))
+    return rebuild(source,tracker_prefix,baseline,output,references,CURRENT,ROOT_KEY,141044,BASE,LEDGER)
+
+
+def rebuild(source,tracker_prefix,baseline,output,references,build,root,base_length,base_sha,ledger_sha):
+    check(not output.exists(),"Use a new private output directory")
+    old,raw=game(source,SOURCE,41810)
+    target=target_protocol()
     observations=defaultdict(set)
     for record in references:
         for r in record["selection_witnesses"]:
@@ -121,9 +127,9 @@ def generate(source,tracker_prefix,baseline,controls,extra,output):
     predicted,invalid=births(target,startup,64)
     movement,_=old_points(source,SOURCE,41810,64)
     points=iter(target.decode_replay_game_events(movement))
-    data=pinned(baseline/"game-inputs.private.bin",141044,BASE)
+    data=pinned(baseline/"game-inputs.private.bin",base_length,base_sha)
     ledger=json.loads((baseline/"ordinals.private.json").read_bytes())
-    check(digest((baseline/"ordinals.private.json").read_bytes())==LEDGER,"Unexpected literal baseline provenance")
+    check(digest((baseline/"ordinals.private.json").read_bytes())==ledger_sha,"Unexpected literal baseline provenance")
     stored={rec[0]:(row,rec) for rec,row in zip(ledger,target.decode_replay_game_events(data),strict=True)}
     original=list(opening(raw,old))
     check(len(original)==30,"Different original opening")
@@ -203,14 +209,16 @@ def generate(source,tracker_prefix,baseline,controls,extra,output):
         (stage/"TEN.game-through-loop64.private.bin").write_bytes(head)
         (stage/"TEN.game-through-loop65.private.bin").write_bytes(head65)
         stage.rename(output)
-    return dict(target_build=CURRENT,target_root_key=ROOT_KEY,source_sha256=SOURCE,baseline_sha256=BASE,
+    result=dict(target_build=build,target_root_key=root,source_sha256=SOURCE,baseline_sha256=base_sha,
                 conditional_tracker_model_sha256=TRACKER,controls=references,selections=binds,
                 first_sync_loop=64,continuous_rows=30,continuous_bytes=len(head),continuous_sha256=digest(head),
                 projected_inputs=len(rows),omitted_inputs=104257-len(rows),target_bytes=len(combined),
                 target_sha256=digest(combined),ledger_sha256=digest(ledger_wire),
                 loop65_rows=33,loop65_bytes=len(head65),loop65_sha256=digest(head65),
                 first_missing_source_ordinal=33,first_missing_source_loop=68,verified_target_sync_records=0,
-                conditional_on_98785_opening_unit_allocation=True,full_game_member=False)
+                full_game_member=False)
+    result[f"conditional_on_{build}_opening_unit_allocation"]=True
+    return result
 
 
 if __name__=="__main__":

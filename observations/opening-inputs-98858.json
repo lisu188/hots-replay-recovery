@@ -1,0 +1,177 @@
+{
+  "target_build": 98858,
+  "target_root_key": "38e51a5494abb1b49d61d36343cf9ec3",
+  "source_sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "baseline_sha256": "f3718ec5cabbdd560dbce6f7168d63f386ec9b4598fc7aec8564e62e43f255f0",
+  "conditional_tracker_model_sha256": "4fb2990a2c35b1199fca861e86bbc98ed4e1d1abd01d1791d8d06ad6e462efce",
+  "controls": [
+    {
+      "sha256": "4420b31e760c5f7b84be9a13b3482cff782443b79e7cb1312e68947071b18430",
+      "bytes": 1464596,
+      "selection_witnesses": [],
+      "opening_point_commands": {
+        "issues": 10,
+        "closes": 10,
+        "updates": 252
+      }
+    },
+    {
+      "sha256": "4dc5914f8f6ee3d8a2d12617aeac7430e01932442c29ce49731bf94eddce4afd",
+      "bytes": 1306615,
+      "selection_witnesses": [
+        {
+          "hero": "HeroFaerieDragon",
+          "unit_link": 470,
+          "subgroup": 15,
+          "intra": 1,
+          "count": 1,
+          "birth_loop": 58,
+          "selection_loop": 60
+        }
+      ],
+      "opening_point_commands": {
+        "issues": 10,
+        "closes": 10,
+        "updates": 105
+      }
+    },
+    {
+      "sha256": "a5a1ea962634a363637ca4188646f4f749a548221b20b337e68abdea536eba2c",
+      "bytes": 943736,
+      "selection_witnesses": [
+        {
+          "hero": "HeroFaerieDragon",
+          "unit_link": 470,
+          "subgroup": 15,
+          "intra": 1,
+          "count": 1,
+          "birth_loop": 74,
+          "selection_loop": 75
+        }
+      ],
+      "opening_point_commands": {
+        "issues": 10,
+        "closes": 10,
+        "updates": 11
+      }
+    },
+    {
+      "sha256": "d8e531923e8e9c91773085c1dcda6ef404a81503a21ce1d41032d591b3ab942e",
+      "bytes": 1273855,
+      "selection_witnesses": [
+        {
+          "hero": "HeroGreymane",
+          "unit_link": 614,
+          "subgroup": 15,
+          "intra": 1,
+          "count": 1,
+          "birth_loop": 58,
+          "selection_loop": 59
+        },
+        {
+          "hero": "HeroAnubarak",
+          "unit_link": 468,
+          "subgroup": 15,
+          "intra": 1,
+          "count": 1,
+          "birth_loop": 82,
+          "selection_loop": 83
+        }
+      ],
+      "opening_point_commands": {
+        "issues": 10,
+        "closes": 9,
+        "updates": 160
+      }
+    },
+    {
+      "sha256": "e0e0a0294059514fbc56f59a1fc3355c5354c1569e151619bd65f50707dc013a",
+      "bytes": 1201758,
+      "selection_witnesses": [
+        {
+          "hero": "HeroAnubarak",
+          "unit_link": 468,
+          "subgroup": 15,
+          "intra": 1,
+          "count": 1,
+          "birth_loop": 50,
+          "selection_loop": 52
+        }
+      ],
+      "opening_point_commands": {
+        "issues": 10,
+        "closes": 10,
+        "updates": 55
+      }
+    },
+    {
+      "sha256": "efae33cc2b3e66afc3cff542c37613a80b6e6380a9a8ba5f19ca137c5a8e3892",
+      "bytes": 1246978,
+      "selection_witnesses": [
+        {
+          "hero": "HeroKaelthas",
+          "unit_link": 632,
+          "subgroup": 15,
+          "intra": 1,
+          "count": 1,
+          "birth_loop": 82,
+          "selection_loop": 83
+        }
+      ],
+      "opening_point_commands": {
+        "issues": 10,
+        "updates": 143,
+        "closes": 10
+      }
+    }
+  ],
+  "selections": [
+    {
+      "ordinal": 22,
+      "loop": 52,
+      "hero": "HeroGreymane",
+      "source_link": 807,
+      "target_link": 614
+    },
+    {
+      "ordinal": 23,
+      "loop": 59,
+      "hero": "HeroFaerieDragon",
+      "source_link": 64,
+      "target_link": 470
+    },
+    {
+      "ordinal": 24,
+      "loop": 60,
+      "hero": "HeroAnubarak",
+      "source_link": 739,
+      "target_link": 468
+    },
+    {
+      "ordinal": 25,
+      "loop": 60,
+      "hero": "HeroKaelthas",
+      "source_link": 827,
+      "target_link": 632
+    }
+  ],
+  "first_sync_loop": 64,
+  "continuous_rows": 30,
+  "continuous_bytes": 671,
+  "continuous_sha256": "438cba8bf1d5ab43c2486f7858e300125fc1a2008902976be4bdbef29f2a390a",
+  "projected_inputs": 17630,
+  "omitted_inputs": 86627,
+  "target_bytes": 141205,
+  "target_sha256": "2e93d00b069e34c29ac288647edf794626002f07a04f785f28cef5152a558ecd",
+  "ledger_sha256": "d943e2f275eac2a72cbaca8ef9f62cfbdbf0c12f240246c9650ed7fa96cdd6b7",
+  "loop65_rows": 33,
+  "loop65_bytes": 701,
+  "loop65_sha256": "bbbaffff41fcf56963aaa5751db3ce2ded7487495d65eaf12b672b06c5484ca5",
+  "first_missing_source_ordinal": 33,
+  "first_missing_source_loop": 68,
+  "verified_target_sync_records": 0,
+  "full_game_member": false,
+  "conditional_on_98858_opening_unit_allocation": true,
+  "wells_map_sha256": "3e76baaf8905017fc36a782a80fde8db620552d585ab0e2a0596cb9dd6ad489e",
+  "baseline_ledger_sha256": "1de8e3f72245f060af73bf6badb15fd9f25ce64834e5d5fecf24011d204e110f"
+}
