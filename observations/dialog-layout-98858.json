@@ -1,0 +1,124 @@
+{
+  "root": "38e51a5494abb1b49d61d36343cf9ec3",
+  "member_pins": {
+    "mods/heroesdata.stormmod/base.stormdata/triggerlibs/uilib.galaxy": [
+      1011705,
+      "b4de4a0a747098ea0537bef604cb751664f56e410e16659c5d363ee9c103b132"
+    ],
+    "mods/heroesdata.stormmod/base.stormdata/triggerlibs/uilib_h.galaxy": [
+      74766,
+      "1ae915bb1bea7d0f6572ffca50bfe57827356ff72dfea7e9519d8ea97c441492"
+    ],
+    "mods/core.stormmod/base.stormdata/ui/layout/ui/gameui.stormlayout": [
+      77599,
+      "8ec0a97996b7b5e2b3c65e078cb2f05feb3ce86ee7034453cd92d1a800cd4f7d"
+    ],
+    "mods/core.stormmod/base.stormdata/ui/layout/ui/partyframe.stormlayout": [
+      481215,
+      "3d65104116c94dc6b72151354488d5b7a58dcc3c180aeaf504d7fcea702c3664"
+    ],
+    "mods/core.stormmod/base.stormdata/ui/layout/ui/friendlyabilitytargethelper.stormlayout": [
+      4433,
+      "3b3c1d2aca0eb25365aa808f0ec61999f84853872032c218da03cdc34c5b460e"
+    ],
+    "mods/core.stormmod/base.stormdata/ui/layout/ui/heroleaderpanel.stormlayout": [
+      147660,
+      "2b4a52bb3ffd80c88420462ce450a1f79630ce725ba64f18ea692031b147e154"
+    ],
+    "mods/core.stormmod/base.stormdata/ui/layout/ui/deathtimer.stormlayout": [
+      52173,
+      "1bb9d39258737c143048f76cfbdfc0d17f924c9a62b24920961bd3ffbffdfa50"
+    ],
+    "mods/core.stormmod/base.stormdata/ui/layout/ui/topbar.stormlayout": [
+      50906,
+      "b83665dd5e94ff77a298bae3ec7f7c2edad4ae6c139267389da3eb18e571eadd"
+    ],
+    "mods/core.stormmod/base.stormdata/ui/layout/ui/consolepanel.stormlayout": [
+      13651,
+      "f637957429bb23ff2ba22fe1ed8b804567e55db8842a1298e5474607dfade55d"
+    ],
+    "mods/core.stormmod/base.stormdata/triggerlibs/nativelib.triggerlib": [
+      6521316,
+      "57294b823b68a8faa5960588851efa46a998dacd62e0ba4219d8847d28a1fef4"
+    ],
+    "mods/core.stormmod/base.stormdata/ui/layout/descindex.stormlayout": [
+      26988,
+      "a389d8b3245ce4d85f219cc6fcd34cb3415cba6aadec3320801279412fce197e"
+    ]
+  },
+  "native_editor_symbols": {
+    "MouseEnter": "c_triggerControlEventTypeMouseEnter",
+    "MouseExit": "c_triggerControlEventTypeMouseExit"
+  },
+  "pre_team_calls": 4,
+  "team_prefix_calls": 14,
+  "hero_calls": 42,
+  "unique_hero_paths": 41,
+  "overlapping_path": "HeroicTalentPanel/HeroicTalentCooldownLabel",
+  "team_stride": 219,
+  "conditional_layouts_by_panel_id": {
+    "553": {
+      "xp_hit_test": 556,
+      "party_alert_buttons": [
+        [
+          575,
+          616,
+          657,
+          698,
+          739
+        ],
+        [
+          794,
+          835,
+          876,
+          917,
+          958
+        ]
+      ]
+    },
+    "563": {
+      "xp_hit_test": 566,
+      "party_alert_buttons": [
+        [
+          585,
+          626,
+          667,
+          708,
+          749
+        ],
+        [
+          804,
+          845,
+          886,
+          927,
+          968
+        ]
+      ]
+    }
+  },
+  "tab_stats_hooks_per_player": 7,
+  "target_helper_shared_positions": 5,
+  "obsolete_death_portraits_per_team": 10,
+  "current_script_members_checked_for_old_templates": 215,
+  "dormant_template_factory": "DialogControlCreateInPanelFromTemplate",
+  "old_empty_galaxy_actions": [
+    "DeathTimerPanelRegisterDeath",
+    "DeathTimerPanelUnregisterDeath",
+    "DeathTimerPanelUnregisterTimer",
+    "DeathTimerPanelPlayerDeathTimerChanges",
+    "DeathTimerPanelSlideGroupOutForPlayer",
+    "DeathTimerPanelCollapseGroupForPlayer"
+  ],
+  "retained_98858_header_constants": {
+    "AnnouncementVisibleDuration_C": "1.0",
+    "MaxFrameCount": "10",
+    "AnnouncementTransitionOutDuration_C": "0.625",
+    "MaxBarWidth_C": "465",
+    "BarHeight_C": "5",
+    "NearRezTime_C": "2.0",
+    "GroupTimeDifferentialNormal_C": "6.0",
+    "GroupTimeDifferentialArena_C": "2.0",
+    "PerLayerYOffset_C": "20"
+  },
+  "old_qualified_input_rows": 0
+}
