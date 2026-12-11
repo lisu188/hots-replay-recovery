@@ -1,0 +1,11 @@
+# Historical role filters and the current lobby
+
+TEN was recorded on April 12, 2016. Its authoritative server lobby contains ten specific hero selections and no definitions 4047–4053. Blizzard introduced role filters for Auto Select in November 2016. The feature permits a role subset in Quick Match or Versus AI. [Blizzard's November 2016 patch notes](https://news.blizzard.com/en-us/article/20372990/heroes-of-the-storm-patch-notes-november-15-2016)
+
+The authenticated build-98858 Auto Select panel contains six distinct role buttons and a separate favorites button. The public parser identifies 4047–4052 as per-role fill attributes and 4053 as the expanded hero role. The panel was read from the installed content archive identified by root `38e51a5494abb1b49d61d36343cf9ec3`. Its complete 10,766 bytes have SHA-256 `5bc47854786ee003ee541d4aba8ebb290e75d0e27e023b440c0865fb2978514c`. [Pinned attribute names](https://github.com/HeroesToolChest/Heroes.StormReplayParser/blob/5b83c49e43010ffec9e3bac8f055335567015e92/Heroes.StormReplayParser/ReplayAttributeEventType.cs)
+
+For each participant the verifier independently compares the value in the attribute stream with its chosen BattleLobby table index. Both allowed values occur in every role-fill definition. The declared default is `yes`. The 19 target tournament recordings contain 1,140 actual `yes` selections. Three physical Quick Matches, from builds 75589, 95301 and 98285, contain another 180. All 220 occupied slots across the two cohorts have an empty field 4053 despite named heroes with specific combat roles. Encoding the hero's combat role into 4053 would contradict those references. [Measurements](../observations/lobby-role-controls-98858.json)
+
+The samples demonstrate the common serialized state and admissible alternatives. They do not measure TEN's target server selections. All 60 historical role-fill positions and the ten expanded-role positions remain outside the 441 qualified assignments. The earlier Quick Matches also serve as controls for lobby mode. [Quick Match evidence](QM_LOBBY_98858.md)
+
+Run `python lobby_roles_98858.py ORIGINAL_TEN AUTHENTICATED_PANEL RECORDINGS...`. Supply the 19 current recordings used for the loadout audit, the two public Quick Matches and the hash-pinned 98285 Braxis Holdout Quick Match. The order of the recordings is immaterial.
