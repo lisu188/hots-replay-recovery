@@ -1,0 +1,131 @@
+{
+  "build": 98858,
+  "original_pe_sha256": "979c24d87e60a40c36d540bbe39a926bfa55497ffc3dd6ef1bf5991b70fbf3e1",
+  "catalog_index_sha256": "d8774f6488b50ce60ac2648ab84adace098b42f03f4f9d8248c47cdb0ae8afe5",
+  "birth_receipt_sha256": "1f07d5fe43b5bf6ba687dcac6c101f2da853658701859e56f5f4b1077f5f10c5",
+  "old_semantic_reference": 98348,
+  "recovered_old_footprint_setter_callers": 2,
+  "recovered_old_direct_hide_callers": 7,
+  "registered_old_collision_providers": 17,
+  "current_original_enum_rows": [
+    71,
+    32
+  ],
+  "current_enum_rvas": [
+    "0x2bf80f8",
+    "0x2bf7a58"
+  ],
+  "corresponding_unwind_locations_without_instruction_identity": {
+    "0x9a8660": "0x9a7b70",
+    "0x99ac00": "0x99a110",
+    "0x9bbb89": "0x9bb099"
+  },
+  "game_data_catalogs": 5518,
+  "changed_catalogs": 53,
+  "modified_or_added_bytes": 9893439,
+  "include_manifests": 63,
+  "changed_include_manifests": 2,
+  "collision_modifier_entries": {
+    "CollideEnableFlags": 0,
+    "CollideDisableFlags": 48
+  },
+  "named_footprint_declarations": 203,
+  "class_default_footprints": 1,
+  "wells_map_sha256": "3e76baaf8905017fc36a782a80fde8db620552d585ab0e2a0596cb9dd6ad489e",
+  "included_galaxy_libraries": 22,
+  "allowed_hidden_helper_references": 3,
+  "unclassified_hidden_helper_references": 0,
+  "ordinary_hero_creations": [
+    {
+      "unit": "HeroFaerieDragon",
+      "loop": 50,
+      "unit_index": 172,
+      "base_collision": "0x1102",
+      "collision_categories": [
+        "Ground",
+        "ForceField",
+        "Pushable"
+      ],
+      "missile": 0,
+      "footprint": [
+        "",
+        ""
+      ],
+      "ordinary_creation_flag_nibble": 0,
+      "ordinary_descriptor": "ac40d8030f003400000b0000",
+      "empty_immediate_handle": "0x683d",
+      "ordinary_fold_from_zero_raw": "0x59fe3b96"
+    },
+    {
+      "unit": "HeroGreymane",
+      "loop": 50,
+      "unit_index": 173,
+      "base_collision": "0x1102",
+      "collision_categories": [
+        "Ground",
+        "ForceField",
+        "Pushable"
+      ],
+      "missile": 0,
+      "footprint": [
+        "",
+        ""
+      ],
+      "ordinary_creation_flag_nibble": 0,
+      "ordinary_descriptor": "ad80c9036c003400000b0000",
+      "empty_immediate_handle": "0x69b1",
+      "ordinary_fold_from_zero_raw": "0x71d62197"
+    },
+    {
+      "unit": "HeroKaelthas",
+      "loop": 58,
+      "unit_index": 174,
+      "base_collision": "0x1102",
+      "collision_categories": [
+        "Ground",
+        "ForceField",
+        "Pushable"
+      ],
+      "missile": 0,
+      "footprint": [
+        "",
+        ""
+      ],
+      "ordinary_creation_flag_nibble": 0,
+      "ordinary_descriptor": "aec0c9046c003600000d0000",
+      "empty_immediate_handle": "0x6db1",
+      "ordinary_fold_from_zero_raw": "0x8fbaa59b"
+    },
+    {
+      "unit": "HeroAnubarak",
+      "loop": 58,
+      "unit_index": 175,
+      "base_collision": "0x1102",
+      "collision_categories": [
+        "Ground",
+        "ForceField",
+        "Pushable"
+      ],
+      "missile": 0,
+      "footprint": [
+        "",
+        ""
+      ],
+      "ordinary_creation_flag_nibble": 0,
+      "ordinary_descriptor": "af80d8050d00340000110000",
+      "empty_immediate_handle": "0x6835",
+      "ordinary_fold_from_zero_raw": "0xbe8eae8f"
+    }
+  ],
+  "conditions": [
+    "98348 creation and spatial semantics carry to 98858",
+    "selected live type and catalog are the recorded hero at first insertion",
+    "registered catalog modifiers govern collision overrides",
+    "empty footprint lookup misses and no instance footprint override is installed",
+    "no extra native hide, order, effect or direct instance write intervenes",
+    "the per-operation handle and CRC terms require immediate insertion into an empty cell"
+  ],
+  "live_instance_flags_observed": false,
+  "spatial_history_reconstructed": false,
+  "first_sync_verified": false
+}
