@@ -1,0 +1,54 @@
+{
+  "build": 98858,
+  "map_sha256": "3e76baaf8905017fc36a782a80fde8db620552d585ab0e2a0596cb9dd6ad489e",
+  "original_casts": 256,
+  "rejected_source": {
+    "target lifetime or owner": 12
+  },
+  "eligible_source_casts": 244,
+  "parts": {
+    "fixed": {
+      "rows": 26,
+      "game_bytes": 876,
+      "game_sha256": "e050b36adf5437c967789d4d56316e584b9c2a73e1dc155093fda815ac05f515",
+      "ledger_sha256": "de696112330bd4ad534de210e85706fd95466aafcadedb3c7b172a7d43f55725"
+    },
+    "recorded": {
+      "rows": 23,
+      "game_bytes": 776,
+      "game_sha256": "70742f2984bad840d89c9b9f7257b4bc35a4847fac4ab51dfd9c6d06b6020c5f",
+      "ledger_sha256": "f3a7d467f1ed5f6b0f7144671a0a57c9be1ef91778c52fadf4c8424cf15da53c"
+    }
+  },
+  "types": {
+    "fixed": {
+      "TownWallRadial18L2": 3,
+      "TownGateL215BLUR": 2,
+      "TownGateL215BRUL": 1,
+      "TownMoonwellL2": 3,
+      "TownTownHallL2": 8,
+      "TownWallRadial19L2": 1,
+      "TownCannonTowerL3": 5,
+      "TownWallRadial4L2": 1,
+      "TownTownHallL3": 2
+    },
+    "recorded": {
+      "HeroBarbarian": 4,
+      "HeroGreymane": 8,
+      "HeroAnubarak": 8,
+      "HeroKaelthas": 3
+    }
+  },
+  "excluded": {
+    "target instance not reconstructed": 129,
+    "unconfirmed snapshot geometry": 35,
+    "target outside life/alliance model": 16,
+    "missing native life witness": 9,
+    "unwitnessed typed target": 6
+  },
+  "witnessed_living_bomb_flags": {
+    "1048832": 186,
+    "256": 156
+  },
+  "sync_records_added": 0
+}
