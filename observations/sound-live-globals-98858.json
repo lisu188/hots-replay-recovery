@@ -1,0 +1,107 @@
+{
+  "by_library": {
+    "ailib": {
+      "playergroup": 9,
+      "timer": 1,
+      "unitgroup": 402
+    },
+    "gamedatahelperlib": {
+      "timer": 122,
+      "unitgroup": 100
+    },
+    "gamelib": {
+      "playergroup": 253,
+      "soundlink": 288,
+      "timer": 215,
+      "unitgroup": 125
+    },
+    "heroeslib": {
+      "playergroup": 19
+    },
+    "mapmechanicslib": {
+      "timer": 65,
+      "unitgroup": 82
+    },
+    "nativelib": {
+      "playergroup": 53,
+      "unitgroup": 34
+    },
+    "soundlib": {
+      "playergroup": 22,
+      "timer": 78
+    },
+    "startingexperiencelib": {
+      "playergroup": 2,
+      "timer": 2,
+      "unitgroup": 2
+    },
+    "supportlib": {
+      "timer": 3,
+      "unitgroup": 2
+    },
+    "uilib": {
+      "timer": 227
+    }
+  },
+  "complementary_modeled_words": [
+    131074,
+    4294836221
+  ],
+  "conditional_with_successful_editor_soundlinks": 2106,
+  "distinct_cells_by_type": {
+    "playergroup": 358,
+    "soundlink": 288,
+    "timer": 713,
+    "unitgroup": 747
+  },
+  "last_slot_already_issued_by_this_bound": 1819,
+  "live_timer_plus_link_plus_sound_lower_bound": 111,
+  "low_generation_one_words_requiring_reuse_wrap": 1818,
+  "native_allocator_build": 98348,
+  "ordered_assignment_sha256": "a5e48fc445c5d7f94cf84dfc6bbb63684f26749c1b3b090fad4a812a4314804f",
+  "ordinary_example_wraps": 0,
+  "ordinary_live_lower_bound": 1818,
+  "retained_timer_subset_through_ordinary_play": {
+    "direct_families_examined": 61,
+    "fixed_target_cells": 109,
+    "named_families": {
+      "libAIAI_gv_aITeamDelegatePeriodicMapValueAdjustmentTimer": 1,
+      "libGDHL_gv_abathurDeepTunnelPingTextLockoutTimer": 11,
+      "libGDHL_gv_abathurMonstrosityDeepTunnelPingTextLockoutTimer": 11,
+      "libGDHL_gv_faerieDragonPhaseShiftPingTextLockoutTimer": 11,
+      "libGDHL_gv_falstadFlightPingTextLockoutTimer": 11,
+      "libGame_gv_gobalTimer": 1,
+      "libGame_gv_jungleWatchTowerStartTimer": 1,
+      "libGame_gv_matchGameplayTimer": 1,
+      "libGame_gv_minionSpawnStartTimer": 1,
+      "libGame_gv_scalingTimer": 1,
+      "libGame_gv_totalTime": 1,
+      "libGame_gv_towerMainCoreAlertTimer": 1,
+      "libGame_gv_towerTeamCoreAlertCooldownTimer": 3,
+      "libGame_gv_xPTrickleStartTimer": 1,
+      "libMapM_gv_mMGardensDragonDragonKnightLifeTimer": 1,
+      "libMapM_gv_mMGardensDragonDragonStatueActiveReminderTimer": 1,
+      "libMapM_gv_mMGardensDragonDragonTowerGoalActivationTimer": 1,
+      "libMapM_gv_mMGardensDragonDragonTowerRespawnTimer": 1,
+      "libMapM_gv_mMGardensDragonDragonTowerStartTimer": 1,
+      "libMapM_gv_mMGardensDragonDragonTowerWarningTimer": 1,
+      "libMapM_gv_mMRavenObjectivePreviewTimer": 1,
+      "libSond_gv_heroVO_HealThankYouCooldownTimer": 11,
+      "libSond_gv_heroVO_HeroIntroLineTimer": 1,
+      "libSond_gv_heroVO_RetreatResetTimer": 11,
+      "libSprt_gv_dEBUGBalanceProbeTimer": 1,
+      "libSprt_gv_dEBUGDPSTrackerTimer": 1,
+      "libSprt_gv_dataMiningPeriodicTimer": 1,
+      "libStEx_gv_targetDummyDamageTimer": 1,
+      "libUIUI_gv_deathAnnouncement_AnnouncementVisibleTimers": 3,
+      "libUIUI_gv_hearthPingTextLockoutTimer": 11,
+      "libUIUI_gv_teamXPPartyFrameDecrementPingCountTimer": 3,
+      "libUIUI_gv_uIPartyFrameDeathUpdateTimer": 1,
+      "libUIUI_gv_uITimeLabelUpdateTimer": 1
+    }
+  },
+  "sorted_cell_sha256": "044ed53744e682576d90cec83194c89b8963b9e332807ae1b4dc072680768033",
+  "target_sound_word": null,
+  "total_allocations_lower_bound_for_a_wrapped_generation_one_word": 67354,
+  "virgin_sound_slot_lower_bound": 1820
+}
