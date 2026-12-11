@@ -1,0 +1,542 @@
+{
+  "build": 98858,
+  "source": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "counts": {
+    "equal": 1253,
+    "different": 17,
+    "introduced": 163,
+    "unresolved_mod_checksum": 1,
+    "removed": 80
+  },
+  "field_groups": {
+    "m_gameDescription.m_cacheHandles#length": {
+      "equal": 1
+    },
+    "m_gameDescription.m_cacheHandles[]": {
+      "equal": 4,
+      "different": 1
+    },
+    "m_gameDescription.m_defaultAIBuild": {
+      "equal": 1
+    },
+    "m_gameDescription.m_defaultDifficulty": {
+      "equal": 1
+    },
+    "m_gameDescription.m_disabledHeroList#length": {
+      "introduced": 1
+    },
+    "m_gameDescription.m_gameCacheName": {
+      "equal": 1
+    },
+    "m_gameDescription.m_gameOptions.m_advancedSharedControl": {
+      "equal": 1
+    },
+    "m_gameDescription.m_gameOptions.m_amm": {
+      "equal": 1
+    },
+    "m_gameDescription.m_gameOptions.m_ammId": {
+      "introduced": 1
+    },
+    "m_gameDescription.m_gameOptions.m_battleNet": {
+      "equal": 1
+    },
+    "m_gameDescription.m_gameOptions.m_clientDebugFlags": {
+      "equal": 1
+    },
+    "m_gameDescription.m_gameOptions.m_competitive": {
+      "equal": 1
+    },
+    "m_gameDescription.m_gameOptions.m_cooperative": {
+      "equal": 1
+    },
+    "m_gameDescription.m_gameOptions.m_fog": {
+      "equal": 1
+    },
+    "m_gameDescription.m_gameOptions.m_heroDuplicatesAllowed": {
+      "equal": 1
+    },
+    "m_gameDescription.m_gameOptions.m_lockTeams": {
+      "equal": 1
+    },
+    "m_gameDescription.m_gameOptions.m_noVictoryOrDefeat": {
+      "equal": 1
+    },
+    "m_gameDescription.m_gameOptions.m_observers": {
+      "equal": 1
+    },
+    "m_gameDescription.m_gameOptions.m_practice": {
+      "equal": 1
+    },
+    "m_gameDescription.m_gameOptions.m_randomRaces": {
+      "equal": 1
+    },
+    "m_gameDescription.m_gameOptions.m_teamsTogether": {
+      "equal": 1
+    },
+    "m_gameDescription.m_gameOptions.m_userDifficulty": {
+      "equal": 1
+    },
+    "m_gameDescription.m_gameSpeed": {
+      "equal": 1
+    },
+    "m_gameDescription.m_gameType": {
+      "equal": 1
+    },
+    "m_gameDescription.m_hasExtensionMod": {
+      "equal": 1
+    },
+    "m_gameDescription.m_isBlizzardMap": {
+      "equal": 1
+    },
+    "m_gameDescription.m_isCoopMode": {
+      "equal": 1
+    },
+    "m_gameDescription.m_isPremadeFFA": {
+      "equal": 1
+    },
+    "m_gameDescription.m_isRandomTestValue": {
+      "introduced": 1
+    },
+    "m_gameDescription.m_mapAuthorName": {
+      "equal": 1
+    },
+    "m_gameDescription.m_mapFileName": {
+      "equal": 1
+    },
+    "m_gameDescription.m_mapFileSyncChecksum": {
+      "equal": 1
+    },
+    "m_gameDescription.m_mapSizeX": {
+      "equal": 1
+    },
+    "m_gameDescription.m_mapSizeY": {
+      "equal": 1
+    },
+    "m_gameDescription.m_maxColors": {
+      "equal": 1
+    },
+    "m_gameDescription.m_maxControls": {
+      "equal": 1
+    },
+    "m_gameDescription.m_maxObservers": {
+      "equal": 1
+    },
+    "m_gameDescription.m_maxPlayers": {
+      "equal": 1
+    },
+    "m_gameDescription.m_maxRaces": {
+      "equal": 1
+    },
+    "m_gameDescription.m_maxTeams": {
+      "equal": 1
+    },
+    "m_gameDescription.m_maxUsers": {
+      "equal": 1
+    },
+    "m_gameDescription.m_modFileSyncChecksum": {
+      "unresolved_mod_checksum": 1
+    },
+    "m_gameDescription.m_randomValue": {
+      "equal": 1
+    },
+    "m_gameDescription.m_slotDescriptions#length": {
+      "equal": 1
+    },
+    "m_gameDescription.m_slotDescriptions[].m_allowedAIBuilds": {
+      "equal": 16
+    },
+    "m_gameDescription.m_slotDescriptions[].m_allowedColors": {
+      "equal": 16
+    },
+    "m_gameDescription.m_slotDescriptions[].m_allowedControls": {
+      "different": 16
+    },
+    "m_gameDescription.m_slotDescriptions[].m_allowedDifficulty": {
+      "equal": 16
+    },
+    "m_gameDescription.m_slotDescriptions[].m_allowedObserveTypes": {
+      "equal": 16
+    },
+    "m_gameDescription.m_slotDescriptions[].m_allowedRaces": {
+      "equal": 16
+    },
+    "m_lobbyState.m_defaultAIBuild": {
+      "equal": 1
+    },
+    "m_lobbyState.m_defaultDifficulty": {
+      "equal": 1
+    },
+    "m_lobbyState.m_gameDuration": {
+      "equal": 1
+    },
+    "m_lobbyState.m_hostUserId": {
+      "equal": 1
+    },
+    "m_lobbyState.m_isSinglePlayer": {
+      "equal": 1
+    },
+    "m_lobbyState.m_maxObservers": {
+      "equal": 1
+    },
+    "m_lobbyState.m_maxUsers": {
+      "equal": 1
+    },
+    "m_lobbyState.m_phase": {
+      "equal": 1
+    },
+    "m_lobbyState.m_pickedMapTag": {
+      "equal": 1
+    },
+    "m_lobbyState.m_randomSeed": {
+      "equal": 1
+    },
+    "m_lobbyState.m_slots#length": {
+      "equal": 1
+    },
+    "m_lobbyState.m_slots[].m_aiBuild": {
+      "equal": 16
+    },
+    "m_lobbyState.m_slots[].m_announcerPack": {
+      "introduced": 16
+    },
+    "m_lobbyState.m_slots[].m_artifacts#length": {
+      "removed": 16
+    },
+    "m_lobbyState.m_slots[].m_artifacts[]": {
+      "removed": 48
+    },
+    "m_lobbyState.m_slots[].m_banner": {
+      "introduced": 16
+    },
+    "m_lobbyState.m_slots[].m_colorPref.m_color": {
+      "equal": 16
+    },
+    "m_lobbyState.m_slots[].m_control": {
+      "equal": 16
+    },
+    "m_lobbyState.m_slots[].m_difficulty": {
+      "equal": 16
+    },
+    "m_lobbyState.m_slots[].m_handicap": {
+      "equal": 16
+    },
+    "m_lobbyState.m_slots[].m_hasActiveBoost": {
+      "introduced": 16
+    },
+    "m_lobbyState.m_slots[].m_hasSilencePenalty": {
+      "equal": 16
+    },
+    "m_lobbyState.m_slots[].m_hasVoiceSilencePenalty": {
+      "introduced": 16
+    },
+    "m_lobbyState.m_slots[].m_hero": {
+      "equal": 16
+    },
+    "m_lobbyState.m_slots[].m_heroMasteryTiers#length": {
+      "introduced": 16
+    },
+    "m_lobbyState.m_slots[].m_isBlizzardStaff": {
+      "introduced": 16
+    },
+    "m_lobbyState.m_slots[].m_licenses#length": {
+      "removed": 16
+    },
+    "m_lobbyState.m_slots[].m_logoIndex": {
+      "equal": 16
+    },
+    "m_lobbyState.m_slots[].m_mount": {
+      "equal": 16
+    },
+    "m_lobbyState.m_slots[].m_observe": {
+      "equal": 16
+    },
+    "m_lobbyState.m_slots[].m_racePref.m_race": {
+      "equal": 16
+    },
+    "m_lobbyState.m_slots[].m_rewards#length": {
+      "equal": 16
+    },
+    "m_lobbyState.m_slots[].m_rewards[]": {
+      "equal": 542
+    },
+    "m_lobbyState.m_slots[].m_skin": {
+      "equal": 16
+    },
+    "m_lobbyState.m_slots[].m_spray": {
+      "introduced": 16
+    },
+    "m_lobbyState.m_slots[].m_tandemLeaderUserId": {
+      "equal": 16
+    },
+    "m_lobbyState.m_slots[].m_teamId": {
+      "equal": 16
+    },
+    "m_lobbyState.m_slots[].m_toonHandle": {
+      "equal": 16
+    },
+    "m_lobbyState.m_slots[].m_userId": {
+      "equal": 16
+    },
+    "m_lobbyState.m_slots[].m_voiceLine": {
+      "introduced": 16
+    },
+    "m_lobbyState.m_slots[].m_workingSetSlotId": {
+      "equal": 16
+    },
+    "m_userInitialData#length": {
+      "equal": 1
+    },
+    "m_userInitialData[].m_banner": {
+      "introduced": 16
+    },
+    "m_userInitialData[].m_clanLogo": {
+      "equal": 16
+    },
+    "m_userInitialData[].m_clanTag": {
+      "equal": 16
+    },
+    "m_userInitialData[].m_combinedRaceLevels": {
+      "equal": 16
+    },
+    "m_userInitialData[].m_customInterface": {
+      "equal": 16
+    },
+    "m_userInitialData[].m_examine": {
+      "equal": 16
+    },
+    "m_userInitialData[].m_hero": {
+      "equal": 16
+    },
+    "m_userInitialData[].m_highestLeague": {
+      "equal": 16
+    },
+    "m_userInitialData[].m_mount": {
+      "equal": 16
+    },
+    "m_userInitialData[].m_name": {
+      "equal": 16
+    },
+    "m_userInitialData[].m_observe": {
+      "equal": 16
+    },
+    "m_userInitialData[].m_racePreference.m_race": {
+      "equal": 16
+    },
+    "m_userInitialData[].m_randomSeed": {
+      "equal": 16
+    },
+    "m_userInitialData[].m_skin": {
+      "equal": 16
+    },
+    "m_userInitialData[].m_spray": {
+      "introduced": 16
+    },
+    "m_userInitialData[].m_teamPreference.m_team": {
+      "equal": 16
+    },
+    "m_userInitialData[].m_testAuto": {
+      "equal": 16
+    },
+    "m_userInitialData[].m_testMap": {
+      "equal": 16
+    },
+    "m_userInitialData[].m_testType": {
+      "equal": 16
+    },
+    "m_userInitialData[].m_toonHandle": {
+      "equal": 16
+    }
+  },
+  "introduced_values": {
+    "m_gameDescription.m_disabledHeroList#length": {
+      "empty_or_zero": 1
+    },
+    "m_gameDescription.m_gameOptions.m_ammId": {
+      "nonempty": 1
+    },
+    "m_gameDescription.m_isRandomTestValue": {
+      "empty_or_zero": 1
+    },
+    "m_lobbyState.m_slots[].m_announcerPack": {
+      "empty_or_zero": 16
+    },
+    "m_lobbyState.m_slots[].m_banner": {
+      "empty_or_zero": 16
+    },
+    "m_lobbyState.m_slots[].m_hasActiveBoost": {
+      "empty_or_zero": 16
+    },
+    "m_lobbyState.m_slots[].m_hasVoiceSilencePenalty": {
+      "empty_or_zero": 16
+    },
+    "m_lobbyState.m_slots[].m_heroMasteryTiers#length": {
+      "empty_or_zero": 16
+    },
+    "m_lobbyState.m_slots[].m_isBlizzardStaff": {
+      "empty_or_zero": 16
+    },
+    "m_lobbyState.m_slots[].m_spray": {
+      "empty_or_zero": 16
+    },
+    "m_lobbyState.m_slots[].m_voiceLine": {
+      "empty_or_zero": 16
+    },
+    "m_userInitialData[].m_banner": {
+      "empty_or_zero": 16
+    },
+    "m_userInitialData[].m_spray": {
+      "empty_or_zero": 16
+    }
+  },
+  "removed_values": {
+    "m_lobbyState.m_slots[].m_artifacts#length": {
+      "nonempty": 16
+    },
+    "m_lobbyState.m_slots[].m_artifacts[]": {
+      "empty_or_zero": 48
+    },
+    "m_lobbyState.m_slots[].m_licenses#length": {
+      "empty_or_zero": 16
+    }
+  },
+  "tested_nonzero_checksums": 33,
+  "control_mask_matches": {
+    "identical_complete_mask_list": 17,
+    "same_multiset": 17
+  },
+  "mask_forms": [
+    {
+      "bits": 10,
+      "mask": 28,
+      "count": 102
+    },
+    {
+      "bits": 10,
+      "mask": 1023,
+      "count": 170
+    }
+  ],
+  "original_amm": true,
+  "projected_amm_id": 50001,
+  "controls": [
+    {
+      "sha256": "0a6580361c326ab91001e221d2ca1ce94ef36ed5d9136bcf8ec261c73bf183e2",
+      "amm": false,
+      "amm_id": null,
+      "slots": 16,
+      "exact_mask_list": true
+    },
+    {
+      "sha256": "111471de14fec653217a19f7e985324ff4948f4cfc249b440fd81bbcafb9f99f",
+      "amm": false,
+      "amm_id": null,
+      "slots": 16,
+      "exact_mask_list": true
+    },
+    {
+      "sha256": "23094c5a9e42b543758cef251aa732b3d718852c8c3270af1502bd891f162447",
+      "amm": false,
+      "amm_id": null,
+      "slots": 16,
+      "exact_mask_list": true
+    },
+    {
+      "sha256": "4420b31e760c5f7b84be9a13b3482cff782443b79e7cb1312e68947071b18430",
+      "amm": false,
+      "amm_id": null,
+      "slots": 16,
+      "exact_mask_list": true
+    },
+    {
+      "sha256": "4dc5914f8f6ee3d8a2d12617aeac7430e01932442c29ce49731bf94eddce4afd",
+      "amm": false,
+      "amm_id": null,
+      "slots": 16,
+      "exact_mask_list": true
+    },
+    {
+      "sha256": "7419ed4915d7e5212383239721923fa31be2bd9f9f5f2d8904642ed4a66017c5",
+      "amm": false,
+      "amm_id": null,
+      "slots": 16,
+      "exact_mask_list": true
+    },
+    {
+      "sha256": "98186e9a3511794a9b9ee2f1e85451ab160b7be1f5389a7672bdfdd4ded5c1b5",
+      "amm": false,
+      "amm_id": null,
+      "slots": 16,
+      "exact_mask_list": true
+    },
+    {
+      "sha256": "a5a1ea962634a363637ca4188646f4f749a548221b20b337e68abdea536eba2c",
+      "amm": false,
+      "amm_id": null,
+      "slots": 16,
+      "exact_mask_list": true
+    },
+    {
+      "sha256": "a89abbacc66e7e3af95b221e0c728c8270a22b2ed93cba7e1675ae86c5a4f621",
+      "amm": false,
+      "amm_id": null,
+      "slots": 16,
+      "exact_mask_list": true
+    },
+    {
+      "sha256": "ba284ffc26a961d55723e67302a040b04c8d776bc81de4639538a58e64edfb36",
+      "amm": false,
+      "amm_id": null,
+      "slots": 16,
+      "exact_mask_list": true
+    },
+    {
+      "sha256": "cf8c4408bdbb199efc8d9e9a7c2275d102af6c1bc5e5f938a7e2e5a689e923e0",
+      "amm": false,
+      "amm_id": null,
+      "slots": 16,
+      "exact_mask_list": true
+    },
+    {
+      "sha256": "d7f881b8a8970faa9db1564af454470bf960e08a0f5739c32b4e6c19722b743c",
+      "amm": false,
+      "amm_id": null,
+      "slots": 16,
+      "exact_mask_list": true
+    },
+    {
+      "sha256": "d8e531923e8e9c91773085c1dcda6ef404a81503a21ce1d41032d591b3ab942e",
+      "amm": false,
+      "amm_id": null,
+      "slots": 16,
+      "exact_mask_list": true
+    },
+    {
+      "sha256": "dab7290da3e39a7e74b8ff5a356ddcaba81b7f77863911afb440a9b909a9489e",
+      "amm": false,
+      "amm_id": null,
+      "slots": 16,
+      "exact_mask_list": true
+    },
+    {
+      "sha256": "dc3d6545812d8566745026d8e4fa8474d20d77b2c6735afdcd2fa1a7d92fffb4",
+      "amm": false,
+      "amm_id": null,
+      "slots": 16,
+      "exact_mask_list": true
+    },
+    {
+      "sha256": "e0e0a0294059514fbc56f59a1fc3355c5354c1569e151619bd65f50707dc013a",
+      "amm": false,
+      "amm_id": null,
+      "slots": 16,
+      "exact_mask_list": true
+    },
+    {
+      "sha256": "efae33cc2b3e66afc3cff542c37613a80b6e6380a9a8ba5f19ca137c5a8e3892",
+      "amm": false,
+      "amm_id": null,
+      "slots": 16,
+      "exact_mask_list": true
+    }
+  ]
+}
