@@ -1,0 +1,15 @@
+# Conditional TEN tracker through loop 690
+
+The standalone tracker prefix contains 349 complete records and 19,219 bytes, SHA-256 `5561ee2827766bf6be4793adf2df06e8c4fa4b40ed45523debe6bf95c20f43b6`. The first 338 records through loop 610 come from the earlier reconstruction using the 98348 startup model. The next eleven records come from the original TEN source at ordinals 317–327. They encode Abathur's award at loop 682 and ten roster upgrades at loop 690. Re-encoding all 349 records reproduced the prior bytes. All five tracker event types in the prefix have physical 98858 witnesses. The native controls supplied 44,157 byte-checked frames in those families. The target's startup state and event interleaving remain conditional. [Tracker receipt](../observations/tracker-98858.json)
+
+The OrderedRoster and attackable-wells map packages have byte-identical MapInfo, Objects and Regions. Their gate-removal function, wave timer registration, historical spawn callback, unit creation wrapper inside the map and wave clock match. The enabled wave delay is 79 loops. The candidate defines neither the first soldier nor its gate blockers in its map-local unit catalog. In TEN's source, the earliest well death is at loop 3,721. [Tracker receipt](../observations/tracker-98858.json)
+
+The next source record at loop 691 identifies a FootmanMinion for player 12 with upkeep 12 at coordinate (191, 100). A separate shape encoder reproduces its five fixed fields and its historical tag (102, 2). The map requests a new unit with no slot or generation parameter. In the conditional prefix there are 182 initial allocation slots, 54 blocker deaths, and 128 survivors. With the ordinary pool and only those allocations and retirements, 54 distinct schedules can yield a recycled blocker slot, and a further schedule can yield a fresh allocation. All 55 complete candidate frames differ; the ten bytes up to the slot field are shared. Hidden allocations and retirements allow additional outcomes. [Tracker receipt](../observations/tracker-98858.json)
+
+All five stock Dragon Shire first footmen appeared at loop 612. Their slots were one above each recording's highest previously visible slot. The five first tags were (180, 1), (181, 1), (183, 2), (180, 4) and (180, 1). The third and fourth cases had no prior visible birth in that slot, yet the generation exceeded one. Four of the five recordings later skipped at least one generation in the first footman's slot between visible births. The independent physical serializer reproduced 3,996 FootmanMinion births across the recordings. No tracker birth in this cohort had a unit name containing “Ghoul”. TEN's target footman tag remains unresolved. [Tracker receipt](../observations/tracker-98858.json)
+
+Run with the five pinned 98858 Dragon Shire replays, the two private historical projection inputs, and both map packages. The output ends at the last complete record.
+
+```text
+python tracker_98858.py TEN_ORIGINAL PREFIX_THROUGH_610 SEGMENT_610_TO_690 ORDERED_ROSTER_MAP WELLS_MAP REF1 REF2 REF3 REF4 REF5 --private-output through-loop690.private.bin --report tracker-98858.json
+```
