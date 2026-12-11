@@ -1,0 +1,69 @@
+{
+  "target_build": 98858,
+  "map_sha256": "3e76baaf8905017fc36a782a80fde8db620552d585ab0e2a0596cb9dd6ad489e",
+  "route": {
+    "stock_sha256": "0331a785983525abcbd58d95159ce4b12d8652c8a7294967e1231b30f5053064",
+    "unique_point_target": "FaerieDragonArcaneFlare",
+    "map_effect_override": [
+      [
+        "CEffectSet",
+        "BrightwingArcaneFlareInnerHeroImpactSet"
+      ]
+    ],
+    "source_other_target_abilities": [
+      "BrightwingSoothingMist",
+      "FaerieDragonBlinkHealDash",
+      "FaerieDragonEmeraldWind",
+      "FaerieDragonPhaseShiftFlight",
+      "FaerieDragonPixieDust",
+      "FaerieDragonPolymorph"
+    ]
+  },
+  "source": {
+    "sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+    "build": 41810,
+    "link": 128,
+    "verified_flags": {
+      "256": 56
+    },
+    "other_point_links": {
+      "286": 4
+    },
+    "withheld": {}
+  },
+  "controls": {
+    "4dc5914f8f6ee3d8a2d12617aeac7430e01932442c29ce49731bf94eddce4afd": {
+      "sha256": "4dc5914f8f6ee3d8a2d12617aeac7430e01932442c29ce49731bf94eddce4afd",
+      "build": 98858,
+      "link": 271,
+      "verified_flags": {
+        "256": 87
+      },
+      "other_point_links": {
+        "269": 1
+      },
+      "withheld": {}
+    },
+    "a5a1ea962634a363637ca4188646f4f749a548221b20b337e68abdea536eba2c": {
+      "sha256": "a5a1ea962634a363637ca4188646f4f749a548221b20b337e68abdea536eba2c",
+      "build": 98858,
+      "link": 271,
+      "verified_flags": {
+        "1048832": 114
+      },
+      "other_point_links": {
+        "26": 161,
+        "269": 2
+      },
+      "withheld": {
+        "selected_live_actor_unproved": 1
+      }
+    }
+  },
+  "admitted": 56,
+  "game_bytes": 1343,
+  "game_sha256": "d04c77eeab81cfac3676b7910538c0cd310fa0b6bda4915ff7141448092f47b7",
+  "ledger_sha256": "9e97f66b5265945a531871a5a301266ea1651ff1b84f5cc63d9ac31e2b1b88d4",
+  "target_hit_or_healing_proven": false,
+  "target_sync_records_derived": 0
+}

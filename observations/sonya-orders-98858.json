@@ -1,0 +1,105 @@
+{
+  "build": 98858,
+  "root": "38e51a5494abb1b49d61d36343cf9ec3",
+  "map_sha256": "3e76baaf8905017fc36a782a80fde8db620552d585ab0e2a0596cb9dd6ad489e",
+  "source": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "control": "efae33cc2b3e66afc3cff542c37613a80b6e6380a9a8ba5f19ca137c5a8e3892",
+  "spear_source": {
+    "sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+    "bytes": 635140,
+    "build": 41810,
+    "primary_sonyas": 1,
+    "heroic_choices": [
+      [
+        6459,
+        "BarbarianHeroicAbilityWrathoftheBerserker"
+      ]
+    ],
+    "primary_point_issues": {
+      "spear_post": 42,
+      "spear_pre": 16
+    },
+    "primary_typed_unit_links": {
+      "261": 182
+    },
+    "clone_basic_issues": 0,
+    "clone_sonya_generations": 0,
+    "different_users_with_common_point_order": 2,
+    "minimum_basic_issue_spacing": 3
+  },
+  "spear_control": {
+    "sha256": "efae33cc2b3e66afc3cff542c37613a80b6e6380a9a8ba5f19ca137c5a8e3892",
+    "bytes": 1246978,
+    "build": 98858,
+    "primary_sonyas": 1,
+    "heroic_choices": [
+      [
+        6525,
+        "BarbarianHeroicAbilityLeap"
+      ]
+    ],
+    "primary_point_issues": {
+      "leap_post": 7,
+      "spear_post": 39,
+      "spear_pre": 21
+    },
+    "primary_typed_unit_links": {
+      "26": 121,
+      "261": 300
+    },
+    "clone_basic_issues": 0,
+    "clone_sonya_generations": 0,
+    "different_users_with_common_point_order": 6,
+    "minimum_basic_issue_spacing": 2
+  },
+  "spin_source": {
+    "issues": {
+      "182": 8,
+      "183": 51
+    },
+    "opening_before_tier_two": {
+      "183": 4,
+      "182": 1
+    },
+    "first_start": 1061,
+    "cancel_delays_loops": [
+      10,
+      8,
+      9,
+      9,
+      11,
+      11,
+      15,
+      10
+    ]
+  },
+  "spin_control": {
+    "issues": {
+      "259": 10,
+      "260": 72
+    },
+    "opening_before_tier_two": {
+      "260": 6
+    },
+    "first_start": 1057,
+    "cancel_delays_loops": [
+      18,
+      47,
+      22,
+      46,
+      46,
+      28,
+      35,
+      18,
+      17,
+      35
+    ]
+  },
+  "admitted": 117,
+  "overlaps_within_branch": 0,
+  "game_bytes": 2223,
+  "game_sha256": "2ffa510bd0dd8365c37757253113865d54df9f2579ec3eaef39a58f2556a4c56",
+  "ledger_sha256": "89fe8bebae76488cb7c461fe3b2314126839209ba35513a4313115ef45b6cdaf",
+  "whirlwinds_or_hits_succeeded_verified": false,
+  "target_sync_records_derived": 0
+}

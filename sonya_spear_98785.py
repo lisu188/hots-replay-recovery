@@ -33,10 +33,13 @@ PROFILE = {
     41810: (148, None, 31, 0x200100),
     98348: (260, 257, 26, 0x100100),
     98785: (258, 255, 26, 0x100100),
+    98858: (258, 255, 26, 0x100100),
 }
+WELL_98858 = "3e76baaf8905017fc36a782a80fde8db620552d585ab0e2a0596cb9dd6ad489e"
+ROOT_98858 = "38e51a5494abb1b49d61d36343cf9ec3"
 
 
-def catalog(historical, stock, package):
+def catalog(historical, stock, package, target_build=CURRENT):
     roster = json.loads(pinned(historical, 417280, HISTORICAL))
     (hero,) = (r for r in roster if r["id"] == "Barbarian")
     abilities = {r["id"]: r for r in hero["abilities"]["Barbarian"]}
@@ -78,7 +81,8 @@ def catalog(historical, stock, package):
         == "Ultimate2Unlocked",
         "Different projectile, primary target or heroic gate",
     )
-    pinned(package, 2226033, MAP)
+    map_size, map_digest = {CURRENT:(2226033, MAP), 98858:(2240899, WELL_98858)}[target_build]
+    pinned(package, map_size, map_digest)
     examined = links | {"HeroBarbarian", first, missile, SLAM + "Set", SLAM + "Damage"}
     geom = {
         "MapInfo": "ce391782dbafe292da064b6c33963f43e99d479551d14a67bf1a4ade12953d1b",
@@ -122,7 +126,8 @@ def scan(case):
         h = p.decode_replay_header(arc.header["user_data_header"]["content"])
         check(
             (h["m_version"]["m_build"], h["m_version"]["m_baseBuild"], h["m_dataBuildNum"]) == (build,) * 3
-            and (build != CURRENT or h["m_ngdpRootKey"]["m_data"].hex() == ROOT_KEY),
+            and (build not in (CURRENT, 98858) or h["m_ngdpRootKey"]["m_data"].hex() ==
+                 {CURRENT:ROOT_KEY, 98858:ROOT_98858}[build]),
             "Build/root differs",
         )
         lobby = p.decode_replay_initdata(read_member(arc, "replay.initData"))["m_syncLobbyState"][
