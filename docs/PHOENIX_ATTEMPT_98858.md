@@ -1,0 +1,9 @@
+# Ninth Phoenix command in TEN
+
+The original records an explicit point command at game ordinal 103952, loop 19517. User 6 owned player 7's Kael'thas. The lobby identifies a human player with observer mode off. The tracker awarded this player Phoenix at loop 6529. His hero generation (174, 1) died at loop 18440 and revived at 19480, 37 loops before the command. TEN includes a second Kael'thas owned by another player.
+
+The command has source ability link 573, command index 0, flags 2097408 and sequence 1794. Its fixed-point target is (791206, 373905, 32039). All eight source commands with uniquely witnessed summons have the same owner, link, command index, flags and optional-field shape. The last owned Phoenix died at loop 18475. The tracker contains no later Phoenix birth through the end of the recording. The same player's next explicit command appears at loop 19526 with sequence 1795. The game records end-of-match statistics at 19634. The original does not supply a reason for the absence of a summon.
+
+In the 98858 control, seven uniquely linked summons identify ability link 388, command index 0 and flags 1048832. The same player issued ten commands with that signature before eight Phoenix births. The two commands at loops 11719 and 11721 precede the single birth at 11722. The two at 13192 and 13194 precede the birth at 13198. This demonstrates that two recorded commands can precede one birth; the control does not identify which command the engine accepted in either pair. [Native reference](https://heroeslounge.gg/match/view/27860)
+
+Run `phoenix_attempt_98858.py ORIGINAL CONTROL FRESH_OUTPUT` with the original 41810 file and the Infernal Shrines control identified by the receipt. The 25-byte standalone command retains TEN's time, owner, point and sequence. Its SHA-256 is `ccd84487f21cc3426a84c7e72e945264f14fd3fc7cb8652f1aaa193906589e23`. The output contains one game input and its original ordinal, with no projected tracker event.
