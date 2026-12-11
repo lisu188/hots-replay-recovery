@@ -1,0 +1,165 @@
+{
+  "build": 98858,
+  "root": "38e51a5494abb1b49d61d36343cf9ec3",
+  "source_sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "map": {
+    "map_sha256": "3e76baaf8905017fc36a782a80fde8db620552d585ab0e2a0596cb9dd6ad489e",
+    "predicted_placements": 172,
+    "map_and_routine_hashes": {
+      "Objects": "5b1f268a147bc854a1d0321826f9e055f45aa690cb970f0e703c5e8cf01476a9",
+      "Regions": "38b9ffdede3a729297c22a3607f148b52d156391db3ff764ac939b231a672d59",
+      "MapInfo": "ce391782dbafe292da064b6c33963f43e99d479551d14a67bf1a4ade12953d1b",
+      "gt_HookupGlobalVariables_Func": "7efef7777731b5fbe549dfa0e7b2b6226d6b856a27e250f0540b7c0d7d523405",
+      "gt_HookupJungleCreepData_Func": "afda25473d9585d8ffacf6114ceeb355603da13a527428aa7a52acddd1d49f14",
+      "gt_InitializeMapMechanic_Func": "9abc245c2caf9cf30da8c88526db3451380523ca46bed2da7369f5fb2e598b0d",
+      "gt_HistoricalRespawnTimes_Func": "9b9ec2d5e7081fefa64940bf322be7c07318159eac4fc254f02080ffcdeef2fb"
+    },
+    "changed_unit_types": [
+      "TownMoonwellL2",
+      "TownMoonwellL3"
+    ]
+  },
+  "stock_map": "f557190f8aaab160789272ce086b8b69d6a8037b152de150332603dae3dc098f",
+  "fort_local_definitions": [
+    0,
+    0,
+    0
+  ],
+  "candidate_stock_fort_definition_equal": true,
+  "fort_placement_crosswalk": [
+    {
+      "object_id": 28,
+      "team": 11,
+      "historical_layout_xyz": [
+        376832,
+        360448,
+        32416
+      ],
+      "stock_xyz": [
+        391168,
+        366592,
+        32352
+      ]
+    },
+    {
+      "object_id": 46,
+      "team": 12,
+      "historical_layout_xyz": [
+        638976,
+        360448,
+        32416
+      ],
+      "stock_xyz": [
+        624640,
+        366592,
+        32352
+      ]
+    },
+    {
+      "object_id": 150,
+      "team": 11,
+      "historical_layout_xyz": [
+        368640,
+        221184,
+        32432
+      ],
+      "stock_xyz": [
+        374784,
+        223232,
+        32384
+      ]
+    },
+    {
+      "object_id": 151,
+      "team": 12,
+      "historical_layout_xyz": [
+        651264,
+        569344,
+        32416
+      ],
+      "stock_xyz": [
+        641024,
+        575488,
+        32368
+      ]
+    },
+    {
+      "object_id": 162,
+      "team": 12,
+      "historical_layout_xyz": [
+        647168,
+        221184,
+        32448
+      ],
+      "stock_xyz": [
+        641024,
+        223232,
+        32384
+      ]
+    },
+    {
+      "object_id": 163,
+      "team": 11,
+      "historical_layout_xyz": [
+        364544,
+        569344,
+        32448
+      ],
+      "stock_xyz": [
+        374784,
+        575488,
+        32384
+      ]
+    }
+  ],
+  "label": 324,
+  "off_map_sha256": "23094c5a9e42b543758cef251aa732b3d718852c8c3270af1502bd891f162447",
+  "off_map_map": "60f3737b16c5f687d214ad90746b0e32900ab796ddf4a907a380a7cd6037d672",
+  "off_map_aliases": [
+    "TownTownHallL2",
+    "TownTownHallL3"
+  ],
+  "dragons": {
+    "4420b31e760c5f7b84be9a13b3482cff782443b79e7cb1312e68947071b18430": {
+      "authored_alive_issues": 200,
+      "has_independent_update": true,
+      "hit_positions": 6
+    },
+    "4dc5914f8f6ee3d8a2d12617aeac7430e01932442c29ce49731bf94eddce4afd": {
+      "authored_alive_issues": 164,
+      "has_independent_update": true,
+      "hit_positions": 5
+    },
+    "a5a1ea962634a363637ca4188646f4f749a548221b20b337e68abdea536eba2c": {
+      "authored_alive_issues": 62,
+      "has_independent_update": false,
+      "hit_positions": 4
+    },
+    "d8e531923e8e9c91773085c1dcda6ef404a81503a21ce1d41032d591b3ab942e": {
+      "authored_alive_issues": 145,
+      "has_independent_update": true,
+      "hit_positions": 4
+    },
+    "e0e0a0294059514fbc56f59a1fc3355c5354c1569e151619bd65f50707dc013a": {
+      "authored_alive_issues": 233,
+      "has_independent_update": true,
+      "hit_positions": 4
+    }
+  },
+  "source_candidates": 10,
+  "additions": 10,
+  "unique_matching_placements": 4,
+  "matching_replays_per_order": {
+    "3": 3,
+    "4": 4,
+    "5": 3
+  },
+  "standalone_bytes": 306,
+  "wire_sha256": "f0b447d5ee3ff8e6407fce621ba50d2ac774e8bf201bbfb771f684604902442c",
+  "ledger_sha256": "a5ba19d9fc555a3782409df8b10c3a09542a7164fdf7fb24abbc65c39568927a",
+  "comparison_ledgers": [
+    "9502352a3c6fda64899c75cbb121773c2cc00f08c5c4cee21d65cac7429b47ba",
+    "67223fb691f8c23fc366a4f8525a65e90fac0acb7c4f373ab2d8b2f278bab914"
+  ],
+  "verified_target_sync_records": 0
+}
