@@ -26,6 +26,14 @@ BRANCHES = {
                 (19, "4fc039ddd826935e78808931906cfa8f4ca0d04579a9c41093771cd5347afe66")),
     "tyrande": ((506, "6894cbd7b8ca580f54173251dd98544d74bd015d79df9422cd36a96af300f81a"),
                 (1162, "2032da6e960924f7ffb71ba2ba593db9ec1266a9c8d0a88e9439e58333ef561e")),
+    "pending_point": ((771, "f142027c243335c65cdc0a1b9944087ee5d7b9f2563144cd56dcf208d87dbd68"),
+                      (932, "92b98d6d8018316c280f7cb4cfd1e88f08a3577849b81d08bbd4f601543cc19e")),
+    "pings": ((1409, "508fe29ab13ab7857790a571f897d1530f1147e5bddc570c26eb8a38adee01d3"),
+              (1200, "0b953fb6b47f4fe2e2680605a249876372295e917e2d6402b9b12ec415bf45d1")),
+    "sonya": ((2223, "2ffa510bd0dd8365c37757253113865d54df9f2579ec3eaef39a58f2556a4c56"),
+              (1936, "89fe8bebae76488cb7c461fe3b2314126839209ba35513a4313115ef45b6cdaf")),
+    "flare": ((1343, "d04c77eeab81cfac3676b7910538c0cd310fa0b6bda4915ff7141448092f47b7"),
+              (928, "9e97f66b5265945a531871a5a301266ea1651ff1b84f5cc63d9ac31e2b1b88d4")),
 }
 
 
@@ -154,6 +162,10 @@ if __name__ == "__main__":
     cli.add_argument("--clicks", type=Path)
     cli.add_argument("--attempt", type=Path, help="Ninth Phoenix command with no observed subsequent summon")
     cli.add_argument("--tyrande", type=Path, help="Additional clicks corroborated by the 98858 Tyrande control")
+    cli.add_argument("--pending-point", type=Path, help="Point updates and closes validated on independent recordings")
+    cli.add_argument("--pings", type=Path, help="Complete game-event pings with resolved unit references")
+    cli.add_argument("--sonya", type=Path, help="Ancient Spear, Whirlwind and Whirlwind cancellation")
+    cli.add_argument("--flare", type=Path, help="Brightwing Arcane Flare point orders")
     args = cli.parse_args()
     report = generate(args.source, {k:getattr(args,k) for k in BRANCHES if getattr(args,k) is not None}, args.output)
     print(json.dumps({k:report[k] for k in ("projected","missing","first_gap","wire_sha256","accounting_sha256")}))
