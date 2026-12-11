@@ -1,0 +1,297 @@
+{
+  "builds": [
+    98785,
+    98858
+  ],
+  "old_encoding_ckey": "822af1bf28969cde07a18fbc3af5ba5e",
+  "old_encoding_ekey": "1c3cabe499dab78ce16280a427fc5743",
+  "full_delta_sha256": "3e97a58372866559350396bd00b40902e4a83c06e05be4d052d8cad76e91ef71",
+  "files": {
+    "mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/kerrigandata/kerrigandata.xml": {
+      "before_sha256": "209396980e9180b8b595d991c0d1ce721b0797d2e6292bbad65c56e3e31735c7",
+      "after_sha256": "24578091f9fadb10ce29a9228d93619dfb513835f4377bc18057bb8b53ced040",
+      "old_ekey": "bb56f7aee6037d74f1673aa2dc872bc3",
+      "declarations": {
+        "CAbil": {
+          "before": 11,
+          "after": 11,
+          "same_declarations_and_order": true,
+          "changed_command_fields": [],
+          "changed_definition_ids": []
+        },
+        "CUnit": {
+          "before": 6,
+          "after": 6,
+          "same_declarations_and_order": true,
+          "changed_command_fields": [],
+          "changed_definition_ids": []
+        }
+      },
+      "all_direct_order_identical": true,
+      "added": [],
+      "removed": []
+    },
+    "mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/tinkerdata/tinkerdata.xml": {
+      "before_sha256": "fedb8b9b743bd2356906269049325a3582ff67c0543bf7066b686c70ab2dbb7e",
+      "after_sha256": "48ecf5e66e85ff27fc34ede25e5e95c49f228f7049747ab4fed53a2a09ab9488",
+      "old_ekey": "fef73273c9b16764d9779fc873494ed1",
+      "declarations": {
+        "CAbil": {
+          "before": 11,
+          "after": 11,
+          "same_declarations_and_order": true,
+          "changed_command_fields": [],
+          "changed_definition_ids": []
+        },
+        "CUnit": {
+          "before": 12,
+          "after": 12,
+          "same_declarations_and_order": true,
+          "changed_command_fields": [],
+          "changed_definition_ids": []
+        }
+      },
+      "all_direct_order_identical": true,
+      "added": [],
+      "removed": []
+    },
+    "mods/heromods/medivh.stormmod/base.stormdata/gamedata/medivhdata.xml": {
+      "before_sha256": "fbe9ebcb5d6ddbc86579f9081cfb2913ad51b1910cf6e951ca4e643e9c50f938",
+      "after_sha256": "a7c6648f03747edd4c0fc96a0578bf6448187aa92120fd7af2d661d55bd8517b",
+      "old_ekey": "6c3a1fa69aa9cd887c70cf0c1a51af4a",
+      "declarations": {
+        "CAbil": {
+          "before": 20,
+          "after": 20,
+          "same_declarations_and_order": true,
+          "changed_command_fields": [],
+          "changed_definition_ids": [
+            "MedivhForceOfWill"
+          ]
+        },
+        "CUnit": {
+          "before": 9,
+          "after": 9,
+          "same_declarations_and_order": true,
+          "changed_command_fields": [],
+          "changed_definition_ids": []
+        }
+      },
+      "all_direct_order_identical": true,
+      "added": [],
+      "removed": []
+    },
+    "mods/heromods/mephisto.stormmod/base.stormdata/gamedata/mephistoskindata/mephistomoophistodata/mephistomoophistobasedata.xml": {
+      "before_sha256": "8a79e6c50d9973e17da08f9504100d23760610e6d113e631cb0210476c48a6f6",
+      "after_sha256": "80621366a3701347e86b783b5dc7d34c5554e935a0891cb1b06bf48638577bd5",
+      "old_ekey": "e8af7b58fe0526f81084ab50f29b08c8",
+      "declarations": {
+        "CAbil": {
+          "before": 0,
+          "after": 0,
+          "same_declarations_and_order": true,
+          "changed_command_fields": [],
+          "changed_definition_ids": []
+        },
+        "CUnit": {
+          "before": 0,
+          "after": 0,
+          "same_declarations_and_order": true,
+          "changed_command_fields": [],
+          "changed_definition_ids": []
+        }
+      },
+      "all_direct_order_identical": true,
+      "added": [],
+      "removed": []
+    },
+    "mods/heromods/xalatath.stormmod/base.stormdata/gamedata/xalatathdata.xml": {
+      "before_sha256": "f37840b2da2087ffe88a669622cd5641de1ad1fdcf324b534f6d13f6448acf8c",
+      "after_sha256": "0b76012605bd95126e9c50128abc37ca64c02db258c0620a44ac29347cbdf986",
+      "old_ekey": "7e4753377f8f088282c8b09063037467",
+      "declarations": {
+        "CAbil": {
+          "before": 10,
+          "after": 10,
+          "same_declarations_and_order": true,
+          "changed_command_fields": [],
+          "changed_definition_ids": []
+        },
+        "CUnit": {
+          "before": 10,
+          "after": 10,
+          "same_declarations_and_order": true,
+          "changed_command_fields": [],
+          "changed_definition_ids": []
+        }
+      },
+      "all_direct_order_identical": false,
+      "added": [
+        [
+          "CEffectModifyPlayer",
+          "XalatathEnableXalatathWeaponFacingPlayerShadowMark"
+        ],
+        [
+          "CValidatorUnitHasBehavior",
+          "XalatathDoesNotHaveVoidVolleyLockFacing"
+        ]
+      ],
+      "removed": []
+    },
+    "mods/heromods/xalatath.stormmod/base.stormdata/gamedata/xalatathvoideruptionv2data.xml": {
+      "before_sha256": "4e413abca5b0fdc41558d6f6573ce9bf8b3b5d7dc52a24cf7b026e57bc7a332e",
+      "after_sha256": "feedfbdae97ef8c5478dc4711b9933c5060749232141cf0e10d0886290d52a3d",
+      "old_ekey": "0daaa97b9644ad4e01a5efbf61fd04aa",
+      "declarations": {
+        "CAbil": {
+          "before": 2,
+          "after": 2,
+          "same_declarations_and_order": true,
+          "changed_command_fields": [],
+          "changed_definition_ids": []
+        },
+        "CUnit": {
+          "before": 3,
+          "after": 3,
+          "same_declarations_and_order": true,
+          "changed_command_fields": [],
+          "changed_definition_ids": []
+        }
+      },
+      "all_direct_order_identical": false,
+      "added": [
+        [
+          "const",
+          "$XalatathVoidEruptionV2MaxOrbDurationPlusSlop"
+        ],
+        [
+          "const",
+          "$XalatathVoidEruptionV2TimeToReachDestinationPlusSlop"
+        ],
+        [
+          "CBehaviorBuff",
+          "XalatathVoidEruptionV2MissileTimedLife"
+        ],
+        [
+          "CBehaviorBuff",
+          "XalatathVoidEruptionV2OrbitTimestopBehavior"
+        ],
+        [
+          "CEffectApplyBehavior",
+          "XalatathVoidEruptionV2ApplyMissileTimedLife"
+        ],
+        [
+          "CEffectModifyBehaviorBuffDuration",
+          "XalatathVoidEruptionV2SetTimedLifeDurationToFlightTime"
+        ],
+        [
+          "CEffectModifyBehaviorBuffDuration",
+          "XalatathVoidEruptionV2SetTimedLifeDurationToFlightTimeOnOrbit"
+        ],
+        [
+          "CEffectRemoveKinetic",
+          "XalatathVoidEruptionV2HarbingersConsumptionRemoveKineticSet"
+        ],
+        [
+          "CEffectApplyBehavior",
+          "XalatathVoidEruptionV2OrbitApplyUnitTimestopBehavior"
+        ],
+        [
+          "CEffectRemoveBehavior",
+          "XalatathVoidEruptionV2OrbitRemoveUnitTimestopBehavior"
+        ],
+        [
+          "CValidatorCombine",
+          "XalatathVoidEruptionV2CasterHasChannelOrMissileHasMover"
+        ],
+        [
+          "CValidatorUnitMover",
+          "XalatathVoidEruptionV2SpawnUnitHasMissileMover"
+        ],
+        [
+          "CValidatorUnitCompareBehaviorCount",
+          "XalatathVoidEruptionV2CoreMissileIsTimeStopped"
+        ]
+      ],
+      "removed": []
+    },
+    "mods/heromods/xalatath.stormmod/base.stormdata/gamedata/xalatathvoidvolley2data.xml": {
+      "before_sha256": "c00d4053c6fbc502600211d96e98350e8dcc15057263deca3acbf32547f0e772",
+      "after_sha256": "ff9d3e074c87364e29c85a5d756c8f10fd7b4367fa2a2aeb8acb6ca81fcc1ffe",
+      "old_ekey": "500349e8254035130d8d9f6ca585c84f",
+      "declarations": {
+        "CAbil": {
+          "before": 0,
+          "after": 0,
+          "same_declarations_and_order": true,
+          "changed_command_fields": [],
+          "changed_definition_ids": []
+        },
+        "CUnit": {
+          "before": 6,
+          "after": 6,
+          "same_declarations_and_order": true,
+          "changed_command_fields": [],
+          "changed_definition_ids": []
+        }
+      },
+      "all_direct_order_identical": false,
+      "added": [
+        [
+          "CEffectModifyUnit",
+          "XalatathVoidVolleyWeaponCooldownApply"
+        ],
+        [
+          "CEffectSet",
+          "XalatathVoidVolleyLockFacingToPoint"
+        ],
+        [
+          "CEffectModifyUnit",
+          "XalatathLockFacingPointSetFacingInstant"
+        ],
+        [
+          "CEffectModifyUnit",
+          "XalatathLockFacingPointSetFacing"
+        ],
+        [
+          "CEffectApplyBehavior",
+          "XalatathVoidVolleyLockFacingPointApplyBehavior"
+        ],
+        [
+          "CBehaviorBuff",
+          "XalatathLockFacingPoint"
+        ]
+      ],
+      "removed": []
+    },
+    "mods/heromods/zarya.stormmod/base.stormdata/gamedata/zaryadata.xml": {
+      "before_sha256": "34a870c413078305c5fb28986ff87115864a1d1e14717fac988ed3dab2f0e92d",
+      "after_sha256": "b7f7f3e5b3175f52420b020b1604900af4b84c8df8c025ddbf02b238c355b118",
+      "old_ekey": "f346caa53d151bfba7187c51dde26012",
+      "declarations": {
+        "CAbil": {
+          "before": 7,
+          "after": 7,
+          "same_declarations_and_order": true,
+          "changed_command_fields": [],
+          "changed_definition_ids": []
+        },
+        "CUnit": {
+          "before": 5,
+          "after": 5,
+          "same_declarations_and_order": true,
+          "changed_command_fields": [],
+          "changed_definition_ids": []
+        }
+      },
+      "all_direct_order_identical": false,
+      "added": [
+        [
+          "CEffectDestroyPersistent",
+          "ZaryaGravitonSurgeDestroySearchPersistent"
+        ]
+      ],
+      "removed": []
+    }
+  }
+}

@@ -23,9 +23,16 @@ STOCK="39cf6954288e32edd73dfed13f82e45ab5f944a54f9f3fa9adaf2aacc7ffc13b"
 MAP="7c9765847c1bbeacf6e2a4ec5591edfb4e064edb7c7b70c93191bbde48a64e79"
 PHOENIX="KaelthasPhoenix"
 AWARD=b"KaelthasHeroicAbilityPhoenix"
+NEW_BUILD=98858
+TARGETS={
+    CURRENT:(ROOT_KEY, CONTROL, 934020, MAP, 2226033),
+    NEW_BUILD:("38e51a5494abb1b49d61d36343cf9ec3",
+               "efae33cc2b3e66afc3cff542c37613a80b6e6380a9a8ba5f19ca137c5a8e3892",1246978,
+               "3e76baaf8905017fc36a782a80fde8db620552d585ab0e2a0596cb9dd6ad489e",2240899),
+}
 
 
-def catalogs(historical,stock,package):
+def catalogs(historical,stock,package,target_build=CURRENT):
     roster=json.loads(pinned(historical,417280,HISTORICAL))
     hero,=[h for h in roster if h["id"]=="Kaelthas"]
     a,=[e for e in hero["abilities"]["Kaelthas"] if e["id"]==PHOENIX]
@@ -46,7 +53,8 @@ def catalogs(historical,stock,package):
           root.find("CAbilEffectTarget[@id='KaelthasPhoenixRetargetPhoenixAbility']/Effect").get("value")==retarget and
           root.find(f"CEffectSet[@id='{retarget}']/EffectArray[@value='KaelthasPhoenixIssueRetargetOrder']") is not None,
           "Current point ability, caster launch, timed life or retarget route differs")
-    pinned(package,2226033,MAP)
+    map_hash, map_size = TARGETS[target_build][-2:]
+    pinned(package,map_size,map_hash)
     examined={PHOENIX,initial,creation,launch,retarget,AWARD.decode(),"KaelthasPhoenixInitialLaunchMissile",
               "KaelthasPhoenixRetargetPhoenixAbility","KaelthasPhoenixTimedLife"}
     with closing(MPQArchive(package)) as arc:
@@ -59,7 +67,7 @@ def catalogs(historical,stock,package):
         script=read_member(arc,"MapScript.galaxy").decode("utf-8-sig")
         check(PHOENIX not in script,"Custom map script names Phoenix")
     return dict(ability=PHOENIX,award=AWARD.decode(),spawn_location="CasterPoint",cooldown_seconds=60,
-                timed_life_seconds=7,cast_intro_seconds=0.1,current_catalog_sha256=STOCK,map_sha256=MAP)
+                timed_life_seconds=7,cast_intro_seconds=0.1,current_catalog_sha256=STOCK,map_sha256=map_hash)
 
 
 def unit_ledger(protocol,raw,slots):
@@ -119,7 +127,7 @@ def scan(path,fingerprint,size,build):
     with closing(MPQArchive(path)) as arc:
         h=p.decode_replay_header(arc.header["user_data_header"]["content"]);v=h["m_version"]
         check((v["m_build"],v["m_baseBuild"],h["m_dataBuildNum"])==(build,)*3 and
-              (build==41810 or h["m_ngdpRootKey"]["m_data"].hex()==ROOT_KEY),"Build differs")
+              (build==41810 or h["m_ngdpRootKey"]["m_data"].hex()==TARGETS[build][0]),"Build differs")
         slots=p.decode_replay_initdata(arc.read_file("replay.initData"))["m_syncLobbyState"]["m_lobbyState"]["m_slots"]
         who,heroes,awards,lives,facts=unit_ledger(p,arc.read_file("replay.tracker.events"),slots)
         raw=arc.read_file("replay.game.events")
@@ -133,7 +141,7 @@ def scan(path,fingerprint,size,build):
             if point:
                 value={k:v for k,v in r.items() if k!="_bits"}
                 check(encode_game_events([dict(value,_gameloop=tick-previous)],p)==raw[offset:offset+n],"Physical input differs")
-                if build==CURRENT:
+                if build in TARGETS:
                     check(native_encode([native_row(value,previous,p)])==raw[offset:offset+n],"Independent physical frame differs")
                 if k==27 and r["m_abil"]:links[r["m_abil"]["m_abilLink"],r["m_cmdFlags"]]+=1
                 pointrows[own].append((i,value,(point["x"]//4096,point["y"]//4096)))
@@ -162,11 +170,12 @@ def scan(path,fingerprint,size,build):
                           shared_link_348_by_hero=dict(gray348),**facts)
 
 
-def generate(source,control,historical,stock,package,output):
+def generate(source,control,historical,stock,package,output,target_build=CURRENT):
     check(not output.exists(),"Choose a fresh output directory")
-    route=catalogs(historical,stock,package)
+    route=catalogs(historical,stock,package,target_build)
     old,source_rows,source_report=scan(source,SOURCE,635140,41810)
-    new,_,native_report=scan(control,CONTROL,934020,CURRENT)
+    root_key, control_hash, control_size, _, _ = TARGETS[target_build]
+    new,_,native_report=scan(control,control_hash,control_size,target_build)
     check(source_report["uniquely_linked_lives"]>=2 and native_report["uniquely_linked_lives"]>=2,"Insufficient independent lifetimes")
     ledger=[];rows=[];frames=[];target=target_protocol()
     for i,r in sorted(source_rows.items()):
@@ -182,7 +191,7 @@ def generate(source,control,historical,stock,package,output):
         (d/"game-inputs.private.bin").write_bytes(raw)
         (d/"ordinals.private.json").write_bytes(index)
         d.rename(output)
-    return dict(target_build=CURRENT,root_key=ROOT_KEY,route=route,source=source_report,control=native_report,
+    return dict(target_build=target_build,root_key=root_key,route=route,source=source_report,control=native_report,
                 sparse_rows=len(rows),game_bytes=len(raw),game_sha256=digest(raw),ledger_bytes=len(index),
                 ledger_sha256=digest(index),verified_target_sync_records=0,live_target_simulation_verified=False)
 
@@ -190,4 +199,5 @@ def generate(source,control,historical,stock,package,output):
 if __name__=="__main__":
     cli=argparse.ArgumentParser(description=__doc__)
     for n in ("source","control","historical","stock","package","output"):cli.add_argument(n,type=Path)
+    cli.add_argument("--target-build",type=int,choices=TARGETS,default=CURRENT)
     print(json.dumps(generate(**vars(cli.parse_args())),indent=2))
