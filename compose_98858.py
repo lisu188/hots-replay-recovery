@@ -62,6 +62,8 @@ BRANCHES = {
                          (429, "de696112330bd4ad534de210e85706fd95466aafcadedb3c7b172a7d43f55725")),
     "kael_bomb_recorded": ((776, "70742f2984bad840d89c9b9f7257b4bc35a4847fac4ab51dfd9c6d06b6020c5f"),
                             (384, "f3a7d467f1ed5f6b0f7144671a0a57c9be1ef91778c52fadf4c8424cf15da53c")),
+    "selections": ((141, "bcb02a3f6a1e34755104e973834b62ac205b3390cb438f3c42e28c0bf04c8891"),
+                   (130, "e821c16111c55eb7fa33844600e0878ea5b24e33f3329d0898dfbc5c0398ec3b")),
 }
 
 
@@ -212,6 +214,7 @@ if __name__ == "__main__":
     cli.add_argument("--kael-orders", type=Path, help="Kael'thas Flamestrike and Gravity Lapse point orders")
     cli.add_argument("--kael-bomb-fixed", type=Path, help="Living Bomb orders with independently matched fixed target positions")
     cli.add_argument("--kael-bomb-recorded", type=Path, help="Living Bomb orders retaining recorded hero target positions")
+    cli.add_argument("--selections", type=Path, help="Primary-hero and first Dragon Knight selection deltas")
     args = cli.parse_args()
     report = generate(args.source, {k:getattr(args,k) for k in BRANCHES if getattr(args,k) is not None}, args.output)
     print(json.dumps({k:report[k] for k in ("projected","missing","first_gap","wire_sha256","accounting_sha256")}))
