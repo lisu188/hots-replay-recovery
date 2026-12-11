@@ -58,6 +58,10 @@ BRANCHES = {
                    (451, "1ce18fedca7086f0dfa8a74b61c26018ffb8ba53d80f6f0a822bbda1cdfaf1a5")),
     "kael_orders": ((1821, "dcc692b56f6036eb9159681f4a2ce2972a904d4e0112cac6583aba27a47c6575"),
                     (1279, "d7347db1f3a1d2fba2b7f4159ee52c2465020b167b79dc36ee9954d2deb46f15")),
+    "kael_bomb_fixed": ((876, "e050b36adf5437c967789d4d56316e584b9c2a73e1dc155093fda815ac05f515"),
+                         (429, "de696112330bd4ad534de210e85706fd95466aafcadedb3c7b172a7d43f55725")),
+    "kael_bomb_recorded": ((776, "70742f2984bad840d89c9b9f7257b4bc35a4847fac4ab51dfd9c6d06b6020c5f"),
+                            (384, "f3a7d467f1ed5f6b0f7144671a0a57c9be1ef91778c52fadf4c8424cf15da53c")),
 }
 
 
@@ -206,6 +210,8 @@ if __name__ == "__main__":
     cli.add_argument("--more-points", type=Path, help="Point updates linked to verified earlier target updates")
     cli.add_argument("--point-runs", type=Path, help="Three uninterrupted runs after those verified point updates")
     cli.add_argument("--kael-orders", type=Path, help="Kael'thas Flamestrike and Gravity Lapse point orders")
+    cli.add_argument("--kael-bomb-fixed", type=Path, help="Living Bomb orders with independently matched fixed target positions")
+    cli.add_argument("--kael-bomb-recorded", type=Path, help="Living Bomb orders retaining recorded hero target positions")
     args = cli.parse_args()
     report = generate(args.source, {k:getattr(args,k) for k in BRANCHES if getattr(args,k) is not None}, args.output)
     print(json.dumps({k:report[k] for k in ("projected","missing","first_gap","wire_sha256","accounting_sha256")}))
