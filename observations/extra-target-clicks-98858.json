@@ -1,0 +1,70 @@
+{
+  "build": 98858,
+  "root": "38e51a5494abb1b49d61d36343cf9ec3",
+  "source_sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "map": {
+    "map_sha256": "3e76baaf8905017fc36a782a80fde8db620552d585ab0e2a0596cb9dd6ad489e",
+    "predicted_placements": 172,
+    "map_and_routine_hashes": {
+      "Objects": "5b1f268a147bc854a1d0321826f9e055f45aa690cb970f0e703c5e8cf01476a9",
+      "Regions": "38b9ffdede3a729297c22a3607f148b52d156391db3ff764ac939b231a672d59",
+      "MapInfo": "ce391782dbafe292da064b6c33963f43e99d479551d14a67bf1a4ade12953d1b",
+      "gt_HookupGlobalVariables_Func": "7efef7777731b5fbe549dfa0e7b2b6226d6b856a27e250f0540b7c0d7d523405",
+      "gt_HookupJungleCreepData_Func": "afda25473d9585d8ffacf6114ceeb355603da13a527428aa7a52acddd1d49f14",
+      "gt_InitializeMapMechanic_Func": "9abc245c2caf9cf30da8c88526db3451380523ca46bed2da7369f5fb2e598b0d",
+      "gt_HistoricalRespawnTimes_Func": "9b9ec2d5e7081fefa64940bf322be7c07318159eac4fc254f02080ffcdeef2fb"
+    },
+    "changed_unit_types": [
+      "TownMoonwellL2",
+      "TownMoonwellL3"
+    ]
+  },
+  "baseline_sha256": "24b7611fa725dba2ea66e3416b25dc4f88ed49e2cc37f7d836d3a611f377afb1",
+  "baseline_ledger_sha256": "bb87275aa957e93c7448ca30063980552185e803b0287b2b98541bb0b019bd89",
+  "control": {
+    "sha256": "d7f881b8a8970faa9db1564af454470bf960e08a0f5739c32b4e6c19722b743c",
+    "bytes": 933681,
+    "clicks": 249,
+    "enclosing_click_bytes": 1743,
+    "tag_split": 22,
+    "click_status": {
+      "prior_live": 249
+    },
+    "opening_units": 285,
+    "postzero_births_through_82": 10,
+    "retirements_through_82": 0,
+    "ordinary_hero_predictions": 10,
+    "ordinary_hero_predictions_matched": 10,
+    "exact_ordinary_lives": {
+      "HeroTyrande": 1
+    },
+    "different_ordinary_lives": {}
+  },
+  "added_type_prior_live_clicks": {
+    "HeroTyrande": 9
+  },
+  "source_clicks": 2756,
+  "source_candidates": 1702,
+  "prior_accepted": 1494,
+  "added": 70,
+  "added_by_type": {
+    "HeroTyrande": 70
+  },
+  "accepted_total": 1564,
+  "remaining_by_type": {
+    "HeroNova": 50,
+    "TownCannonTowerL2Standalone": 49,
+    "TownWallRadial4L2": 11,
+    "TownGateL3VerticalRightVisionBlocked": 19,
+    "TownWallRadial18L3": 1,
+    "TownGateL3BRULTRVisionBlocked": 8
+  },
+  "overlap": 0,
+  "bytes": 506,
+  "wire_sha256": "6894cbd7b8ca580f54173251dd98544d74bd015d79df9422cd36a96af300f81a",
+  "ledger_sha256": "2032da6e960924f7ffb71ba2ba593db9ec1266a9c8d0a88e9439e58333ef561e",
+  "conditional_assumptions": [
+    "TEN opening allocation",
+    "TEN placement lifetimes and modeled ordinary hero life histories"
+  ]
+}
