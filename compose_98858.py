@@ -64,6 +64,10 @@ BRANCHES = {
                             (384, "f3a7d467f1ed5f6b0f7144671a0a57c9be1ef91778c52fadf4c8424cf15da53c")),
     "selections": ((141, "bcb02a3f6a1e34755104e973834b62ac205b3390cb438f3c42e28c0bf04c8891"),
                    (130, "e821c16111c55eb7fa33844600e0878ea5b24e33f3329d0898dfbc5c0398ec3b")),
+    "anub_orders": ((2761, "5aac5e0eae7990ca1ffd406df64d5c265f1715347beb4858436da4ea43ee2983"),
+                    (2383, "0146824e904d51103c9eda556c3480f7d6adb1263370de202c4743c51254598e")),
+    "manager_closes": ((675, "1203338de45c6de5c4a3b7131a8808ad17fe3cc98bea11a1bf0f4f1fbe269026"),
+                       (1509, "4269180f419d365dfe1ec823d7bece2020b3048f62a13982d14b34acb94385a4")),
 }
 
 
@@ -117,6 +121,8 @@ def generate(source, branches, output):
           "The additional point updates require their interval and pending-point anchors")
     check("point_runs" not in branches or "more_points" in branches,
           "The point runs require their initial additional point updates")
+    check("manager_closes" not in branches or "more_points" in branches,
+          "The manager closes require the verified point updates and their interval anchors")
     source_codec, raw = game(source, SOURCE, 41810)
     check(digest(raw) == SOURCE_GAME_SHA256, "Different TEN game member")
     target = target_protocol()
@@ -215,6 +221,8 @@ if __name__ == "__main__":
     cli.add_argument("--kael-bomb-fixed", type=Path, help="Living Bomb orders with independently matched fixed target positions")
     cli.add_argument("--kael-bomb-recorded", type=Path, help="Living Bomb orders retaining recorded hero target positions")
     cli.add_argument("--selections", type=Path, help="Primary-hero and first Dragon Knight selection deltas")
+    cli.add_argument("--anub-orders", type=Path, help="Anub'arak Impale, Harden Carapace and Burrow Charge orders")
+    cli.add_argument("--manager-closes", type=Path, help="State-zero closes from bounded command and point-update sequences")
     args = cli.parse_args()
     report = generate(args.source, {k:getattr(args,k) for k in BRANCHES if getattr(args,k) is not None}, args.output)
     print(json.dumps({k:report[k] for k in ("projected","missing","first_gap","wire_sha256","accounting_sha256")}))

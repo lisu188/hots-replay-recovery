@@ -18,7 +18,7 @@ def digest(raw):
 
 def seal(projection, original, message_dir, message_receipt, tracker, tracker_receipt, wells,
          setup, opening, output, talent_awards=None, talent_receipt=None, lobby_projection=None,
-         dialog_projection=None, loadout_projection=None):
+         dialog_projection=None, loadout_projection=None, match_objectives=None, match_scores=None):
     if output.exists():
         raise ValueError("Choose a fresh backup name")
     paths = {}
@@ -114,6 +114,23 @@ def seal(projection, original, message_dir, message_receipt, tracker, tracker_re
             add(member, loadout_projection/path, loadout["files"][path]["sha256"])
         if "lobby/receipt.json" in paths:
             paths["before-loadout/lobby/receipt.json"] = paths.pop("lobby/receipt.json")
+    if match_objectives is not None:
+        objectives = json.loads(add("tracker/match-statistics/receipt.json", match_objectives/"receipt.json",
+                                    "b77250c82c612d372da8f860214711dcb3e20d6d98e2941fb3fe7f1df1830c31"))
+        if (objectives["build"],objectives["root"],objectives["original"],objectives["map"]) != (
+                receipt["build"],receipt["root"],receipt["source_sha256"],receipt["map_sha256"]):
+            raise ValueError("Objective statistics belong to a different match or target")
+        for name,filename,key in (
+                ("sparse.bin","objectives.private.bin","wire_sha256"),
+                ("ordinals.json","ordinals.private.json","ordinals_sha256"),
+                ("town-fields.json","town-fields.private.json","partial_towns_sha256")):
+            add("tracker/match-statistics/"+name,match_objectives/filename,objectives[key])
+    if match_scores is not None:
+        score = json.loads(add("tracker/partial-score-values.json", match_scores,
+                               "7e28e91533146cd86588d5f1e1c895692f5437f1c99187d7f9cc7c73ac259333"))
+        if (score["build"],score["root"],score["original"],score["map"]) != (
+                receipt["build"],receipt["root"],receipt["source_sha256"],receipt["map_sha256"]):
+            raise ValueError("Score values belong to a different match or target")
     if "talents" in receipt["branches"]:
         if talent_awards is None or talent_receipt is None:
             raise ValueError("Provide the award stream and receipt for the selected talents")
@@ -150,6 +167,13 @@ def seal(projection, original, message_dir, message_receipt, tracker, tracker_re
                                              complete=False, receipt="loadout/receipt.json")
         manifest["setup_loadout"] = dict(qualified_fields=loadout["qualified_loadout_rows"],
                                          bytes=loadout["setup_bytes"], mod_word_verified=False)
+    if match_objectives is not None:
+        manifest["sparse_objective_statistics"] = dict(conditional_records=objectives["records"],
+                                                      partial_town_deaths=objectives["partial_towns"],
+                                                      extends_continuous_prefix=False)
+    if match_scores is not None:
+        manifest["score_values"] = dict(conditional_cells=score["source"]["conditional_fields"],
+                                        complete_score_frames=score["complete_score_frames"])
     paths["manifest.json"] = (json.dumps(manifest, indent=2)+"\n").encode()
     with TemporaryDirectory(dir=output.parent) as tmp:
         archive = Path(tmp)/"checkpoint.zip"
@@ -179,4 +203,6 @@ if __name__ == "__main__":
     cli.add_argument("--lobby-projection", type=Path, help="Partial lobby selections, indices and known-bit masks")
     cli.add_argument("--dialog-projection", type=Path, help="Known wire fields of historical dialog reports")
     cli.add_argument("--loadout-projection", type=Path, help="Qualified starting equipment and updated setup template")
+    cli.add_argument("--match-objectives", type=Path, help="Sparse statistics on the original match timeline")
+    cli.add_argument("--match-scores", type=Path, help="Partial end-of-match score values")
     print(json.dumps(seal(**vars(cli.parse_args()))))

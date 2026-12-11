@@ -1,0 +1,87 @@
+"""Verify the complete source ledger, reproduce each detached addition and recover the protected parent bytes."""
+import argparse
+from collections import Counter
+import json
+from pathlib import Path
+from encoders import encode_game_events
+from first_sync_game import game
+from literal_inputs_98785 import SOURCE,check,digest,pinned
+from opening_birth_wire import target_protocol
+from replay_accounting_98858 import edit
+
+PARENTS={
+    22092:((208470,"6111d39987a70e84004b4721cc84636260b9551286fc678783a2c5d09d2c5d6c"),
+           (363784,"dc55f8c180d9f71541e34771bb5030a541c6458f2249fe5b52f03c0398a0e4ad"),
+           (2955244,"4454647ceaf9f7490d4c4282f0804100de4400bf91fb8c8db2e4519594b765ab")),
+    22238:((211171,"f45dabd2f7955bf15877e400be42650afdf92d3af007b412f7911cbc8310cd7c"),
+           (366166,"9fee20c985682033898b8ac392e7ab98a3460d976093414432988bd592468430"),
+           (2969698,"816fc6fed948e62d23ab5223d320cf90690f6b033823c811e51fc0d5887c5891")),
+}
+
+
+def verify(source,base_rows,baseline,result,branches):
+    base_wire_pin,base_ledger_pin,base_account_pin=PARENTS[base_rows]
+    base_wire=pinned(baseline/"game-inputs.private.bin",*base_wire_pin)
+    before=json.loads(pinned(baseline/"ordinals.private.json",*base_ledger_pin))
+    base_lines=pinned(baseline/"source-accounting.private.jsonl",*base_account_pin).splitlines()
+    manifest=json.loads((result/"receipt.json").read_bytes())
+    totals=manifest["branches"]
+    new_ids={}
+    new_ledgers={}
+    detached={}
+    new_values={n:[] for n in branches}
+    for name,directory in branches.items():
+        wpin,ipin=totals[name]
+        detached[name]=pinned(directory/"game-inputs.private.bin",*wpin)
+        rows=json.loads(pinned(directory/"ordinals.private.json",*ipin))
+        new_ledgers[name]=rows
+        for i,t,k in rows:
+            check(i not in new_ids,"Duplicate additional ordinal")
+            new_ids[i]=name
+    old_ids={r[0] for r in before}
+    check(len(old_ids)==base_rows==len(before) and old_ids.isdisjoint(new_ids),"Overlap with protected inputs")
+    p,events=game(source,SOURCE,41810);target=target_protocol()
+    emitted=[];ledger=[];protected=[];changes=Counter()
+    lines=(result/"source-accounting.private.jsonl").read_bytes().splitlines()
+    check(len(lines)==len(base_lines)==104257,"Source accounting length differs")
+    for i,(r,prev,cur) in enumerate(zip(p.decode_replay_game_events(events),base_lines,lines,strict=True)):
+        account=json.loads(cur)
+        check(account[:4]==[i,r["_gameloop"],r["_userid"]["m_userId"],r["_eventid"]],"Source identity mismatch")
+        if i in new_ids:
+            check(json.loads(prev)==account[:4]+[None] and account[4]==[new_ids[i]],"New ordinal was not an omission")
+        else:check(prev==cur,"Unrelated source accounting changed")
+        if len(account)==5:
+            check(account[4] is None,"Missing omitted marker")
+            continue
+        check(len(account)==6 and account[4],"Unrecognized represented row")
+        r.pop("_bits")
+        for patch in account[5]:
+            edit(r,patch);changes[new_ids.get(i,"parent")]+=1
+        emitted.append(r);ledger.append([i,r["_gameloop"],r["_eventid"]])
+        if i in new_ids:new_values[new_ids[i]].append(r)
+        else:protected.append(r)
+    check(ledger==json.loads((result/"ordinals.private.json").read_bytes()) and
+          [row for row in ledger if row[0] in old_ids]==before,"Composed or prior ledger differs")
+    encoded=encode_game_events(emitted,target)
+    check(encoded==(result/"game-inputs.private.bin").read_bytes() and
+          encode_game_events(protected,target)==base_wire,"Combined or recovered parent bytes differ")
+    for name,rows in new_values.items():
+        check([r for r in ledger if new_ids.get(r[0])==name]==new_ledgers[name] and
+              encode_game_events(rows,target)==detached[name],"Detached stream or ledger differs")
+    return dict(previous=base_rows,recovered_parent_bytes=len(base_wire),recovered_parent_sha256=digest(base_wire),
+                source_rows=len(lines),combined=len(ledger),missing=len(lines)-len(ledger),old_accounting_unchanged=len(lines)-len(new_ids),
+                added={name:len(rows) for name,rows in new_values.items()},changes=changes,field_changes=changes.total(),
+                bytes=len(encoded),sha256=digest(encoded),sync_added=0)
+
+
+if __name__=="__main__":
+    cli=argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("source",type=Path);cli.add_argument("base_rows",type=int,choices=PARENTS)
+    for n in ("baseline","result","output"):cli.add_argument(n,type=Path)
+    cli.add_argument("--branch",action="append",required=True)
+    a=vars(cli.parse_args());file=a.pop("output");specs=a.pop("branch")
+    branches={name:Path(path) for name,path in (s.split("=",1) for s in specs)}
+    check(len(branches)==len(specs),"Duplicate branch")
+    result=verify(**a,branches=branches)
+    with file.open("xb") as f:f.write((json.dumps(result,indent=2)+"\n").encode())
+    print(result)
