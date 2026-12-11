@@ -1,0 +1,9 @@
+# Brightwing’s original skin remains unresolved
+
+The original build-41810 setup stores `Random` for Brightwing’s skin. The skin attribute 4003 stores `Rand`, and the player's initial skin is empty. In a separate build-41810 match with an explicit `BrightwingRed` skin, the same attribute stores `Bri1`. Both heroes are created and tracked through the match under the same unit type, `HeroFaerieDragon`. The birth record contains the type, tag, generation, control and upkeep owners, and two coordinates. It provides no actor or skin field.
+
+The historical TEN archive contains 6,614 tracker events, including 27 upgrades and 58 final-score columns, and 104,257 input events of 20 classes. Its unit type names, upgrades, score column names, stat event and text field names, reported hero and talent IDs and input event class names contain zero skin- or model-identifying labels. The ten initial player slots in details supply a hero name and no skin field. The independent Red-skin control records the same Brightwing birth fields and hero type despite the explicit skin. A `DiamondSkin` talent from a different hero in that control illustrates why a substring alone is insufficient.
+
+This rules out reading the chosen skin directly from these structured values. An original selector with its inputs and applicable entitlement rules, or another authenticated record of the outcome, would still be needed to choose the starting voice line. The source preserves a random selection. The target catalog offers distinct starting voice attributes for the base and Flying Monkey families. [Starting equipment audit](LOADOUT_AUDIT_98858.md) · [Measured source and control](../observations/brightwing-source-skin.json)
+
+Run `brightwing_source_skin.py ORIGINAL_TEN HISTORICAL_BRIGHTWING_RED REPORT_JSON`. The tool checks both complete replay hashes and publishes only aggregate counts, catalog IDs and schema field names.
