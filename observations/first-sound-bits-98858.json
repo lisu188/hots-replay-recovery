@@ -1,0 +1,233 @@
+{
+  "training_build": 98348,
+  "closed_training_rounds": 19,
+  "training_fixed_mask": "0xff00a000",
+  "training_fixed_value": "0x0",
+  "training_consensus_bits": 10,
+  "model_sound_class": 15,
+  "model_soundlink_class": 16,
+  "tested_current_rounds": [
+    {
+      "sha256": "4420b31e760c5f7b84be9a13b3482cff782443b79e7cb1312e68947071b18430",
+      "physical_role_words": [
+        2052852,
+        2904822,
+        3166967,
+        545531,
+        545529,
+        86780,
+        86781,
+        86782,
+        86783,
+        86784,
+        86785
+      ],
+      "common_generation": 31,
+      "common_slot": 21236,
+      "first_generation_one_slot": 21244,
+      "agrees_with_98348_mask": true,
+      "modeled_alternative_first_words": [
+        2118388,
+        2052851
+      ],
+      "common_model_totals": {
+        "allocations": 21394,
+        "retirements": 146,
+        "highest_acquired_slot": 21249
+      },
+      "nine_mask_bits_counterexample": {
+        "first_word": 4280229888,
+        "varied_mask": "0xff002000",
+        "balanced_allocations": 86673,
+        "balanced_retirements": 65425
+      },
+      "translated_all_roles_first_word": 2069236
+    },
+    {
+      "sha256": "4dc5914f8f6ee3d8a2d12617aeac7430e01932442c29ce49731bf94eddce4afd",
+      "physical_role_words": [
+        6377900,
+        12079597,
+        6115929,
+        741978,
+        283227,
+        283228,
+        86621,
+        86622,
+        86623,
+        86624,
+        86625
+      ],
+      "common_generation": 97,
+      "common_slot": 20908,
+      "first_generation_one_slot": 21085,
+      "agrees_with_98348_mask": true,
+      "modeled_alternative_first_words": [
+        6443436,
+        6377899
+      ],
+      "common_model_totals": {
+        "allocations": 21487,
+        "retirements": 399,
+        "highest_acquired_slot": 21089
+      },
+      "nine_mask_bits_counterexample": {
+        "first_word": 4284555264,
+        "varied_mask": "0xff002000",
+        "balanced_allocations": 86766,
+        "balanced_retirements": 65678
+      },
+      "translated_all_roles_first_word": 6394284
+    },
+    {
+      "sha256": "a5a1ea962634a363637ca4188646f4f749a548221b20b337e68abdea536eba2c",
+      "physical_role_words": [
+        217842,
+        6181617,
+        2249456,
+        86772,
+        86773,
+        86774,
+        86775,
+        86776,
+        86777,
+        86778,
+        86779
+      ],
+      "common_generation": 3,
+      "common_slot": 21234,
+      "first_generation_one_slot": 21236,
+      "agrees_with_98348_mask": true,
+      "modeled_alternative_first_words": [
+        283378,
+        217839
+      ],
+      "common_model_totals": {
+        "allocations": 21382,
+        "retirements": 140,
+        "highest_acquired_slot": 21243
+      },
+      "nine_mask_bits_counterexample": {
+        "first_word": 4278394880,
+        "varied_mask": "0xff002000",
+        "balanced_allocations": 86661,
+        "balanced_retirements": 65419
+      },
+      "translated_all_roles_first_word": 234226
+    },
+    {
+      "sha256": "d8e531923e8e9c91773085c1dcda6ef404a81503a21ce1d41032d591b3ab942e",
+      "physical_role_words": [
+        479981,
+        2773742,
+        2577132,
+        414448,
+        217842,
+        152305,
+        86771,
+        86772,
+        86773,
+        86774,
+        86775
+      ],
+      "common_generation": 7,
+      "common_slot": 21229,
+      "first_generation_one_slot": 21235,
+      "agrees_with_98348_mask": true,
+      "modeled_alternative_first_words": [
+        545517,
+        479979
+      ],
+      "common_model_totals": {
+        "allocations": 21343,
+        "retirements": 105,
+        "highest_acquired_slot": 21239
+      },
+      "nine_mask_bits_counterexample": {
+        "first_word": 4278657024,
+        "varied_mask": "0xff002000",
+        "balanced_allocations": 86622,
+        "balanced_retirements": 65384
+      },
+      "translated_all_roles_first_word": 496365
+    },
+    {
+      "sha256": "e0e0a0294059514fbc56f59a1fc3355c5354c1569e151619bd65f50707dc013a",
+      "physical_role_words": [
+        8868415,
+        5067432,
+        6574565,
+        414377,
+        217771,
+        152234,
+        86700,
+        86701,
+        86702,
+        86703,
+        86704
+      ],
+      "common_generation": 135,
+      "common_slot": 21055,
+      "first_generation_one_slot": 21164,
+      "agrees_with_98348_mask": true,
+      "modeled_alternative_first_words": [
+        8933951,
+        8868414
+      ],
+      "common_model_totals": {
+        "allocations": 21496,
+        "retirements": 329,
+        "highest_acquired_slot": 21168
+      },
+      "nine_mask_bits_counterexample": {
+        "first_word": 4287045632,
+        "varied_mask": "0xff002000",
+        "balanced_allocations": 86775,
+        "balanced_retirements": 65608
+      },
+      "translated_all_roles_first_word": 8884799
+    },
+    {
+      "sha256": "efae33cc2b3e66afc3cff542c37613a80b6e6380a9a8ba5f19ca137c5a8e3892",
+      "physical_role_words": [
+        5001714,
+        8016429,
+        5853847,
+        545434,
+        545432,
+        86683,
+        86684,
+        86685,
+        86686,
+        86687,
+        86688
+      ],
+      "common_generation": 76,
+      "common_slot": 20978,
+      "first_generation_one_slot": 21147,
+      "agrees_with_98348_mask": true,
+      "modeled_alternative_first_words": [
+        5067250,
+        5001713
+      ],
+      "common_model_totals": {
+        "allocations": 21461,
+        "retirements": 310,
+        "highest_acquired_slot": 21152
+      },
+      "nine_mask_bits_counterexample": {
+        "first_word": 4283179008,
+        "varied_mask": "0xff002000",
+        "balanced_allocations": 86740,
+        "balanced_retirements": 65589
+      },
+      "translated_all_roles_first_word": 5018098
+    }
+  ],
+  "agreeing_current_count": 6,
+  "first_unresolved_source_ordinal": 33,
+  "first_unresolved_source_loop": 68,
+  "confirmed_ten_inputs_before_report": 33,
+  "allocator_mandated_training_mask_for_ten": "0x0",
+  "first_ten_target_handle": null
+}
