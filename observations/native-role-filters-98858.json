@@ -1,0 +1,64 @@
+{
+  "latest_instruction_semantics_verified": false,
+  "native_role_order": [
+    {
+      "attribute": 4047,
+      "code": "Tank",
+      "mask": 2
+    },
+    {
+      "attribute": 4050,
+      "code": "Brus",
+      "mask": 4
+    },
+    {
+      "attribute": 4049,
+      "code": "RAsn",
+      "mask": 8
+    },
+    {
+      "attribute": 4052,
+      "code": "MAsn",
+      "mask": 16
+    },
+    {
+      "attribute": 4048,
+      "code": "Heal",
+      "mask": 32
+    },
+    {
+      "attribute": 4051,
+      "code": "Supp",
+      "mask": 64
+    }
+  ],
+  "original_hero_words": [
+    "Faer",
+    "Anub",
+    "Genn",
+    "Kael",
+    "Nova",
+    "Genn",
+    "Kael",
+    "Tyrd",
+    "Abat",
+    "Barb"
+  ],
+  "qualified_target_wire_assignments": 0,
+  "rand_all_roles_mask_98348": 126,
+  "role_table_rvas": {
+    "98348": "0x26ae628",
+    "98858": "0x26b1628"
+  },
+  "source_recorded_filters": 0,
+  "unwind_candidates_98348_to_98858": {
+    "0x1dad7c0": "0x1dad210",
+    "0x1dad8ab": "0x1dad2fb",
+    "0x1db4941": "0x1db4391",
+    "0x1db49b2": "0x1db4402",
+    "0xa4fa80": "0xa4ef90",
+    "0xa50100": "0xa4f610",
+    "0xa50430": "0xa4f940"
+  },
+  "verified_instruction_build": 98348
+}
