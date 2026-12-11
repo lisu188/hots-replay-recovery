@@ -1,0 +1,73 @@
+{
+  "source_build": 41810,
+  "source_sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "source_schema_sha256": "879d228d9d8acd21d63563538dd15841aaf49259ee0bb468b8a46b6a4ef866fd",
+  "target_build": 98858,
+  "target_root": "38e51a5494abb1b49d61d36343cf9ec3",
+  "target_decoder_schema": 96477,
+  "target_schema_sha256": "e95b728028399e7ffcfd32dff5e0c5fa3077d3827837755ccf40da2efcedbc84",
+  "member": "replay.message.events",
+  "source_map_sha256": "e0a58745837b3b5351015c933560dbffb178d747009d2d57b4153ef425cf7250",
+  "custom_map_sha256": "3e76baaf8905017fc36a782a80fde8db620552d585ab0e2a0596cb9dd6ad489e",
+  "projected_details_sha256": "dd0aeb285d8306d7f28c4630f9563c83a4bc7a9c04406ffd4fd1105debfe87bf",
+  "setup_fragments_sha256": "4e63e4e1ababb24c5d36a052102f2f383f23ba932c7c0d9bbe979afd23a850b7",
+  "geometry_sha256": {
+    "MapInfo": "ce391782dbafe292da064b6c33963f43e99d479551d14a67bf1a4ade12953d1b",
+    "t3SyncHeightMap": "1e40648f6489f131dfac23717ae530fa32ca6858975e401c9f480df28b166c5f",
+    "t3Terrain.xml": "eb0fb8d43763d0bf04688f036d746c4130046e2aa77172ef6f770f141f9f263a"
+  },
+  "map_bounds": [
+    248,
+    208
+  ],
+  "player_rows": 10,
+  "setup_slots": 16,
+  "distinct_senders": 10,
+  "messages": 155,
+  "bytes": 1485,
+  "sha256": "39cf78b40e26cdbdfa593e47f2030c150b825299df6da07edb1829dc0a68d627",
+  "counts": {
+    "0": 15,
+    "1": 49,
+    "2": 91
+  },
+  "first_loop": 0,
+  "last_loop": 18617,
+  "private_ledger_sha256": "101fd4068ec1bf2ac0b0859a3a4924c446851e370d5d918d083963d64c57bc29",
+  "controls": [
+    "4420b31e760c5f7b84be9a13b3482cff782443b79e7cb1312e68947071b18430",
+    "4dc5914f8f6ee3d8a2d12617aeac7430e01932442c29ce49731bf94eddce4afd",
+    "a5a1ea962634a363637ca4188646f4f749a548221b20b337e68abdea536eba2c",
+    "d8e531923e8e9c91773085c1dcda6ef404a81503a21ce1d41032d591b3ab942e",
+    "e0e0a0294059514fbc56f59a1fc3355c5354c1569e151619bd65f50707dc013a"
+  ],
+  "native_counts": {
+    "0": 48,
+    "1": 266,
+    "2": 480,
+    "5": 19
+  },
+  "native_physical_witness_by_kind": {
+    "0": {
+      "replay_sha256": "4420b31e760c5f7b84be9a13b3482cff782443b79e7cb1312e68947071b18430",
+      "ordinal": 95,
+      "start_byte": 665,
+      "end_byte": 678
+    },
+    "1": {
+      "replay_sha256": "4420b31e760c5f7b84be9a13b3482cff782443b79e7cb1312e68947071b18430",
+      "ordinal": 100,
+      "start_byte": 726,
+      "end_byte": 738
+    },
+    "2": {
+      "replay_sha256": "4420b31e760c5f7b84be9a13b3482cff782443b79e7cb1312e68947071b18430",
+      "ordinal": 0,
+      "start_byte": 0,
+      "end_byte": 7
+    }
+  },
+  "native_dragon_pings_in_bounds": 266,
+  "source_equal": true,
+  "offline_complete_message_member": true
+}
