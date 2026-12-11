@@ -87,7 +87,7 @@ def proposed(commands, old):
             yield i, row, prev, frame, issuer, seq, labels
 
 
-def scan(case):
+def scan(case, predictor=proposed):
     path, key, build = case
     check(sha256(path.read_bytes()).hexdigest() == key, "Replay fingerprint differs")
     old = build == 41810
@@ -109,7 +109,7 @@ def scan(case):
     combinations = defaultdict(Counter)
     originals = {}
     for items in commands.values():
-        for i,row,prev,wire,issuer,seq,labels in proposed(items,old):
+        for i,row,prev,wire,issuer,seq,labels in predictor(items,old):
             truth = row["m_sequence"]
             outcome = "absent" if truth is None else "match" if seq == truth else "different"
             check(encode_game_events([{**row, "_gameloop":row["_gameloop"]-prev}], codec) == wire,

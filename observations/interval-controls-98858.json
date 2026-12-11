@@ -1,0 +1,213 @@
+{
+  "build": 98858,
+  "source": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "control_groups": [
+    [
+      "15a6c8289223469540e2dc87ad7bffdb63fff4ab3c7e775f88fea6b7e20d745c",
+      "1cd9a1f8fc4d0186d7a82329c55e7d45670868fde78c01d6ea6b4b399f47693c",
+      "23a579ac18ca28ef7db51ea7eaa54da0aec0259391bed59de99d90134025b5cb",
+      "373c6f94fcb443fb856104480db6cbb0c4805e122ea046f238ff289681f3204e",
+      "43fcbbf825cfa696a3247895f0076dd86dfd0d0c5d0bdccea9966b043a0a4093",
+      "4b7533cf38861a0990586a1dfcbf03d87a5473cd4d05d7eb956021e0000e4f7d",
+      "52ce5ee255383b6d7c36919d2bc0cded5a6b0a785b8149aa4bcee7c3b03ee734",
+      "5cb124138d8570dc016bb7d40bd8b9b7735b3e9e1e1526b1c37969fba3491436",
+      "6d807d51907a6b629a5d0d95048aaaf7ae591d206bb64556dbaf7fdc71819288",
+      "7e4a58a27a7b365f369a841cd3609761483c4b9294319cfabb86dd566906f736",
+      "9c4428f2fee3e1195a40001a52c77efde024220353e977b14c9064d5cff5c1aa",
+      "9d043256a861b99564b0ae5bd80da495a1141144d2f0b2c698bd194f403abce1",
+      "b00e19355789b907882858a13b8fcf980f859088e5a07ed6f84c9ce0051def18",
+      "fcc27fd12e3bd59d18a87551dd0dee27b002ffbebf17d58edb0c64bdcb27ab59"
+    ],
+    [
+      "4420b31e760c5f7b84be9a13b3482cff782443b79e7cb1312e68947071b18430",
+      "4dc5914f8f6ee3d8a2d12617aeac7430e01932442c29ce49731bf94eddce4afd",
+      "a5a1ea962634a363637ca4188646f4f749a548221b20b337e68abdea536eba2c",
+      "d7f881b8a8970faa9db1564af454470bf960e08a0f5739c32b4e6c19722b743c",
+      "d8e531923e8e9c91773085c1dcda6ef404a81503a21ce1d41032d591b3ab942e",
+      "e0e0a0294059514fbc56f59a1fc3355c5354c1569e151619bd65f50707dc013a",
+      "efae33cc2b3e66afc3cff542c37613a80b6e6380a9a8ba5f19ca137c5a8e3892"
+    ],
+    [
+      "0a6580361c326ab91001e221d2ca1ce94ef36ed5d9136bcf8ec261c73bf183e2",
+      "111471de14fec653217a19f7e985324ff4948f4cfc249b440fd81bbcafb9f99f",
+      "23094c5a9e42b543758cef251aa732b3d718852c8c3270af1502bd891f162447",
+      "7419ed4915d7e5212383239721923fa31be2bd9f9f5f2d8904642ed4a66017c5",
+      "98186e9a3511794a9b9ee2f1e85451ab160b7be1f5389a7672bdfdd4ded5c1b5",
+      "a89abbacc66e7e3af95b221e0c728c8270a22b2ed93cba7e1675ae86c5a4f621",
+      "ba284ffc26a961d55723e67302a040b04c8d776bc81de4639538a58e64edfb36",
+      "cf8c4408bdbb199efc8d9e9a7c2275d102af6c1bc5e5f938a7e2e5a689e923e0",
+      "dab7290da3e39a7e74b8ff5a356ddcaba81b7f77863911afb440a9b909a9489e",
+      "dc3d6545812d8566745026d8e4fa8474d20d77b2c6735afdcd2fa1a7d92fffb4"
+    ]
+  ],
+  "decisions": {
+    "chain_firstsame": {
+      "groups": [
+        {
+          "matches": 10859,
+          "differences": 4,
+          "absent": 0,
+          "witnesses": 14
+        },
+        {
+          "matches": 5010,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 7
+        },
+        {
+          "matches": 9514,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 10
+        }
+      ],
+      "accepted": false,
+      "historical": {
+        "absent": 364
+      }
+    },
+    "first_later_no_manager_closed": {
+      "groups": [
+        {
+          "matches": 4182,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 14
+        },
+        {
+          "matches": 2172,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 7
+        },
+        {
+          "matches": 3826,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 10
+        }
+      ],
+      "accepted": true,
+      "historical": {
+        "absent": 7
+      }
+    },
+    "manager0_firstsame_latest_same_closed": {
+      "groups": [
+        {
+          "matches": 1312,
+          "differences": 1,
+          "absent": 0,
+          "witnesses": 14
+        },
+        {
+          "matches": 642,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 7
+        },
+        {
+          "matches": 796,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 10
+        }
+      ],
+      "accepted": false,
+      "historical": {
+        "absent": 11
+      }
+    },
+    "only_pair_then_solitary_points": {
+      "groups": [
+        {
+          "matches": 5584,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 14
+        },
+        {
+          "matches": 2031,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 7
+        },
+        {
+          "matches": 3823,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 10
+        }
+      ],
+      "accepted": true,
+      "historical": {
+        "absent": 167
+      }
+    },
+    "same_loop_first_changed": {
+      "groups": [
+        {
+          "matches": 7892,
+          "differences": 4,
+          "absent": 0,
+          "witnesses": 14
+        },
+        {
+          "matches": 3331,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 7
+        },
+        {
+          "matches": 4071,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 10
+        }
+      ],
+      "accepted": false,
+      "historical": {
+        "absent": 311
+      }
+    },
+    "same_loop_only_pair": {
+      "groups": [
+        {
+          "matches": 7600,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 14
+        },
+        {
+          "matches": 3128,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 7
+        },
+        {
+          "matches": 3886,
+          "differences": 0,
+          "absent": 0,
+          "witnesses": 10
+        }
+      ],
+      "accepted": true,
+      "historical": {
+        "absent": 303
+      }
+    }
+  },
+  "new": 388,
+  "new_by_kind": {
+    "104": 388
+  },
+  "skipped": {
+    "exact_overlap": 89,
+    "no_accepted_pattern": 216
+  },
+  "wire_bytes": 6314,
+  "wire_sha256": "ab75676db263a3671644498831dd9e7084549cce62a8e7c8968738515dbd189a",
+  "ledger_bytes": 6701,
+  "ledger_sha256": "169f94696fc6cd9986c51776ffb6667df38a5faea4b1ded47e0b972e91317421"
+}
