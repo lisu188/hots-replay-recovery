@@ -1,0 +1,421 @@
+{
+  "affected_rows_sha256": "78b827c271ae3505bdc325315bca1dbf420e669593894bdda42c1fc5ee0a882c",
+  "dead_attempts": [
+    [
+      524552,
+      "carried_singleton",
+      80
+    ]
+  ],
+  "dead_attempts_by_age_and_bound": [
+    [
+      524552,
+      1,
+      "observed_revive",
+      41
+    ],
+    [
+      524552,
+      1,
+      "open_at_core_or_digest",
+      9
+    ],
+    [
+      524552,
+      2,
+      "observed_revive",
+      11
+    ],
+    [
+      524552,
+      2,
+      "open_at_core_or_digest",
+      3
+    ],
+    [
+      524552,
+      3,
+      "observed_revive",
+      7
+    ],
+    [
+      524552,
+      3,
+      "open_at_core_or_digest",
+      1
+    ],
+    [
+      524552,
+      4,
+      "observed_revive",
+      2
+    ],
+    [
+      524552,
+      4,
+      "open_at_core_or_digest",
+      2
+    ],
+    [
+      524552,
+      5,
+      "observed_revive",
+      4
+    ]
+  ],
+  "matching_shapes_all_loops": {
+    "524552": 492433,
+    "557320": 2664
+  },
+  "native_cohort_sha256": "0fab83bad981c37e60d0b7964500f46245a231fc9227d14071d32e7754defd23",
+  "native_intervals": {
+    "observed_revive": 479,
+    "open_at_core_or_digest": 73
+  },
+  "projected_ten": {
+    "29819": {
+      "age": 341,
+      "before_nominal": 11,
+      "flags": 557320,
+      "loop": 5350,
+      "player": 5
+    },
+    "35594": {
+      "age": 393,
+      "before_nominal": 7,
+      "flags": 557320,
+      "loop": 6309,
+      "player": 10
+    },
+    "44908": {
+      "age": 402,
+      "before_nominal": 30,
+      "flags": 557320,
+      "loop": 7775,
+      "player": 5
+    },
+    "49942": {
+      "age": 429,
+      "before_nominal": 35,
+      "flags": 524552,
+      "loop": 8625,
+      "player": 3
+    },
+    "56840": {
+      "age": 537,
+      "before_nominal": 7,
+      "flags": 557320,
+      "loop": 9919,
+      "player": 7
+    }
+  },
+  "recordings": [
+    {
+      "attempts": 4,
+      "intervals": {
+        "observed_revive": 11,
+        "open_at_core_or_digest": 2
+      },
+      "replay": "0a6580361c326ab91001e221d2ca1ce94ef36ed5d9136bcf8ec261c73bf183e2"
+    },
+    {
+      "attempts": 3,
+      "intervals": {
+        "observed_revive": 18,
+        "open_at_core_or_digest": 3
+      },
+      "replay": "111471de14fec653217a19f7e985324ff4948f4cfc249b440fd81bbcafb9f99f"
+    },
+    {
+      "attempts": 5,
+      "intervals": {
+        "observed_revive": 18,
+        "open_at_core_or_digest": 2
+      },
+      "replay": "15b898ce08ce4f7acd514f920508c5e4c27b92ca6e7446b0d1c758fbc1a1fc75"
+    },
+    {
+      "attempts": 7,
+      "intervals": {
+        "observed_revive": 12,
+        "open_at_core_or_digest": 1
+      },
+      "replay": "23094c5a9e42b543758cef251aa732b3d718852c8c3270af1502bd891f162447"
+    },
+    {
+      "attempts": 2,
+      "intervals": {
+        "observed_revive": 24,
+        "open_at_core_or_digest": 2
+      },
+      "replay": "24227a6540853e7b2ec21a1b5bcf22708fb4d8aeeb0f0d5ed87ef2a03454e27a"
+    },
+    {
+      "attempts": 7,
+      "intervals": {
+        "observed_revive": 22,
+        "open_at_core_or_digest": 5
+      },
+      "replay": "2b50eb34c9c090401330c699a3a89662bcc24eaab3e10c33a95dd56e04936172"
+    },
+    {
+      "attempts": 3,
+      "intervals": {
+        "observed_revive": 28,
+        "open_at_core_or_digest": 3
+      },
+      "replay": "4420b31e760c5f7b84be9a13b3482cff782443b79e7cb1312e68947071b18430"
+    },
+    {
+      "attempts": 4,
+      "intervals": {
+        "observed_revive": 24,
+        "open_at_core_or_digest": 4
+      },
+      "replay": "4dc5914f8f6ee3d8a2d12617aeac7430e01932442c29ce49731bf94eddce4afd"
+    },
+    {
+      "attempts": 4,
+      "intervals": {
+        "observed_revive": 25,
+        "open_at_core_or_digest": 4
+      },
+      "replay": "61eb4dbe95e4593a77f722e479c6bc015f6d0ec625b2329c088e1f559e4e996a"
+    },
+    {
+      "attempts": 3,
+      "intervals": {
+        "observed_revive": 10,
+        "open_at_core_or_digest": 6
+      },
+      "replay": "7419ed4915d7e5212383239721923fa31be2bd9f9f5f2d8904642ed4a66017c5"
+    },
+    {
+      "attempts": 4,
+      "intervals": {
+        "observed_revive": 27,
+        "open_at_core_or_digest": 4
+      },
+      "replay": "98186e9a3511794a9b9ee2f1e85451ab160b7be1f5389a7672bdfdd4ded5c1b5"
+    },
+    {
+      "attempts": 0,
+      "intervals": {
+        "observed_revive": 15,
+        "open_at_core_or_digest": 1
+      },
+      "replay": "a5a1ea962634a363637ca4188646f4f749a548221b20b337e68abdea536eba2c"
+    },
+    {
+      "attempts": 0,
+      "intervals": {
+        "observed_revive": 14,
+        "open_at_core_or_digest": 1
+      },
+      "replay": "a89abbacc66e7e3af95b221e0c728c8270a22b2ed93cba7e1675ae86c5a4f621"
+    },
+    {
+      "attempts": 4,
+      "intervals": {
+        "observed_revive": 28,
+        "open_at_core_or_digest": 5
+      },
+      "replay": "aa1bbeb5ac8c30a77434b701faefe3d54882cb888b533e6282934ab334cd7ca9"
+    },
+    {
+      "attempts": 4,
+      "intervals": {
+        "observed_revive": 26,
+        "open_at_core_or_digest": 5
+      },
+      "replay": "ba284ffc26a961d55723e67302a040b04c8d776bc81de4639538a58e64edfb36"
+    },
+    {
+      "attempts": 0,
+      "intervals": {
+        "observed_revive": 31,
+        "open_at_core_or_digest": 2
+      },
+      "replay": "cf8c4408bdbb199efc8d9e9a7c2275d102af6c1bc5e5f938a7e2e5a689e923e0"
+    },
+    {
+      "attempts": 3,
+      "intervals": {
+        "observed_revive": 14,
+        "open_at_core_or_digest": 4
+      },
+      "replay": "d7f881b8a8970faa9db1564af454470bf960e08a0f5739c32b4e6c19722b743c"
+    },
+    {
+      "attempts": 2,
+      "intervals": {
+        "observed_revive": 20,
+        "open_at_core_or_digest": 2
+      },
+      "replay": "d8e531923e8e9c91773085c1dcda6ef404a81503a21ce1d41032d591b3ab942e"
+    },
+    {
+      "attempts": 6,
+      "intervals": {
+        "observed_revive": 18,
+        "open_at_core_or_digest": 1
+      },
+      "replay": "dab7290da3e39a7e74b8ff5a356ddcaba81b7f77863911afb440a9b909a9489e"
+    },
+    {
+      "attempts": 1,
+      "intervals": {
+        "observed_revive": 14,
+        "open_at_core_or_digest": 2
+      },
+      "replay": "dc3d6545812d8566745026d8e4fa8474d20d77b2c6735afdcd2fa1a7d92fffb4"
+    },
+    {
+      "attempts": 6,
+      "intervals": {
+        "observed_revive": 15,
+        "open_at_core_or_digest": 3
+      },
+      "replay": "dfd8454ed84aca3bd176097e0b84a003babf4676d59428762aee87cb2c920d1f"
+    },
+    {
+      "attempts": 1,
+      "intervals": {
+        "observed_revive": 23,
+        "open_at_core_or_digest": 2
+      },
+      "replay": "e0e0a0294059514fbc56f59a1fc3355c5354c1569e151619bd65f50707dc013a"
+    },
+    {
+      "attempts": 5,
+      "intervals": {
+        "observed_revive": 22,
+        "open_at_core_or_digest": 4
+      },
+      "replay": "e4ea38615186e82141a1baebee46f3cf27d6613f385754ae24483b74eb0b9ca8"
+    },
+    {
+      "attempts": 2,
+      "intervals": {
+        "observed_revive": 20,
+        "open_at_core_or_digest": 5
+      },
+      "replay": "efae33cc2b3e66afc3cff542c37613a80b6e6380a9a8ba5f19ca137c5a8e3892"
+    }
+  ],
+  "requested_hero_dead_attempts": [
+    [
+      "Greymane",
+      524552,
+      "carried_singleton",
+      1
+    ],
+    [
+      "Kaelthas",
+      524552,
+      "carried_singleton",
+      2
+    ]
+  ],
+  "requested_hero_intervals": [
+    [
+      "Barbarian",
+      "observed_revive",
+      1
+    ],
+    [
+      "Greymane",
+      "observed_revive",
+      10
+    ],
+    [
+      "Greymane",
+      "open_at_core_or_digest",
+      1
+    ],
+    [
+      "Kaelthas",
+      "observed_revive",
+      7
+    ],
+    [
+      "Kaelthas",
+      "open_at_core_or_digest",
+      2
+    ]
+  ],
+  "requested_hero_shapes_all_loops": [
+    [
+      "Barbarian",
+      524552,
+      2241
+    ],
+    [
+      "Greymane",
+      524552,
+      3860
+    ],
+    [
+      "Greymane",
+      557320,
+      15
+    ],
+    [
+      "Kaelthas",
+      524552,
+      8044
+    ],
+    [
+      "Kaelthas",
+      557320,
+      50
+    ]
+  ],
+  "requested_hero_witnesses": [
+    {
+      "end": 22420,
+      "end_kind": "observed_revive",
+      "flags": 524552,
+      "frame_sha256": "cd63f2baca7b615cc2e7da5ad726070fb13f3e347c760d5d3113eb1f1093820b",
+      "hero": "Kaelthas",
+      "kind": "carried_singleton",
+      "loop": 21305,
+      "ordinal": 183398,
+      "player": 9,
+      "replay": "61eb4dbe95e4593a77f722e479c6bc015f6d0ec625b2329c088e1f559e4e996a",
+      "selection": [
+        413,
+        78
+      ],
+      "start": 21300,
+      "tag": [
+        208,
+        1
+      ],
+      "user": 8
+    },
+    {
+      "end": 12478,
+      "end_kind": "observed_revive",
+      "flags": 524552,
+      "frame_sha256": "f898690625d2f577bd22dc2bb145680a0904fd53d1b7298e1923464ab816fce7",
+      "hero": "Greymane",
+      "kind": "carried_singleton",
+      "loop": 11903,
+      "ordinal": 95281,
+      "player": 9,
+      "replay": "ba284ffc26a961d55723e67302a040b04c8d776bc81de4639538a58e64edfb36",
+      "selection": [
+        347,
+        75
+      ],
+      "start": 11902,
+      "tag": [
+        281,
+        1
+      ],
+      "user": 8
+    }
+  ],
+  "target_execution_verified": false
+}
