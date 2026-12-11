@@ -38,6 +38,12 @@ BRANCHES = {
                   (6701, "169f94696fc6cd9986c51776ffb6667df38a5faea4b1ded47e0b972e91317421")),
     "unit_issues": ((1976, "526999c54f5dedce70a3f55014aede4b68da2ef869ed8d6002d2b8cafcb01c88"),
                     (1085, "67223fb691f8c23fc366a4f8525a65e90fac0acb7c4f373ab2d8b2f278bab914")),
+    "slam_anchored": ((235, "5cbacfdd2f4ae684ccec06cd249ac3e1c51d52b591ce27e3367028164281656d"),
+                      (120, "6c122b94b7706e3d03c44d102cce83626a27d36c2c4be67727c64c66ac681794")),
+    "slam_recorded": ((834, "bb7042f2db65203004635b1fa0a4ac39262f0817b348759e8b503583c05254a1"),
+                      (407, "15a4684d7a78c2a507680d71c5e287bf79cc60b5b583e6a975ced8c15e1b27f0")),
+    "forts": ((306, "f0b447d5ee3ff8e6407fce621ba50d2ac774e8bf201bbfb771f684604902442c"),
+              (168, "a5ba19d9fc555a3782409df8b10c3a09542a7164fdf7fb24abbc65c39568927a")),
 }
 
 
@@ -172,6 +178,9 @@ if __name__ == "__main__":
     cli.add_argument("--flare", type=Path, help="Brightwing Arcane Flare point orders")
     cli.add_argument("--intervals", type=Path, help="Additional point updates from tested command intervals")
     cli.add_argument("--unit-issues", type=Path, help="Implicit commands targeting map objects and primary heroes")
+    cli.add_argument("--slam-anchored", type=Path, help="Seismic Slam inputs with separately corroborated coordinates")
+    cli.add_argument("--slam-recorded", type=Path, help="Seismic Slam inputs retaining recorded target coordinates")
+    cli.add_argument("--forts", type=Path, help="Unit orders on the four identified level-two town halls")
     args = cli.parse_args()
     report = generate(args.source, {k:getattr(args,k) for k in BRANCHES if getattr(args,k) is not None}, args.output)
     print(json.dumps({k:report[k] for k in ("projected","missing","first_gap","wire_sha256","accounting_sha256")}))
