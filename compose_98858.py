@@ -34,6 +34,10 @@ BRANCHES = {
               (1936, "89fe8bebae76488cb7c461fe3b2314126839209ba35513a4313115ef45b6cdaf")),
     "flare": ((1343, "d04c77eeab81cfac3676b7910538c0cd310fa0b6bda4915ff7141448092f47b7"),
               (928, "9e97f66b5265945a531871a5a301266ea1651ff1b84f5cc63d9ac31e2b1b88d4")),
+    "intervals": ((6314, "ab75676db263a3671644498831dd9e7084549cce62a8e7c8968738515dbd189a"),
+                  (6701, "169f94696fc6cd9986c51776ffb6667df38a5faea4b1ded47e0b972e91317421")),
+    "unit_issues": ((1976, "526999c54f5dedce70a3f55014aede4b68da2ef869ed8d6002d2b8cafcb01c88"),
+                    (1085, "67223fb691f8c23fc366a4f8525a65e90fac0acb7c4f373ab2d8b2f278bab914")),
 }
 
 
@@ -166,6 +170,8 @@ if __name__ == "__main__":
     cli.add_argument("--pings", type=Path, help="Complete game-event pings with resolved unit references")
     cli.add_argument("--sonya", type=Path, help="Ancient Spear, Whirlwind and Whirlwind cancellation")
     cli.add_argument("--flare", type=Path, help="Brightwing Arcane Flare point orders")
+    cli.add_argument("--intervals", type=Path, help="Additional point updates from tested command intervals")
+    cli.add_argument("--unit-issues", type=Path, help="Implicit commands targeting map objects and primary heroes")
     args = cli.parse_args()
     report = generate(args.source, {k:getattr(args,k) for k in BRANCHES if getattr(args,k) is not None}, args.output)
     print(json.dumps({k:report[k] for k in ("projected","missing","first_gap","wire_sha256","accounting_sha256")}))
