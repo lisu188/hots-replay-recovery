@@ -44,6 +44,12 @@ BRANCHES = {
                       (407, "15a4684d7a78c2a507680d71c5e287bf79cc60b5b583e6a975ced8c15e1b27f0")),
     "forts": ((306, "f0b447d5ee3ff8e6407fce621ba50d2ac774e8bf201bbfb771f684604902442c"),
               (168, "a5ba19d9fc555a3782409df8b10c3a09542a7164fdf7fb24abbc65c39568927a")),
+    "greymane": ((6974, "16ade6d48e1516f5714b2bae942149c9ab34a84ce49d6bcb58c16bfd1015e257"),
+                 (5252, "c7c46482b3788ff6a294df6b55b729ba74805e3478fe3762e837c1a86e8fde8f")),
+    "unit_updates": ((696, "6c0164cac7601f2e894d5695c32b4e95d2121a786044e171e95d3ef18a0a173a"),
+                     (467, "5d7ffe94f9dbce53b5afc11f565e28cb8aa7c37998a2312f47da54feaf3ca8bd")),
+    "soundtrack": ((324, "3aa4e545385e14b8facc11d204ddb731bb653a7a50a935b485abeaabeb9a9d6c"),
+                   (679, "034491236b74912119f0f9b62d1e0923c4156428f1cec0ef0a4679a97bb18235")),
 }
 
 
@@ -181,6 +187,9 @@ if __name__ == "__main__":
     cli.add_argument("--slam-anchored", type=Path, help="Seismic Slam inputs with separately corroborated coordinates")
     cli.add_argument("--slam-recorded", type=Path, help="Seismic Slam inputs retaining recorded target coordinates")
     cli.add_argument("--forts", type=Path, help="Unit orders on the four identified level-two town halls")
+    cli.add_argument("--greymane", type=Path, help="Recorded point and untargeted orders from both Greymanes")
+    cli.add_argument("--unit-updates", type=Path, help="Unit-target changes with a corroborated issuing sequence")
+    cli.add_argument("--soundtrack", type=Path, help="Dragon Shire intro completion reports at their source loops")
     args = cli.parse_args()
     report = generate(args.source, {k:getattr(args,k) for k in BRANCHES if getattr(args,k) is not None}, args.output)
     print(json.dumps({k:report[k] for k in ("projected","missing","first_gap","wire_sha256","accounting_sha256")}))

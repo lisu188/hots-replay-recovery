@@ -17,7 +17,7 @@ def digest(raw):
 
 
 def seal(projection, original, message_dir, message_receipt, tracker, tracker_receipt, wells,
-         setup, opening, output, talent_awards=None, talent_receipt=None):
+         setup, opening, output, talent_awards=None, talent_receipt=None, lobby_projection=None):
     if output.exists():
         raise ValueError("Choose a fresh backup name")
     receipt = json.loads((projection/"receipt.json").read_bytes())
@@ -66,6 +66,30 @@ def seal(projection, original, message_dir, message_receipt, tracker, tracker_re
     add("map/DragonShire-AttackableWells.s2ma", wells, receipt["map_sha256"])
     add("setup/details.bin", setup/"details.private.bin", messages["projected_details_sha256"])
     add("setup/setup-parts.json", setup/"setup-parts.private.json", messages["setup_fragments_sha256"])
+    if lobby_projection is not None:
+        evidence = json.loads((lobby_projection/"receipt.json").read_bytes())
+        if (evidence["build"] != receipt["build"] or evidence["root"] != receipt["root"] or
+                evidence["original"]["sha256"] != SOURCE or evidence["map_sha256"] != receipt["map_sha256"] or
+                (evidence["retained"],evidence["qualified"],evidence["layout_records"]) != (388,402,582) or
+                evidence["target_complete"] is not False):
+            raise ValueError("Lobby projection belongs to a different match or target")
+        known_lobby = {
+            "retained-attributes": ("retained-attributes.private.bin", "sparse_wire_sha256",
+                                    "3612e7669ae1ce35c4c6ca5ed2853a11003342fd929481438f98b435918c99f8"),
+            "qualified-attributes": ("qualified-attributes.private.bin", "qualified_sha256",
+                                     "85b44c196603415e3243ad9bdb9355eb2ec9762de82e1300080564ae88be260c"),
+            "layout-mask": ("layout-mask.private.bin", "known_mask_sha256",
+                            "525a0dcc1ba13974bafb21a718a4c9e0cac1a4cad82b06c173189fd1493e1514"),
+            "layout-values": ("layout-values.private.bin", "known_value_sha256",
+                              "732270af0d1da28f5277ab5ef586358e8d0fa6b6eda8c6a179972db0068b6ada"),
+        }
+        for name,(filename,field,expected) in known_lobby.items():
+            if evidence[field] != expected:
+                raise ValueError("Lobby projection receipt changed at "+field)
+            add("lobby/"+name+".bin", lobby_projection/filename, expected)
+        add("lobby/source-indices.json", lobby_projection/"source-rows-and-current-indices.private.json",
+            "083ce1aab1fc4ba16ebc43338ef250f5839ce93a7bbfb2c8945170b0ce2f6425")
+        add("lobby/receipt.json",lobby_projection/"receipt.json")
     if "talents" in receipt["branches"]:
         if talent_awards is None or talent_receipt is None:
             raise ValueError("Provide the award stream and receipt for the selected talents")
@@ -90,6 +114,9 @@ def seal(projection, original, message_dir, message_receipt, tracker, tracker_re
                     complete_sync_records=0,
                     mod_word_verified=False, native_playback_verified=False,
                     files={n:{"bytes":len(v),"sha256":digest(v)} for n,v in sorted(paths.items())})
+    if lobby_projection is not None:
+        manifest["lobby_attributes"] = dict(qualified=402, original_retained=388, layout_records=582,
+                                             target_fields_unresolved=180, complete=False)
     paths["manifest.json"] = (json.dumps(manifest, indent=2)+"\n").encode()
     with TemporaryDirectory(dir=output.parent) as tmp:
         archive = Path(tmp)/"checkpoint.zip"
@@ -116,4 +143,5 @@ if __name__ == "__main__":
         cli.add_argument(argument, type=Path)
     cli.add_argument("--talent-awards", type=Path)
     cli.add_argument("--talent-receipt", type=Path)
+    cli.add_argument("--lobby-projection", type=Path, help="Partial lobby selections, indices and known-bit masks")
     print(json.dumps(seal(**vars(cli.parse_args()))))
