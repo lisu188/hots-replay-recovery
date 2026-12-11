@@ -1,0 +1,289 @@
+{
+  "build": 98858,
+  "root": "38e51a5494abb1b49d61d36343cf9ec3",
+  "source_sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "map": {
+    "map_sha256": "3e76baaf8905017fc36a782a80fde8db620552d585ab0e2a0596cb9dd6ad489e",
+    "predicted_placements": 172,
+    "map_and_routine_hashes": {
+      "Objects": "5b1f268a147bc854a1d0321826f9e055f45aa690cb970f0e703c5e8cf01476a9",
+      "Regions": "38b9ffdede3a729297c22a3607f148b52d156391db3ff764ac939b231a672d59",
+      "MapInfo": "ce391782dbafe292da064b6c33963f43e99d479551d14a67bf1a4ade12953d1b",
+      "gt_HookupGlobalVariables_Func": "7efef7777731b5fbe549dfa0e7b2b6226d6b856a27e250f0540b7c0d7d523405",
+      "gt_HookupJungleCreepData_Func": "afda25473d9585d8ffacf6114ceeb355603da13a527428aa7a52acddd1d49f14",
+      "gt_InitializeMapMechanic_Func": "9abc245c2caf9cf30da8c88526db3451380523ca46bed2da7369f5fb2e598b0d",
+      "gt_HistoricalRespawnTimes_Func": "9b9ec2d5e7081fefa64940bf322be7c07318159eac4fc254f02080ffcdeef2fb"
+    },
+    "changed_unit_types": [
+      "TownMoonwellL2",
+      "TownMoonwellL3"
+    ]
+  },
+  "physical_geometry": {
+    "Objects": "5b1f268a147bc854a1d0321826f9e055f45aa690cb970f0e703c5e8cf01476a9",
+    "MapInfo": "ce391782dbafe292da064b6c33963f43e99d479551d14a67bf1a4ade12953d1b",
+    "Regions": "38b9ffdede3a729297c22a3607f148b52d156391db3ff764ac939b231a672d59",
+    "t3SyncHeightMap": "1e40648f6489f131dfac23717ae530fa32ca6858975e401c9f480df28b166c5f"
+  },
+  "controls": [
+    "0a6580361c326ab91001e221d2ca1ce94ef36ed5d9136bcf8ec261c73bf183e2",
+    "111471de14fec653217a19f7e985324ff4948f4cfc249b440fd81bbcafb9f99f",
+    "23094c5a9e42b543758cef251aa732b3d718852c8c3270af1502bd891f162447",
+    "4420b31e760c5f7b84be9a13b3482cff782443b79e7cb1312e68947071b18430",
+    "4dc5914f8f6ee3d8a2d12617aeac7430e01932442c29ce49731bf94eddce4afd",
+    "7419ed4915d7e5212383239721923fa31be2bd9f9f5f2d8904642ed4a66017c5",
+    "98186e9a3511794a9b9ee2f1e85451ab160b7be1f5389a7672bdfdd4ded5c1b5",
+    "a5a1ea962634a363637ca4188646f4f749a548221b20b337e68abdea536eba2c",
+    "a89abbacc66e7e3af95b221e0c728c8270a22b2ed93cba7e1675ae86c5a4f621",
+    "ba284ffc26a961d55723e67302a040b04c8d776bc81de4639538a58e64edfb36",
+    "cf8c4408bdbb199efc8d9e9a7c2275d102af6c1bc5e5f938a7e2e5a689e923e0",
+    "d7f881b8a8970faa9db1564af454470bf960e08a0f5739c32b4e6c19722b743c",
+    "d8e531923e8e9c91773085c1dcda6ef404a81503a21ce1d41032d591b3ab942e",
+    "dab7290da3e39a7e74b8ff5a356ddcaba81b7f77863911afb440a9b909a9489e",
+    "dc3d6545812d8566745026d8e4fa8474d20d77b2c6735afdcd2fa1a7d92fffb4",
+    "e0e0a0294059514fbc56f59a1fc3355c5354c1569e151619bd65f50707dc013a",
+    "efae33cc2b3e66afc3cff542c37613a80b6e6380a9a8ba5f19ca137c5a8e3892"
+  ],
+  "confirmed_source_snapshot_types": {
+    "HeroGreymane": {
+      "type_link": 614,
+      "matched_implicit_issues": 387,
+      "distinct_issue_replays": 4,
+      "native_link_reference": {
+        "link": 614,
+        "update_recordings": 4,
+        "selection_recordings": 4,
+        "native_issues": 387,
+        "native_dragon_exact_structure_issues": 0,
+        "observed_aliases": [],
+        "heldout_native_issues": 0
+      },
+      "independent_heldout_recordings": 4
+    },
+    "TownCannonTowerL2": {
+      "type_link": 294,
+      "matched_implicit_issues": 1149,
+      "distinct_issue_replays": 17,
+      "native_link_reference": {
+        "link": 294,
+        "update_recordings": 11,
+        "selection_recordings": 0,
+        "native_issues": 1149,
+        "native_dragon_exact_structure_issues": 445,
+        "observed_aliases": [
+          "TownCannonTowerDead"
+        ],
+        "heldout_native_issues": 37
+      },
+      "independent_heldout_recordings": 17
+    },
+    "TownMoonwellL2": {
+      "type_link": 299,
+      "matched_implicit_issues": 1549,
+      "distinct_issue_replays": 17,
+      "native_link_reference": {
+        "link": 299,
+        "update_recordings": 13,
+        "selection_recordings": 0,
+        "native_issues": 1549,
+        "native_dragon_exact_structure_issues": 576,
+        "observed_aliases": [],
+        "heldout_native_issues": 47
+      },
+      "independent_heldout_recordings": 17
+    },
+    "HeroTyrande": {
+      "type_link": 850,
+      "matched_implicit_issues": 63,
+      "distinct_issue_replays": 1,
+      "native_link_reference": {
+        "link": 850,
+        "update_recordings": 1,
+        "selection_recordings": 1,
+        "native_issues": 63,
+        "native_dragon_exact_structure_issues": 0,
+        "observed_aliases": [],
+        "heldout_native_issues": 63
+      },
+      "independent_heldout_recordings": 0
+    },
+    "HeroBarbarian": {
+      "type_link": 542,
+      "matched_implicit_issues": 214,
+      "distinct_issue_replays": 1,
+      "native_link_reference": {
+        "link": 542,
+        "update_recordings": 1,
+        "selection_recordings": 1,
+        "native_issues": 214,
+        "native_dragon_exact_structure_issues": 0,
+        "observed_aliases": [],
+        "heldout_native_issues": 0
+      },
+      "independent_heldout_recordings": 0
+    },
+    "TownGateL215BLUR": {
+      "type_link": 264,
+      "matched_implicit_issues": 86,
+      "distinct_issue_replays": 13,
+      "native_link_reference": {
+        "link": 264,
+        "update_recordings": 5,
+        "selection_recordings": 0,
+        "native_issues": 86,
+        "native_dragon_exact_structure_issues": 34,
+        "observed_aliases": [],
+        "heldout_native_issues": 7
+      },
+      "independent_heldout_recordings": 13
+    },
+    "HeroKaelthas": {
+      "type_link": 632,
+      "matched_implicit_issues": 41,
+      "distinct_issue_replays": 1,
+      "native_link_reference": {
+        "link": 632,
+        "update_recordings": 1,
+        "selection_recordings": 1,
+        "native_issues": 41,
+        "native_dragon_exact_structure_issues": 0,
+        "observed_aliases": [],
+        "heldout_native_issues": 0
+      },
+      "independent_heldout_recordings": 0
+    },
+    "TownGateL215BRUL": {
+      "type_link": 267,
+      "matched_implicit_issues": 65,
+      "distinct_issue_replays": 11,
+      "native_link_reference": {
+        "link": 267,
+        "update_recordings": 5,
+        "selection_recordings": 0,
+        "native_issues": 65,
+        "native_dragon_exact_structure_issues": 14,
+        "observed_aliases": [],
+        "heldout_native_issues": 0
+      },
+      "independent_heldout_recordings": 11
+    },
+    "TownTownHallL3": {
+      "type_link": 310,
+      "matched_implicit_issues": 853,
+      "distinct_issue_replays": 17,
+      "native_link_reference": {
+        "link": 310,
+        "update_recordings": 8,
+        "selection_recordings": 0,
+        "native_issues": 853,
+        "native_dragon_exact_structure_issues": 398,
+        "observed_aliases": [],
+        "heldout_native_issues": 35
+      },
+      "independent_heldout_recordings": 17
+    },
+    "HeroAnubarak": {
+      "type_link": 468,
+      "matched_implicit_issues": 979,
+      "distinct_issue_replays": 4,
+      "native_link_reference": {
+        "link": 468,
+        "update_recordings": 4,
+        "selection_recordings": 4,
+        "native_issues": 979,
+        "native_dragon_exact_structure_issues": 0,
+        "observed_aliases": [],
+        "heldout_native_issues": 0
+      },
+      "independent_heldout_recordings": 4
+    },
+    "KingsCore": {
+      "type_link": 336,
+      "matched_implicit_issues": 871,
+      "distinct_issue_replays": 15,
+      "native_link_reference": {
+        "link": 336,
+        "update_recordings": 7,
+        "selection_recordings": 0,
+        "native_issues": 871,
+        "native_dragon_exact_structure_issues": 360,
+        "observed_aliases": [],
+        "heldout_native_issues": 85
+      },
+      "independent_heldout_recordings": 15
+    },
+    "TownMoonwellL3": {
+      "type_link": 300,
+      "matched_implicit_issues": 505,
+      "distinct_issue_replays": 17,
+      "native_link_reference": {
+        "link": 300,
+        "update_recordings": 10,
+        "selection_recordings": 0,
+        "native_issues": 505,
+        "native_dragon_exact_structure_issues": 153,
+        "observed_aliases": [],
+        "heldout_native_issues": 25
+      },
+      "independent_heldout_recordings": 17
+    }
+  },
+  "physical_symbiote_matches": 0,
+  "source": {
+    "source_implicit": 740,
+    "source_explicit": 874,
+    "source_symbiote_exact_births": 54,
+    "accepted": {
+      "implicit/hero/HeroAnubarak": 6,
+      "implicit/hero/HeroBarbarian": 5,
+      "implicit/hero/HeroGreymane": 1,
+      "implicit/hero/HeroKaelthas": 3,
+      "implicit/hero/HeroTyrande": 2,
+      "implicit/structure/KingsCore": 9,
+      "implicit/structure/TownCannonTowerL2": 19,
+      "implicit/structure/TownGateL215BLUR": 4,
+      "implicit/structure/TownGateL215BRUL": 1,
+      "implicit/structure/TownMoonwellL2": 6,
+      "implicit/structure/TownMoonwellL3": 1,
+      "implicit/structure/TownTownHallL3": 8
+    },
+    "withheld": {
+      "explicit/current_type_link": 2,
+      "explicit/missing_same_loop_peer_position": 16,
+      "explicit/no_native_spell_target_scope": 7,
+      "explicit/no_unique_matching_ability_effect": 820,
+      "explicit/other_target_or_ended_placement": 26,
+      "explicit/terrain_or_exact_elevation": 3,
+      "implicit/after_core": 2,
+      "implicit/current_type_link": 17,
+      "implicit/hero_lifetime": 3,
+      "implicit/independent_snapshot_disagrees": 3,
+      "implicit/missing_same_loop_peer_position": 299,
+      "implicit/other_target_or_ended_placement": 335,
+      "implicit/terrain_or_exact_elevation": 16
+    }
+  },
+  "comparison_ledger_sha256": "9502352a3c6fda64899c75cbb121773c2cc00f08c5c4cee21d65cac7429b47ba",
+  "base_ordinals": 20545,
+  "admissible": 65,
+  "already_present": [],
+  "additional_ordinals": 65,
+  "additions_by_class_and_target": {
+    "implicit/HeroAnubarak": 6,
+    "implicit/HeroBarbarian": 5,
+    "implicit/HeroGreymane": 1,
+    "implicit/HeroKaelthas": 3,
+    "implicit/HeroTyrande": 2,
+    "implicit/KingsCore": 9,
+    "implicit/TownCannonTowerL2": 19,
+    "implicit/TownGateL215BLUR": 4,
+    "implicit/TownGateL215BRUL": 1,
+    "implicit/TownMoonwellL2": 6,
+    "implicit/TownMoonwellL3": 1,
+    "implicit/TownTownHallL3": 8
+  },
+  "bytes": 1976,
+  "wire_sha256": "526999c54f5dedce70a3f55014aede4b68da2ef869ed8d6002d2b8cafcb01c88",
+  "ledger_sha256": "67223fb691f8c23fc366a4f8525a65e90fac0acb7c4f373ab2d8b2f278bab914",
+  "target_sync_verified": 0
+}

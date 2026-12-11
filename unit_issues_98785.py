@@ -106,8 +106,8 @@ def stock_anchors(stock, events):
     return out
 
 
-def gather(path, h, size, build, stock=None):
-    modern = build == CURRENT
+def gather(path, h, size, build, stock=None, target_build=CURRENT, dragon_controls=(DRAGON,)):
+    modern = build == target_build
     p = target_protocol() if modern else load_protocol(41810)
     raw, _, _, _ = read_case(path, h, size, build, p)
     with closing(MPQArchive(path)) as arc:
@@ -132,7 +132,7 @@ def gather(path, h, size, build, stock=None):
     selections = defaultdict(set)
     signatures = Counter()
     geometry_hits = Counter()
-    static = stock_anchors(stock, events) if h == DRAGON else {}
+    static = stock_anchors(stock, events) if h in dragon_controls else {}
     boundaries = lifetime_ends(events, static)
     peer = defaultdict(lambda: defaultdict(set))
     spell = Counter()
@@ -264,7 +264,7 @@ def target_case(args):
     return gather(path, h, size, CURRENT, stock)
 
 
-def references(cases):
+def references(cases,heldout=NINTH,allow_missing_spell=False):
     distinct = defaultdict(set)
     for c in cases:
         for link, names in c["reverse"].items():
@@ -295,20 +295,22 @@ def references(cases):
             native_issues=native,
             native_dragon_exact_structure_issues=positions,
             observed_aliases=sorted(aliases),
-            heldout_native_issues=next(c["signatures"][sig] for c in cases if c["sha"] == NINTH),
+            heldout_native_issues=next(c["signatures"][sig] for c in cases if c["sha"] == heldout),
         )
     allsp = sum((c["spell"] for c in cases), Counter())
     check(
-        set(allsp) == {(SYMBIOTE[1], 0, None, SPELL_FLAGS[1], True, True, True)},
+        (allow_missing_spell and not allsp) or set(allsp) == {(SYMBIOTE[1], 0, None, SPELL_FLAGS[1], True, True, True)},
         "Ambiguous current Symbiote issue",
     )
     return confirmed, witness, allsp.total()
 
 
-def map_binding(gate, final, abathur_xml):
+def map_binding(gate, final, abathur_xml, package=(2220850,FINAL_MAP), identical_unit_data=True):
     check(digest(gate.read_bytes()) == GATE_MAP, "Unknown historical layout")
-    pinned(final, 2220850, FINAL_MAP)
-    members = ("Objects", "MapInfo", "Regions", "t3SyncHeightMap", r"Base.StormData\GameData\UnitData.xml")
+    pinned(final, *package)
+    members = ("Objects", "MapInfo", "Regions", "t3SyncHeightMap")
+    if identical_unit_data:
+        members += (r"Base.StormData\GameData\UnitData.xml",)
     with closing(MPQArchive(gate)) as a, closing(MPQArchive(final)) as b:
         original = {n: read_member(a, n) for n in members}
         check(all(raw == read_member(b, n) for n, raw in original.items()), "Placement or terrain differs")
