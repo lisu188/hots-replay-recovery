@@ -1,0 +1,9 @@
+# Search for a build 98858 Abathur control
+
+On 2026-12-11, 50 public Heroes Lounge series sheets yielded 69 complete scoreboards and 690 hero slots. Abathur occupied zero slots. Of these, 47 scoreboards had public replay object names dated December 8 (16), December 9 (21) or December 10 (10) in UTC. The other 22 were earlier. Each game's ten hero names came from its player-score table. Calendar dates and upload-object dates alone cannot certify the build. With no roster match, the screen requested zero replay bodies or headers. The retained per-map report is 32,754 bytes and has SHA-256 `3c96e4e9ce3724786f8025a291ab81c0a68467d9f43e8cc38a0725019c33b974`. [Heroes Lounge calendar](https://heroeslounge.gg/calendar)
+
+Two separately tested historical public sheets check the hero filter. It identified the November 3 Abathur game on Sky Temple and excluded the second map in that series. It also excluded Cursed Hollow on December 1, where Abathur appeared in the bans and had no player score row. [November 3 pick](https://heroeslounge.gg/match/view/27592) · [December 1 ban](https://heroeslounge.gg/match/view/27822)
+
+The December 9 Calamity Cup lower final recorded a 3–0 series for Monster Kush. The published results identified no raw Abathur replay for those games. MercStats' publicly indexed coverage ended on December 7, before patch day. Neither source supplied an independent 98858 recording with Abathur. [Calamity Cup results](https://egamersworld.com/heroesofthestorm/event/calamity-cup-division-a-season-8-UCOmB23LIG) · [MercStats coverage](https://mercstats.com/tools)
+
+No additional original TEN commands qualify from this search. A target replay with a physically controlled Abathur would permit checking the issuer, selected unit, native ability link and branch alongside tracker births for Toxic Nest, or the selected host and unit lifetime for Symbiote. The search covers a public sample as of this date.
