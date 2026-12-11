@@ -1,0 +1,148 @@
+{
+  "ten": {
+    "recordings": 1,
+    "sha256": [
+      "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824"
+    ],
+    "optional": {
+      "explicit": 4579,
+      "absent": 6272
+    },
+    "explicit_user_sequence_groups": 4579,
+    "ordered_group_shapes": {
+      "105/103/2": 3489,
+      "105/103/1": 1064,
+      "105/103/2/27": 26
+    },
+    "updates": {
+      "no_earlier_issue": 4579,
+      "has_later_issue": 26
+    },
+    "subsequent_manager": {
+      "next_state_2": 3515,
+      "same_loop_state_2": 3515,
+      "next_state_1": 1064,
+      "same_loop_state_1": 1064
+    }
+  },
+  "other_41810": {
+    "recordings": 4,
+    "sha256": [
+      "2fca3c78d0e459d4452e3fb1f41ff3fce22b9c1f8f113019389195ff171bf618",
+      "7efa1c335816eebe802747ae4b16252ed22fcd8387b09d24b115b2917542b52a",
+      "8c4fb83989b528ea3227f6c97758293d1f650e33caa3d38c6a2a84d27ab0850d",
+      "9fe40a6e9ce43228d1b3a3004c3a6a23dac5069f07bcfe2ceefdadc686e6105a"
+    ],
+    "optional": {
+      "explicit": 13805,
+      "absent": 20522
+    },
+    "explicit_user_sequence_groups": 13805,
+    "ordered_group_shapes": {
+      "105/103/2": 11868,
+      "105/103/1": 1845,
+      "105/103/2/27": 92
+    },
+    "updates": {
+      "no_earlier_issue": 13805,
+      "has_later_issue": 92
+    },
+    "subsequent_manager": {
+      "next_state_2": 11960,
+      "same_loop_state_2": 11960,
+      "next_state_1": 1845,
+      "same_loop_state_1": 1845
+    }
+  },
+  "previous_98785": {
+    "recordings": 14,
+    "sha256": [
+      "15a6c8289223469540e2dc87ad7bffdb63fff4ab3c7e775f88fea6b7e20d745c",
+      "1cd9a1f8fc4d0186d7a82329c55e7d45670868fde78c01d6ea6b4b399f47693c",
+      "23a579ac18ca28ef7db51ea7eaa54da0aec0259391bed59de99d90134025b5cb",
+      "373c6f94fcb443fb856104480db6cbb0c4805e122ea046f238ff289681f3204e",
+      "43fcbbf825cfa696a3247895f0076dd86dfd0d0c5d0bdccea9966b043a0a4093",
+      "4b7533cf38861a0990586a1dfcbf03d87a5473cd4d05d7eb956021e0000e4f7d",
+      "52ce5ee255383b6d7c36919d2bc0cded5a6b0a785b8149aa4bcee7c3b03ee734",
+      "5cb124138d8570dc016bb7d40bd8b9b7735b3e9e1e1526b1c37969fba3491436",
+      "6d807d51907a6b629a5d0d95048aaaf7ae591d206bb64556dbaf7fdc71819288",
+      "7e4a58a27a7b365f369a841cd3609761483c4b9294319cfabb86dd566906f736",
+      "9c4428f2fee3e1195a40001a52c77efde024220353e977b14c9064d5cff5c1aa",
+      "9d043256a861b99564b0ae5bd80da495a1141144d2f0b2c698bd194f403abce1",
+      "b00e19355789b907882858a13b8fcf980f859088e5a07ed6f84c9ce0051def18",
+      "fcc27fd12e3bd59d18a87551dd0dee27b002ffbebf17d58edb0c64bdcb27ab59"
+    ],
+    "optional": {
+      "explicit": 2212
+    },
+    "explicit_user_sequence_groups": 2105,
+    "ordered_group_shapes": {
+      "27/105/103/0": 1822,
+      "four_or_more": 283
+    },
+    "updates": {
+      "has_earlier_issue": 2212
+    },
+    "subsequent_manager": {
+      "next_state_0": 1822,
+      "same_loop_state_0": 966
+    }
+  },
+  "current_98858": {
+    "recordings": 7,
+    "sha256": [
+      "4420b31e760c5f7b84be9a13b3482cff782443b79e7cb1312e68947071b18430",
+      "4dc5914f8f6ee3d8a2d12617aeac7430e01932442c29ce49731bf94eddce4afd",
+      "a5a1ea962634a363637ca4188646f4f749a548221b20b337e68abdea536eba2c",
+      "d7f881b8a8970faa9db1564af454470bf960e08a0f5739c32b4e6c19722b743c",
+      "d8e531923e8e9c91773085c1dcda6ef404a81503a21ce1d41032d591b3ab942e",
+      "e0e0a0294059514fbc56f59a1fc3355c5354c1569e151619bd65f50707dc013a",
+      "efae33cc2b3e66afc3cff542c37613a80b6e6380a9a8ba5f19ca137c5a8e3892"
+    ],
+    "optional": {
+      "explicit": 1052
+    },
+    "explicit_user_sequence_groups": 1004,
+    "ordered_group_shapes": {
+      "27/105/103/0": 897,
+      "four_or_more": 107
+    },
+    "updates": {
+      "has_earlier_issue": 1052
+    },
+    "subsequent_manager": {
+      "next_state_0": 897,
+      "same_loop_state_0": 525
+    }
+  },
+  "held_out_98858": {
+    "recordings": 10,
+    "sha256": [
+      "0a6580361c326ab91001e221d2ca1ce94ef36ed5d9136bcf8ec261c73bf183e2",
+      "111471de14fec653217a19f7e985324ff4948f4cfc249b440fd81bbcafb9f99f",
+      "23094c5a9e42b543758cef251aa732b3d718852c8c3270af1502bd891f162447",
+      "7419ed4915d7e5212383239721923fa31be2bd9f9f5f2d8904642ed4a66017c5",
+      "98186e9a3511794a9b9ee2f1e85451ab160b7be1f5389a7672bdfdd4ded5c1b5",
+      "a89abbacc66e7e3af95b221e0c728c8270a22b2ed93cba7e1675ae86c5a4f621",
+      "ba284ffc26a961d55723e67302a040b04c8d776bc81de4639538a58e64edfb36",
+      "cf8c4408bdbb199efc8d9e9a7c2275d102af6c1bc5e5f938a7e2e5a689e923e0",
+      "dab7290da3e39a7e74b8ff5a356ddcaba81b7f77863911afb440a9b909a9489e",
+      "dc3d6545812d8566745026d8e4fa8474d20d77b2c6735afdcd2fa1a7d92fffb4"
+    ],
+    "optional": {
+      "explicit": 1172
+    },
+    "explicit_user_sequence_groups": 1113,
+    "ordered_group_shapes": {
+      "27/105/103/0": 967,
+      "four_or_more": 146
+    },
+    "updates": {
+      "has_earlier_issue": 1172
+    },
+    "subsequent_manager": {
+      "next_state_0": 967,
+      "same_loop_state_0": 520
+    }
+  }
+}
