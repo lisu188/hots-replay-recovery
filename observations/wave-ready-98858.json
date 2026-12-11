@@ -1,0 +1,1038 @@
+{
+  "cohorts": {
+    "41810": {
+      "recordings": 4,
+      "distinct_opening_hero_sets": 4,
+      "one_turn_groups": 0,
+      "all_groups": 8,
+      "observed_generation_two": 167
+    },
+    "98348": {
+      "recordings": 15,
+      "distinct_opening_hero_sets": 15,
+      "one_turn_groups": 30,
+      "all_groups": 30,
+      "observed_generation_two": 540
+    },
+    "98785": {
+      "recordings": 1,
+      "distinct_opening_hero_sets": 1,
+      "one_turn_groups": 2,
+      "all_groups": 2,
+      "observed_generation_two": 36
+    },
+    "98858": {
+      "recordings": 5,
+      "distinct_opening_hero_sets": 5,
+      "one_turn_groups": 10,
+      "all_groups": 10,
+      "observed_generation_two": 180
+    }
+  },
+  "candidate_map_sha256": "3e76baaf8905017fc36a782a80fde8db620552d585ab0e2a0596cb9dd6ad489e",
+  "stock_map_sha256": "f557190f8aaab160789272ce086b8b69d6a8037b152de150332603dae3dc098f",
+  "shared_blocker_ids": 54,
+  "same_object_coordinates": 50,
+  "same_initial_slots": 0,
+  "latest": {
+    "reused_objects_intersection": 7,
+    "reused_objects_union": 54,
+    "same_type_object_pairs_with_reversed_cross_tick_reuse": 288,
+    "earliest_same_death_direction_opposite_reuse": {
+      "ids": [
+        1934,
+        1940
+      ],
+      "kind": "StormGameStartPathingBlockerDiagonal",
+      "first_complete_loop": 618,
+      "cases": [
+        {
+          "sha256": "4420b31e760c5f7b84be9a13b3482cff782443b79e7cb1312e68947071b18430",
+          "observations": [
+            [
+              9,
+              614,
+              52,
+              1934
+            ],
+            [
+              30,
+              618,
+              30,
+              1940
+            ]
+          ]
+        },
+        {
+          "sha256": "4dc5914f8f6ee3d8a2d12617aeac7430e01932442c29ce49731bf94eddce4afd",
+          "observations": [
+            [
+              27,
+              617,
+              33,
+              1940
+            ],
+            [
+              30,
+              618,
+              36,
+              1934
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "ten_min_reassignments_in_wire_order": 22,
+  "ten_min_reassignments_after_within_tick_reordering": 19,
+  "event_tuple": [
+    "wave ordinal",
+    "birth loop",
+    "blocker death rank",
+    "map object ID"
+  ],
+  "latest_target_first_slot_proved": false,
+  "cases": [
+    {
+      "sha256": "2fca3c78d0e459d4452e3fb1f41ff3fce22b9c1f8f113019389195ff171bf618",
+      "build": 41810,
+      "gate_loop": 610,
+      "first_soldier_loop": 691,
+      "before_first_wave_recycled_blocker_slots": 0,
+      "per_type": {
+        "StormGameStartPathingBlocker": {
+          "observed": 23,
+          "one_turn": false,
+          "min_deletions_in_wire_order": 14,
+          "min_deletions_allowing_same_tick_permutation": 10,
+          "first_distinct_loop_counterexample": [
+            [
+              0,
+              691,
+              13,
+              634
+            ],
+            [
+              10,
+              693,
+              20,
+              627
+            ],
+            [
+              15,
+              694,
+              19,
+              628
+            ]
+          ]
+        },
+        "StormGameStartPathingBlockerDiagonal": {
+          "observed": 19,
+          "one_turn": false,
+          "min_deletions_in_wire_order": 8,
+          "min_deletions_allowing_same_tick_permutation": 6,
+          "first_distinct_loop_counterexample": [
+            [
+              2,
+              691,
+              36,
+              1945
+            ],
+            [
+              6,
+              692,
+              47,
+              1940
+            ],
+            [
+              8,
+              693,
+              41,
+              2060
+            ]
+          ]
+        }
+      },
+      "observed_first_reuses_through_gate_plus_10": {}
+    },
+    {
+      "sha256": "7efa1c335816eebe802747ae4b16252ed22fcd8387b09d24b115b2917542b52a",
+      "build": 41810,
+      "gate_loop": 610,
+      "first_soldier_loop": 691,
+      "before_first_wave_recycled_blocker_slots": 0,
+      "per_type": {
+        "StormGameStartPathingBlocker": {
+          "observed": 23,
+          "one_turn": false,
+          "min_deletions_in_wire_order": 14,
+          "min_deletions_allowing_same_tick_permutation": 11,
+          "first_distinct_loop_counterexample": [
+            [
+              1,
+              691,
+              12,
+              649
+            ],
+            [
+              6,
+              692,
+              20,
+              627
+            ],
+            [
+              9,
+              693,
+              14,
+              633
+            ]
+          ]
+        },
+        "StormGameStartPathingBlockerDiagonal": {
+          "observed": 18,
+          "one_turn": false,
+          "min_deletions_in_wire_order": 9,
+          "min_deletions_allowing_same_tick_permutation": 7,
+          "first_distinct_loop_counterexample": [
+            [
+              5,
+              691,
+              30,
+              2057
+            ],
+            [
+              14,
+              694,
+              42,
+              2061
+            ],
+            [
+              20,
+              695,
+              36,
+              1945
+            ]
+          ]
+        }
+      },
+      "observed_first_reuses_through_gate_plus_10": {}
+    },
+    {
+      "sha256": "8c4fb83989b528ea3227f6c97758293d1f650e33caa3d38c6a2a84d27ab0850d",
+      "build": 41810,
+      "gate_loop": 610,
+      "first_soldier_loop": 691,
+      "before_first_wave_recycled_blocker_slots": 3,
+      "per_type": {
+        "StormGameStartPathingBlocker": {
+          "observed": 27,
+          "one_turn": false,
+          "min_deletions_in_wire_order": 13,
+          "min_deletions_allowing_same_tick_permutation": 13,
+          "first_distinct_loop_counterexample": [
+            [
+              1,
+              691,
+              23,
+              624
+            ],
+            [
+              10,
+              693,
+              29,
+              1212
+            ],
+            [
+              14,
+              694,
+              20,
+              627
+            ]
+          ]
+        },
+        "StormGameStartPathingBlockerDiagonal": {
+          "observed": 15,
+          "one_turn": false,
+          "min_deletions_in_wire_order": 7,
+          "min_deletions_allowing_same_tick_permutation": 6,
+          "first_distinct_loop_counterexample": [
+            [
+              0,
+              691,
+              44,
+              1941
+            ],
+            [
+              6,
+              692,
+              45,
+              1942
+            ],
+            [
+              11,
+              693,
+              43,
+              2062
+            ]
+          ]
+        }
+      },
+      "observed_first_reuses_through_gate_plus_10": {}
+    },
+    {
+      "sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+      "build": 41810,
+      "gate_loop": 610,
+      "first_soldier_loop": 691,
+      "before_first_wave_recycled_blocker_slots": 0,
+      "per_type": {
+        "StormGameStartPathingBlocker": {
+          "observed": 22,
+          "one_turn": false,
+          "min_deletions_in_wire_order": 13,
+          "min_deletions_allowing_same_tick_permutation": 11,
+          "first_distinct_loop_counterexample": [
+            [
+              0,
+              691,
+              9,
+              653
+            ],
+            [
+              6,
+              692,
+              29,
+              1212
+            ],
+            [
+              9,
+              693,
+              0,
+              1167
+            ]
+          ]
+        },
+        "StormGameStartPathingBlockerDiagonal": {
+          "observed": 20,
+          "one_turn": false,
+          "min_deletions_in_wire_order": 9,
+          "min_deletions_allowing_same_tick_permutation": 8,
+          "first_distinct_loop_counterexample": [
+            [
+              1,
+              691,
+              34,
+              1943
+            ],
+            [
+              13,
+              693,
+              47,
+              1940
+            ],
+            [
+              15,
+              694,
+              41,
+              2060
+            ]
+          ]
+        }
+      },
+      "observed_first_reuses_through_gate_plus_10": {}
+    },
+    {
+      "sha256": "4732077e899f6894c29586795a01e2a27fba622dbf22b5d29c7b30d57e3ce4fc",
+      "build": 98348,
+      "gate_loop": 610,
+      "first_soldier_loop": 612,
+      "before_first_wave_recycled_blocker_slots": 0,
+      "per_type": {
+        "StormGameStartPathingBlocker": {
+          "observed": 21,
+          "one_turn": true,
+          "min_deletions_in_wire_order": 0,
+          "min_deletions_allowing_same_tick_permutation": 0,
+          "first_distinct_loop_counterexample": null
+        },
+        "StormGameStartPathingBlockerDiagonal": {
+          "observed": 15,
+          "one_turn": true,
+          "min_deletions_in_wire_order": 0,
+          "min_deletions_allowing_same_tick_permutation": 0,
+          "first_distinct_loop_counterexample": null
+        }
+      },
+      "observed_first_reuses_through_gate_plus_10": {
+        "3": 2,
+        "4": 6,
+        "5": 6,
+        "6": 2,
+        "7": 6,
+        "8": 6,
+        "9": 2,
+        "10": 6
+      }
+    },
+    {
+      "sha256": "59bea7829e0ae19e0fc7eccd540c9541589aaafe6c2930ac3b7d5cbfcfa164c7",
+      "build": 98348,
+      "gate_loop": 610,
+      "first_soldier_loop": 612,
+      "before_first_wave_recycled_blocker_slots": 0,
+      "per_type": {
+        "StormGameStartPathingBlocker": {
+          "observed": 18,
+          "one_turn": true,
+          "min_deletions_in_wire_order": 0,
+          "min_deletions_allowing_same_tick_permutation": 0,
+          "first_distinct_loop_counterexample": null
+        },
+        "StormGameStartPathingBlockerDiagonal": {
+          "observed": 18,
+          "one_turn": true,
+          "min_deletions_in_wire_order": 0,
+          "min_deletions_allowing_same_tick_permutation": 0,
+          "first_distinct_loop_counterexample": null
+        }
+      },
+      "observed_first_reuses_through_gate_plus_10": {
+        "3": 2,
+        "4": 6,
+        "5": 6,
+        "6": 2,
+        "7": 6,
+        "8": 6,
+        "9": 2,
+        "10": 6
+      }
+    },
+    {
+      "sha256": "6050999619a7d6732765025f2bc55b487bc5f1c3f6a511d500c4ad270ce8eed4",
+      "build": 98348,
+      "gate_loop": 610,
+      "first_soldier_loop": 612,
+      "before_first_wave_recycled_blocker_slots": 0,
+      "per_type": {
+        "StormGameStartPathingBlocker": {
+          "observed": 20,
+          "one_turn": true,
+          "min_deletions_in_wire_order": 0,
+          "min_deletions_allowing_same_tick_permutation": 0,
+          "first_distinct_loop_counterexample": null
+        },
+        "StormGameStartPathingBlockerDiagonal": {
+          "observed": 16,
+          "one_turn": true,
+          "min_deletions_in_wire_order": 0,
+          "min_deletions_allowing_same_tick_permutation": 0,
+          "first_distinct_loop_counterexample": null
+        }
+      },
+      "observed_first_reuses_through_gate_plus_10": {
+        "3": 2,
+        "4": 6,
+        "5": 6,
+        "6": 2,
+        "7": 6,
+        "8": 6,
+        "9": 2,
+        "10": 6
+      }
+    },
+    {
+      "sha256": "6753244ac500b071916b00bf9e498d99a67fd6aa2950e67bd6c46a04cfedf39e",
+      "build": 98348,
+      "gate_loop": 610,
+      "first_soldier_loop": 612,
+      "before_first_wave_recycled_blocker_slots": 0,
+      "per_type": {
+        "StormGameStartPathingBlocker": {
+          "observed": 18,
+          "one_turn": true,
+          "min_deletions_in_wire_order": 0,
+          "min_deletions_allowing_same_tick_permutation": 0,
+          "first_distinct_loop_counterexample": null
+        },
+        "StormGameStartPathingBlockerDiagonal": {
+          "observed": 18,
+          "one_turn": true,
+          "min_deletions_in_wire_order": 0,
+          "min_deletions_allowing_same_tick_permutation": 0,
+          "first_distinct_loop_counterexample": null
+        }
+      },
+      "observed_first_reuses_through_gate_plus_10": {
+        "3": 2,
+        "4": 6,
+        "5": 6,
+        "6": 2,
+        "7": 6,
+        "8": 6,
+        "9": 2,
+        "10": 6
+      }
+    },
+    {
+      "sha256": "72c43e7e28920acc3866b925768e6e6c5273b303eb455a85925ceb1e1146f2bd",
+      "build": 98348,
+      "gate_loop": 610,
+      "first_soldier_loop": 612,
+      "before_first_wave_recycled_blocker_slots": 0,
+      "per_type": {
+        "StormGameStartPathingBlocker": {
+          "observed": 19,
+          "one_turn": true,
+          "min_deletions_in_wire_order": 0,
+          "min_deletions_allowing_same_tick_permutation": 0,
+          "first_distinct_loop_counterexample": null
+        },
+        "StormGameStartPathingBlockerDiagonal": {
+          "observed": 17,
+          "one_turn": true,
+          "min_deletions_in_wire_order": 0,
+          "min_deletions_allowing_same_tick_permutation": 0,
+          "first_distinct_loop_counterexample": null
+        }
+      },
+      "observed_first_reuses_through_gate_plus_10": {
+        "3": 2,
+        "4": 6,
+        "5": 6,
+        "6": 2,
+        "7": 6,
+        "8": 6,
+        "9": 2,
+        "10": 6
+      }
+    },
+    {
+      "sha256": "742c87226b179fcb187998c561f160e806d3f4b9648f9f0dd3167466448ed9db",
+      "build": 98348,
+      "gate_loop": 610,
+      "first_soldier_loop": 612,
+      "before_first_wave_recycled_blocker_slots": 0,
+      "per_type": {
+        "StormGameStartPathingBlocker": {
+          "observed": 20,
+          "one_turn": true,
+          "min_deletions_in_wire_order": 0,
+          "min_deletions_allowing_same_tick_permutation": 0,
+          "first_distinct_loop_counterexample": null
+        },
+        "StormGameStartPathingBlockerDiagonal": {
+          "observed": 16,
+          "one_turn": true,
+          "min_deletions_in_wire_order": 0,
+          "min_deletions_allowing_same_tick_permutation": 0,
+          "first_distinct_loop_counterexample": null
+        }
+      },
+      "observed_first_reuses_through_gate_plus_10": {
+        "3": 2,
+        "4": 6,
+        "5": 6,
+        "6": 2,
+        "7": 6,
+        "8": 6,
+        "9": 2,
+        "10": 6
+      }
+    },
+    {
+      "sha256": "78d20d5f3cbeb85843420e9bc058fa0873d246c74224732e7cdaee5a138bf85a",
+      "build": 98348,
+      "gate_loop": 610,
+      "first_soldier_loop": 612,
+      "before_first_wave_recycled_blocker_slots": 0,
+      "per_type": {
+        "StormGameStartPathingBlocker": {
+          "observed": 23,
+          "one_turn": true,
+          "min_deletions_in_wire_order": 0,
+          "min_deletions_allowing_same_tick_permutation": 0,
+          "first_distinct_loop_counterexample": null
+        },
+        "StormGameStartPathingBlockerDiagonal": {
+          "observed": 13,
+          "one_turn": true,
+          "min_deletions_in_wire_order": 0,
+          "min_deletions_allowing_same_tick_permutation": 0,
+          "first_distinct_loop_counterexample": null
+        }
+      },
+      "observed_first_reuses_through_gate_plus_10": {
+        "3": 2,
+        "4": 6,
+        "5": 6,
+        "6": 2,
+        "7": 6,
+        "8": 6,
+        "9": 2,
+        "10": 6
+      }
+    },
+    {
+      "sha256": "882f4895651799f7cc42c6b48dd4452f33408a147e6bc9c15c142e36ad77e21c",
+      "build": 98348,
+      "gate_loop": 610,
+      "first_soldier_loop": 612,
+      "before_first_wave_recycled_blocker_slots": 0,
+      "per_type": {
+        "StormGameStartPathingBlocker": {
+          "observed": 19,
+          "one_turn": true,
+          "min_deletions_in_wire_order": 0,
+          "min_deletions_allowing_same_tick_permutation": 0,
+          "first_distinct_loop_counterexample": null
+        },
+        "StormGameStartPathingBlockerDiagonal": {
+          "observed": 17,
+          "one_turn": true,
+          "min_deletions_in_wire_order": 0,
+          "min_deletions_allowing_same_tick_permutation": 0,
+          "first_distinct_loop_counterexample": null
+        }
+      },
+      "observed_first_reuses_through_gate_plus_10": {
+        "3": 2,
+        "4": 6,
+        "5": 6,
+        "6": 2,
+        "7": 6,
+        "8": 6,
+        "9": 2,
+        "10": 6
+      }
+    },
+    {
+      "sha256": "889b1d8f2ef029abdc691fce6d52c20489c0cab2fe1220c1003d30608fdcd78e",
+      "build": 98348,
+      "gate_loop": 610,
+      "first_soldier_loop": 612,
+      "before_first_wave_recycled_blocker_slots": 0,
+      "per_type": {
+        "StormGameStartPathingBlocker": {
+          "observed": 20,
+          "one_turn": true,
+          "min_deletions_in_wire_order": 0,
+          "min_deletions_allowing_same_tick_permutation": 0,
+          "first_distinct_loop_counterexample": null
+        },
+        "StormGameStartPathingBlockerDiagonal": {
+          "observed": 16,
+          "one_turn": true,
+          "min_deletions_in_wire_order": 0,
+          "min_deletions_allowing_same_tick_permutation": 0,
+          "first_distinct_loop_counterexample": null
+        }
+      },
+      "observed_first_reuses_through_gate_plus_10": {
+        "3": 2,
+        "4": 6,
+        "5": 6,
+        "6": 2,
+        "7": 6,
+        "8": 6,
+        "9": 2,
+        "10": 6
+      }
+    },
+    {
+      "sha256": "a956b186a0459a47d9b0fdd8af4ccb65c437f11926186471c434e543e218b2d7",
+      "build": 98348,
+      "gate_loop": 610,
+      "first_soldier_loop": 612,
+      "before_first_wave_recycled_blocker_slots": 0,
+      "per_type": {
+        "StormGameStartPathingBlocker": {
+          "observed": 22,
+          "one_turn": true,
+          "min_deletions_in_wire_order": 0,
+          "min_deletions_allowing_same_tick_permutation": 0,
+          "first_distinct_loop_counterexample": null
+        },
+        "StormGameStartPathingBlockerDiagonal": {
+          "observed": 14,
+          "one_turn": true,
+          "min_deletions_in_wire_order": 0,
+          "min_deletions_allowing_same_tick_permutation": 0,
+          "first_distinct_loop_counterexample": null
+        }
+      },
+      "observed_first_reuses_through_gate_plus_10": {
+        "3": 2,
+        "4": 6,
+        "5": 6,
+        "6": 2,
+        "7": 6,
+        "8": 6,
+        "9": 2,
+        "10": 6
+      }
+    },
+    {
+      "sha256": "b1520f5a6950d83deb84356478d6f148ed4eff6939ca524c4a0b632082214c3f",
+      "build": 98348,
+      "gate_loop": 610,
+      "first_soldier_loop": 612,
+      "before_first_wave_recycled_blocker_slots": 0,
+      "per_type": {
+        "StormGameStartPathingBlocker": {
+          "observed": 21,
+          "one_turn": true,
+          "min_deletions_in_wire_order": 0,
+          "min_deletions_allowing_same_tick_permutation": 0,
+          "first_distinct_loop_counterexample": null
+        },
+        "StormGameStartPathingBlockerDiagonal": {
+          "observed": 15,
+          "one_turn": true,
+          "min_deletions_in_wire_order": 0,
+          "min_deletions_allowing_same_tick_permutation": 0,
+          "first_distinct_loop_counterexample": null
+        }
+      },
+      "observed_first_reuses_through_gate_plus_10": {
+        "3": 2,
+        "4": 6,
+        "5": 6,
+        "6": 2,
+        "7": 6,
+        "8": 6,
+        "9": 2,
+        "10": 6
+      }
+    },
+    {
+      "sha256": "bc16af7f68496cddc4698f70b3853402a0f30aa37951aec3a6b555ed703879e8",
+      "build": 98348,
+      "gate_loop": 610,
+      "first_soldier_loop": 612,
+      "before_first_wave_recycled_blocker_slots": 0,
+      "per_type": {
+        "StormGameStartPathingBlocker": {
+          "observed": 17,
+          "one_turn": true,
+          "min_deletions_in_wire_order": 0,
+          "min_deletions_allowing_same_tick_permutation": 0,
+          "first_distinct_loop_counterexample": null
+        },
+        "StormGameStartPathingBlockerDiagonal": {
+          "observed": 19,
+          "one_turn": true,
+          "min_deletions_in_wire_order": 0,
+          "min_deletions_allowing_same_tick_permutation": 0,
+          "first_distinct_loop_counterexample": null
+        }
+      },
+      "observed_first_reuses_through_gate_plus_10": {
+        "3": 2,
+        "4": 6,
+        "5": 6,
+        "6": 2,
+        "7": 6,
+        "8": 6,
+        "9": 2,
+        "10": 6
+      }
+    },
+    {
+      "sha256": "ce9c2b6160f5b6154abe8cbcecae982dc00c61910bee691627c3a57c8c99dc77",
+      "build": 98348,
+      "gate_loop": 610,
+      "first_soldier_loop": 612,
+      "before_first_wave_recycled_blocker_slots": 0,
+      "per_type": {
+        "StormGameStartPathingBlocker": {
+          "observed": 17,
+          "one_turn": true,
+          "min_deletions_in_wire_order": 0,
+          "min_deletions_allowing_same_tick_permutation": 0,
+          "first_distinct_loop_counterexample": null
+        },
+        "StormGameStartPathingBlockerDiagonal": {
+          "observed": 19,
+          "one_turn": true,
+          "min_deletions_in_wire_order": 0,
+          "min_deletions_allowing_same_tick_permutation": 0,
+          "first_distinct_loop_counterexample": null
+        }
+      },
+      "observed_first_reuses_through_gate_plus_10": {
+        "3": 2,
+        "4": 6,
+        "5": 6,
+        "6": 2,
+        "7": 6,
+        "8": 6,
+        "9": 2,
+        "10": 6
+      }
+    },
+    {
+      "sha256": "eba0a8353d6fd4d19363267f7164b8a9d8a0dfd6f2974583f7403fc49760661c",
+      "build": 98348,
+      "gate_loop": 610,
+      "first_soldier_loop": 612,
+      "before_first_wave_recycled_blocker_slots": 0,
+      "per_type": {
+        "StormGameStartPathingBlocker": {
+          "observed": 20,
+          "one_turn": true,
+          "min_deletions_in_wire_order": 0,
+          "min_deletions_allowing_same_tick_permutation": 0,
+          "first_distinct_loop_counterexample": null
+        },
+        "StormGameStartPathingBlockerDiagonal": {
+          "observed": 16,
+          "one_turn": true,
+          "min_deletions_in_wire_order": 0,
+          "min_deletions_allowing_same_tick_permutation": 0,
+          "first_distinct_loop_counterexample": null
+        }
+      },
+      "observed_first_reuses_through_gate_plus_10": {
+        "3": 2,
+        "4": 6,
+        "5": 6,
+        "6": 2,
+        "7": 6,
+        "8": 6,
+        "9": 2,
+        "10": 6
+      }
+    },
+    {
+      "sha256": "fc85db148697edec3488605f13591275d3b46b362009089584697249491df76c",
+      "build": 98348,
+      "gate_loop": 610,
+      "first_soldier_loop": 612,
+      "before_first_wave_recycled_blocker_slots": 0,
+      "per_type": {
+        "StormGameStartPathingBlocker": {
+          "observed": 21,
+          "one_turn": true,
+          "min_deletions_in_wire_order": 0,
+          "min_deletions_allowing_same_tick_permutation": 0,
+          "first_distinct_loop_counterexample": null
+        },
+        "StormGameStartPathingBlockerDiagonal": {
+          "observed": 15,
+          "one_turn": true,
+          "min_deletions_in_wire_order": 0,
+          "min_deletions_allowing_same_tick_permutation": 0,
+          "first_distinct_loop_counterexample": null
+        }
+      },
+      "observed_first_reuses_through_gate_plus_10": {
+        "3": 2,
+        "4": 6,
+        "5": 6,
+        "6": 2,
+        "7": 6,
+        "8": 6,
+        "9": 2,
+        "10": 6
+      }
+    },
+    {
+      "sha256": "5cb124138d8570dc016bb7d40bd8b9b7735b3e9e1e1526b1c37969fba3491436",
+      "build": 98785,
+      "gate_loop": 610,
+      "first_soldier_loop": 612,
+      "before_first_wave_recycled_blocker_slots": 0,
+      "per_type": {
+        "StormGameStartPathingBlocker": {
+          "observed": 19,
+          "one_turn": true,
+          "min_deletions_in_wire_order": 0,
+          "min_deletions_allowing_same_tick_permutation": 0,
+          "first_distinct_loop_counterexample": null
+        },
+        "StormGameStartPathingBlockerDiagonal": {
+          "observed": 17,
+          "one_turn": true,
+          "min_deletions_in_wire_order": 0,
+          "min_deletions_allowing_same_tick_permutation": 0,
+          "first_distinct_loop_counterexample": null
+        }
+      },
+      "observed_first_reuses_through_gate_plus_10": {
+        "3": 2,
+        "4": 6,
+        "5": 6,
+        "6": 2,
+        "7": 6,
+        "8": 6,
+        "9": 2,
+        "10": 6
+      }
+    },
+    {
+      "sha256": "4420b31e760c5f7b84be9a13b3482cff782443b79e7cb1312e68947071b18430",
+      "build": 98858,
+      "gate_loop": 610,
+      "first_soldier_loop": 612,
+      "before_first_wave_recycled_blocker_slots": 0,
+      "per_type": {
+        "StormGameStartPathingBlocker": {
+          "observed": 19,
+          "one_turn": true,
+          "min_deletions_in_wire_order": 0,
+          "min_deletions_allowing_same_tick_permutation": 0,
+          "first_distinct_loop_counterexample": null
+        },
+        "StormGameStartPathingBlockerDiagonal": {
+          "observed": 17,
+          "one_turn": true,
+          "min_deletions_in_wire_order": 0,
+          "min_deletions_allowing_same_tick_permutation": 0,
+          "first_distinct_loop_counterexample": null
+        }
+      },
+      "observed_first_reuses_through_gate_plus_10": {
+        "3": 2,
+        "4": 6,
+        "5": 6,
+        "6": 2,
+        "7": 6,
+        "8": 6,
+        "9": 2,
+        "10": 6
+      }
+    },
+    {
+      "sha256": "4dc5914f8f6ee3d8a2d12617aeac7430e01932442c29ce49731bf94eddce4afd",
+      "build": 98858,
+      "gate_loop": 610,
+      "first_soldier_loop": 612,
+      "before_first_wave_recycled_blocker_slots": 0,
+      "per_type": {
+        "StormGameStartPathingBlocker": {
+          "observed": 19,
+          "one_turn": true,
+          "min_deletions_in_wire_order": 0,
+          "min_deletions_allowing_same_tick_permutation": 0,
+          "first_distinct_loop_counterexample": null
+        },
+        "StormGameStartPathingBlockerDiagonal": {
+          "observed": 17,
+          "one_turn": true,
+          "min_deletions_in_wire_order": 0,
+          "min_deletions_allowing_same_tick_permutation": 0,
+          "first_distinct_loop_counterexample": null
+        }
+      },
+      "observed_first_reuses_through_gate_plus_10": {
+        "3": 2,
+        "4": 6,
+        "5": 6,
+        "6": 2,
+        "7": 6,
+        "8": 6,
+        "9": 2,
+        "10": 6
+      }
+    },
+    {
+      "sha256": "a5a1ea962634a363637ca4188646f4f749a548221b20b337e68abdea536eba2c",
+      "build": 98858,
+      "gate_loop": 610,
+      "first_soldier_loop": 612,
+      "before_first_wave_recycled_blocker_slots": 0,
+      "per_type": {
+        "StormGameStartPathingBlocker": {
+          "observed": 21,
+          "one_turn": true,
+          "min_deletions_in_wire_order": 0,
+          "min_deletions_allowing_same_tick_permutation": 0,
+          "first_distinct_loop_counterexample": null
+        },
+        "StormGameStartPathingBlockerDiagonal": {
+          "observed": 15,
+          "one_turn": true,
+          "min_deletions_in_wire_order": 0,
+          "min_deletions_allowing_same_tick_permutation": 0,
+          "first_distinct_loop_counterexample": null
+        }
+      },
+      "observed_first_reuses_through_gate_plus_10": {
+        "3": 2,
+        "4": 6,
+        "5": 6,
+        "6": 2,
+        "7": 6,
+        "8": 6,
+        "9": 2,
+        "10": 6
+      }
+    },
+    {
+      "sha256": "d8e531923e8e9c91773085c1dcda6ef404a81503a21ce1d41032d591b3ab942e",
+      "build": 98858,
+      "gate_loop": 610,
+      "first_soldier_loop": 612,
+      "before_first_wave_recycled_blocker_slots": 0,
+      "per_type": {
+        "StormGameStartPathingBlocker": {
+          "observed": 21,
+          "one_turn": true,
+          "min_deletions_in_wire_order": 0,
+          "min_deletions_allowing_same_tick_permutation": 0,
+          "first_distinct_loop_counterexample": null
+        },
+        "StormGameStartPathingBlockerDiagonal": {
+          "observed": 15,
+          "one_turn": true,
+          "min_deletions_in_wire_order": 0,
+          "min_deletions_allowing_same_tick_permutation": 0,
+          "first_distinct_loop_counterexample": null
+        }
+      },
+      "observed_first_reuses_through_gate_plus_10": {
+        "3": 2,
+        "4": 6,
+        "5": 6,
+        "6": 2,
+        "7": 6,
+        "8": 6,
+        "9": 2,
+        "10": 6
+      }
+    },
+    {
+      "sha256": "e0e0a0294059514fbc56f59a1fc3355c5354c1569e151619bd65f50707dc013a",
+      "build": 98858,
+      "gate_loop": 610,
+      "first_soldier_loop": 612,
+      "before_first_wave_recycled_blocker_slots": 0,
+      "per_type": {
+        "StormGameStartPathingBlocker": {
+          "observed": 19,
+          "one_turn": true,
+          "min_deletions_in_wire_order": 0,
+          "min_deletions_allowing_same_tick_permutation": 0,
+          "first_distinct_loop_counterexample": null
+        },
+        "StormGameStartPathingBlockerDiagonal": {
+          "observed": 17,
+          "one_turn": true,
+          "min_deletions_in_wire_order": 0,
+          "min_deletions_allowing_same_tick_permutation": 0,
+          "first_distinct_loop_counterexample": null
+        }
+      },
+      "observed_first_reuses_through_gate_plus_10": {
+        "3": 2,
+        "4": 6,
+        "5": 6,
+        "6": 2,
+        "7": 6,
+        "8": 6,
+        "9": 2,
+        "10": 6
+      }
+    }
+  ]
+}
