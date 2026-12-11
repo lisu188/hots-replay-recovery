@@ -1,0 +1,128 @@
+{
+  "build": 98858,
+  "root": "38e51a5494abb1b49d61d36343cf9ec3",
+  "source_sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "source_game_sha256": "ea69dd77edd02f3ed2c42a2def1faab6dc4d0eb46da291c44f76bfb49a65eed6",
+  "map_sha256": "3e76baaf8905017fc36a782a80fde8db620552d585ab0e2a0596cb9dd6ad489e",
+  "branches": {
+    "attempt": [
+      [
+        25,
+        "ccd84487f21cc3426a84c7e72e945264f14fd3fc7cb8652f1aaa193906589e23"
+      ],
+      [
+        19,
+        "4fc039ddd826935e78808931906cfa8f4ca0d04579a9c41093771cd5347afe66"
+      ]
+    ],
+    "clicks": [
+      [
+        10529,
+        "24b7611fa725dba2ea66e3416b25dc4f88ed49e2cc37f7d836d3a611f377afb1"
+      ],
+      [
+        24451,
+        "bb87275aa957e93c7448ca30063980552185e803b0287b2b98541bb0b019bd89"
+      ]
+    ],
+    "phoenix": [
+      [
+        192,
+        "e158d356c6d273d2bd47f3869c2ef2e4b16aad3588ab3b0777c7f5eb4add3f6a"
+      ],
+      [
+        134,
+        "fcd6737e172dc6375ddc0119a6a670efc003bcc58931f2391ff8b0658a39f549"
+      ]
+    ],
+    "point": [
+      [
+        167150,
+        "9999d38bc814c30cae907b2782eda0747e083f9300ecc75e46040c14acc5ec31"
+      ],
+      [
+        311544,
+        "67a9874dfbe6a410020f7ee74b8e22a8175450a43c95c24dc84b823672bfe8ab"
+      ]
+    ],
+    "talents": [
+      [
+        213,
+        "aa9e7d9e4b2abf421c956522b535387e7cf72934aa4552771e442299dc140b1b"
+      ],
+      [
+        455,
+        "732bdb2c513421c77a69e3c5e395d9f07fbfa2144369ce2f28db7d0c6058b3d5"
+      ]
+    ],
+    "tyrande": [
+      [
+        506,
+        "6894cbd7b8ca580f54173251dd98544d74bd015d79df9422cd36a96af300f81a"
+      ],
+      [
+        1162,
+        "2032da6e960924f7ffb71ba2ba593db9ec1266a9c8d0a88e9439e58333ef561e"
+      ]
+    ]
+  },
+  "source_inputs": 104257,
+  "projected": 20545,
+  "missing": 83712,
+  "emitted_by_kind": {
+    "5": 2,
+    "7": 10,
+    "27": 1257,
+    "28": 4,
+    "32": 2,
+    "39": 1564,
+    "49": 17593,
+    "56": 10,
+    "101": 2,
+    "103": 9,
+    "104": 64,
+    "110": 28
+  },
+  "missing_by_kind": {
+    "27": 3301,
+    "28": 154,
+    "36": 81,
+    "39": 1192,
+    "46": 998,
+    "47": 51,
+    "48": 181,
+    "55": 313,
+    "64": 46,
+    "98": 121,
+    "103": 33537,
+    "104": 32844,
+    "105": 10851,
+    "110": 42
+  },
+  "field_changes": {
+    "103 m_sequence changed": 9,
+    "104 m_sequence changed": 64,
+    "110 m_index changed": 14,
+    "27 m_abil.m_abilLink changed": 9,
+    "27 m_cmdFlags changed": 1250,
+    "27 m_vector added": 1257,
+    "28 m_delta.m_addSubgroups[0].m_unitLink changed": 4,
+    "28 m_delta.m_addUnitTags[0] changed": 4,
+    "39 m_unitTag changed": 1564,
+    "7 m_baseBuildNum changed": 10,
+    "7 m_buildNum changed": 10
+  },
+  "first_gap": {
+    "ordinal": 33,
+    "loop": 68,
+    "kind": 46,
+    "prefix_bytes": 701
+  },
+  "wire_bytes": 178501,
+  "wire_sha256": "addaeac409843e0ade3a2fb30a1b579ef3da8190d20ff5eef55b34b92feafec9",
+  "ledger_sha256": "9502352a3c6fda64899c75cbb121773c2cc00f08c5c4cee21d65cac7429b47ba",
+  "accounting_bytes": 2827444,
+  "accounting_sha256": "308d6c7c84d4038ac1352862bf9a5144c7afe2f86a527d24500de35f5dc5138c",
+  "native_playback_verified": false,
+  "target_sync_records_verified": 0
+}

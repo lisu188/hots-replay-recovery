@@ -18,6 +18,14 @@ BRANCHES = {
               (311544, "67a9874dfbe6a410020f7ee74b8e22a8175450a43c95c24dc84b823672bfe8ab")),
     "phoenix": ((192, "e158d356c6d273d2bd47f3869c2ef2e4b16aad3588ab3b0777c7f5eb4add3f6a"),
                 (134, "fcd6737e172dc6375ddc0119a6a670efc003bcc58931f2391ff8b0658a39f549")),
+    "talents": ((213, "aa9e7d9e4b2abf421c956522b535387e7cf72934aa4552771e442299dc140b1b"),
+                (455, "732bdb2c513421c77a69e3c5e395d9f07fbfa2144369ce2f28db7d0c6058b3d5")),
+    "clicks": ((10529, "24b7611fa725dba2ea66e3416b25dc4f88ed49e2cc37f7d836d3a611f377afb1"),
+               (24451, "bb87275aa957e93c7448ca30063980552185e803b0287b2b98541bb0b019bd89")),
+    "attempt": ((25, "ccd84487f21cc3426a84c7e72e945264f14fd3fc7cb8652f1aaa193906589e23"),
+                (19, "4fc039ddd826935e78808931906cfa8f4ca0d04579a9c41093771cd5347afe66")),
+    "tyrande": ((506, "6894cbd7b8ca580f54173251dd98544d74bd015d79df9422cd36a96af300f81a"),
+                (1162, "2032da6e960924f7ffb71ba2ba593db9ec1266a9c8d0a88e9439e58333ef561e")),
 }
 
 
@@ -65,7 +73,8 @@ def read_branch(name, directory, protocol):
 
 
 def generate(source, branches, output):
-    check(not output.exists() and set(branches) == set(BRANCHES), "Fresh output and complete branches required")
+    check(not output.exists() and {"point","phoenix"} <= branches.keys() <= BRANCHES.keys(),
+          "Fresh output and recognized branches required")
     source_codec, raw = game(source, SOURCE, 41810)
     check(digest(raw) == SOURCE_GAME_SHA256, "Different TEN game member")
     target = target_protocol()
@@ -138,9 +147,13 @@ def generate(source, branches, output):
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("source", type=Path)
-    for name in BRANCHES:
+    for name in ("point", "phoenix"):
         cli.add_argument(name, type=Path)
     cli.add_argument("output", type=Path)
+    cli.add_argument("--talents", type=Path)
+    cli.add_argument("--clicks", type=Path)
+    cli.add_argument("--attempt", type=Path, help="Ninth Phoenix command with no observed subsequent summon")
+    cli.add_argument("--tyrande", type=Path, help="Additional clicks corroborated by the 98858 Tyrande control")
     args = cli.parse_args()
-    report = generate(args.source, {k:getattr(args,k) for k in BRANCHES}, args.output)
+    report = generate(args.source, {k:getattr(args,k) for k in BRANCHES if getattr(args,k) is not None}, args.output)
     print(json.dumps({k:report[k] for k in ("projected","missing","first_gap","wire_sha256","accounting_sha256")}))
