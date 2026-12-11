@@ -166,9 +166,9 @@ def selections(protocol, raw):
     check(offset == len(raw), "Incomplete input stream")
 
 
-def roster_trees(folders):
+def roster_trees(folders, build=CURRENT):
     from verify_fourth_column_98785 import read_path, verify_catalogs
-    verify_catalogs(folders)
+    verify_catalogs(folders, build)
     trees = {}
     default_units = set()
     for folder in folders:
@@ -188,11 +188,14 @@ def roster_trees(folders):
     return trees
 
 
-def control_case(args):
+def control_case(args, build=CURRENT):
     path, fingerprint, size, trees = args
     protocol = target_protocol()
-    raw, _, _, _ = read_case(path, fingerprint, size, CURRENT, protocol)
+    raw, _, _, _ = read_case(path, fingerprint, size, build, protocol)
     with closing(MPQArchive(path)) as arc:
+        if build == 98858:
+            header = protocol.decode_replay_header(arc.header["user_data_header"]["content"])
+            check(header["m_ngdpRootKey"]["m_data"].hex() == "38e51a5494abb1b49d61d36343cf9ec3", "Wrong target root")
         tracker = arc.read_file("replay.tracker.events")
     events = list(protocol.decode_replay_tracker_events(tracker))
     setup, heroes, levels = history(events)

@@ -34,11 +34,15 @@ def read_path(path):
     return Path(absolute).read_bytes()
 
 
-def verify_catalogs(roots):
+def verify_catalogs(roots, build=CURRENT):
+    root_key, catalog_set = {
+        CURRENT: (ROOT_KEY, CATALOG_SET),
+        98858: ("38e51a5494abb1b49d61d36343cf9ec3", "f91fb4ba1e2f748233a663e65e2af863b24ed83baaf1032bba3249172ecf967a"),
+    }[build]
     contents, cells, catalog = {}, {}, {}
     for folder in roots:
         receipt = json.loads((folder/"members.json").read_bytes())
-        check(receipt["version"] == "2.57.1.98785" and receipt["root_md5"] == ROOT_KEY, "Different stock root")
+        check(receipt["version"] == f"2.57.1.{build}" and receipt["root_md5"] == root_key, "Different stock root")
         for item in receipt["members"]:
             name = item["casc_path"]
             check(name not in contents and not Path(name).is_absolute() and ".." not in Path(name).parts,
@@ -63,11 +67,11 @@ def verify_catalogs(roots):
                     check(unit.get("value") == UNIT and parsed[7] == (2,4,TALENT), "Different Vikings tree")
                     catalog = dict(casc_path=name,sha256=sig,bytes=len(raw),unit=UNIT)
     abi = json.dumps(contents, sort_keys=True, separators=(",",":")).encode()
-    check(sha256(abi).hexdigest() == CATALOG_SET and len(contents) == 103 and len(cells) == 91,
+    check(sha256(abi).hexdigest() == catalog_set and len(contents) == 103 and len(cells) == 91,
           "Different catalog inventory")
     fourth = [dict(hero=k,selector=i,talent=name) for k,v in sorted(cells.items())
               for i,(tier,col,name) in enumerate(v) if (tier,col) == (2,4)]
-    return dict(catalog_set_sha256=CATALOG_SET,files=len(contents),declared_trees=len(cells),
+    return dict(catalog_set_sha256=catalog_set,files=len(contents),declared_trees=len(cells),
                 checked_cells=sum(map(len,cells.values())),unordered_or_duplicate_coordinates=0,
                 tier_two_column_four=fourth,control_catalog=catalog)
 
