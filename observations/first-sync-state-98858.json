@@ -1,0 +1,128 @@
+{
+  "native_reference": {
+    "build": 98348,
+    "exe_sha256": "efdf5a2f13dfe4f66a63f525f4d4ae3c953064232c60da74b4e6540aa534dca9",
+    "static_text_sha256": "3ef739d3cda2f8c592fcbeb3a2fdb690224458c13916f1abc8d525191a32df83",
+    "native_set": 1999,
+    "native_get": 2000,
+    "visibility_type": 1,
+    "logical_operand_when_enabled": 0,
+    "logical_operand_when_disabled": 4294967295,
+    "constructor_matches_enabled": true,
+    "codec_cases_checked": 16
+  },
+  "conditional_fast_model": {
+    "other_field_cases": 130,
+    "slot0_xor_enabled_vs_disabled": "0x1344b4aa",
+    "count72_serialized_vector_crc_xor": "0xcd6416e8",
+    "spatial_operand_to_slot0_rank": 32
+  },
+  "named_script_check": {
+    "named_current": 215,
+    "unchanged_path_key_size": 211,
+    "reread_changed_paths": [
+      "mods/heroesdata.stormmod/base.stormdata/triggerlibs/uilib.galaxy",
+      "mods/heromods/chogall.stormmod/base.stormdata/libhcho.galaxy",
+      "mods/heromods/xalatath.stormmod/base.stormdata/libhxal.galaxy",
+      "mods/heromods/xalatath.stormmod/base.stormdata/libhxal_h.galaxy"
+    ],
+    "positive_named_paths": [
+      "mods/core.stormmod/base.stormdata/triggerlibs/nativelib.galaxy",
+      "mods/core.stormmod/base.stormdata/triggerlibs/nativelib_h.galaxy",
+      "mods/heroes.stormmod/base.stormmaps/maps/heroes/singleplayermaps/startingexperience/tutorial01.stormmap/mapscript.galaxy",
+      "mods/heroes.stormmod/base.stormmaps/maps/heroes/singleplayermaps/startingexperience/tutorialmapmechanics.stormmap/mapscript.galaxy",
+      "mods/heroes.stormmod/base.stormmaps/maps/heroes/singleplayermaps/startingexperience/tutorialveteran.stormmap/mapscript.galaxy",
+      "mods/heroesdata.stormmod/base.stormdata/triggerlibs/startingexperiencelib.galaxy",
+      "mods/heroesdata.stormmod/base.stormdata/triggerlibs/startingexperiencelib_h.galaxy"
+    ],
+    "custom_root_sha256": "aba0c84432c32cb565e02011deb2265f1a380930859f51ec45d2fe3fbd4073ff",
+    "included_libraries": 22,
+    "direct_custom_root_calls": 0,
+    "visibility_references_in_closure": {
+      "nativelib.galaxy": 5,
+      "nativelib_h.galaxy": 1,
+      "startingexperiencelib_h.galaxy": 1,
+      "startingexperiencelib.galaxy": 2
+    }
+  },
+  "ten_source": {
+    "checksum_option_true": 0,
+    "checksum_option_false": 10,
+    "fog": 0,
+    "first_record_has_explicit_vector": false,
+    "first_u16": "0x8f06",
+    "map_handle": "73326d6100004555e0a58745837b3b5351015c933560dbffb178d747009d2d57b4153ef425cf7250"
+  },
+  "checked_ten_target_option_rows": 10,
+  "ten_projected_fog_values": [
+    0
+  ],
+  "current_controls": {
+    "4420b31e760c5f7b84be9a13b3482cff782443b79e7cb1312e68947071b18430": {
+      "checksum_option_true": 0,
+      "checksum_option_false": 10,
+      "fog": 0,
+      "first_record_has_explicit_vector": false,
+      "first_u16": "0x6a02",
+      "map_handle": "73326d6100004555f557190f8aaab160789272ce086b8b69d6a8037b152de150332603dae3dc098f"
+    },
+    "4dc5914f8f6ee3d8a2d12617aeac7430e01932442c29ce49731bf94eddce4afd": {
+      "checksum_option_true": 0,
+      "checksum_option_false": 10,
+      "fog": 0,
+      "first_record_has_explicit_vector": false,
+      "first_u16": "0x9084",
+      "map_handle": "73326d6100004555f557190f8aaab160789272ce086b8b69d6a8037b152de150332603dae3dc098f"
+    },
+    "a5a1ea962634a363637ca4188646f4f749a548221b20b337e68abdea536eba2c": {
+      "checksum_option_true": 0,
+      "checksum_option_false": 10,
+      "fog": 0,
+      "first_record_has_explicit_vector": false,
+      "first_u16": "0x732e",
+      "map_handle": "73326d6100004555f557190f8aaab160789272ce086b8b69d6a8037b152de150332603dae3dc098f"
+    },
+    "d8e531923e8e9c91773085c1dcda6ef404a81503a21ce1d41032d591b3ab942e": {
+      "checksum_option_true": 0,
+      "checksum_option_false": 10,
+      "fog": 0,
+      "first_record_has_explicit_vector": false,
+      "first_u16": "0x6117",
+      "map_handle": "73326d6100004555f557190f8aaab160789272ce086b8b69d6a8037b152de150332603dae3dc098f"
+    },
+    "e0e0a0294059514fbc56f59a1fc3355c5354c1569e151619bd65f50707dc013a": {
+      "checksum_option_true": 0,
+      "checksum_option_false": 10,
+      "fog": 0,
+      "first_record_has_explicit_vector": false,
+      "first_u16": "0x3706",
+      "map_handle": "73326d6100004555f557190f8aaab160789272ce086b8b69d6a8037b152de150332603dae3dc098f"
+    },
+    "efae33cc2b3e66afc3cff542c37613a80b6e6380a9a8ba5f19ca137c5a8e3892": {
+      "checksum_option_true": 0,
+      "checksum_option_false": 10,
+      "fog": 0,
+      "first_record_has_explicit_vector": false,
+      "first_u16": "0x2398",
+      "map_handle": "73326d6100004555fddf3267c510a29b4ad55ada48096860054969095cf025a54f91b15fc310714e"
+    }
+  },
+  "by_current_map": {
+    "73326d6100004555f557190f8aaab160789272ce086b8b69d6a8037b152de150332603dae3dc098f": {
+      "recordings": 5,
+      "distinct_first_u16": 5,
+      "fog_values": [
+        0
+      ]
+    },
+    "73326d6100004555fddf3267c510a29b4ad55ada48096860054969095cf025a54f91b15fc310714e": {
+      "recordings": 1,
+      "distinct_first_u16": 1,
+      "fog_values": [
+        0
+      ]
+    }
+  },
+  "current_ten_sampled_visibility_operand": null,
+  "verified_target_sync_records": 0
+}
