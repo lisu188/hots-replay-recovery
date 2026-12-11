@@ -1,0 +1,111 @@
+{
+  "build": 98858,
+  "root": "38e51a5494abb1b49d61d36343cf9ec3",
+  "adapted_map_sha256": "3e76baaf8905017fc36a782a80fde8db620552d585ab0e2a0596cb9dd6ad489e",
+  "source": {
+    "sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+    "build": 41810,
+    "physical_live_users": 2,
+    "flags": {
+      "KaelthasFlamestrike": {
+        "256": 15,
+        "2097408": 18
+      },
+      "KaelthasGravityLapse": {
+        "256": 22,
+        "2097408": 22
+      }
+    },
+    "before_heroic": {
+      "KaelthasGravityLapse": 14,
+      "KaelthasFlamestrike": 6
+    },
+    "excluded_selection": {},
+    "same_owner_caster_delayed_multi_deaths": {
+      "KaelthasFlamestrike": 3,
+      "KaelthasGravityLapse": 0
+    }
+  },
+  "controls": [
+    {
+      "sha256": "61eb4dbe95e4593a77f722e479c6bc015f6d0ec625b2329c088e1f559e4e996a",
+      "build": 98858,
+      "physical_live_users": 1,
+      "flags": {
+        "KaelthasFlamestrike": {
+          "256": 157
+        },
+        "KaelthasGravityLapse": {
+          "256": 58
+        }
+      },
+      "before_heroic": {
+        "KaelthasFlamestrike": 45,
+        "KaelthasGravityLapse": 13
+      },
+      "excluded_selection": {
+        "KaelthasFlamestrike": 1
+      },
+      "same_owner_caster_delayed_multi_deaths": {
+        "KaelthasFlamestrike": 12,
+        "KaelthasGravityLapse": 0
+      }
+    },
+    {
+      "sha256": "dfd8454ed84aca3bd176097e0b84a003babf4676d59428762aee87cb2c920d1f",
+      "build": 98858,
+      "physical_live_users": 1,
+      "flags": {
+        "KaelthasFlamestrike": {
+          "1048832": 66
+        },
+        "KaelthasGravityLapse": {
+          "1048832": 11
+        }
+      },
+      "before_heroic": {
+        "KaelthasFlamestrike": 27,
+        "KaelthasGravityLapse": 4
+      },
+      "excluded_selection": {},
+      "same_owner_caster_delayed_multi_deaths": {
+        "KaelthasFlamestrike": 7,
+        "KaelthasGravityLapse": 0
+      }
+    },
+    {
+      "sha256": "efae33cc2b3e66afc3cff542c37613a80b6e6380a9a8ba5f19ca137c5a8e3892",
+      "build": 98858,
+      "physical_live_users": 1,
+      "flags": {
+        "KaelthasFlamestrike": {
+          "1048832": 60
+        },
+        "KaelthasGravityLapse": {
+          "1048832": 31
+        }
+      },
+      "before_heroic": {
+        "KaelthasGravityLapse": 6,
+        "KaelthasFlamestrike": 21
+      },
+      "excluded_selection": {},
+      "same_owner_caster_delayed_multi_deaths": {
+        "KaelthasFlamestrike": 9,
+        "KaelthasGravityLapse": 0
+      }
+    }
+  ],
+  "rows": 77,
+  "by_ability": {
+    "KaelthasGravityLapse": 44,
+    "KaelthasFlamestrike": 33
+  },
+  "overlap_rows": 0,
+  "baseline_rows": 21746,
+  "game_bytes": 1821,
+  "game_sha256": "dcc692b56f6036eb9159681f4a2ce2972a904d4e0112cac6583aba27a47c6575",
+  "ledger_sha256": "d7347db1f3a1d2fba2b7f4159ee52c2465020b167b79dc36ee9954d2deb46f15",
+  "sync_records_derived": 0,
+  "individual_outcomes_translated": false
+}
