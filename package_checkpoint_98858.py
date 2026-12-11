@@ -18,7 +18,8 @@ def digest(raw):
 
 def seal(projection, original, message_dir, message_receipt, tracker, tracker_receipt, wells,
          setup, opening, output, talent_awards=None, talent_receipt=None, lobby_projection=None,
-         dialog_projection=None, loadout_projection=None, match_objectives=None, match_scores=None):
+         dialog_projection=None, loadout_projection=None, match_objectives=None, match_scores=None,
+         match_end_score=None):
     if output.exists():
         raise ValueError("Choose a fresh backup name")
     paths = {}
@@ -131,6 +132,12 @@ def seal(projection, original, message_dir, message_receipt, tracker, tracker_re
         if (score["build"],score["root"],score["original"],score["map"]) != (
                 receipt["build"],receipt["root"],receipt["source_sha256"],receipt["map_sha256"]):
             raise ValueError("Score values belong to a different match or target")
+    if match_end_score is not None:
+        dispatch = json.loads(add("tracker/terminal-score-dispatch.json", match_end_score,
+                                  "071506664509ed4907b682964fd3aecdbecb3d00dbce7805046001bf42afc719"))
+        if (dispatch["original"], dispatch["root"], dispatch["build"]) != (
+                receipt["source_sha256"], receipt["root"], receipt["build"]):
+            raise ValueError("Terminal score timing belongs to a different match or target")
     if "talents" in receipt["branches"]:
         if talent_awards is None or talent_receipt is None:
             raise ValueError("Provide the award stream and receipt for the selected talents")
@@ -174,6 +181,11 @@ def seal(projection, original, message_dir, message_receipt, tracker, tracker_re
     if match_scores is not None:
         manifest["score_values"] = dict(conditional_cells=score["source"]["conditional_fields"],
                                         complete_score_frames=score["complete_score_frames"])
+    if match_end_score is not None:
+        manifest["terminal_score_dispatch"] = dict(
+            conditional_loop=dispatch["conditional_terminal_dispatch_loop"],
+            qualified_sample_time=dispatch["qualified_target_sample_time"],
+            complete_frames=dispatch["complete_target_score_frames"])
     paths["manifest.json"] = (json.dumps(manifest, indent=2)+"\n").encode()
     with TemporaryDirectory(dir=output.parent) as tmp:
         archive = Path(tmp)/"checkpoint.zip"
@@ -205,4 +217,5 @@ if __name__ == "__main__":
     cli.add_argument("--loadout-projection", type=Path, help="Qualified starting equipment and updated setup template")
     cli.add_argument("--match-objectives", type=Path, help="Sparse statistics on the original match timeline")
     cli.add_argument("--match-scores", type=Path, help="Partial end-of-match score values")
+    cli.add_argument("--match-end-score", type=Path, help="Terminal score timing conditional on the original core death")
     print(json.dumps(seal(**vars(cli.parse_args()))))
