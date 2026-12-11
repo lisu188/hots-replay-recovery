@@ -1,0 +1,47 @@
+{
+  "build": 98858,
+  "source": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "control_sha256": [
+    "0a6580361c326ab91001e221d2ca1ce94ef36ed5d9136bcf8ec261c73bf183e2",
+    "111471de14fec653217a19f7e985324ff4948f4cfc249b440fd81bbcafb9f99f",
+    "23094c5a9e42b543758cef251aa732b3d718852c8c3270af1502bd891f162447",
+    "7419ed4915d7e5212383239721923fa31be2bd9f9f5f2d8904642ed4a66017c5",
+    "98186e9a3511794a9b9ee2f1e85451ab160b7be1f5389a7672bdfdd4ded5c1b5",
+    "a89abbacc66e7e3af95b221e0c728c8270a22b2ed93cba7e1675ae86c5a4f621",
+    "ba284ffc26a961d55723e67302a040b04c8d776bc81de4639538a58e64edfb36",
+    "cf8c4408bdbb199efc8d9e9a7c2275d102af6c1bc5e5f938a7e2e5a689e923e0",
+    "dab7290da3e39a7e74b8ff5a356ddcaba81b7f77863911afb440a9b909a9489e",
+    "dc3d6545812d8566745026d8e4fa8474d20d77b2c6735afdcd2fa1a7d92fffb4"
+  ],
+  "rule_counts": {
+    "0x80108/closed_previous_issue/continuation": {
+      "match": 2808
+    },
+    "0x80108/closed_previous_issue/first": {
+      "match": 2955
+    },
+    "0x80108/following_issue/continuation": {
+      "match": 3677
+    },
+    "0x80108/following_issue/final_close": {
+      "match": 2630
+    },
+    "0x80108/following_issue/first": {
+      "match": 3785
+    }
+  },
+  "admitted": [
+    "0x80108/closed_previous_issue/continuation",
+    "0x80108/closed_previous_issue/first",
+    "0x80108/following_issue/continuation",
+    "0x80108/following_issue/final_close",
+    "0x80108/following_issue/first"
+  ],
+  "unique_physical_rows": {
+    "match": 10232
+  },
+  "candidate_inputs": 53,
+  "projected": 53,
+  "wire_sha256": "f142027c243335c65cdc0a1b9944087ee5d7b9f2563144cd56dcf208d87dbd68",
+  "ledger_sha256": "92b98d6d8018316c280f7cb4cfd1e88f08a3577849b81d08bbd4f601543cc19e"
+}

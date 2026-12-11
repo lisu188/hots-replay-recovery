@@ -1,0 +1,2495 @@
+{
+  "build": 98858,
+  "root": "38e51a5494abb1b49d61d36343cf9ec3",
+  "source": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "original_candidates": 90,
+  "overlap": 37,
+  "withheld": {},
+  "new": 53,
+  "new_by_kind": {
+    "103": 11,
+    "104": 42
+  },
+  "rules": {
+    "0x80108/closed_previous_issue/continuation": {
+      "source": {
+        "absent": 2
+      },
+      "previous": {
+        "matches": 4107,
+        "differences": 0,
+        "absent": 0,
+        "witnesses": 14
+      },
+      "current_dragon": {
+        "matches": 1155,
+        "differences": 0,
+        "absent": 0,
+        "witnesses": 5
+      },
+      "current_heldout": {
+        "matches": 446,
+        "differences": 0,
+        "absent": 0,
+        "witnesses": 2
+      },
+      "accepted": true
+    },
+    "0x80108/closed_previous_issue/first": {
+      "source": {
+        "absent": 8
+      },
+      "previous": {
+        "matches": 5813,
+        "differences": 0,
+        "absent": 0,
+        "witnesses": 14
+      },
+      "current_dragon": {
+        "matches": 1557,
+        "differences": 0,
+        "absent": 0,
+        "witnesses": 5
+      },
+      "current_heldout": {
+        "matches": 902,
+        "differences": 0,
+        "absent": 0,
+        "witnesses": 2
+      },
+      "accepted": true
+    },
+    "0x80108/following_issue/continuation": {
+      "source": {
+        "absent": 45
+      },
+      "previous": {
+        "matches": 5328,
+        "differences": 0,
+        "absent": 0,
+        "witnesses": 14
+      },
+      "current_dragon": {
+        "matches": 1360,
+        "differences": 0,
+        "absent": 0,
+        "witnesses": 5
+      },
+      "current_heldout": {
+        "matches": 549,
+        "differences": 0,
+        "absent": 0,
+        "witnesses": 2
+      },
+      "accepted": true
+    },
+    "0x80108/following_issue/final_close": {
+      "source": {
+        "absent": 11
+      },
+      "previous": {
+        "matches": 5533,
+        "differences": 0,
+        "absent": 0,
+        "witnesses": 14
+      },
+      "current_dragon": {
+        "matches": 1420,
+        "differences": 0,
+        "absent": 0,
+        "witnesses": 5
+      },
+      "current_heldout": {
+        "matches": 771,
+        "differences": 0,
+        "absent": 0,
+        "witnesses": 2
+      },
+      "accepted": true
+    },
+    "0x80108/following_issue/first": {
+      "source": {
+        "absent": 24
+      },
+      "previous": {
+        "matches": 7334,
+        "differences": 0,
+        "absent": 0,
+        "witnesses": 14
+      },
+      "current_dragon": {
+        "matches": 1959,
+        "differences": 0,
+        "absent": 0,
+        "witnesses": 5
+      },
+      "current_heldout": {
+        "matches": 1068,
+        "differences": 0,
+        "absent": 0,
+        "witnesses": 2
+      },
+      "accepted": true
+    }
+  },
+  "refs": [
+    {
+      "build": 98785,
+      "sha256": "15a6c8289223469540e2dc87ad7bffdb63fff4ab3c7e775f88fea6b7e20d745c",
+      "scores": {
+        "0x80108/following_issue/first": {
+          "match": 193
+        },
+        "0x80108/closed_previous_issue/first": {
+          "match": 137
+        },
+        "0x80108/both/first": {
+          "match": 131
+        },
+        "0x80108/following_issue/final_close": {
+          "match": 133
+        },
+        "0x80108/closed_previous_issue/final_close": {
+          "match": 94
+        },
+        "0x80108/both/final_close": {
+          "match": 90
+        },
+        "0x80108/following_issue/continuation": {
+          "match": 162
+        },
+        "0x80108/closed_previous_issue/continuation": {
+          "match": 105
+        },
+        "0x80108/both/continuation": {
+          "match": 93
+        }
+      },
+      "combinations": [
+        {
+          "labels": [
+            "0x80108/both/continuation",
+            "0x80108/closed_previous_issue/continuation",
+            "0x80108/following_issue/continuation"
+          ],
+          "counts": {
+            "match": 93
+          }
+        },
+        {
+          "labels": [
+            "0x80108/both/final_close",
+            "0x80108/closed_previous_issue/final_close",
+            "0x80108/following_issue/final_close"
+          ],
+          "counts": {
+            "match": 90
+          }
+        },
+        {
+          "labels": [
+            "0x80108/both/first",
+            "0x80108/closed_previous_issue/first",
+            "0x80108/following_issue/first"
+          ],
+          "counts": {
+            "match": 131
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/continuation"
+          ],
+          "counts": {
+            "match": 12
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/final_close"
+          ],
+          "counts": {
+            "match": 4
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/first"
+          ],
+          "counts": {
+            "match": 6
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/continuation"
+          ],
+          "counts": {
+            "match": 69
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/final_close"
+          ],
+          "counts": {
+            "match": 43
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/first"
+          ],
+          "counts": {
+            "match": 62
+          }
+        }
+      ]
+    },
+    {
+      "build": 98785,
+      "sha256": "1cd9a1f8fc4d0186d7a82329c55e7d45670868fde78c01d6ea6b4b399f47693c",
+      "scores": {
+        "0x80108/following_issue/first": {
+          "match": 438
+        },
+        "0x80108/closed_previous_issue/first": {
+          "match": 362
+        },
+        "0x80108/both/first": {
+          "match": 359
+        },
+        "0x80108/following_issue/continuation": {
+          "match": 276
+        },
+        "0x80108/closed_previous_issue/continuation": {
+          "match": 237
+        },
+        "0x80108/both/continuation": {
+          "match": 230
+        },
+        "0x80108/following_issue/final_close": {
+          "match": 344
+        },
+        "0x80108/closed_previous_issue/final_close": {
+          "match": 283
+        },
+        "0x80108/both/final_close": {
+          "match": 282
+        }
+      },
+      "combinations": [
+        {
+          "labels": [
+            "0x80108/both/continuation",
+            "0x80108/closed_previous_issue/continuation",
+            "0x80108/following_issue/continuation"
+          ],
+          "counts": {
+            "match": 230
+          }
+        },
+        {
+          "labels": [
+            "0x80108/both/final_close",
+            "0x80108/closed_previous_issue/final_close",
+            "0x80108/following_issue/final_close"
+          ],
+          "counts": {
+            "match": 282
+          }
+        },
+        {
+          "labels": [
+            "0x80108/both/first",
+            "0x80108/closed_previous_issue/first",
+            "0x80108/following_issue/first"
+          ],
+          "counts": {
+            "match": 359
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/continuation"
+          ],
+          "counts": {
+            "match": 7
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/final_close"
+          ],
+          "counts": {
+            "match": 1
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/first"
+          ],
+          "counts": {
+            "match": 3
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/continuation"
+          ],
+          "counts": {
+            "match": 46
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/final_close"
+          ],
+          "counts": {
+            "match": 62
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/first"
+          ],
+          "counts": {
+            "match": 79
+          }
+        }
+      ]
+    },
+    {
+      "build": 98785,
+      "sha256": "23a579ac18ca28ef7db51ea7eaa54da0aec0259391bed59de99d90134025b5cb",
+      "scores": {
+        "0x80108/following_issue/first": {
+          "match": 759
+        },
+        "0x80108/following_issue/continuation": {
+          "match": 624
+        },
+        "0x80108/closed_previous_issue/first": {
+          "match": 583
+        },
+        "0x80108/both/first": {
+          "match": 578
+        },
+        "0x80108/closed_previous_issue/continuation": {
+          "match": 484
+        },
+        "0x80108/both/continuation": {
+          "match": 473
+        },
+        "0x80108/following_issue/final_close": {
+          "match": 546
+        },
+        "0x80108/closed_previous_issue/final_close": {
+          "match": 439
+        },
+        "0x80108/both/final_close": {
+          "match": 437
+        }
+      },
+      "combinations": [
+        {
+          "labels": [
+            "0x80108/both/continuation",
+            "0x80108/closed_previous_issue/continuation",
+            "0x80108/following_issue/continuation"
+          ],
+          "counts": {
+            "match": 473
+          }
+        },
+        {
+          "labels": [
+            "0x80108/both/final_close",
+            "0x80108/closed_previous_issue/final_close",
+            "0x80108/following_issue/final_close"
+          ],
+          "counts": {
+            "match": 437
+          }
+        },
+        {
+          "labels": [
+            "0x80108/both/first",
+            "0x80108/closed_previous_issue/first",
+            "0x80108/following_issue/first"
+          ],
+          "counts": {
+            "match": 578
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/continuation"
+          ],
+          "counts": {
+            "match": 11
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/final_close"
+          ],
+          "counts": {
+            "match": 2
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/first"
+          ],
+          "counts": {
+            "match": 5
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/continuation"
+          ],
+          "counts": {
+            "match": 151
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/final_close"
+          ],
+          "counts": {
+            "match": 109
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/first"
+          ],
+          "counts": {
+            "match": 181
+          }
+        }
+      ]
+    },
+    {
+      "build": 98785,
+      "sha256": "373c6f94fcb443fb856104480db6cbb0c4805e122ea046f238ff289681f3204e",
+      "scores": {
+        "0x80108/following_issue/first": {
+          "match": 348
+        },
+        "0x80108/following_issue/final_close": {
+          "match": 267
+        },
+        "0x80108/closed_previous_issue/first": {
+          "match": 279
+        },
+        "0x80108/both/first": {
+          "match": 275
+        },
+        "0x80108/closed_previous_issue/final_close": {
+          "match": 221
+        },
+        "0x80108/both/final_close": {
+          "match": 217
+        },
+        "0x80108/following_issue/continuation": {
+          "match": 283
+        },
+        "0x80108/closed_previous_issue/continuation": {
+          "match": 200
+        },
+        "0x80108/both/continuation": {
+          "match": 198
+        }
+      },
+      "combinations": [
+        {
+          "labels": [
+            "0x80108/both/continuation",
+            "0x80108/closed_previous_issue/continuation",
+            "0x80108/following_issue/continuation"
+          ],
+          "counts": {
+            "match": 198
+          }
+        },
+        {
+          "labels": [
+            "0x80108/both/final_close",
+            "0x80108/closed_previous_issue/final_close",
+            "0x80108/following_issue/final_close"
+          ],
+          "counts": {
+            "match": 217
+          }
+        },
+        {
+          "labels": [
+            "0x80108/both/first",
+            "0x80108/closed_previous_issue/first",
+            "0x80108/following_issue/first"
+          ],
+          "counts": {
+            "match": 275
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/continuation"
+          ],
+          "counts": {
+            "match": 2
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/final_close"
+          ],
+          "counts": {
+            "match": 4
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/first"
+          ],
+          "counts": {
+            "match": 4
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/continuation"
+          ],
+          "counts": {
+            "match": 85
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/final_close"
+          ],
+          "counts": {
+            "match": 50
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/first"
+          ],
+          "counts": {
+            "match": 73
+          }
+        }
+      ]
+    },
+    {
+      "build": 98785,
+      "sha256": "43fcbbf825cfa696a3247895f0076dd86dfd0d0c5d0bdccea9966b043a0a4093",
+      "scores": {
+        "0x80108/following_issue/first": {
+          "match": 948
+        },
+        "0x80108/closed_previous_issue/first": {
+          "match": 776
+        },
+        "0x80108/both/first": {
+          "match": 768
+        },
+        "0x80108/following_issue/final_close": {
+          "match": 728
+        },
+        "0x80108/closed_previous_issue/final_close": {
+          "match": 592
+        },
+        "0x80108/both/final_close": {
+          "match": 586
+        },
+        "0x80108/following_issue/continuation": {
+          "match": 454
+        },
+        "0x80108/closed_previous_issue/continuation": {
+          "match": 382
+        },
+        "0x80108/both/continuation": {
+          "match": 379
+        }
+      },
+      "combinations": [
+        {
+          "labels": [
+            "0x80108/both/continuation",
+            "0x80108/closed_previous_issue/continuation",
+            "0x80108/following_issue/continuation"
+          ],
+          "counts": {
+            "match": 379
+          }
+        },
+        {
+          "labels": [
+            "0x80108/both/final_close",
+            "0x80108/closed_previous_issue/final_close",
+            "0x80108/following_issue/final_close"
+          ],
+          "counts": {
+            "match": 586
+          }
+        },
+        {
+          "labels": [
+            "0x80108/both/first",
+            "0x80108/closed_previous_issue/first",
+            "0x80108/following_issue/first"
+          ],
+          "counts": {
+            "match": 768
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/continuation"
+          ],
+          "counts": {
+            "match": 3
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/final_close"
+          ],
+          "counts": {
+            "match": 6
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/first"
+          ],
+          "counts": {
+            "match": 8
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/continuation"
+          ],
+          "counts": {
+            "match": 75
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/final_close"
+          ],
+          "counts": {
+            "match": 142
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/first"
+          ],
+          "counts": {
+            "match": 180
+          }
+        }
+      ]
+    },
+    {
+      "build": 98858,
+      "sha256": "4420b31e760c5f7b84be9a13b3482cff782443b79e7cb1312e68947071b18430",
+      "scores": {
+        "0x80108/following_issue/first": {
+          "match": 848
+        },
+        "0x80108/closed_previous_issue/first": {
+          "match": 720
+        },
+        "0x80108/both/first": {
+          "match": 713
+        },
+        "0x80108/following_issue/final_close": {
+          "match": 696
+        },
+        "0x80108/closed_previous_issue/final_close": {
+          "match": 587
+        },
+        "0x80108/both/final_close": {
+          "match": 583
+        },
+        "0x80108/following_issue/continuation": {
+          "match": 367
+        },
+        "0x80108/closed_previous_issue/continuation": {
+          "match": 296
+        },
+        "0x80108/both/continuation": {
+          "match": 287
+        }
+      },
+      "combinations": [
+        {
+          "labels": [
+            "0x80108/both/continuation",
+            "0x80108/closed_previous_issue/continuation",
+            "0x80108/following_issue/continuation"
+          ],
+          "counts": {
+            "match": 287
+          }
+        },
+        {
+          "labels": [
+            "0x80108/both/final_close",
+            "0x80108/closed_previous_issue/final_close",
+            "0x80108/following_issue/final_close"
+          ],
+          "counts": {
+            "match": 583
+          }
+        },
+        {
+          "labels": [
+            "0x80108/both/first",
+            "0x80108/closed_previous_issue/first",
+            "0x80108/following_issue/first"
+          ],
+          "counts": {
+            "match": 713
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/continuation"
+          ],
+          "counts": {
+            "match": 9
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/final_close"
+          ],
+          "counts": {
+            "match": 4
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/first"
+          ],
+          "counts": {
+            "match": 7
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/continuation"
+          ],
+          "counts": {
+            "match": 80
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/final_close"
+          ],
+          "counts": {
+            "match": 113
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/first"
+          ],
+          "counts": {
+            "match": 135
+          }
+        }
+      ]
+    },
+    {
+      "build": 98785,
+      "sha256": "4b7533cf38861a0990586a1dfcbf03d87a5473cd4d05d7eb956021e0000e4f7d",
+      "scores": {
+        "0x80108/following_issue/first": {
+          "match": 325
+        },
+        "0x80108/closed_previous_issue/first": {
+          "match": 269
+        },
+        "0x80108/both/first": {
+          "match": 269
+        },
+        "0x80108/following_issue/final_close": {
+          "match": 256
+        },
+        "0x80108/following_issue/continuation": {
+          "match": 198
+        },
+        "0x80108/closed_previous_issue/continuation": {
+          "match": 169
+        },
+        "0x80108/both/continuation": {
+          "match": 169
+        },
+        "0x80108/closed_previous_issue/final_close": {
+          "match": 213
+        },
+        "0x80108/both/final_close": {
+          "match": 213
+        }
+      },
+      "combinations": [
+        {
+          "labels": [
+            "0x80108/both/continuation",
+            "0x80108/closed_previous_issue/continuation",
+            "0x80108/following_issue/continuation"
+          ],
+          "counts": {
+            "match": 169
+          }
+        },
+        {
+          "labels": [
+            "0x80108/both/final_close",
+            "0x80108/closed_previous_issue/final_close",
+            "0x80108/following_issue/final_close"
+          ],
+          "counts": {
+            "match": 213
+          }
+        },
+        {
+          "labels": [
+            "0x80108/both/first",
+            "0x80108/closed_previous_issue/first",
+            "0x80108/following_issue/first"
+          ],
+          "counts": {
+            "match": 269
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/continuation"
+          ],
+          "counts": {
+            "match": 29
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/final_close"
+          ],
+          "counts": {
+            "match": 43
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/first"
+          ],
+          "counts": {
+            "match": 56
+          }
+        }
+      ]
+    },
+    {
+      "build": 98858,
+      "sha256": "4dc5914f8f6ee3d8a2d12617aeac7430e01932442c29ce49731bf94eddce4afd",
+      "scores": {
+        "0x80108/closed_previous_issue/first": {
+          "match": 157
+        },
+        "0x80108/closed_previous_issue/continuation": {
+          "match": 283
+        },
+        "0x80108/following_issue/first": {
+          "match": 205
+        },
+        "0x80108/both/first": {
+          "match": 149
+        },
+        "0x80108/following_issue/continuation": {
+          "match": 280
+        },
+        "0x80108/both/continuation": {
+          "match": 242
+        },
+        "0x80108/following_issue/final_close": {
+          "match": 131
+        },
+        "0x80108/closed_previous_issue/final_close": {
+          "match": 97
+        },
+        "0x80108/both/final_close": {
+          "match": 92
+        }
+      },
+      "combinations": [
+        {
+          "labels": [
+            "0x80108/both/continuation",
+            "0x80108/closed_previous_issue/continuation",
+            "0x80108/following_issue/continuation"
+          ],
+          "counts": {
+            "match": 242
+          }
+        },
+        {
+          "labels": [
+            "0x80108/both/final_close",
+            "0x80108/closed_previous_issue/final_close",
+            "0x80108/following_issue/final_close"
+          ],
+          "counts": {
+            "match": 92
+          }
+        },
+        {
+          "labels": [
+            "0x80108/both/first",
+            "0x80108/closed_previous_issue/first",
+            "0x80108/following_issue/first"
+          ],
+          "counts": {
+            "match": 149
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/continuation"
+          ],
+          "counts": {
+            "match": 41
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/final_close"
+          ],
+          "counts": {
+            "match": 5
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/first"
+          ],
+          "counts": {
+            "match": 8
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/continuation"
+          ],
+          "counts": {
+            "match": 38
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/final_close"
+          ],
+          "counts": {
+            "match": 39
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/first"
+          ],
+          "counts": {
+            "match": 56
+          }
+        }
+      ]
+    },
+    {
+      "build": 98785,
+      "sha256": "52ce5ee255383b6d7c36919d2bc0cded5a6b0a785b8149aa4bcee7c3b03ee734",
+      "scores": {
+        "0x80108/following_issue/first": {
+          "match": 230
+        },
+        "0x80108/closed_previous_issue/first": {
+          "match": 170
+        },
+        "0x80108/both/first": {
+          "match": 169
+        },
+        "0x80108/following_issue/final_close": {
+          "match": 185
+        },
+        "0x80108/closed_previous_issue/final_close": {
+          "match": 133
+        },
+        "0x80108/both/final_close": {
+          "match": 132
+        },
+        "0x80108/following_issue/continuation": {
+          "match": 120
+        },
+        "0x80108/closed_previous_issue/continuation": {
+          "match": 89
+        },
+        "0x80108/both/continuation": {
+          "match": 88
+        }
+      },
+      "combinations": [
+        {
+          "labels": [
+            "0x80108/both/continuation",
+            "0x80108/closed_previous_issue/continuation",
+            "0x80108/following_issue/continuation"
+          ],
+          "counts": {
+            "match": 88
+          }
+        },
+        {
+          "labels": [
+            "0x80108/both/final_close",
+            "0x80108/closed_previous_issue/final_close",
+            "0x80108/following_issue/final_close"
+          ],
+          "counts": {
+            "match": 132
+          }
+        },
+        {
+          "labels": [
+            "0x80108/both/first",
+            "0x80108/closed_previous_issue/first",
+            "0x80108/following_issue/first"
+          ],
+          "counts": {
+            "match": 169
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/continuation"
+          ],
+          "counts": {
+            "match": 1
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/final_close"
+          ],
+          "counts": {
+            "match": 1
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/first"
+          ],
+          "counts": {
+            "match": 1
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/continuation"
+          ],
+          "counts": {
+            "match": 32
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/final_close"
+          ],
+          "counts": {
+            "match": 53
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/first"
+          ],
+          "counts": {
+            "match": 61
+          }
+        }
+      ]
+    },
+    {
+      "build": 98785,
+      "sha256": "5cb124138d8570dc016bb7d40bd8b9b7735b3e9e1e1526b1c37969fba3491436",
+      "scores": {
+        "0x80108/following_issue/first": {
+          "match": 242
+        },
+        "0x80108/closed_previous_issue/first": {
+          "match": 189
+        },
+        "0x80108/both/first": {
+          "match": 187
+        },
+        "0x80108/following_issue/final_close": {
+          "match": 200
+        },
+        "0x80108/closed_previous_issue/final_close": {
+          "match": 156
+        },
+        "0x80108/both/final_close": {
+          "match": 154
+        },
+        "0x80108/following_issue/continuation": {
+          "match": 207
+        },
+        "0x80108/closed_previous_issue/continuation": {
+          "match": 124
+        },
+        "0x80108/both/continuation": {
+          "match": 123
+        }
+      },
+      "combinations": [
+        {
+          "labels": [
+            "0x80108/both/continuation",
+            "0x80108/closed_previous_issue/continuation",
+            "0x80108/following_issue/continuation"
+          ],
+          "counts": {
+            "match": 123
+          }
+        },
+        {
+          "labels": [
+            "0x80108/both/final_close",
+            "0x80108/closed_previous_issue/final_close",
+            "0x80108/following_issue/final_close"
+          ],
+          "counts": {
+            "match": 154
+          }
+        },
+        {
+          "labels": [
+            "0x80108/both/first",
+            "0x80108/closed_previous_issue/first",
+            "0x80108/following_issue/first"
+          ],
+          "counts": {
+            "match": 187
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/continuation"
+          ],
+          "counts": {
+            "match": 1
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/final_close"
+          ],
+          "counts": {
+            "match": 2
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/first"
+          ],
+          "counts": {
+            "match": 2
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/continuation"
+          ],
+          "counts": {
+            "match": 84
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/final_close"
+          ],
+          "counts": {
+            "match": 46
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/first"
+          ],
+          "counts": {
+            "match": 55
+          }
+        }
+      ]
+    },
+    {
+      "build": 98785,
+      "sha256": "6d807d51907a6b629a5d0d95048aaaf7ae591d206bb64556dbaf7fdc71819288",
+      "scores": {
+        "0x80108/following_issue/first": {
+          "match": 222
+        },
+        "0x80108/closed_previous_issue/first": {
+          "match": 165
+        },
+        "0x80108/both/first": {
+          "match": 158
+        },
+        "0x80108/following_issue/final_close": {
+          "match": 135
+        },
+        "0x80108/closed_previous_issue/final_close": {
+          "match": 104
+        },
+        "0x80108/both/final_close": {
+          "match": 100
+        },
+        "0x80108/following_issue/continuation": {
+          "match": 326
+        },
+        "0x80108/closed_previous_issue/continuation": {
+          "match": 203
+        },
+        "0x80108/both/continuation": {
+          "match": 160
+        }
+      },
+      "combinations": [
+        {
+          "labels": [
+            "0x80108/both/continuation",
+            "0x80108/closed_previous_issue/continuation",
+            "0x80108/following_issue/continuation"
+          ],
+          "counts": {
+            "match": 160
+          }
+        },
+        {
+          "labels": [
+            "0x80108/both/final_close",
+            "0x80108/closed_previous_issue/final_close",
+            "0x80108/following_issue/final_close"
+          ],
+          "counts": {
+            "match": 100
+          }
+        },
+        {
+          "labels": [
+            "0x80108/both/first",
+            "0x80108/closed_previous_issue/first",
+            "0x80108/following_issue/first"
+          ],
+          "counts": {
+            "match": 158
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/continuation"
+          ],
+          "counts": {
+            "match": 43
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/final_close"
+          ],
+          "counts": {
+            "match": 4
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/first"
+          ],
+          "counts": {
+            "match": 7
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/continuation"
+          ],
+          "counts": {
+            "match": 166
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/final_close"
+          ],
+          "counts": {
+            "match": 35
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/first"
+          ],
+          "counts": {
+            "match": 64
+          }
+        }
+      ]
+    },
+    {
+      "build": 98785,
+      "sha256": "7e4a58a27a7b365f369a841cd3609761483c4b9294319cfabb86dd566906f736",
+      "scores": {
+        "0x80108/following_issue/first": {
+          "match": 918
+        },
+        "0x80108/closed_previous_issue/first": {
+          "match": 698
+        },
+        "0x80108/both/first": {
+          "match": 678
+        },
+        "0x80108/following_issue/final_close": {
+          "match": 706
+        },
+        "0x80108/closed_previous_issue/final_close": {
+          "match": 542
+        },
+        "0x80108/both/final_close": {
+          "match": 529
+        },
+        "0x80108/following_issue/continuation": {
+          "match": 533
+        },
+        "0x80108/closed_previous_issue/continuation": {
+          "match": 454
+        },
+        "0x80108/both/continuation": {
+          "match": 423
+        }
+      },
+      "combinations": [
+        {
+          "labels": [
+            "0x80108/both/continuation",
+            "0x80108/closed_previous_issue/continuation",
+            "0x80108/following_issue/continuation"
+          ],
+          "counts": {
+            "match": 423
+          }
+        },
+        {
+          "labels": [
+            "0x80108/both/final_close",
+            "0x80108/closed_previous_issue/final_close",
+            "0x80108/following_issue/final_close"
+          ],
+          "counts": {
+            "match": 529
+          }
+        },
+        {
+          "labels": [
+            "0x80108/both/first",
+            "0x80108/closed_previous_issue/first",
+            "0x80108/following_issue/first"
+          ],
+          "counts": {
+            "match": 678
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/continuation"
+          ],
+          "counts": {
+            "match": 31
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/final_close"
+          ],
+          "counts": {
+            "match": 13
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/first"
+          ],
+          "counts": {
+            "match": 20
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/continuation"
+          ],
+          "counts": {
+            "match": 110
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/final_close"
+          ],
+          "counts": {
+            "match": 177
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/first"
+          ],
+          "counts": {
+            "match": 240
+          }
+        }
+      ]
+    },
+    {
+      "build": 98785,
+      "sha256": "9c4428f2fee3e1195a40001a52c77efde024220353e977b14c9064d5cff5c1aa",
+      "scores": {
+        "0x80108/following_issue/first": {
+          "match": 841
+        },
+        "0x80108/closed_previous_issue/first": {
+          "match": 658
+        },
+        "0x80108/both/first": {
+          "match": 644
+        },
+        "0x80108/following_issue/final_close": {
+          "match": 654
+        },
+        "0x80108/closed_previous_issue/final_close": {
+          "match": 523
+        },
+        "0x80108/both/final_close": {
+          "match": 513
+        },
+        "0x80108/following_issue/continuation": {
+          "match": 707
+        },
+        "0x80108/closed_previous_issue/continuation": {
+          "match": 522
+        },
+        "0x80108/both/continuation": {
+          "match": 507
+        }
+      },
+      "combinations": [
+        {
+          "labels": [
+            "0x80108/both/continuation",
+            "0x80108/closed_previous_issue/continuation",
+            "0x80108/following_issue/continuation"
+          ],
+          "counts": {
+            "match": 507
+          }
+        },
+        {
+          "labels": [
+            "0x80108/both/final_close",
+            "0x80108/closed_previous_issue/final_close",
+            "0x80108/following_issue/final_close"
+          ],
+          "counts": {
+            "match": 513
+          }
+        },
+        {
+          "labels": [
+            "0x80108/both/first",
+            "0x80108/closed_previous_issue/first",
+            "0x80108/following_issue/first"
+          ],
+          "counts": {
+            "match": 644
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/continuation"
+          ],
+          "counts": {
+            "match": 15
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/final_close"
+          ],
+          "counts": {
+            "match": 10
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/first"
+          ],
+          "counts": {
+            "match": 14
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/continuation"
+          ],
+          "counts": {
+            "match": 200
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/final_close"
+          ],
+          "counts": {
+            "match": 141
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/first"
+          ],
+          "counts": {
+            "match": 197
+          }
+        }
+      ]
+    },
+    {
+      "build": 98785,
+      "sha256": "9d043256a861b99564b0ae5bd80da495a1141144d2f0b2c698bd194f403abce1",
+      "scores": {
+        "0x80108/closed_previous_issue/first": {
+          "match": 487
+        },
+        "0x80108/closed_previous_issue/final_close": {
+          "match": 391
+        },
+        "0x80108/following_issue/first": {
+          "match": 603
+        },
+        "0x80108/following_issue/continuation": {
+          "match": 372
+        },
+        "0x80108/both/first": {
+          "match": 483
+        },
+        "0x80108/closed_previous_issue/continuation": {
+          "match": 281
+        },
+        "0x80108/both/continuation": {
+          "match": 274
+        },
+        "0x80108/following_issue/final_close": {
+          "match": 481
+        },
+        "0x80108/both/final_close": {
+          "match": 389
+        }
+      },
+      "combinations": [
+        {
+          "labels": [
+            "0x80108/both/continuation",
+            "0x80108/closed_previous_issue/continuation",
+            "0x80108/following_issue/continuation"
+          ],
+          "counts": {
+            "match": 274
+          }
+        },
+        {
+          "labels": [
+            "0x80108/both/final_close",
+            "0x80108/closed_previous_issue/final_close",
+            "0x80108/following_issue/final_close"
+          ],
+          "counts": {
+            "match": 389
+          }
+        },
+        {
+          "labels": [
+            "0x80108/both/first",
+            "0x80108/closed_previous_issue/first",
+            "0x80108/following_issue/first"
+          ],
+          "counts": {
+            "match": 483
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/continuation"
+          ],
+          "counts": {
+            "match": 7
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/final_close"
+          ],
+          "counts": {
+            "match": 2
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/first"
+          ],
+          "counts": {
+            "match": 4
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/continuation"
+          ],
+          "counts": {
+            "match": 98
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/final_close"
+          ],
+          "counts": {
+            "match": 92
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/first"
+          ],
+          "counts": {
+            "match": 120
+          }
+        }
+      ]
+    },
+    {
+      "build": 98858,
+      "sha256": "a5a1ea962634a363637ca4188646f4f749a548221b20b337e68abdea536eba2c",
+      "scores": {
+        "0x80108/following_issue/first": {
+          "match": 103
+        },
+        "0x80108/closed_previous_issue/first": {
+          "match": 78
+        },
+        "0x80108/both/first": {
+          "match": 71
+        },
+        "0x80108/following_issue/final_close": {
+          "match": 77
+        },
+        "0x80108/closed_previous_issue/final_close": {
+          "match": 56
+        },
+        "0x80108/both/final_close": {
+          "match": 51
+        },
+        "0x80108/following_issue/continuation": {
+          "match": 46
+        },
+        "0x80108/closed_previous_issue/continuation": {
+          "match": 35
+        },
+        "0x80108/both/continuation": {
+          "match": 35
+        }
+      },
+      "combinations": [
+        {
+          "labels": [
+            "0x80108/both/continuation",
+            "0x80108/closed_previous_issue/continuation",
+            "0x80108/following_issue/continuation"
+          ],
+          "counts": {
+            "match": 35
+          }
+        },
+        {
+          "labels": [
+            "0x80108/both/final_close",
+            "0x80108/closed_previous_issue/final_close",
+            "0x80108/following_issue/final_close"
+          ],
+          "counts": {
+            "match": 51
+          }
+        },
+        {
+          "labels": [
+            "0x80108/both/first",
+            "0x80108/closed_previous_issue/first",
+            "0x80108/following_issue/first"
+          ],
+          "counts": {
+            "match": 71
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/final_close"
+          ],
+          "counts": {
+            "match": 5
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/first"
+          ],
+          "counts": {
+            "match": 7
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/continuation"
+          ],
+          "counts": {
+            "match": 11
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/final_close"
+          ],
+          "counts": {
+            "match": 26
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/first"
+          ],
+          "counts": {
+            "match": 32
+          }
+        }
+      ]
+    },
+    {
+      "build": 98785,
+      "sha256": "b00e19355789b907882858a13b8fcf980f859088e5a07ed6f84c9ce0051def18",
+      "scores": {
+        "0x80108/following_issue/first": {
+          "match": 492
+        },
+        "0x80108/closed_previous_issue/first": {
+          "match": 389
+        },
+        "0x80108/both/first": {
+          "match": 380
+        },
+        "0x80108/following_issue/final_close": {
+          "match": 361
+        },
+        "0x80108/closed_previous_issue/final_close": {
+          "match": 285
+        },
+        "0x80108/both/final_close": {
+          "match": 277
+        },
+        "0x80108/following_issue/continuation": {
+          "match": 409
+        },
+        "0x80108/closed_previous_issue/continuation": {
+          "match": 326
+        },
+        "0x80108/both/continuation": {
+          "match": 310
+        }
+      },
+      "combinations": [
+        {
+          "labels": [
+            "0x80108/both/continuation",
+            "0x80108/closed_previous_issue/continuation",
+            "0x80108/following_issue/continuation"
+          ],
+          "counts": {
+            "match": 310
+          }
+        },
+        {
+          "labels": [
+            "0x80108/both/final_close",
+            "0x80108/closed_previous_issue/final_close",
+            "0x80108/following_issue/final_close"
+          ],
+          "counts": {
+            "match": 277
+          }
+        },
+        {
+          "labels": [
+            "0x80108/both/first",
+            "0x80108/closed_previous_issue/first",
+            "0x80108/following_issue/first"
+          ],
+          "counts": {
+            "match": 380
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/continuation"
+          ],
+          "counts": {
+            "match": 16
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/final_close"
+          ],
+          "counts": {
+            "match": 8
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/first"
+          ],
+          "counts": {
+            "match": 9
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/continuation"
+          ],
+          "counts": {
+            "match": 99
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/final_close"
+          ],
+          "counts": {
+            "match": 84
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/first"
+          ],
+          "counts": {
+            "match": 112
+          }
+        }
+      ]
+    },
+    {
+      "build": 98858,
+      "sha256": "d7f881b8a8970faa9db1564af454470bf960e08a0f5739c32b4e6c19722b743c",
+      "scores": {
+        "0x80108/following_issue/first": {
+          "match": 371
+        },
+        "0x80108/following_issue/final_close": {
+          "match": 306
+        },
+        "0x80108/closed_previous_issue/first": {
+          "match": 322
+        },
+        "0x80108/both/first": {
+          "match": 320
+        },
+        "0x80108/closed_previous_issue/final_close": {
+          "match": 263
+        },
+        "0x80108/both/final_close": {
+          "match": 262
+        },
+        "0x80108/following_issue/continuation": {
+          "match": 84
+        },
+        "0x80108/closed_previous_issue/continuation": {
+          "match": 79
+        },
+        "0x80108/both/continuation": {
+          "match": 79
+        }
+      },
+      "combinations": [
+        {
+          "labels": [
+            "0x80108/both/continuation",
+            "0x80108/closed_previous_issue/continuation",
+            "0x80108/following_issue/continuation"
+          ],
+          "counts": {
+            "match": 79
+          }
+        },
+        {
+          "labels": [
+            "0x80108/both/final_close",
+            "0x80108/closed_previous_issue/final_close",
+            "0x80108/following_issue/final_close"
+          ],
+          "counts": {
+            "match": 262
+          }
+        },
+        {
+          "labels": [
+            "0x80108/both/first",
+            "0x80108/closed_previous_issue/first",
+            "0x80108/following_issue/first"
+          ],
+          "counts": {
+            "match": 320
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/final_close"
+          ],
+          "counts": {
+            "match": 1
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/first"
+          ],
+          "counts": {
+            "match": 2
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/continuation"
+          ],
+          "counts": {
+            "match": 5
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/final_close"
+          ],
+          "counts": {
+            "match": 44
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/first"
+          ],
+          "counts": {
+            "match": 51
+          }
+        }
+      ]
+    },
+    {
+      "build": 98858,
+      "sha256": "d8e531923e8e9c91773085c1dcda6ef404a81503a21ce1d41032d591b3ab942e",
+      "scores": {
+        "0x80108/following_issue/first": {
+          "match": 322
+        },
+        "0x80108/closed_previous_issue/first": {
+          "match": 220
+        },
+        "0x80108/both/first": {
+          "match": 214
+        },
+        "0x80108/following_issue/final_close": {
+          "match": 148
+        },
+        "0x80108/closed_previous_issue/final_close": {
+          "match": 93
+        },
+        "0x80108/both/final_close": {
+          "match": 92
+        },
+        "0x80108/following_issue/continuation": {
+          "match": 473
+        },
+        "0x80108/closed_previous_issue/continuation": {
+          "match": 377
+        },
+        "0x80108/both/continuation": {
+          "match": 346
+        }
+      },
+      "combinations": [
+        {
+          "labels": [
+            "0x80108/both/continuation",
+            "0x80108/closed_previous_issue/continuation",
+            "0x80108/following_issue/continuation"
+          ],
+          "counts": {
+            "match": 346
+          }
+        },
+        {
+          "labels": [
+            "0x80108/both/final_close",
+            "0x80108/closed_previous_issue/final_close",
+            "0x80108/following_issue/final_close"
+          ],
+          "counts": {
+            "match": 92
+          }
+        },
+        {
+          "labels": [
+            "0x80108/both/first",
+            "0x80108/closed_previous_issue/first",
+            "0x80108/following_issue/first"
+          ],
+          "counts": {
+            "match": 214
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/continuation"
+          ],
+          "counts": {
+            "match": 31
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/final_close"
+          ],
+          "counts": {
+            "match": 1
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/first"
+          ],
+          "counts": {
+            "match": 6
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/continuation"
+          ],
+          "counts": {
+            "match": 127
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/final_close"
+          ],
+          "counts": {
+            "match": 56
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/first"
+          ],
+          "counts": {
+            "match": 108
+          }
+        }
+      ]
+    },
+    {
+      "build": 98858,
+      "sha256": "e0e0a0294059514fbc56f59a1fc3355c5354c1569e151619bd65f50707dc013a",
+      "scores": {
+        "0x80108/following_issue/first": {
+          "match": 481
+        },
+        "0x80108/closed_previous_issue/first": {
+          "match": 382
+        },
+        "0x80108/both/first": {
+          "match": 379
+        },
+        "0x80108/following_issue/final_close": {
+          "match": 368
+        },
+        "0x80108/closed_previous_issue/final_close": {
+          "match": 293
+        },
+        "0x80108/both/final_close": {
+          "match": 291
+        },
+        "0x80108/following_issue/continuation": {
+          "match": 194
+        },
+        "0x80108/closed_previous_issue/continuation": {
+          "match": 164
+        },
+        "0x80108/both/continuation": {
+          "match": 159
+        }
+      },
+      "combinations": [
+        {
+          "labels": [
+            "0x80108/both/continuation",
+            "0x80108/closed_previous_issue/continuation",
+            "0x80108/following_issue/continuation"
+          ],
+          "counts": {
+            "match": 159
+          }
+        },
+        {
+          "labels": [
+            "0x80108/both/final_close",
+            "0x80108/closed_previous_issue/final_close",
+            "0x80108/following_issue/final_close"
+          ],
+          "counts": {
+            "match": 291
+          }
+        },
+        {
+          "labels": [
+            "0x80108/both/first",
+            "0x80108/closed_previous_issue/first",
+            "0x80108/following_issue/first"
+          ],
+          "counts": {
+            "match": 379
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/continuation"
+          ],
+          "counts": {
+            "match": 5
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/final_close"
+          ],
+          "counts": {
+            "match": 2
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/first"
+          ],
+          "counts": {
+            "match": 3
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/continuation"
+          ],
+          "counts": {
+            "match": 35
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/final_close"
+          ],
+          "counts": {
+            "match": 77
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/first"
+          ],
+          "counts": {
+            "match": 102
+          }
+        }
+      ]
+    },
+    {
+      "build": 98858,
+      "sha256": "efae33cc2b3e66afc3cff542c37613a80b6e6380a9a8ba5f19ca137c5a8e3892",
+      "scores": {
+        "0x80108/following_issue/first": {
+          "match": 697
+        },
+        "0x80108/following_issue/continuation": {
+          "match": 465
+        },
+        "0x80108/following_issue/final_close": {
+          "match": 465
+        },
+        "0x80108/closed_previous_issue/first": {
+          "match": 580
+        },
+        "0x80108/both/first": {
+          "match": 567
+        },
+        "0x80108/closed_previous_issue/final_close": {
+          "match": 382
+        },
+        "0x80108/both/final_close": {
+          "match": 374
+        },
+        "0x80108/closed_previous_issue/continuation": {
+          "match": 367
+        },
+        "0x80108/both/continuation": {
+          "match": 358
+        }
+      },
+      "combinations": [
+        {
+          "labels": [
+            "0x80108/both/continuation",
+            "0x80108/closed_previous_issue/continuation",
+            "0x80108/following_issue/continuation"
+          ],
+          "counts": {
+            "match": 358
+          }
+        },
+        {
+          "labels": [
+            "0x80108/both/final_close",
+            "0x80108/closed_previous_issue/final_close",
+            "0x80108/following_issue/final_close"
+          ],
+          "counts": {
+            "match": 374
+          }
+        },
+        {
+          "labels": [
+            "0x80108/both/first",
+            "0x80108/closed_previous_issue/first",
+            "0x80108/following_issue/first"
+          ],
+          "counts": {
+            "match": 567
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/continuation"
+          ],
+          "counts": {
+            "match": 9
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/final_close"
+          ],
+          "counts": {
+            "match": 8
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/first"
+          ],
+          "counts": {
+            "match": 13
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/continuation"
+          ],
+          "counts": {
+            "match": 107
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/final_close"
+          ],
+          "counts": {
+            "match": 91
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/first"
+          ],
+          "counts": {
+            "match": 130
+          }
+        }
+      ]
+    },
+    {
+      "build": 98785,
+      "sha256": "fcc27fd12e3bd59d18a87551dd0dee27b002ffbebf17d58edb0c64bdcb27ab59",
+      "scores": {
+        "0x80108/following_issue/first": {
+          "match": 775
+        },
+        "0x80108/closed_previous_issue/first": {
+          "match": 651
+        },
+        "0x80108/both/first": {
+          "match": 644
+        },
+        "0x80108/following_issue/final_close": {
+          "match": 537
+        },
+        "0x80108/closed_previous_issue/final_close": {
+          "match": 464
+        },
+        "0x80108/both/final_close": {
+          "match": 458
+        },
+        "0x80108/following_issue/continuation": {
+          "match": 657
+        },
+        "0x80108/closed_previous_issue/continuation": {
+          "match": 531
+        },
+        "0x80108/both/continuation": {
+          "match": 529
+        }
+      },
+      "combinations": [
+        {
+          "labels": [
+            "0x80108/both/continuation",
+            "0x80108/closed_previous_issue/continuation",
+            "0x80108/following_issue/continuation"
+          ],
+          "counts": {
+            "match": 529
+          }
+        },
+        {
+          "labels": [
+            "0x80108/both/final_close",
+            "0x80108/closed_previous_issue/final_close",
+            "0x80108/following_issue/final_close"
+          ],
+          "counts": {
+            "match": 458
+          }
+        },
+        {
+          "labels": [
+            "0x80108/both/first",
+            "0x80108/closed_previous_issue/first",
+            "0x80108/following_issue/first"
+          ],
+          "counts": {
+            "match": 644
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/continuation"
+          ],
+          "counts": {
+            "match": 2
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/final_close"
+          ],
+          "counts": {
+            "match": 6
+          }
+        },
+        {
+          "labels": [
+            "0x80108/closed_previous_issue/first"
+          ],
+          "counts": {
+            "match": 7
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/continuation"
+          ],
+          "counts": {
+            "match": 128
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/final_close"
+          ],
+          "counts": {
+            "match": 79
+          }
+        },
+        {
+          "labels": [
+            "0x80108/following_issue/first"
+          ],
+          "counts": {
+            "match": 131
+          }
+        }
+      ]
+    }
+  ],
+  "unique_control_rows": [
+    {
+      "recordings": 14,
+      "counts": {
+        "match": 18436
+      }
+    },
+    {
+      "recordings": 5,
+      "counts": {
+        "match": 4856
+      }
+    },
+    {
+      "recordings": 2,
+      "counts": {
+        "match": 2412
+      }
+    }
+  ],
+  "wire_bytes": 771,
+  "wire_sha256": "f142027c243335c65cdc0a1b9944087ee5d7b9f2563144cd56dcf208d87dbd68",
+  "ledger_bytes": 932,
+  "ledger_sha256": "92b98d6d8018316c280f7cb4cfd1e88f08a3577849b81d08bbd4f601543cc19e",
+  "target_sync_records_verified": 0
+}
