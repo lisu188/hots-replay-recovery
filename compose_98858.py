@@ -52,6 +52,12 @@ BRANCHES = {
                    (679, "034491236b74912119f0f9b62d1e0923c4156428f1cec0ef0a4679a97bb18235")),
     "anchored_closes": ((118, "50902e36b242a1e212f6cddd742de1a7b3b02120b3b693d0fe403232730dd09e"),
                         (263, "001acbb753847b9afbf7fdec69b76ca05c58f14d8cb6dc82f8af36494e801fc4")),
+    "more_points": ((3059, "a090d4c0643e0f43a0381475945215b728f6f0955debb6f4be73daee2ec3b228"),
+                    (3232, "b7d96f0a41fa2a324d60574ff3cb1c6e12f9a235583290bb40b5f73ecec63fd9")),
+    "point_runs": ((402, "b2daccbcda38fc987614e1239fdc078355d19d3a324b8c2ffd16cab84e2afedc"),
+                   (451, "1ce18fedca7086f0dfa8a74b61c26018ffb8ba53d80f6f0a822bbda1cdfaf1a5")),
+    "kael_orders": ((1821, "dcc692b56f6036eb9159681f4a2ce2972a904d4e0112cac6583aba27a47c6575"),
+                    (1279, "d7347db1f3a1d2fba2b7f4159ee52c2465020b167b79dc36ee9954d2deb46f15")),
 }
 
 
@@ -101,6 +107,10 @@ def read_branch(name, directory, protocol):
 def generate(source, branches, output):
     check(not output.exists() and {"point","phoenix"} <= branches.keys() <= BRANCHES.keys(),
           "Fresh output and recognized branches required")
+    check("more_points" not in branches or {"intervals", "pending_point"} <= branches.keys(),
+          "The additional point updates require their interval and pending-point anchors")
+    check("point_runs" not in branches or "more_points" in branches,
+          "The point runs require their initial additional point updates")
     source_codec, raw = game(source, SOURCE, 41810)
     check(digest(raw) == SOURCE_GAME_SHA256, "Different TEN game member")
     target = target_protocol()
@@ -193,6 +203,9 @@ if __name__ == "__main__":
     cli.add_argument("--unit-updates", type=Path, help="Unit-target changes with a corroborated issuing sequence")
     cli.add_argument("--soundtrack", type=Path, help="Dragon Shire intro completion reports at their source loops")
     cli.add_argument("--anchored-closes", type=Path, help="Command closures linked to recovered orders and target updates")
+    cli.add_argument("--more-points", type=Path, help="Point updates linked to verified earlier target updates")
+    cli.add_argument("--point-runs", type=Path, help="Three uninterrupted runs after those verified point updates")
+    cli.add_argument("--kael-orders", type=Path, help="Kael'thas Flamestrike and Gravity Lapse point orders")
     args = cli.parse_args()
     report = generate(args.source, {k:getattr(args,k) for k in BRANCHES if getattr(args,k) is not None}, args.output)
     print(json.dumps({k:report[k] for k in ("projected","missing","first_gap","wire_sha256","accounting_sha256")}))

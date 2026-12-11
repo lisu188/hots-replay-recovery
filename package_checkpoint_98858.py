@@ -18,7 +18,7 @@ def digest(raw):
 
 def seal(projection, original, message_dir, message_receipt, tracker, tracker_receipt, wells,
          setup, opening, output, talent_awards=None, talent_receipt=None, lobby_projection=None,
-         dialog_projection=None):
+         dialog_projection=None, loadout_projection=None):
     if output.exists():
         raise ValueError("Choose a fresh backup name")
     paths = {}
@@ -98,6 +98,22 @@ def seal(projection, original, message_dir, message_receipt, tracker, tracker_re
                 receipt["emitted_by_kind"].get("55", 0) != 0):
             raise ValueError("Dialog partial fields belong to a different match or projection")
         add("dialog/partial-fields.json", dialog_projection/"dialog-fields.private.json", dialog["partial_ledger_sha256"])
+    if loadout_projection is not None:
+        loadout = json.loads(add("loadout/receipt.json", loadout_projection/"receipt.json",
+                                 "7e7bc0fdb0435ed9c407bdd5472c6a38b4f2900496a65d1a1d203be7bfaf8b6a"))
+        if (loadout["original"] != SOURCE or loadout["map"] != receipt["map_sha256"] or
+                loadout["root"] != receipt["root"] or loadout["build"] != receipt["build"]):
+            raise ValueError("Loadout and game projection identities differ")
+        for path,member in (("layout-mask.private.bin","lobby/layout-mask.bin"),
+                            ("layout-values.private.bin","lobby/layout-values.bin"),
+                            ("qualified-attributes.private.bin","lobby/qualified-attributes.bin"),
+                            ("setup-parts.private.json","setup/setup-parts.json"),
+                            ("loadout-choices.private.json","loadout/choices.json")):
+            if member in paths:
+                paths["before-loadout/"+member] = paths.pop(member)
+            add(member, loadout_projection/path, loadout["files"][path]["sha256"])
+        if "lobby/receipt.json" in paths:
+            paths["before-loadout/lobby/receipt.json"] = paths.pop("lobby/receipt.json")
     if "talents" in receipt["branches"]:
         if talent_awards is None or talent_receipt is None:
             raise ValueError("Provide the award stream and receipt for the selected talents")
@@ -128,6 +144,12 @@ def seal(projection, original, message_dir, message_receipt, tracker, tracker_re
         manifest["dialog_fields"] = dict(original_frames=dialog["original_dialog_events"],
                                          structural_bits=dialog["known_bits"], unknown_bits=dialog["unknown_bits"],
                                          recovered_events=dialog["full_input_events"])
+    if loadout_projection is not None:
+        manifest["lobby_attributes"] = dict(qualified=loadout["qualified_attributes"],original_retained=388,
+                                             layout_records=582,target_fields_unresolved=loadout["unresolved_attributes"],
+                                             complete=False, receipt="loadout/receipt.json")
+        manifest["setup_loadout"] = dict(qualified_fields=loadout["qualified_loadout_rows"],
+                                         bytes=loadout["setup_bytes"], mod_word_verified=False)
     paths["manifest.json"] = (json.dumps(manifest, indent=2)+"\n").encode()
     with TemporaryDirectory(dir=output.parent) as tmp:
         archive = Path(tmp)/"checkpoint.zip"
@@ -156,4 +178,5 @@ if __name__ == "__main__":
     cli.add_argument("--talent-receipt", type=Path)
     cli.add_argument("--lobby-projection", type=Path, help="Partial lobby selections, indices and known-bit masks")
     cli.add_argument("--dialog-projection", type=Path, help="Known wire fields of historical dialog reports")
+    cli.add_argument("--loadout-projection", type=Path, help="Qualified starting equipment and updated setup template")
     print(json.dumps(seal(**vars(cli.parse_args()))))
