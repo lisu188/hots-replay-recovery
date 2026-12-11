@@ -1,0 +1,262 @@
+{
+  "format": "hots-replay-protocol-lift-98348-to-98858-v1",
+  "executables": {
+    "old": {
+      "bytes": 53573840,
+      "sha256": "efdf5a2f13dfe4f66a63f525f4d4ae3c953064232c60da74b4e6540aa534dca9",
+      "file_version": "2.57.0.98348"
+    },
+    "new": {
+      "bytes": 53588176,
+      "sha256": "979c24d87e60a40c36d540bbe39a926bfa55497ffc3dd6ef1bf5991b70fbf3e1",
+      "file_version": "2.57.1.98858"
+    }
+  },
+  "native_schema_tables": [
+    {
+      "name": "native_main",
+      "bytes": 391633,
+      "sha256": "ce3b1f764575730f2c08c89eed73ea843ec4cc702b727c9577ca071ce610e741",
+      "types": 8330,
+      "identical": true,
+      "old_file_offset": 43169040,
+      "new_file_offset": 43183376,
+      "old_rva": "0x292c510",
+      "new_rva": "0x292f510",
+      "rva_delta": 12288
+    },
+    {
+      "name": "native_second",
+      "bytes": 374767,
+      "sha256": "be18239cfccd7c70df267a1dad1cc1c6fa36589be4b37c386d458c3d69e3fed3",
+      "types": 7892,
+      "identical": true,
+      "old_file_offset": 44180528,
+      "new_file_offset": 44194864,
+      "old_rva": "0x2a23430",
+      "new_rva": "0x2a26430",
+      "rva_delta": 12288
+    }
+  ],
+  "protocol_program": {
+    "bytes": 13744,
+    "sha256": "245aba71f1702e6bae480924df478c8479978e54c383dff4757eb40863932b2f",
+    "identical": true,
+    "old_rva": "0x27c6960",
+    "new_rva": "0x27c9960",
+    "rva_delta": 12288
+  },
+  "aligned_window": {
+    "old_rva": [
+      "0x27bde20",
+      "0x27cba10"
+    ],
+    "new_rva": [
+      "0x27c0e20",
+      "0x27cea10"
+    ],
+    "words": 7038,
+    "identical": 4957,
+    "identical_text_pointers": 0,
+    "relocated_text_pointers": 2071,
+    "pointer_deltas": [
+      {
+        "delta": -9872,
+        "words": 2
+      },
+      {
+        "delta": -8272,
+        "words": 1791
+      },
+      {
+        "delta": -2128,
+        "words": 39
+      },
+      {
+        "delta": -1792,
+        "words": 66
+      },
+      {
+        "delta": -1776,
+        "words": 130
+      },
+      {
+        "delta": 2096,
+        "words": 31
+      },
+      {
+        "delta": 13088,
+        "words": 12
+      }
+    ],
+    "relocated_string_pointers": [
+      {
+        "slot": "0x27ca200",
+        "old_rva": "0x263fe70",
+        "new_rva": "0x2642e70",
+        "value": "PushCamera"
+      },
+      {
+        "slot": "0x27ca210",
+        "old_rva": "0x263fe80",
+        "new_rva": "0x2642e80",
+        "value": "GripWorld"
+      },
+      {
+        "slot": "0x27ca258",
+        "old_rva": "0x263fe70",
+        "new_rva": "0x2642e70",
+        "value": "PushCamera"
+      },
+      {
+        "slot": "0x27ca268",
+        "old_rva": "0x263fe80",
+        "new_rva": "0x2642e80",
+        "value": "GripWorld"
+      },
+      {
+        "slot": "0x27ca278",
+        "old_rva": "0x26f8b68",
+        "new_rva": "0x26fbb68",
+        "value": "typeName"
+      },
+      {
+        "slot": "0x27ca288",
+        "old_rva": "0x2640cec",
+        "new_rva": "0x2643cec",
+        "value": "name"
+      },
+      {
+        "slot": "0x27ca298",
+        "old_rva": "0x26f8b74",
+        "new_rva": "0x26fbb74",
+        "value": "length"
+      },
+      {
+        "slot": "0x27ca2a8",
+        "old_rva": "0x26f8b7c",
+        "new_rva": "0x26fbb7c",
+        "value": "exists"
+      },
+      {
+        "slot": "0x27cb0f0",
+        "old_rva": "0x263fe70",
+        "new_rva": "0x2642e70",
+        "value": "PushCamera"
+      },
+      {
+        "slot": "0x27cb100",
+        "old_rva": "0x263fe80",
+        "new_rva": "0x2642e80",
+        "value": "GripWorld"
+      }
+    ]
+  },
+  "accessor_table": {
+    "old_rva": "0x27becb0",
+    "new_rva": "0x27c1cb0",
+    "words": 3989,
+    "identical": 2801,
+    "identical_text_pointers": 0,
+    "relocated_text_pointers": 1188,
+    "pointer_deltas": [
+      {
+        "delta": -8272,
+        "words": 1178
+      },
+      {
+        "delta": -1792,
+        "words": 10
+      }
+    ]
+  },
+  "replay_member_names": [
+    "replay.attributes.events",
+    "replay.details",
+    "replay.event.info",
+    "replay.game.events",
+    "replay.initData",
+    "replay.load.info",
+    "replay.local.battlelobby",
+    "replay.message.events",
+    "replay.resumable.events",
+    "replay.server.battlelobby",
+    "replay.smartcam.events",
+    "replay.sync.events",
+    "replay.sync.history",
+    "replay.tracker.events"
+  ],
+  "anchor_slots": {
+    "selection_payload_root": {
+      "old_rva": "0x27beb7c",
+      "new_rva": "0x27c1b7c",
+      "value": 303
+    },
+    "setup_root": {
+      "old_rva": "0x27bec74",
+      "new_rva": "0x27c1c74",
+      "value": 775
+    },
+    "map_mod_comparison_root": {
+      "old_rva": "0x27bec98",
+      "new_rva": "0x27c1c98",
+      "value": 815
+    },
+    "tracker_born_root": {
+      "old_rva": "0x27c9f3c",
+      "new_rva": "0x27ccf3c",
+      "value": 933
+    },
+    "tracker_init_root": {
+      "old_rva": "0x27c9f54",
+      "new_rva": "0x27ccf54",
+      "value": 970
+    },
+    "game_event_id_enum": {
+      "old_rva": "0x27c9fac",
+      "new_rva": "0x27ccfac",
+      "value": 138
+    }
+  },
+  "established": [
+    "native schema table bytes",
+    "replay protocol program bytes",
+    "aligned protocol window apart from relocated .text pointers and verified .rdata string pointers",
+    "replay member names",
+    "root and enum anchor slots"
+  ],
+  "not_established": [
+    "pointer targets execute equivalent code",
+    "catalog or script data",
+    "map, mod and dependency handles or checksums",
+    "synchronization behaviour",
+    "native playback"
+  ],
+  "executables_loaded_or_run": false,
+  "string_slot_relocations": {
+    "old": [
+      "0x27ca200",
+      "0x27ca210",
+      "0x27ca258",
+      "0x27ca268",
+      "0x27ca278",
+      "0x27ca288",
+      "0x27ca298",
+      "0x27ca2a8",
+      "0x27cb0f0",
+      "0x27cb100"
+    ],
+    "new": [
+      "0x27cd200",
+      "0x27cd210",
+      "0x27cd258",
+      "0x27cd268",
+      "0x27cd278",
+      "0x27cd288",
+      "0x27cd298",
+      "0x27cd2a8",
+      "0x27ce0f0",
+      "0x27ce100"
+    ]
+  }
+}

@@ -150,31 +150,43 @@ def bsn_types(blob):
     return count
 
 
-def classify(old, new, old_words, new_words):
-    """Classify aligned 8-byte words as identical or as relocated .text pointers.
-
-    Any other difference is refused.
-    """
+def classify(old, new, old_words, new_words, *, start=0, string_slots=(), shift=0):
+    """Compare aligned words, allowing code pointers and explicitly named literal pointers to move."""
     check(len(old_words) == len(new_words) and len(old_words) % 8 == 0, 'Window lengths differ')
     counts = Counter()
     deltas = Counter()
+    strings = []
+    labels = dict(string_slots)
     for i in range(0, len(old_words), 8):
         a, = struct.unpack_from('<Q', old_words, i)
         b, = struct.unpack_from('<Q', new_words, i)
         pointers = old.text_pointer(a) and new.text_pointer(b)
-        if a == b:
+        if start + i in labels:
+            label = labels[start + i]
+            literal = label.encode('ascii') + b'\0'
+            targets = (a - old.base, b - new.base)
+            check(targets[1] - targets[0] == shift, 'Wrong data-pointer displacement')
+            for image, rva in zip((old, new), targets):
+                _, first, vsize, _, rsize = image.section('.rdata')
+                check(first <= rva <= first + min(vsize, rsize) - len(literal)
+                      and image.read(rva, len(literal)) == literal, 'Expected .rdata string differs')
+            strings.append(dict(slot=hex(start+i), old_rva=hex(targets[0]), new_rva=hex(targets[1]), value=label))
+        elif a == b:
             counts['identical_text_pointer' if pointers else 'identical'] += 1
         else:
             check(pointers, 'Unexplained word difference at window offset %#x' % i)
             counts['relocated_text_pointer'] += 1
             deltas[b - a] += 1
-    return dict(words=len(old_words) // 8, identical=counts['identical'],
+    result = dict(words=len(old_words) // 8, identical=counts['identical'],
                 identical_text_pointers=counts['identical_text_pointer'],
                 relocated_text_pointers=counts['relocated_text_pointer'],
                 pointer_deltas=[dict(delta=d, words=n) for d, n in sorted(deltas.items())])
+    if strings:
+        result['relocated_string_pointers'] = strings
+    return result
 
 
-def measure(old_raw, new_raw, spec=SPEC):
+def measure(old_raw, new_raw, spec=SPEC, *, string_slots=()):
     old, new = Image(old_raw), Image(new_raw)
     versions = dict(old=old.file_version(), new=new.file_version())
     check(versions == dict(old=spec.old_version, new=spec.new_version), 'Unexpected client versions')
@@ -204,17 +216,22 @@ def measure(old_raw, new_raw, spec=SPEC):
     names = old.read(start, spec.accessor[0] - start)
     present = sorted(n for n in spec.member_names if (n.encode('ascii') + b'\0') in names)
     check(present == sorted(spec.member_names), 'Replay member names differ')
-    window = classify(old, new, old.read(start, end - start), new.read(start + delta, end - start))
+    check(len(dict(string_slots)) == len(string_slots) and
+          all(start <= slot <= end - 8 and (slot-start) % 8 == 0 for slot, _ in string_slots),
+          'Invalid string slot list')
+    window = classify(old, new, old.read(start, end - start), new.read(start + delta, end - start),
+                      start=start, string_slots=string_slots, shift=delta)
     accessor_bytes = 8 * spec.accessor[1]
     accessor = classify(old, new, old.read(spec.accessor[0], accessor_bytes),
-                        new.read(spec.accessor[0] + delta, accessor_bytes))
+                        new.read(spec.accessor[0] + delta, accessor_bytes),
+                        start=spec.accessor[0], string_slots=string_slots, shift=delta)
     anchors = {}
     for label, (slot, value) in spec.anchors.items():
         pair = [struct.unpack('<I', image.read(slot + shift, 4))[0] for image, shift in ((old, 0), (new, delta))]
         check(pair == [value, value], 'Anchor slot differs: ' + label)
         anchors[label] = dict(old_rva=hex(slot), new_rva=hex(slot + delta), value=value)
     return dict(
-        format='hots-replay-protocol-lift-98348-to-98785-v1',
+        format='hots-replay-protocol-lift-%s-to-%s-v1' % (versions['old'].split('.')[-1], versions['new'].split('.')[-1]),
         executables=dict(old=dict(bytes=len(old_raw), sha256=hashlib.sha256(old_raw).hexdigest(),
                                   file_version=versions['old']),
                          new=dict(bytes=len(new_raw), sha256=hashlib.sha256(new_raw).hexdigest(),
@@ -227,7 +244,8 @@ def measure(old_raw, new_raw, spec=SPEC):
         replay_member_names=present,
         anchor_slots=anchors,
         established=['native schema table bytes', 'replay protocol program bytes',
-                     'aligned protocol window apart from relocated .text pointers', 'replay member names',
+                     ('aligned protocol window apart from relocated .text pointers and verified .rdata string pointers'
+                      if string_slots else 'aligned protocol window apart from relocated .text pointers'), 'replay member names',
                      'root and enum anchor slots'],
         not_established=['pointer targets execute equivalent code', 'catalog or script data',
                          'map, mod and dependency handles or checksums', 'synchronization behaviour',
