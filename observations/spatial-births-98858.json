@@ -1,0 +1,594 @@
+{
+  "stock_map_sha256": "f557190f8aaab160789272ce086b8b69d6a8037b152de150332603dae3dc098f",
+  "wells_sha256": "3e76baaf8905017fc36a782a80fde8db620552d585ab0e2a0596cb9dd6ad489e",
+  "catalog_inventory_sha256": "d8774f6488b50ce60ac2648ab84adace098b42f03f4f9d8248c47cdb0ae8afe5",
+  "old_spatial_comparisons": 768,
+  "original_ten_first_position_batch_loop": 960,
+  "projected_tracker_sha256": "4fb2990a2c35b1199fca861e86bbc98ed4e1d1abd01d1791d8d06ad6e462efce",
+  "ten": {
+    "birth_count": 176,
+    "post_zero_heroes": [
+      {
+        "loop": 50,
+        "unit": "HeroFaerieDragon",
+        "owner": 1,
+        "index": 172,
+        "recycle": 1,
+        "authored_start_slot": 1,
+        "cell": [
+          15,
+          52
+        ],
+        "births_in_cell": 1,
+        "radius_fixed4096": 2816,
+        "authored_xy_fixed4096": [
+          129024,
+          432128
+        ],
+        "live_descriptor_value": "ac40d8030f003400000b0000",
+        "live_descriptor_mask": "ffffff0fffffffffffffffff",
+        "empty_non_deferred_grid_handle": "0x683d"
+      },
+      {
+        "loop": 50,
+        "unit": "HeroGreymane",
+        "owner": 6,
+        "index": 173,
+        "recycle": 1,
+        "authored_start_slot": 6,
+        "cell": [
+          108,
+          52
+        ],
+        "births_in_cell": 1,
+        "radius_fixed4096": 2816,
+        "authored_xy_fixed4096": [
+          886784,
+          432128
+        ],
+        "live_descriptor_value": "ad80c9036c003400000b0000",
+        "live_descriptor_mask": "ffffff0fffffffffffffffff",
+        "empty_non_deferred_grid_handle": "0x69b1"
+      },
+      {
+        "loop": 58,
+        "unit": "HeroKaelthas",
+        "owner": 7,
+        "index": 174,
+        "recycle": 1,
+        "authored_start_slot": 7,
+        "cell": [
+          108,
+          54
+        ],
+        "births_in_cell": 1,
+        "radius_fixed4096": 3328,
+        "authored_xy_fixed4096": [
+          886784,
+          448512
+        ],
+        "live_descriptor_value": "aec0c9046c003600000d0000",
+        "live_descriptor_mask": "ffffff0fffffffffffffffff",
+        "empty_non_deferred_grid_handle": "0x6db1"
+      },
+      {
+        "loop": 58,
+        "unit": "HeroAnubarak",
+        "owner": 2,
+        "index": 175,
+        "recycle": 1,
+        "authored_start_slot": 2,
+        "cell": [
+          13,
+          52
+        ],
+        "births_in_cell": 1,
+        "radius_fixed4096": 4352,
+        "authored_xy_fixed4096": [
+          112640,
+          432128
+        ],
+        "live_descriptor_value": "af80d8050d00340000110000",
+        "live_descriptor_mask": "ffffff0fffffffffffffffff",
+        "empty_non_deferred_grid_handle": "0x6835"
+      }
+    ],
+    "other_post_zero_births": [],
+    "birth_cell_occupancy_histogram": {
+      "1": 142,
+      "2": 17
+    }
+  },
+  "stock_controls": [
+    {
+      "birth_count": 174,
+      "post_zero_heroes": [
+        {
+          "loop": 50,
+          "unit": "HeroChromie",
+          "owner": 1,
+          "index": 170,
+          "recycle": 1,
+          "authored_start_slot": 1,
+          "cell": [
+            15,
+            52
+          ],
+          "births_in_cell": 1
+        },
+        {
+          "loop": 50,
+          "unit": "HeroMuradin",
+          "owner": 6,
+          "index": 171,
+          "recycle": 1,
+          "authored_start_slot": 6,
+          "cell": [
+            108,
+            52
+          ],
+          "births_in_cell": 1
+        },
+        {
+          "loop": 58,
+          "unit": "HeroDehaka",
+          "owner": 7,
+          "index": 172,
+          "recycle": 1,
+          "authored_start_slot": 7,
+          "cell": [
+            108,
+            54
+          ],
+          "births_in_cell": 1
+        },
+        {
+          "loop": 58,
+          "unit": "HeroTychus",
+          "owner": 2,
+          "index": 173,
+          "recycle": 1,
+          "authored_start_slot": 2,
+          "cell": [
+            13,
+            52
+          ],
+          "births_in_cell": 1
+        }
+      ],
+      "other_post_zero_births": [],
+      "birth_cell_occupancy_histogram": {
+        "1": 132,
+        "2": 21
+      },
+      "sha256": "4420b31e760c5f7b84be9a13b3482cff782443b79e7cb1312e68947071b18430",
+      "first_position_batch_loop": 960,
+      "owner_transitions": [
+        {
+          "loop": 8,
+          "unit": "LootBannerSconce",
+          "old_owner": 0,
+          "new_owner": 15
+        },
+        {
+          "loop": 8,
+          "unit": "LootBannerSconce",
+          "old_owner": 0,
+          "new_owner": 15
+        },
+        {
+          "loop": 8,
+          "unit": "LootBannerSconce",
+          "old_owner": 0,
+          "new_owner": 15
+        },
+        {
+          "loop": 8,
+          "unit": "LootBannerSconce",
+          "old_owner": 0,
+          "new_owner": 15
+        },
+        {
+          "loop": 8,
+          "unit": "LootBannerSconce",
+          "old_owner": 0,
+          "new_owner": 15
+        }
+      ]
+    },
+    {
+      "birth_count": 175,
+      "post_zero_heroes": [
+        {
+          "loop": 50,
+          "unit": "HeroHanzo",
+          "owner": 2,
+          "index": 170,
+          "recycle": 1,
+          "authored_start_slot": 1,
+          "cell": [
+            15,
+            52
+          ],
+          "births_in_cell": 1
+        },
+        {
+          "loop": 50,
+          "unit": "HeroStukov",
+          "owner": 1,
+          "index": 171,
+          "recycle": 1,
+          "authored_start_slot": 6,
+          "cell": [
+            108,
+            52
+          ],
+          "births_in_cell": 1
+        },
+        {
+          "loop": 58,
+          "unit": "HeroRexxar",
+          "owner": 3,
+          "index": 172,
+          "recycle": 1,
+          "authored_start_slot": 7,
+          "cell": [
+            108,
+            54
+          ],
+          "births_in_cell": 1
+        },
+        {
+          "loop": 58,
+          "unit": "HeroFaerieDragon",
+          "owner": 4,
+          "index": 173,
+          "recycle": 1,
+          "authored_start_slot": 2,
+          "cell": [
+            13,
+            52
+          ],
+          "births_in_cell": 1
+        }
+      ],
+      "other_post_zero_births": [
+        {
+          "unit": "RexxarMisha",
+          "loop": 59,
+          "cell": [
+            109,
+            55
+          ]
+        }
+      ],
+      "birth_cell_occupancy_histogram": {
+        "1": 133,
+        "2": 21
+      },
+      "sha256": "4dc5914f8f6ee3d8a2d12617aeac7430e01932442c29ce49731bf94eddce4afd",
+      "first_position_batch_loop": 960,
+      "owner_transitions": [
+        {
+          "loop": 8,
+          "unit": "LootBannerSconce",
+          "old_owner": 0,
+          "new_owner": 15
+        },
+        {
+          "loop": 8,
+          "unit": "LootBannerSconce",
+          "old_owner": 0,
+          "new_owner": 15
+        },
+        {
+          "loop": 8,
+          "unit": "LootBannerSconce",
+          "old_owner": 0,
+          "new_owner": 15
+        },
+        {
+          "loop": 8,
+          "unit": "LootBannerSconce",
+          "old_owner": 0,
+          "new_owner": 15
+        },
+        {
+          "loop": 8,
+          "unit": "LootBannerSconce",
+          "old_owner": 0,
+          "new_owner": 15
+        }
+      ]
+    },
+    {
+      "birth_count": 174,
+      "post_zero_heroes": [
+        {
+          "loop": 50,
+          "unit": "HeroVarian",
+          "owner": 1,
+          "index": 170,
+          "recycle": 1,
+          "authored_start_slot": 1,
+          "cell": [
+            15,
+            52
+          ],
+          "births_in_cell": 1
+        },
+        {
+          "loop": 50,
+          "unit": "HeroDemonHunter",
+          "owner": 6,
+          "index": 171,
+          "recycle": 1,
+          "authored_start_slot": 6,
+          "cell": [
+            108,
+            52
+          ],
+          "births_in_cell": 1
+        },
+        {
+          "loop": 58,
+          "unit": "HeroJunkrat",
+          "owner": 7,
+          "index": 172,
+          "recycle": 1,
+          "authored_start_slot": 7,
+          "cell": [
+            108,
+            54
+          ],
+          "births_in_cell": 1
+        },
+        {
+          "loop": 58,
+          "unit": "HeroFalstad",
+          "owner": 2,
+          "index": 173,
+          "recycle": 1,
+          "authored_start_slot": 2,
+          "cell": [
+            13,
+            52
+          ],
+          "births_in_cell": 1
+        }
+      ],
+      "other_post_zero_births": [],
+      "birth_cell_occupancy_histogram": {
+        "1": 132,
+        "2": 21
+      },
+      "sha256": "a5a1ea962634a363637ca4188646f4f749a548221b20b337e68abdea536eba2c",
+      "first_position_batch_loop": 960,
+      "owner_transitions": [
+        {
+          "loop": 8,
+          "unit": "LootBannerSconce",
+          "old_owner": 0,
+          "new_owner": 15
+        },
+        {
+          "loop": 8,
+          "unit": "LootBannerSconce",
+          "old_owner": 0,
+          "new_owner": 15
+        },
+        {
+          "loop": 8,
+          "unit": "LootBannerSconce",
+          "old_owner": 0,
+          "new_owner": 15
+        },
+        {
+          "loop": 8,
+          "unit": "LootBannerSconce",
+          "old_owner": 0,
+          "new_owner": 15
+        },
+        {
+          "loop": 8,
+          "unit": "LootBannerSconce",
+          "old_owner": 0,
+          "new_owner": 15
+        }
+      ]
+    },
+    {
+      "birth_count": 174,
+      "post_zero_heroes": [
+        {
+          "loop": 50,
+          "unit": "HeroStukov",
+          "owner": 1,
+          "index": 170,
+          "recycle": 1,
+          "authored_start_slot": 1,
+          "cell": [
+            15,
+            52
+          ],
+          "births_in_cell": 1
+        },
+        {
+          "loop": 50,
+          "unit": "HeroChromie",
+          "owner": 3,
+          "index": 171,
+          "recycle": 1,
+          "authored_start_slot": 6,
+          "cell": [
+            108,
+            52
+          ],
+          "births_in_cell": 1
+        },
+        {
+          "loop": 58,
+          "unit": "HeroGreymane",
+          "owner": 4,
+          "index": 172,
+          "recycle": 1,
+          "authored_start_slot": 7,
+          "cell": [
+            108,
+            54
+          ],
+          "births_in_cell": 1
+        },
+        {
+          "loop": 58,
+          "unit": "HeroImperius",
+          "owner": 2,
+          "index": 173,
+          "recycle": 1,
+          "authored_start_slot": 2,
+          "cell": [
+            13,
+            52
+          ],
+          "births_in_cell": 1
+        }
+      ],
+      "other_post_zero_births": [],
+      "birth_cell_occupancy_histogram": {
+        "1": 132,
+        "2": 21
+      },
+      "sha256": "d8e531923e8e9c91773085c1dcda6ef404a81503a21ce1d41032d591b3ab942e",
+      "first_position_batch_loop": 960,
+      "owner_transitions": [
+        {
+          "loop": 8,
+          "unit": "LootBannerSconce",
+          "old_owner": 0,
+          "new_owner": 15
+        },
+        {
+          "loop": 8,
+          "unit": "LootBannerSconce",
+          "old_owner": 0,
+          "new_owner": 15
+        },
+        {
+          "loop": 8,
+          "unit": "LootBannerSconce",
+          "old_owner": 0,
+          "new_owner": 15
+        },
+        {
+          "loop": 8,
+          "unit": "LootBannerSconce",
+          "old_owner": 0,
+          "new_owner": 15
+        },
+        {
+          "loop": 8,
+          "unit": "LootBannerSconce",
+          "old_owner": 0,
+          "new_owner": 15
+        }
+      ]
+    },
+    {
+      "birth_count": 174,
+      "post_zero_heroes": [
+        {
+          "loop": 50,
+          "unit": "HeroSylvanas",
+          "owner": 1,
+          "index": 170,
+          "recycle": 1,
+          "authored_start_slot": 1,
+          "cell": [
+            15,
+            52
+          ],
+          "births_in_cell": 1
+        },
+        {
+          "loop": 50,
+          "unit": "HeroAnubarak",
+          "owner": 6,
+          "index": 171,
+          "recycle": 1,
+          "authored_start_slot": 6,
+          "cell": [
+            108,
+            52
+          ],
+          "births_in_cell": 1
+        },
+        {
+          "loop": 58,
+          "unit": "HeroAnduin",
+          "owner": 7,
+          "index": 172,
+          "recycle": 1,
+          "authored_start_slot": 7,
+          "cell": [
+            108,
+            54
+          ],
+          "births_in_cell": 1
+        },
+        {
+          "loop": 58,
+          "unit": "HeroAuriel",
+          "owner": 2,
+          "index": 173,
+          "recycle": 1,
+          "authored_start_slot": 2,
+          "cell": [
+            13,
+            52
+          ],
+          "births_in_cell": 1
+        }
+      ],
+      "other_post_zero_births": [],
+      "birth_cell_occupancy_histogram": {
+        "1": 132,
+        "2": 21
+      },
+      "sha256": "e0e0a0294059514fbc56f59a1fc3355c5354c1569e151619bd65f50707dc013a",
+      "first_position_batch_loop": 960,
+      "owner_transitions": [
+        {
+          "loop": 8,
+          "unit": "LootBannerSconce",
+          "old_owner": 0,
+          "new_owner": 15
+        },
+        {
+          "loop": 8,
+          "unit": "LootBannerSconce",
+          "old_owner": 0,
+          "new_owner": 15
+        },
+        {
+          "loop": 8,
+          "unit": "LootBannerSconce",
+          "old_owner": 0,
+          "new_owner": 15
+        },
+        {
+          "loop": 8,
+          "unit": "LootBannerSconce",
+          "old_owner": 0,
+          "new_owner": 15
+        },
+        {
+          "loop": 8,
+          "unit": "LootBannerSconce",
+          "old_owner": 0,
+          "new_owner": 15
+        }
+      ]
+    }
+  ],
+  "verified_ten_spatial_accumulator": null
+}
