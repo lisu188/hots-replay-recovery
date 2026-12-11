@@ -20,7 +20,6 @@ def seal(projection, original, message_dir, message_receipt, tracker, tracker_re
          setup, opening, output, talent_awards=None, talent_receipt=None, lobby_projection=None):
     if output.exists():
         raise ValueError("Choose a fresh backup name")
-    receipt = json.loads((projection/"receipt.json").read_bytes())
     paths = {}
     def add(name, path, expected=None):
         raw = path.read_bytes()
@@ -29,6 +28,8 @@ def seal(projection, original, message_dir, message_receipt, tracker, tracker_re
         if name in paths:
             raise ValueError("Duplicate archive name")
         paths[name] = raw
+        return raw
+    receipt = json.loads(add("game/receipt.json", projection/"receipt.json"))
     if (original.stat().st_size != 635140 or receipt["source_sha256"] != SOURCE
             or receipt["build"] != 98858 or receipt["root"] != "38e51a5494abb1b49d61d36343cf9ec3"):
         raise ValueError("Unexpected projection build or root")
@@ -46,28 +47,25 @@ def seal(projection, original, message_dir, message_receipt, tracker, tracker_re
     add("game/sparse-game-inputs.bin", projection/"game-inputs.private.bin", receipt["wire_sha256"])
     add("game/source-ordinals.json", projection/"ordinals.private.json", receipt["ledger_sha256"])
     add("game/all-source-inputs.jsonl", projection/"source-accounting.private.jsonl", receipt["accounting_sha256"])
-    add("game/receipt.json", projection/"receipt.json")
-    messages = json.loads(message_receipt.read_bytes())
+    messages = json.loads(add("messages/receipt.json", message_receipt))
     if not (messages["source_sha256"] == digest(paths["original/41810.StormReplay"])
             and messages["target_build"] == 98858 and messages["target_root"] == receipt["root"]
             and messages["custom_map_sha256"] == receipt["map_sha256"] and messages["messages"] == 155):
         raise ValueError("Message receipt belongs to a different match or target")
     add("messages/replay.message.events", message_dir/"replay.message.events", messages["sha256"])
     add("messages/offsets.json", message_dir/"message-offsets.private.json", messages["private_ledger_sha256"])
-    add("messages/receipt.json", message_receipt)
     add("tracker/through-loop690.bin", tracker,
         "5561ee2827766bf6be4793adf2df06e8c4fa4b40ed45523debe6bf95c20f43b6")
-    track = json.loads(tracker_receipt.read_bytes())
+    track = json.loads(add("tracker/receipt.json", tracker_receipt))
     if (any(track[k] != receipt[k] for k in ("build","root","source_sha256","map_sha256"))
             or track["conditional_records"] != 349 or track["last_loop"] != 690
             or track["conditional_sha256"] != digest(paths["tracker/through-loop690.bin"])):
         raise ValueError("Inconsistent tracker receipt")
-    add("tracker/receipt.json", tracker_receipt)
     add("map/DragonShire-AttackableWells.s2ma", wells, receipt["map_sha256"])
     add("setup/details.bin", setup/"details.private.bin", messages["projected_details_sha256"])
     add("setup/setup-parts.json", setup/"setup-parts.private.json", messages["setup_fragments_sha256"])
     if lobby_projection is not None:
-        evidence = json.loads((lobby_projection/"receipt.json").read_bytes())
+        evidence = json.loads(add("lobby/receipt.json", lobby_projection/"receipt.json"))
         if (evidence["build"] != receipt["build"] or evidence["root"] != receipt["root"] or
                 evidence["original"]["sha256"] != SOURCE or evidence["map_sha256"] != receipt["map_sha256"] or
                 (evidence["retained"],evidence["qualified"],evidence["layout_records"]) != (388,402,582) or
@@ -89,19 +87,17 @@ def seal(projection, original, message_dir, message_receipt, tracker, tracker_re
             add("lobby/"+name+".bin", lobby_projection/filename, expected)
         add("lobby/source-indices.json", lobby_projection/"source-rows-and-current-indices.private.json",
             "083ce1aab1fc4ba16ebc43338ef250f5839ce93a7bbfb2c8945170b0ce2f6425")
-        add("lobby/receipt.json",lobby_projection/"receipt.json")
     if "talents" in receipt["branches"]:
         if talent_awards is None or talent_receipt is None:
             raise ValueError("Provide the award stream and receipt for the selected talents")
         add("tracker/sparse-talent-awards.bin", talent_awards,
             "7a60fb1b59297d12d393a71e66b56598937b085d996172bd8da7141d0bdd3d42")
-        evidence = json.loads(talent_receipt.read_bytes())
+        evidence = json.loads(add("tracker/talent-receipt.json", talent_receipt))
         if not (evidence["target_build"] == 98858 and evidence["map_sha256"] == receipt["map_sha256"]
                 and evidence["files"]["game-inputs.private.bin"]["sha256"] == receipt["branches"]["talents"][0][1]
                 and evidence["files"]["talent-awards.sparse.private.bin"]["sha256"] ==
                     digest(paths["tracker/sparse-talent-awards.bin"])):
             raise ValueError("Inconsistent talent-award receipt")
-        add("tracker/talent-receipt.json", talent_receipt)
     for name in ("64","65"):
         stem = "TEN.game-through-loop"+name+".private.bin"
         add("game/through-loop"+name+".bin", opening/stem,

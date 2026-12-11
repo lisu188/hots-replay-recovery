@@ -50,6 +50,8 @@ BRANCHES = {
                      (467, "5d7ffe94f9dbce53b5afc11f565e28cb8aa7c37998a2312f47da54feaf3ca8bd")),
     "soundtrack": ((324, "3aa4e545385e14b8facc11d204ddb731bb653a7a50a935b485abeaabeb9a9d6c"),
                    (679, "034491236b74912119f0f9b62d1e0923c4156428f1cec0ef0a4679a97bb18235")),
+    "anchored_closes": ((118, "50902e36b242a1e212f6cddd742de1a7b3b02120b3b693d0fe403232730dd09e"),
+                        (263, "001acbb753847b9afbf7fdec69b76ca05c58f14d8cb6dc82f8af36494e801fc4")),
 }
 
 
@@ -190,6 +192,7 @@ if __name__ == "__main__":
     cli.add_argument("--greymane", type=Path, help="Recorded point and untargeted orders from both Greymanes")
     cli.add_argument("--unit-updates", type=Path, help="Unit-target changes with a corroborated issuing sequence")
     cli.add_argument("--soundtrack", type=Path, help="Dragon Shire intro completion reports at their source loops")
+    cli.add_argument("--anchored-closes", type=Path, help="Command closures linked to recovered orders and target updates")
     args = cli.parse_args()
     report = generate(args.source, {k:getattr(args,k) for k in BRANCHES if getattr(args,k) is not None}, args.output)
     print(json.dumps({k:report[k] for k in ("projected","missing","first_gap","wire_sha256","accounting_sha256")}))
