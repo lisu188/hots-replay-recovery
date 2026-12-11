@@ -1,0 +1,72 @@
+{
+  "build": 98858,
+  "root": "38e51a5494abb1b49d61d36343cf9ec3",
+  "map_sha256": "3e76baaf8905017fc36a782a80fde8db620552d585ab0e2a0596cb9dd6ad489e",
+  "source_sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "source_selections": 158,
+  "qualified": 13,
+  "existing": 4,
+  "additional": 9,
+  "native_replays": 19,
+  "physical_frames": 571,
+  "physical_bytes": 7765,
+  "native_vehicle_delays": [
+    [
+      2
+    ],
+    [
+      2
+    ],
+    [
+      1
+    ],
+    [
+      1
+    ],
+    [
+      1
+    ]
+  ],
+  "source_returns": 4,
+  "physical_returns": 17,
+  "physical_returns_without_group_writes": 13,
+  "additions_by_role": {
+    "initial primary": 4,
+    "first vehicle": 1,
+    "return to primary": 4
+  },
+  "withheld": {
+    "missing typed owner selection: HeroAbathur": 1,
+    "missing typed owner selection: HeroNova": 1,
+    "no prior owned target startup generation": 67,
+    "requires another selection or allocation": 76
+  },
+  "typed_links": {
+    "HeroAnubarak": [
+      468
+    ],
+    "HeroBarbarian": [
+      542
+    ],
+    "HeroFaerieDragon": [
+      470
+    ],
+    "HeroGreymane": [
+      614
+    ],
+    "HeroKaelthas": [
+      632
+    ],
+    "HeroTyrande": [
+      850
+    ],
+    "VehicleDragon": [
+      29
+    ]
+  },
+  "wire_bytes": 141,
+  "wire_sha256": "bcb02a3f6a1e34755104e973834b62ac205b3390cb438f3c42e28c0bf04c8891",
+  "ledger_bytes": 130,
+  "ledger_sha256": "e821c16111c55eb7fa33844600e0878ea5b24e33f3329d0898dfbc5c0398ec3b",
+  "sync_records_added": 0
+}
