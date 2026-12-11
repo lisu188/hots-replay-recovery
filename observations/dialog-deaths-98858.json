@@ -1,0 +1,314 @@
+{
+  "build": 41810,
+  "source": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "source_rows_sha256": "10fbfae70c90304d4938a18fe49d5f35344e8cdeb40bd6fbc2e134dc4c512c3d",
+  "tested_tails": [
+    0,
+    32
+  ],
+  "calibration_tied": [
+    5,
+    6
+  ],
+  "selected_tail": 5,
+  "cohorts": {
+    "other_maps": {
+      "matches": 20,
+      "maps": 8,
+      "zero_tail": {
+        "entries": 2103,
+        "entries_hit": 1986,
+        "uniform_time_expected_hits": 647.1870651814485,
+        "reports": 4206,
+        "reports_hit": 3965,
+        "direct_team_has_dead": 4138,
+        "direct_team_single_dead": 1578,
+        "compacted_zero_tail": 3581
+      },
+      "selected_tail": {
+        "entries": 2103,
+        "entries_hit": 2006,
+        "uniform_time_expected_hits": 650.3142026319856,
+        "reports": 4206,
+        "reports_hit": 4009,
+        "direct_team_has_dead": 4138,
+        "direct_team_single_dead": 1578,
+        "compacted_zero_tail": 3581
+      }
+    },
+    "independent_dragon": {
+      "matches": 3,
+      "maps": 1,
+      "zero_tail": {
+        "entries": 300,
+        "entries_hit": 294,
+        "uniform_time_expected_hits": 98.83492633559466,
+        "reports": 600,
+        "reports_hit": 588,
+        "direct_team_has_dead": 590,
+        "direct_team_single_dead": 330,
+        "compacted_zero_tail": 528
+      },
+      "selected_tail": {
+        "entries": 300,
+        "entries_hit": 295,
+        "uniform_time_expected_hits": 99.77574273140984,
+        "reports": 600,
+        "reports_hit": 590,
+        "direct_team_has_dead": 590,
+        "direct_team_single_dead": 330,
+        "compacted_zero_tail": 528
+      }
+    },
+    "TEN": {
+      "matches": 1,
+      "maps": 1,
+      "zero_tail": {
+        "entries": 156,
+        "entries_hit": 155,
+        "uniform_time_expected_hits": 45.397557391172164,
+        "reports": 312,
+        "reports_hit": 310,
+        "direct_team_has_dead": 310,
+        "direct_team_single_dead": 110,
+        "compacted_zero_tail": 250
+      },
+      "selected_tail": {
+        "entries": 156,
+        "entries_hit": 156,
+        "uniform_time_expected_hits": 45.767496072568775,
+        "reports": 312,
+        "reports_hit": 312,
+        "direct_team_has_dead": 310,
+        "direct_team_single_dead": 110,
+        "compacted_zero_tail": 250
+      }
+    }
+  },
+  "independent_dragon_failed_entries": [
+    {
+      "replay": "2fca3c78d0e459d4452e3fb1f41ff3fce22b9c1f8f113019389195ff171bf618",
+      "ordinal": 105316,
+      "loop": 18248,
+      "team": 0,
+      "seat": 0,
+      "previous_revive": 17904,
+      "next_death": 18661,
+      "currently_dead_on_either_team": 0
+    },
+    {
+      "replay": "2fca3c78d0e459d4452e3fb1f41ff3fce22b9c1f8f113019389195ff171bf618",
+      "ordinal": 106837,
+      "loop": 18450,
+      "team": 0,
+      "seat": 0,
+      "previous_revive": 17904,
+      "next_death": 18661,
+      "currently_dead_on_either_team": 0
+    },
+    {
+      "replay": "7efa1c335816eebe802747ae4b16252ed22fcd8387b09d24b115b2917542b52a",
+      "ordinal": 60920,
+      "loop": 10344,
+      "team": 1,
+      "seat": 0,
+      "previous_revive": 9935,
+      "next_death": 10356,
+      "currently_dead_on_either_team": 0
+    },
+    {
+      "replay": "7efa1c335816eebe802747ae4b16252ed22fcd8387b09d24b115b2917542b52a",
+      "ordinal": 60923,
+      "loop": 10344,
+      "team": 1,
+      "seat": 0,
+      "previous_revive": 9935,
+      "next_death": 10356,
+      "currently_dead_on_either_team": 0
+    },
+    {
+      "replay": "8c4fb83989b528ea3227f6c97758293d1f650e33caa3d38c6a2a84d27ab0850d",
+      "ordinal": 36182,
+      "loop": 6866,
+      "team": 1,
+      "seat": 0,
+      "previous_revive": 6860,
+      "next_death": 7368,
+      "currently_dead_on_either_team": 1
+    }
+  ],
+  "ten": {
+    "reports": 312,
+    "unchanged_identities_over_every_all_hit_tested_tail": 312,
+    "fitting_tails": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "episodes_with_same_predicted_hero": 156,
+    "direct_team_single_dead": 110,
+    "direct_single_agrees_with_slot": 110,
+    "conditional_ledger_sha256": "80918e7a4a3503fe8c0c089e7597cd5cfe9d49df652594d50ae4e1ef3fabe154",
+    "conditional_ledger_columns": [
+      "source_ordinal",
+      "loop",
+      "hover_kind",
+      "source_control",
+      "team_hypothesis",
+      "zero_based_seat",
+      "physically_dead_on_team",
+      "conditional_player_slot"
+    ],
+    "same_control_single_dead_examples": {
+      "607": {
+        "6": {
+          "ordinal": 21503,
+          "loop": 3968
+        },
+        "10": {
+          "ordinal": 60504,
+          "loop": 10494
+        },
+        "8": {
+          "ordinal": 79350,
+          "loop": 14380
+        },
+        "9": {
+          "ordinal": 99087,
+          "loop": 18319
+        }
+      },
+      "482": {
+        "5": {
+          "ordinal": 28465,
+          "loop": 5089
+        },
+        "1": {
+          "ordinal": 58973,
+          "loop": 10239
+        },
+        "2": {
+          "ordinal": 63684,
+          "loop": 11009
+        },
+        "4": {
+          "ordinal": 90424,
+          "loop": 16908
+        }
+      },
+      "617": {
+        "6": {
+          "ordinal": 66062,
+          "loop": 11704
+        }
+      },
+      "487": {
+        "3": {
+          "ordinal": 71670,
+          "loop": 12807
+        },
+        "4": {
+          "ordinal": 86345,
+          "loop": 16131
+        }
+      },
+      "492": {
+        "3": {
+          "ordinal": 79597,
+          "loop": 14425
+        }
+      },
+      "612": {
+        "7": {
+          "ordinal": 82124,
+          "loop": 15033
+        }
+      }
+    },
+    "conditional_report_counts": [
+      {
+        "slot": 1,
+        "hero": "FaerieDragon",
+        "reports": 16
+      },
+      {
+        "slot": 2,
+        "hero": "Anubarak",
+        "reports": 38
+      },
+      {
+        "slot": 3,
+        "hero": "Greymane",
+        "reports": 26
+      },
+      {
+        "slot": 4,
+        "hero": "Kaelthas",
+        "reports": 38
+      },
+      {
+        "slot": 5,
+        "hero": "Nova",
+        "reports": 2
+      },
+      {
+        "slot": 6,
+        "hero": "Greymane",
+        "reports": 42
+      },
+      {
+        "slot": 7,
+        "hero": "Kaelthas",
+        "reports": 68
+      },
+      {
+        "slot": 8,
+        "hero": "Tyrande",
+        "reports": 42
+      },
+      {
+        "slot": 9,
+        "hero": "Abathur",
+        "reports": 12
+      },
+      {
+        "slot": 10,
+        "hero": "Barbarian",
+        "reports": 28
+      }
+    ],
+    "first_hover": {
+      "loop": 1096,
+      "ordinal": 5293,
+      "candidate_slot": 4,
+      "last_primary_revive": 1092
+    }
+  },
+  "target_control_identity_verified": false,
+  "source_hover_heroes_carried_on_wire": false
+}
