@@ -1,0 +1,26 @@
+{
+  "records": 42,
+  "game_bytes": 1253,
+  "game_sha256": "525f3b4ac87ea0ec3518bccdd1e135c61d3c168c1eb50b72168fe8a9212e671a",
+  "ledger_bytes": 698,
+  "ledger_sha256": "c0353fffc27eea7eb826e9d1182ded6a80049e518c7915de5968a5389c170521",
+  "empty_target_inputs": 9,
+  "overlapping_prior_ordinals": 0,
+  "forms": {
+    "270/None": 9,
+    "270/TargetUnit": 14,
+    "186/TargetUnit": 17,
+    "269/TargetUnit": 2
+  },
+  "rejected_mutations": [
+    "erase empty-target flag",
+    "reverse projected unit generation"
+  ],
+  "latest_baseline": {
+    "rows": 22326,
+    "ledger_sha256": "1ad2a83446677ce17afab28bb4866f09e29f733a1c9a267a58c93cc644cab888",
+    "wire_sha256": "988377adc781492e7fb1ca7659d675aacdacdf1d77f8a2e267632f6095d35a00",
+    "overlap": 0,
+    "distinct_union": 22368
+  }
+}
