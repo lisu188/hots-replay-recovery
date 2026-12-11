@@ -79,11 +79,14 @@ def qualified_intervals(protocol,raw,profile):
                 yield item,seq,SINGLE_CHAIN
 
 
-def current_case(case):
+def current_case(case, *, build=CURRENT, root=ROOT_KEY):
     path,h,size=case
     target=target_protocol()
     check_schema(target,98348)
-    raw,_,_,_=read_case(path,h,size,CURRENT,target)
+    raw,_,_,_=read_case(path,h,size,build,target)
+    with closing(MPQArchive(path)) as archive:
+        header=target.decode_replay_header(archive.header["user_data_header"]["content"])
+        check(header["m_ngdpRootKey"]["m_data"].hex()==root,"Wrong reference data root")
     # These three selectors operate on the observed modern command family and flag layout.
     # The optional manager/update sequence is never used to generate a candidate.
     predictions=predictions_98285(target,raw)
@@ -211,16 +214,17 @@ def original_rows(source,gate,allowed):
     return entering,reasons,dict(counts),dict(withheld),dict(discovery)
 
 
-def join(baseline,additions,output):
+def join(baseline,additions,output,*,parent_wire=(141275,BASE),parent_ledger=(290200,LEDGER),
+         parent_count=17640,prefix_sha=HEAD65):
     check(not output.exists(),"Use a fresh output directory")
     target=target_protocol()
-    raw=pinned(baseline/"game-inputs.private.bin",141275,BASE)
-    ledger=json.loads(pinned(baseline/"ordinals.private.json",290200,LEDGER))
+    raw=pinned(baseline/"game-inputs.private.bin",*parent_wire)
+    ledger=json.loads(pinned(baseline/"ordinals.private.json",*parent_ledger))
     old={}
     for (i,tick,kind),r in zip(ledger,target.decode_replay_game_events(raw),strict=True):
         check(i not in old and [tick,kind]==[r["_gameloop"],r["_eventid"]],"Parent ledger differs")
         old[i]=strip(r)
-    check(len(old)==17640 and list(old)==sorted(old),"Parent ordinals differ")
+    check(len(old)==parent_count and list(old)==sorted(old),"Parent ordinals differ")
     overlap=old.keys()&additions.keys()
     check(all(old[i]==additions[i] for i in overlap),"Conflicting overlap with parent")
     merged={**old,**additions}
@@ -231,7 +235,7 @@ def join(baseline,additions,output):
     check(native_encode(native)==packed and [f.event for f in iter_game_events(packed)]==native and
           [strip(r) for r in target.decode_replay_game_events(packed)]==rows,"Merged game codecs differ")
     check(named_encode([merged[i] for i in order if i in old],target)==raw,"Parent byte comparison failed")
-    check(order[:33]==list(range(33)) and order[33]>33 and digest(packed[:701])==HEAD65,"Opening changed")
+    check(order[:33]==list(range(33)) and order[33]>33 and digest(packed[:701])==prefix_sha,"Opening changed")
     ledger_wire=json.dumps([[i,merged[i]["_gameloop"],merged[i]["_eventid"]] for i in order],
                            separators=(",",":")).encode()
     with TemporaryDirectory(dir=output.parent) as temp:
@@ -241,11 +245,11 @@ def join(baseline,additions,output):
         (stage/"ordinals.private.json").write_bytes(ledger_wire)
         stage.rename(output)
     new=set(additions)-old.keys()
-    return dict(parent_rows=len(old),parent_sha256=BASE,overlap_rows=len(overlap),
+    return dict(parent_rows=len(old),parent_sha256=parent_wire[1],overlap_rows=len(overlap),
                 new_rows=len(new),new_by_kind=dict(Counter(merged[i]["_eventid"] for i in new)),
                 projected_inputs=len(rows),omitted_inputs=104257-len(rows),game_bytes=len(packed),game_sha256=digest(packed),
                 ledger_bytes=len(ledger_wire),ledger_sha256=digest(ledger_wire),continuous_game_rows=33,
-                continuous_game_loop=65,continuous_game_bytes=701,continuous_game_sha256=HEAD65)
+                continuous_game_loop=65,continuous_game_bytes=701,continuous_game_sha256=prefix_sha)
 
 
 def generate(source,gate,nest,cocktail,baseline,controls,extra,output,jobs):

@@ -1,0 +1,9 @@
+# TEN's point commands on build 98858
+
+The sparse game stream contains **18,944 of 104,257 source inputs**. It preserves 33 consecutive inputs through loop 65, with the first unresolved sound report at loop 68. Comparing the complete merged stream against its 17,630-input parent identifies 1,314 additions: 1,246 point issues, 61 point updates and seven state-zero closes. Seven other selected frames already occur in the parent and agree field by field.
+
+Two point-update rules proposed on eight earlier recordings were tested on five independent 98858 Dragon Shire recordings. In a bounded interval between consecutive sequence numbers, only point updates may occur before an optional final close, with at most one update per loop. For the first changed point all 1,954 current predictions matched the physical frames. For subsequent qualifying points all 1,262 matched. The earlier discovery counts were 3,701 and 2,826 respectively. These rules qualify 47 additional TEN updates. Each emitted sequence still requires a unique earlier admitted issue from the same user. The two broader rules with known counterexamples remain excluded.
+
+Both map bounds and the synchronous heightmap were compared byte for byte with the historical geometry. Two encoders and two decoders agree on the merged 167,150 bytes. Removing additions recovers the complete 98858 parent byte for byte. Actor selection, simulation behavior and the 308 target sync values remain unresolved. The artifact includes sparse commands throughout the match.
+
+Run `python point_sessions_98858.py ORIGINAL_TEN GATE_ORDER_MAP WELLS_MAP OPENING_98858_DIR POINT_SESSIONS_98785_JSON FIVE_CONTROL_DIR NEW_OUTPUT`. The public [measurement](../observations/point-sessions-98858.json) includes qualifying rules, observed counterexamples, artifact digests and coverage.
