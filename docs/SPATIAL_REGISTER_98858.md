@@ -1,0 +1,19 @@
+# Footprint uncertainty in the opening spatial checksum
+
+The original TEN tracker and its projected 98858 prefix agree on the first 176 births through loop 64. Each modeled descriptor reproduces the observed unit type, slot, generation, owner, cell and integer coordinates. The adapted wells map and the earlier layout have identical Objects and Regions members. For the 172 loop-zero births, the verifier checks the current radius, collision categories, missile flag and footprint links on the adapted map against 5,518 XML catalogs, including the 53 changed files. Eighteen placements and the four later heroes have complete ordinary-creation descriptors under the documented creation assumptions. The other 154 placements have a live or dead footprint link. Whether each footprint was active at the instant of insertion remains open.
+
+The model starts with an empty enabled grid, inserts all 176 births immediately and in tracker order, and applies no additional operations. The CRC difference between two alternatives is independent of the common starting register and common handle values as long as positions within the byte stream stay fixed. The verifier checks the physical CRC table in the original build-98858 PE and compares its result with zlib. The instruction semantics for the insertion path come from the previously recovered 98348 code.
+
+| Assumptions about the unresolved insertion flag | Independent choices | Rank in spatial register | Rank in fast sync word 0 | Rank in CRC of fast vector |
+|---|---:|---:|---:|---:|
+| Each unresolved placement can vary | 154 | 32 | 32 | 32 |
+| All units of the same type share the flag | 37 | 32 | 32 | 32 |
+| All units with the same live/dead footprint link pair share the flag | 30 | 30 | 30 | 30 |
+
+With one flag per placement, the first 38 insertions already span all 32 result bits. The first 37 span 31. Flipping only the first tower's flag gives final XOR differences of `0x2bd5866f` in the spatial register, `0x11c0de81` in fast word 0 and `0xc3839518` in the fast-vector CRC, with all other inputs fixed. Even assigning one common state per unit type still permits every 32-bit result in this model. None of the three hypothetical flag-sharing rules has been established as the engine's behavior.
+
+The four later heroes supply 64 bytes on this branch. Their combined raw CRC from seed zero is `0xfa12fe6f`. An actual match fold also needs the preceding accumulator, correct handles and any interleaved operations. The nested CRC columns concern one sample. The 16-bit history marker accumulates more state.
+
+An independent audit decoded and re-encoded all 7,771 sync records in 24 genuine 98858 recordings, including five recordings outside the previous 19-file cohort. Every record carries a 16-bit marker. None contains a full vector. Five groups of 7, 5, 3, 3 and 2 recordings each had byte-equivalent canonical birth lists at loop zero. Every first marker differed within its group. Rosters, later births, player commands and other state can differ. These observations exclude inferring the first marker from those loop-zero birth lists alone. No converted TEN marker has been recovered.
+
+Run `spatial_register_98858.py --help` for the ordered PE, prior and current CASC inventories, projection, unit/modifier/footprint archives, changed XML, Galaxy libraries, adapted map, both full delta inventories, changed manifest directory, loop-zero placement ledger, four-hero receipt and reference map. Then run `audit_opening_98858.py` with the original replay, projected tracker prefix through loop 690, original placement ledger, four-hero receipt, the 19-replay selection cohort JSON, the Anub'arak reference-results JSON and one or more physical control directories. Both scripts print aggregate JSON and require the repository and its normal replay-decoding Python dependencies on the import path.

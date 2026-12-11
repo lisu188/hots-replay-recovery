@@ -1,0 +1,238 @@
+{
+  "build": 98858,
+  "pe_bytes": 53588176,
+  "pe_sha256": "979c24d87e60a40c36d540bbe39a926bfa55497ffc3dd6ef1bf5991b70fbf3e1",
+  "closure_modifiers": {
+    "CollideDisableFlags": 48
+  },
+  "catalog_files": 5518,
+  "changed_files": 53,
+  "changed_includes": 2,
+  "map_libraries": 22,
+  "opening_types": 45,
+  "opening_births": 172,
+  "fully_known_opening_descriptors": 18,
+  "hero_births": 4,
+  "independent_object_footprint": {
+    "sources": 154,
+    "spatial_rank": 32,
+    "slot0_rank": 32,
+    "vector_crc_rank": 32
+  },
+  "shared_per_unit_type": {
+    "sources": 37,
+    "spatial_rank": 32,
+    "slot0_rank": 32,
+    "vector_crc_rank": 32
+  },
+  "shared_per_live_dead_footprint": {
+    "sources": 30,
+    "spatial_rank": 30,
+    "slot0_rank": 30,
+    "vector_crc_rank": 30
+  },
+  "earliest_slot_count_for_rank_32": 38,
+  "rank_before_last_witness": 31,
+  "first_uncertain_slot": 0,
+  "first_influence_after_176": "0x2bd5866f",
+  "first_influence_on_slot0": "0x11c0de81",
+  "first_influence_on_vector_crc": "0xc3839518",
+  "four_hero_chunk_bytes": 64,
+  "four_hero_raw_crc_from_zero": "0xfa12fe6f",
+  "zero_seed_all_footprints_clear_creation_only_raw": "0xd124b23d",
+  "per_type_counts": {
+    "DragonShireShrineMoon": 1,
+    "DragonShireShrineSun": 1,
+    "KingsCore": 2,
+    "StormGameStartPathingBlocker": 30,
+    "StormGameStartPathingBlockerDiagonal": 24,
+    "TownCannonTowerL2": 12,
+    "TownCannonTowerL2Standalone": 6,
+    "TownCannonTowerL3": 12,
+    "TownCannonTowerL3Standalone": 6,
+    "TownGateL215BLUR": 3,
+    "TownGateL215BRUL": 3,
+    "TownGateL3BLURBRVisionBlocked": 1,
+    "TownGateL3BLURTLVisionBlocked": 1,
+    "TownGateL3BRULBLVisionBlocked": 1,
+    "TownGateL3BRULTRVisionBlocked": 1,
+    "TownGateL3VerticalLeftVisionBlocked": 1,
+    "TownGateL3VerticalRightVisionBlocked": 1,
+    "TownMoonwellL2": 6,
+    "TownMoonwellL3": 6,
+    "TownTownHallL2": 6,
+    "TownTownHallL3": 6,
+    "TownWallRadial14L3": 1,
+    "TownWallRadial15L3": 1,
+    "TownWallRadial17L3": 1,
+    "TownWallRadial18L2": 3,
+    "TownWallRadial18L3": 1,
+    "TownWallRadial19L2": 3,
+    "TownWallRadial20L3": 1,
+    "TownWallRadial21L3": 1,
+    "TownWallRadial2L3": 1,
+    "TownWallRadial3L3": 1,
+    "TownWallRadial4L2": 3,
+    "TownWallRadial5L2": 3,
+    "TownWallRadial5L3": 1,
+    "TownWallRadial6L3": 1,
+    "TownWallRadial8L3": 1,
+    "TownWallRadial9L3": 1
+  },
+  "per_footprint_pair_counts": [
+    {
+      "live": "Footprint2x2Contour",
+      "dead": "",
+      "slots": 14
+    },
+    {
+      "live": "Footprint2x2ContourBlockLOS",
+      "dead": "",
+      "slots": 24
+    },
+    {
+      "live": "Footprint3x3Contour",
+      "dead": "Footprint3x3Contour",
+      "slots": 12
+    },
+    {
+      "live": "Footprint5x5Contour",
+      "dead": "Footprint5x5Contour",
+      "slots": 6
+    },
+    {
+      "live": "Footprint6x6Contour",
+      "dead": "Footprint6x6Contour",
+      "slots": 6
+    },
+    {
+      "live": "Footprint6x6ContourWithNotches",
+      "dead": "",
+      "slots": 2
+    },
+    {
+      "live": "StormGateBlockerFootprint",
+      "dead": "",
+      "slots": 30
+    },
+    {
+      "live": "StormGateStartPathingBlockerDiagonal",
+      "dead": "",
+      "slots": 24
+    },
+    {
+      "live": "TownGateFootprint15BLUR",
+      "dead": "",
+      "slots": 3
+    },
+    {
+      "live": "TownGateFootprint15BRUL",
+      "dead": "",
+      "slots": 3
+    },
+    {
+      "live": "TownGateFootprintBLURBRVisionBlocked",
+      "dead": "",
+      "slots": 1
+    },
+    {
+      "live": "TownGateFootprintBLURTLVisionBlocked",
+      "dead": "",
+      "slots": 1
+    },
+    {
+      "live": "TownGateFootprintBRULBLVisionBlocked",
+      "dead": "",
+      "slots": 1
+    },
+    {
+      "live": "TownGateFootprintBRULTRVisionBlocked",
+      "dead": "",
+      "slots": 1
+    },
+    {
+      "live": "TownGateFootprintVerticalLeftVisionBlocked",
+      "dead": "",
+      "slots": 1
+    },
+    {
+      "live": "TownGateFootprintVerticalRightVisionBlocked",
+      "dead": "",
+      "slots": 1
+    },
+    {
+      "live": "WallRadial02",
+      "dead": "",
+      "slots": 1
+    },
+    {
+      "live": "WallRadial03",
+      "dead": "",
+      "slots": 1
+    },
+    {
+      "live": "WallRadial04",
+      "dead": "",
+      "slots": 3
+    },
+    {
+      "live": "WallRadial05",
+      "dead": "",
+      "slots": 4
+    },
+    {
+      "live": "WallRadial06",
+      "dead": "",
+      "slots": 1
+    },
+    {
+      "live": "WallRadial08",
+      "dead": "",
+      "slots": 1
+    },
+    {
+      "live": "WallRadial09",
+      "dead": "",
+      "slots": 1
+    },
+    {
+      "live": "WallRadial14",
+      "dead": "",
+      "slots": 1
+    },
+    {
+      "live": "WallRadial15",
+      "dead": "",
+      "slots": 1
+    },
+    {
+      "live": "WallRadial17",
+      "dead": "",
+      "slots": 1
+    },
+    {
+      "live": "WallRadial18",
+      "dead": "",
+      "slots": 4
+    },
+    {
+      "live": "WallRadial19",
+      "dead": "",
+      "slots": 3
+    },
+    {
+      "live": "WallRadial20",
+      "dead": "",
+      "slots": 1
+    },
+    {
+      "live": "WallRadial21",
+      "dead": "",
+      "slots": 1
+    }
+  ],
+  "live_footprint_state_observed": false,
+  "creation_only_is_live_trace": false,
+  "current_instruction_identity_verified": false,
+  "target_sync_records_emitted": 0
+}

@@ -1,0 +1,445 @@
+{
+  "original_and_projected_births_checked": 176,
+  "source_cells_owners_slots_and_integer_xy_match": 176,
+  "controls": 24,
+  "heldout_replays": 5,
+  "markers": 7771,
+  "explicit_vectors": 0,
+  "equal_loop_zero_births": [
+    {
+      "recordings": 7,
+      "distinct_first_markers": 7,
+      "opening_roster_plus_state_held_fixed": false
+    },
+    {
+      "recordings": 3,
+      "distinct_first_markers": 3,
+      "opening_roster_plus_state_held_fixed": false
+    },
+    {
+      "recordings": 3,
+      "distinct_first_markers": 3,
+      "opening_roster_plus_state_held_fixed": false
+    },
+    {
+      "recordings": 5,
+      "distinct_first_markers": 5,
+      "opening_roster_plus_state_held_fixed": false
+    },
+    {
+      "recordings": 2,
+      "distinct_first_markers": 2,
+      "opening_roster_plus_state_held_fixed": false
+    }
+  ],
+  "physical_controls": {
+    "0a6580361c326ab91001e221d2ca1ce94ef36ed5d9136bcf8ec261c73bf183e2": {
+      "bytes": 939784,
+      "heldout": false,
+      "sync_bytes": 1330,
+      "sync_sha256": "17bcf277a09968066cd3caf7f2fa9db1b48d397c95bad552804b24ca2f2771f9",
+      "game_loops": [
+        64,
+        17024
+      ],
+      "kinds": {
+        "2": 266
+      },
+      "total_vector_words": 0,
+      "zero_births": 170,
+      "early_later_births": 4,
+      "loop0_births_sha256": "d902c020ba048828fffb364148dc243cef48cd557585fbeac47bea1552806f4e"
+    },
+    "111471de14fec653217a19f7e985324ff4948f4cfc249b440fd81bbcafb9f99f": {
+      "bytes": 1156659,
+      "heldout": false,
+      "sync_bytes": 1340,
+      "sync_sha256": "780769f9f3cea0754af02fd19822ff7dde5003f5ff7e1db24beb8b2df85eed1e",
+      "game_loops": [
+        64,
+        17152
+      ],
+      "kinds": {
+        "2": 268
+      },
+      "total_vector_words": 0,
+      "zero_births": 200,
+      "early_later_births": 8,
+      "loop0_births_sha256": "9491787567cfe104e83740d58081d20a4265a13f9a6ebf35790ff9185287c043"
+    },
+    "15b898ce08ce4f7acd514f920508c5e4c27b92ca6e7446b0d1c758fbc1a1fc75": {
+      "bytes": 833696,
+      "heldout": true,
+      "sync_bytes": 1320,
+      "sync_sha256": "f00b9752048fb237c822fa8f311c66303e83c525c33bd3a59640196573566807",
+      "game_loops": [
+        64,
+        16896
+      ],
+      "kinds": {
+        "2": 264
+      },
+      "total_vector_words": 0,
+      "zero_births": 187,
+      "early_later_births": 4,
+      "loop0_births_sha256": "33022488b7b1a49379a1675dbf50c1e7501153bdc214eaace150631c21a0dfe1"
+    },
+    "23094c5a9e42b543758cef251aa732b3d718852c8c3270af1502bd891f162447": {
+      "bytes": 974659,
+      "heldout": false,
+      "sync_bytes": 1085,
+      "sync_sha256": "71d59b950f5ebd35f92707d841abfb8e14449efb3a5e028acd187e9eebde929f",
+      "game_loops": [
+        64,
+        13888
+      ],
+      "kinds": {
+        "2": 217
+      },
+      "total_vector_words": 0,
+      "zero_births": 187,
+      "early_later_births": 4,
+      "loop0_births_sha256": "33022488b7b1a49379a1675dbf50c1e7501153bdc214eaace150631c21a0dfe1"
+    },
+    "24227a6540853e7b2ec21a1b5bcf22708fb4d8aeeb0f0d5ed87ef2a03454e27a": {
+      "bytes": 1510004,
+      "heldout": true,
+      "sync_bytes": 2240,
+      "sync_sha256": "f6c8abe8477959f27bf10abb2a60e0bc3bdbf145d8235f2fe2ff8dc90a86e581",
+      "game_loops": [
+        64,
+        28672
+      ],
+      "kinds": {
+        "2": 448
+      },
+      "total_vector_words": 0,
+      "zero_births": 170,
+      "early_later_births": 4,
+      "loop0_births_sha256": "208eb7aff9d44117257f20aca75c08399ae543da658bdd11d6ea2d135a89b974"
+    },
+    "2b50eb34c9c090401330c699a3a89662bcc24eaab3e10c33a95dd56e04936172": {
+      "bytes": 1195277,
+      "heldout": true,
+      "sync_bytes": 1575,
+      "sync_sha256": "76f923e30e88edbfa5004bf9df46e943c83d9794be2be0e5fe8a8061e1236dc9",
+      "game_loops": [
+        64,
+        20160
+      ],
+      "kinds": {
+        "2": 315
+      },
+      "total_vector_words": 0,
+      "zero_births": 153,
+      "early_later_births": 4,
+      "loop0_births_sha256": "c38ffa6b4acb9e16d8b04763e4df80d32a4b680c79b0279281098ba03bdc355b"
+    },
+    "4420b31e760c5f7b84be9a13b3482cff782443b79e7cb1312e68947071b18430": {
+      "bytes": 1464596,
+      "heldout": false,
+      "sync_bytes": 2055,
+      "sync_sha256": "d433e6a169cc8396a1a818f5ca702adb005c0c4507644a01064f3a33cc936839",
+      "game_loops": [
+        64,
+        26304
+      ],
+      "kinds": {
+        "2": 411
+      },
+      "total_vector_words": 0,
+      "zero_births": 170,
+      "early_later_births": 4,
+      "loop0_births_sha256": "208eb7aff9d44117257f20aca75c08399ae543da658bdd11d6ea2d135a89b974"
+    },
+    "4dc5914f8f6ee3d8a2d12617aeac7430e01932442c29ce49731bf94eddce4afd": {
+      "bytes": 1306615,
+      "heldout": false,
+      "sync_bytes": 1850,
+      "sync_sha256": "34ac8fdcb4a4d812bb869409798b1b0bb4c553f86aa318774fc3216570ee23e4",
+      "game_loops": [
+        64,
+        23680
+      ],
+      "kinds": {
+        "2": 370
+      },
+      "total_vector_words": 0,
+      "zero_births": 170,
+      "early_later_births": 5,
+      "loop0_births_sha256": "208eb7aff9d44117257f20aca75c08399ae543da658bdd11d6ea2d135a89b974"
+    },
+    "61eb4dbe95e4593a77f722e479c6bc015f6d0ec625b2329c088e1f559e4e996a": {
+      "bytes": 1498480,
+      "heldout": false,
+      "sync_bytes": 2190,
+      "sync_sha256": "9f25d0c13113df7f118515743d63179e1ffb4c2cd983e14a2540a2ef5618f93d",
+      "game_loops": [
+        64,
+        28032
+      ],
+      "kinds": {
+        "2": 438
+      },
+      "total_vector_words": 0,
+      "zero_births": 200,
+      "early_later_births": 8,
+      "loop0_births_sha256": "9491787567cfe104e83740d58081d20a4265a13f9a6ebf35790ff9185287c043"
+    },
+    "7419ed4915d7e5212383239721923fa31be2bd9f9f5f2d8904642ed4a66017c5": {
+      "bytes": 1059900,
+      "heldout": false,
+      "sync_bytes": 1330,
+      "sync_sha256": "45ffeafa6432264784f919082348793149e83af9d9bdf6211fbcca731d4db69d",
+      "game_loops": [
+        64,
+        17024
+      ],
+      "kinds": {
+        "2": 266
+      },
+      "total_vector_words": 0,
+      "zero_births": 342,
+      "early_later_births": 6,
+      "loop0_births_sha256": "62fddf492343cb38d5b76f8f8ae955a6016307f3dadd70b3d19fc0f355fa2e06"
+    },
+    "98186e9a3511794a9b9ee2f1e85451ab160b7be1f5389a7672bdfdd4ded5c1b5": {
+      "bytes": 1327267,
+      "heldout": false,
+      "sync_bytes": 2045,
+      "sync_sha256": "7a18a32b438c5b92079ba104ac16d6420457f3362cb640fb8f90c56eeeff7d09",
+      "game_loops": [
+        64,
+        26176
+      ],
+      "kinds": {
+        "2": 409
+      },
+      "total_vector_words": 0,
+      "zero_births": 273,
+      "early_later_births": 8,
+      "loop0_births_sha256": "4254c12f90d3df1e0b910f2a1e670613dbd34dc63804490cf2cbe14f57d11be0"
+    },
+    "a5a1ea962634a363637ca4188646f4f749a548221b20b337e68abdea536eba2c": {
+      "bytes": 943736,
+      "heldout": false,
+      "sync_bytes": 1255,
+      "sync_sha256": "5926ed2343d36e4027ab5fe9e2464a2eb4acac111186878db707cfa2c8efbe10",
+      "game_loops": [
+        64,
+        16064
+      ],
+      "kinds": {
+        "2": 251
+      },
+      "total_vector_words": 0,
+      "zero_births": 170,
+      "early_later_births": 4,
+      "loop0_births_sha256": "208eb7aff9d44117257f20aca75c08399ae543da658bdd11d6ea2d135a89b974"
+    },
+    "a89abbacc66e7e3af95b221e0c728c8270a22b2ed93cba7e1675ae86c5a4f621": {
+      "bytes": 987803,
+      "heldout": false,
+      "sync_bytes": 1265,
+      "sync_sha256": "0d29419a5041592519ba8da6a8c260d70e3640920dd74cf5696c26195b6fd079",
+      "game_loops": [
+        64,
+        16192
+      ],
+      "kinds": {
+        "2": 253
+      },
+      "total_vector_words": 0,
+      "zero_births": 187,
+      "early_later_births": 4,
+      "loop0_births_sha256": "33022488b7b1a49379a1675dbf50c1e7501153bdc214eaace150631c21a0dfe1"
+    },
+    "aa1bbeb5ac8c30a77434b701faefe3d54882cb888b533e6282934ab334cd7ca9": {
+      "bytes": 1083065,
+      "heldout": true,
+      "sync_bytes": 1610,
+      "sync_sha256": "3c21bdb0d5b3fd2328a3872f701cbb138dd54add9fca1fff2dff97f66118a02c",
+      "game_loops": [
+        64,
+        20608
+      ],
+      "kinds": {
+        "2": 322
+      },
+      "total_vector_words": 0,
+      "zero_births": 200,
+      "early_later_births": 8,
+      "loop0_births_sha256": "9491787567cfe104e83740d58081d20a4265a13f9a6ebf35790ff9185287c043"
+    },
+    "ba284ffc26a961d55723e67302a040b04c8d776bc81de4639538a58e64edfb36": {
+      "bytes": 907876,
+      "heldout": false,
+      "sync_bytes": 1160,
+      "sync_sha256": "dfe401d9b576ce3d2a7b7e63d366796684134419f9f13f529a0f0d54cccb51b2",
+      "game_loops": [
+        64,
+        14848
+      ],
+      "kinds": {
+        "2": 232
+      },
+      "total_vector_words": 0,
+      "zero_births": 273,
+      "early_later_births": 8,
+      "loop0_births_sha256": "4254c12f90d3df1e0b910f2a1e670613dbd34dc63804490cf2cbe14f57d11be0"
+    },
+    "cf8c4408bdbb199efc8d9e9a7c2275d102af6c1bc5e5f938a7e2e5a689e923e0": {
+      "bytes": 1219814,
+      "heldout": false,
+      "sync_bytes": 1840,
+      "sync_sha256": "c548519cbc8014412bae14172d7476069f6515a5e5c34231addea3a9f6937d68",
+      "game_loops": [
+        64,
+        23552
+      ],
+      "kinds": {
+        "2": 368
+      },
+      "total_vector_words": 0,
+      "zero_births": 273,
+      "early_later_births": 8,
+      "loop0_births_sha256": "4254c12f90d3df1e0b910f2a1e670613dbd34dc63804490cf2cbe14f57d11be0"
+    },
+    "d7f881b8a8970faa9db1564af454470bf960e08a0f5739c32b4e6c19722b743c": {
+      "bytes": 933681,
+      "heldout": false,
+      "sync_bytes": 1315,
+      "sync_sha256": "f37c739b2bb040b675227539d5e418393f22935083aa01a434c95dcfd6b79018",
+      "game_loops": [
+        64,
+        16832
+      ],
+      "kinds": {
+        "2": 263
+      },
+      "total_vector_words": 0,
+      "zero_births": 285,
+      "early_later_births": 4,
+      "loop0_births_sha256": "860626bdf00ab01bbf842166bace1071e47d47cb68e02b0a283311002733b1fa"
+    },
+    "d8e531923e8e9c91773085c1dcda6ef404a81503a21ce1d41032d591b3ab942e": {
+      "bytes": 1273855,
+      "heldout": false,
+      "sync_bytes": 1770,
+      "sync_sha256": "77a6ca9f1f0f623799e7a1b2daf0d415206380cc8489d73a61c77c16751616e1",
+      "game_loops": [
+        64,
+        22656
+      ],
+      "kinds": {
+        "2": 354
+      },
+      "total_vector_words": 0,
+      "zero_births": 170,
+      "early_later_births": 4,
+      "loop0_births_sha256": "208eb7aff9d44117257f20aca75c08399ae543da658bdd11d6ea2d135a89b974"
+    },
+    "dab7290da3e39a7e74b8ff5a356ddcaba81b7f77863911afb440a9b909a9489e": {
+      "bytes": 1750066,
+      "heldout": false,
+      "sync_bytes": 2155,
+      "sync_sha256": "7110221e1f48b430f2c6217a6c718cc118bb779e66832cb86c7e596153a8ec95",
+      "game_loops": [
+        64,
+        27584
+      ],
+      "kinds": {
+        "2": 431
+      },
+      "total_vector_words": 0,
+      "zero_births": 170,
+      "early_later_births": 4,
+      "loop0_births_sha256": "d902c020ba048828fffb364148dc243cef48cd557585fbeac47bea1552806f4e"
+    },
+    "dc3d6545812d8566745026d8e4fa8474d20d77b2c6735afdcd2fa1a7d92fffb4": {
+      "bytes": 1086747,
+      "heldout": false,
+      "sync_bytes": 1510,
+      "sync_sha256": "d529dbde8712d2bb1b3ac29724084a2acc6fdf097f86ee38af57b7379798c21d",
+      "game_loops": [
+        64,
+        19328
+      ],
+      "kinds": {
+        "2": 302
+      },
+      "total_vector_words": 0,
+      "zero_births": 200,
+      "early_later_births": 8,
+      "loop0_births_sha256": "9491787567cfe104e83740d58081d20a4265a13f9a6ebf35790ff9185287c043"
+    },
+    "dfd8454ed84aca3bd176097e0b84a003babf4676d59428762aee87cb2c920d1f": {
+      "bytes": 868842,
+      "heldout": false,
+      "sync_bytes": 1175,
+      "sync_sha256": "5592fc0692c4c7c4e6d1cc84ef4a614634d502db90074cc54838075d5f2adb32",
+      "game_loops": [
+        64,
+        15040
+      ],
+      "kinds": {
+        "2": 235
+      },
+      "total_vector_words": 0,
+      "zero_births": 212,
+      "early_later_births": 4,
+      "loop0_births_sha256": "d0a5e8febc1fbe8e50a1d6cb958607edf45c0e2cde6ae278a1e9981f7667ef54"
+    },
+    "e0e0a0294059514fbc56f59a1fc3355c5354c1569e151619bd65f50707dc013a": {
+      "bytes": 1201758,
+      "heldout": false,
+      "sync_bytes": 1625,
+      "sync_sha256": "97f875abc2b207d48aa23d2ced5894113c0645a45877c9426c71509588071d19",
+      "game_loops": [
+        64,
+        20800
+      ],
+      "kinds": {
+        "2": 325
+      },
+      "total_vector_words": 0,
+      "zero_births": 170,
+      "early_later_births": 4,
+      "loop0_births_sha256": "208eb7aff9d44117257f20aca75c08399ae543da658bdd11d6ea2d135a89b974"
+    },
+    "e4ea38615186e82141a1baebee46f3cf27d6613f385754ae24483b74eb0b9ca8": {
+      "bytes": 1835015,
+      "heldout": true,
+      "sync_bytes": 2185,
+      "sync_sha256": "faf7094870eed4d35c385028bfcf0b1afc922c9b1146e1bb4af9aa52a8501f7d",
+      "game_loops": [
+        64,
+        27968
+      ],
+      "kinds": {
+        "2": 437
+      },
+      "total_vector_words": 0,
+      "zero_births": 170,
+      "early_later_births": 4,
+      "loop0_births_sha256": "208eb7aff9d44117257f20aca75c08399ae543da658bdd11d6ea2d135a89b974"
+    },
+    "efae33cc2b3e66afc3cff542c37613a80b6e6380a9a8ba5f19ca137c5a8e3892": {
+      "bytes": 1246978,
+      "heldout": false,
+      "sync_bytes": 1630,
+      "sync_sha256": "f35473f3c5417b42ade50f81946e55dd0bf5fabc9e6cdf8a8160b9e7d575ec4b",
+      "game_loops": [
+        64,
+        20864
+      ],
+      "kinds": {
+        "2": 326
+      },
+      "total_vector_words": 0,
+      "zero_births": 200,
+      "early_later_births": 8,
+      "loop0_births_sha256": "9491787567cfe104e83740d58081d20a4265a13f9a6ebf35790ff9185287c043"
+    }
+  }
+}
