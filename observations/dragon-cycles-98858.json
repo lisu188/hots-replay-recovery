@@ -1,0 +1,1279 @@
+{
+  "build": 98858,
+  "root": "38e51a5494abb1b49d61d36343cf9ec3",
+  "source": {
+    "sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+    "build": 41810,
+    "records": [
+      {
+        "cycle": 1,
+        "born": 0,
+        "activated": 2514,
+        "died": 3362,
+        "tag": [
+          57,
+          1
+        ],
+        "previous_dragon_tag": null,
+        "x": 124,
+        "y": 111,
+        "owner": 0,
+        "upkeep": 0
+      },
+      {
+        "cycle": 2,
+        "born": 5282,
+        "activated": 7734,
+        "died": 8328,
+        "tag": [
+          32,
+          19
+        ],
+        "previous_dragon_tag": [
+          57,
+          1
+        ],
+        "x": 124,
+        "y": 111,
+        "owner": 0,
+        "upkeep": 0,
+        "predictions": {
+          "reuse_previous_dragon_slot_next_generation": [
+            57,
+            2
+          ],
+          "next_slot_above_visible_high_water": [
+            253,
+            1
+          ],
+          "most_recent_visible_death_next_generation": [
+            237,
+            26
+          ]
+        },
+        "previous_visible_birth_same_slot": {
+          "loop": 4547,
+          "unit": "RangedMinion",
+          "generation": 17
+        },
+        "previous_death_same_slot": {
+          "loop": 5267,
+          "generation": 17
+        },
+        "visible_generation_prediction_with_oracle_slot": 18
+      },
+      {
+        "cycle": 3,
+        "born": 10248,
+        "activated": 11318,
+        "died": 12362,
+        "tag": [
+          102,
+          98
+        ],
+        "previous_dragon_tag": [
+          32,
+          19
+        ],
+        "x": 124,
+        "y": 111,
+        "owner": 0,
+        "upkeep": 0,
+        "predictions": {
+          "reuse_previous_dragon_slot_next_generation": [
+            32,
+            20
+          ],
+          "next_slot_above_visible_high_water": [
+            255,
+            1
+          ],
+          "most_recent_visible_death_next_generation": [
+            199,
+            76
+          ]
+        },
+        "previous_visible_birth_same_slot": {
+          "loop": 9838,
+          "unit": "RangedMinion",
+          "generation": 96
+        },
+        "previous_death_same_slot": {
+          "loop": 10239,
+          "generation": 96
+        },
+        "visible_generation_prediction_with_oracle_slot": 97
+      },
+      {
+        "cycle": 4,
+        "born": 14282,
+        "activated": 17151,
+        "died": 17967,
+        "tag": [
+          113,
+          122
+        ],
+        "previous_dragon_tag": [
+          102,
+          98
+        ],
+        "x": 124,
+        "y": 111,
+        "owner": 0,
+        "upkeep": 0,
+        "predictions": {
+          "reuse_previous_dragon_slot_next_generation": [
+            102,
+            99
+          ],
+          "next_slot_above_visible_high_water": [
+            255,
+            1
+          ],
+          "most_recent_visible_death_next_generation": [
+            113,
+            122
+          ]
+        },
+        "previous_visible_birth_same_slot": {
+          "loop": 14149,
+          "unit": "RegenGlobe",
+          "generation": 121
+        },
+        "previous_death_same_slot": {
+          "loop": 14277,
+          "generation": 121
+        },
+        "visible_generation_prediction_with_oracle_slot": 122
+      }
+    ],
+    "physical_tracker_frames": {
+      "1": 4,
+      "3": 16,
+      "10": 4,
+      "2": 4
+    },
+    "pings": [
+      {
+        "ordinal": 48125,
+        "loop": 8248,
+        "cycle": 2,
+        "after_activation": true
+      },
+      {
+        "ordinal": 80384,
+        "loop": 14593,
+        "cycle": 4,
+        "after_activation": false
+      },
+      {
+        "ordinal": 94622,
+        "loop": 17724,
+        "cycle": 4,
+        "after_activation": true
+      },
+      {
+        "ordinal": 94731,
+        "loop": 17737,
+        "cycle": 4,
+        "after_activation": true
+      },
+      {
+        "ordinal": 94950,
+        "loop": 17760,
+        "cycle": 4,
+        "after_activation": true
+      }
+    ]
+  },
+  "current_controls": [
+    {
+      "sha256": "4420b31e760c5f7b84be9a13b3482cff782443b79e7cb1312e68947071b18430",
+      "build": 98858,
+      "records": [
+        {
+          "cycle": 1,
+          "born": 0,
+          "activated": 4984,
+          "died": 5694,
+          "tag": [
+            52,
+            1
+          ],
+          "previous_dragon_tag": null,
+          "x": 124,
+          "y": 112,
+          "owner": 0,
+          "upkeep": 0
+        },
+        {
+          "cycle": 2,
+          "born": 7614,
+          "activated": 9463,
+          "died": 9913,
+          "tag": [
+            180,
+            54
+          ],
+          "previous_dragon_tag": [
+            52,
+            1
+          ],
+          "x": 124,
+          "y": 112,
+          "owner": 0,
+          "upkeep": 0,
+          "predictions": {
+            "reuse_previous_dragon_slot_next_generation": [
+              52,
+              2
+            ],
+            "next_slot_above_visible_high_water": [
+              249,
+              1
+            ],
+            "most_recent_visible_death_next_generation": [
+              106,
+              112
+            ]
+          },
+          "previous_visible_birth_same_slot": {
+            "loop": 5697,
+            "unit": "MercDefenderRangedMage",
+            "generation": 47
+          },
+          "previous_death_same_slot": {
+            "loop": 7560,
+            "generation": 47
+          },
+          "visible_generation_prediction_with_oracle_slot": 48
+        },
+        {
+          "cycle": 3,
+          "born": 11833,
+          "activated": 12074,
+          "died": 12834,
+          "tag": [
+            57,
+            75
+          ],
+          "previous_dragon_tag": [
+            180,
+            54
+          ],
+          "x": 124,
+          "y": 112,
+          "owner": 0,
+          "upkeep": 0,
+          "predictions": {
+            "reuse_previous_dragon_slot_next_generation": [
+              180,
+              55
+            ],
+            "next_slot_above_visible_high_water": [
+              249,
+              1
+            ],
+            "most_recent_visible_death_next_generation": [
+              94,
+              121
+            ]
+          },
+          "previous_visible_birth_same_slot": {
+            "loop": 11772,
+            "unit": "ExperienceGlobeMinion",
+            "generation": 70
+          },
+          "previous_death_same_slot": {
+            "loop": 11778,
+            "generation": 70
+          },
+          "visible_generation_prediction_with_oracle_slot": 71
+        },
+        {
+          "cycle": 4,
+          "born": 14754,
+          "activated": 15338,
+          "died": 16149,
+          "tag": [
+            83,
+            180
+          ],
+          "previous_dragon_tag": [
+            57,
+            75
+          ],
+          "x": 124,
+          "y": 112,
+          "owner": 0,
+          "upkeep": 0,
+          "predictions": {
+            "reuse_previous_dragon_slot_next_generation": [
+              57,
+              76
+            ],
+            "next_slot_above_visible_high_water": [
+              249,
+              1
+            ],
+            "most_recent_visible_death_next_generation": [
+              3,
+              53
+            ]
+          },
+          "previous_visible_birth_same_slot": {
+            "loop": 14520,
+            "unit": "ExperienceGlobeMinion",
+            "generation": 174
+          },
+          "previous_death_same_slot": {
+            "loop": 14616,
+            "generation": 174
+          },
+          "visible_generation_prediction_with_oracle_slot": 175
+        },
+        {
+          "cycle": 5,
+          "born": 18069,
+          "activated": 23638,
+          "died": 24930,
+          "tag": [
+            189,
+            173
+          ],
+          "previous_dragon_tag": [
+            83,
+            180
+          ],
+          "x": 124,
+          "y": 112,
+          "owner": 0,
+          "upkeep": 0,
+          "predictions": {
+            "reuse_previous_dragon_slot_next_generation": [
+              83,
+              181
+            ],
+            "next_slot_above_visible_high_water": [
+              249,
+              1
+            ],
+            "most_recent_visible_death_next_generation": [
+              121,
+              173
+            ]
+          },
+          "previous_visible_birth_same_slot": {
+            "loop": 16932,
+            "unit": "FootmanMinion",
+            "generation": 156
+          },
+          "previous_death_same_slot": {
+            "loop": 17727,
+            "generation": 156
+          },
+          "visible_generation_prediction_with_oracle_slot": 157
+        }
+      ],
+      "physical_tracker_frames": {
+        "1": 5,
+        "3": 22,
+        "10": 5,
+        "2": 5
+      },
+      "pings": []
+    },
+    {
+      "sha256": "4dc5914f8f6ee3d8a2d12617aeac7430e01932442c29ce49731bf94eddce4afd",
+      "build": 98858,
+      "records": [
+        {
+          "cycle": 1,
+          "born": 0,
+          "activated": 11575,
+          "died": 12807,
+          "tag": [
+            52,
+            1
+          ],
+          "previous_dragon_tag": null,
+          "x": 124,
+          "y": 112,
+          "owner": 0,
+          "upkeep": 0
+        },
+        {
+          "cycle": 2,
+          "born": 14727,
+          "activated": 15323,
+          "died": 16661,
+          "tag": [
+            201,
+            127
+          ],
+          "previous_dragon_tag": [
+            52,
+            1
+          ],
+          "x": 124,
+          "y": 112,
+          "owner": 0,
+          "upkeep": 0,
+          "predictions": {
+            "reuse_previous_dragon_slot_next_generation": [
+              52,
+              2
+            ],
+            "next_slot_above_visible_high_water": [
+              257,
+              1
+            ],
+            "most_recent_visible_death_next_generation": [
+              215,
+              109
+            ]
+          },
+          "previous_visible_birth_same_slot": {
+            "loop": 14627,
+            "unit": "ExperienceGlobeMinion",
+            "generation": 121
+          },
+          "previous_death_same_slot": {
+            "loop": 14642,
+            "generation": 121
+          },
+          "visible_generation_prediction_with_oracle_slot": 122
+        },
+        {
+          "cycle": 3,
+          "born": 18581,
+          "activated": 19567,
+          "died": 20479,
+          "tag": [
+            58,
+            22
+          ],
+          "previous_dragon_tag": [
+            201,
+            127
+          ],
+          "x": 124,
+          "y": 112,
+          "owner": 0,
+          "upkeep": 0,
+          "predictions": {
+            "reuse_previous_dragon_slot_next_generation": [
+              201,
+              128
+            ],
+            "next_slot_above_visible_high_water": [
+              257,
+              1
+            ],
+            "most_recent_visible_death_next_generation": [
+              192,
+              165
+            ]
+          },
+          "previous_visible_birth_same_slot": {
+            "loop": 17894,
+            "unit": "RangedMinion",
+            "generation": 19
+          },
+          "previous_death_same_slot": {
+            "loop": 18552,
+            "generation": 19
+          },
+          "visible_generation_prediction_with_oracle_slot": 20
+        },
+        {
+          "cycle": 4,
+          "born": 22399,
+          "activated": 22839,
+          "died": 23427,
+          "tag": [
+            183,
+            175
+          ],
+          "previous_dragon_tag": [
+            58,
+            22
+          ],
+          "x": 124,
+          "y": 112,
+          "owner": 0,
+          "upkeep": 0,
+          "predictions": {
+            "reuse_previous_dragon_slot_next_generation": [
+              58,
+              23
+            ],
+            "next_slot_above_visible_high_water": [
+              257,
+              1
+            ],
+            "most_recent_visible_death_next_generation": [
+              94,
+              203
+            ]
+          },
+          "previous_visible_birth_same_slot": {
+            "loop": 22191,
+            "unit": "ChromieSandBlastPastAndFutureMeControllerUnit",
+            "generation": 169
+          },
+          "previous_death_same_slot": {
+            "loop": 22331,
+            "generation": 169
+          },
+          "visible_generation_prediction_with_oracle_slot": 170
+        }
+      ],
+      "physical_tracker_frames": {
+        "1": 4,
+        "3": 19,
+        "10": 4,
+        "2": 4
+      },
+      "pings": [
+        {
+          "ordinal": 78282,
+          "loop": 10189,
+          "cycle": 1,
+          "after_activation": false
+        }
+      ]
+    },
+    {
+      "sha256": "a5a1ea962634a363637ca4188646f4f749a548221b20b337e68abdea536eba2c",
+      "build": 98858,
+      "records": [
+        {
+          "cycle": 1,
+          "born": 0,
+          "activated": 3467,
+          "died": 4325,
+          "tag": [
+            52,
+            1
+          ],
+          "previous_dragon_tag": null,
+          "x": 124,
+          "y": 112,
+          "owner": 0,
+          "upkeep": 0
+        },
+        {
+          "cycle": 2,
+          "born": 6245,
+          "activated": 8717,
+          "died": 9327,
+          "tag": [
+            102,
+            93
+          ],
+          "previous_dragon_tag": [
+            52,
+            1
+          ],
+          "x": 124,
+          "y": 112,
+          "owner": 0,
+          "upkeep": 0,
+          "predictions": {
+            "reuse_previous_dragon_slot_next_generation": [
+              52,
+              2
+            ],
+            "next_slot_above_visible_high_water": [
+              249,
+              1
+            ],
+            "most_recent_visible_death_next_generation": [
+              129,
+              18
+            ]
+          },
+          "previous_visible_birth_same_slot": {
+            "loop": 6206,
+            "unit": "RegenGlobeNeutral",
+            "generation": 92
+          },
+          "previous_death_same_slot": {
+            "loop": 6242,
+            "generation": 92
+          },
+          "visible_generation_prediction_with_oracle_slot": 93
+        },
+        {
+          "cycle": 3,
+          "born": 11247,
+          "activated": 11930,
+          "died": 12668,
+          "tag": [
+            200,
+            135
+          ],
+          "previous_dragon_tag": [
+            102,
+            93
+          ],
+          "x": 124,
+          "y": 112,
+          "owner": 0,
+          "upkeep": 0,
+          "predictions": {
+            "reuse_previous_dragon_slot_next_generation": [
+              102,
+              94
+            ],
+            "next_slot_above_visible_high_water": [
+              249,
+              1
+            ],
+            "most_recent_visible_death_next_generation": [
+              208,
+              121
+            ]
+          },
+          "previous_visible_birth_same_slot": {
+            "loop": 10713,
+            "unit": "RegenGlobeNeutral",
+            "generation": 125
+          },
+          "previous_death_same_slot": {
+            "loop": 10761,
+            "generation": 125
+          },
+          "visible_generation_prediction_with_oracle_slot": 126
+        },
+        {
+          "cycle": 4,
+          "born": 14588,
+          "activated": 14710,
+          "died": 15496,
+          "tag": [
+            8,
+            135
+          ],
+          "previous_dragon_tag": [
+            200,
+            135
+          ],
+          "x": 124,
+          "y": 112,
+          "owner": 0,
+          "upkeep": 0,
+          "predictions": {
+            "reuse_previous_dragon_slot_next_generation": [
+              200,
+              136
+            ],
+            "next_slot_above_visible_high_water": [
+              249,
+              1
+            ],
+            "most_recent_visible_death_next_generation": [
+              8,
+              134
+            ]
+          },
+          "previous_visible_birth_same_slot": {
+            "loop": 13319,
+            "unit": "MercLanerSiegeGiant",
+            "generation": 133
+          },
+          "previous_death_same_slot": {
+            "loop": 14578,
+            "generation": 133
+          },
+          "visible_generation_prediction_with_oracle_slot": 134
+        }
+      ],
+      "physical_tracker_frames": {
+        "1": 4,
+        "3": 14,
+        "10": 4,
+        "2": 4
+      },
+      "pings": []
+    },
+    {
+      "sha256": "d8e531923e8e9c91773085c1dcda6ef404a81503a21ce1d41032d591b3ab942e",
+      "build": 98858,
+      "records": [
+        {
+          "cycle": 1,
+          "born": 0,
+          "activated": 2294,
+          "died": 3042,
+          "tag": [
+            52,
+            1
+          ],
+          "previous_dragon_tag": null,
+          "x": 124,
+          "y": 112,
+          "owner": 0,
+          "upkeep": 0
+        },
+        {
+          "cycle": 2,
+          "born": 4962,
+          "activated": 6380,
+          "died": 7452,
+          "tag": [
+            103,
+            31
+          ],
+          "previous_dragon_tag": [
+            52,
+            1
+          ],
+          "x": 124,
+          "y": 112,
+          "owner": 0,
+          "upkeep": 0,
+          "predictions": {
+            "reuse_previous_dragon_slot_next_generation": [
+              52,
+              2
+            ],
+            "next_slot_above_visible_high_water": [
+              244,
+              1
+            ],
+            "most_recent_visible_death_next_generation": [
+              89,
+              11
+            ]
+          },
+          "previous_visible_birth_same_slot": {
+            "loop": 3193,
+            "unit": "ExperienceGlobeMinion",
+            "generation": 13
+          },
+          "previous_death_same_slot": {
+            "loop": 3205,
+            "generation": 13
+          },
+          "visible_generation_prediction_with_oracle_slot": 14
+        },
+        {
+          "cycle": 3,
+          "born": 9372,
+          "activated": 11890,
+          "died": 12449,
+          "tag": [
+            132,
+            54
+          ],
+          "previous_dragon_tag": [
+            103,
+            31
+          ],
+          "x": 124,
+          "y": 112,
+          "owner": 0,
+          "upkeep": 0,
+          "predictions": {
+            "reuse_previous_dragon_slot_next_generation": [
+              103,
+              32
+            ],
+            "next_slot_above_visible_high_water": [
+              244,
+              1
+            ],
+            "most_recent_visible_death_next_generation": [
+              205,
+              66
+            ]
+          },
+          "previous_visible_birth_same_slot": {
+            "loop": 8780,
+            "unit": "RangedMinion",
+            "generation": 51
+          },
+          "previous_death_same_slot": {
+            "loop": 9332,
+            "generation": 51
+          },
+          "visible_generation_prediction_with_oracle_slot": 52
+        },
+        {
+          "cycle": 4,
+          "born": 14369,
+          "activated": 19675,
+          "died": 20859,
+          "tag": [
+            138,
+            75
+          ],
+          "previous_dragon_tag": [
+            132,
+            54
+          ],
+          "x": 124,
+          "y": 112,
+          "owner": 0,
+          "upkeep": 0,
+          "predictions": {
+            "reuse_previous_dragon_slot_next_generation": [
+              132,
+              55
+            ],
+            "next_slot_above_visible_high_water": [
+              244,
+              1
+            ],
+            "most_recent_visible_death_next_generation": [
+              203,
+              72
+            ]
+          },
+          "previous_visible_birth_same_slot": {
+            "loop": 12565,
+            "unit": "ChromieTimeTrap",
+            "generation": 72
+          },
+          "previous_death_same_slot": {
+            "loop": 14317,
+            "generation": 72
+          },
+          "visible_generation_prediction_with_oracle_slot": 73
+        }
+      ],
+      "physical_tracker_frames": {
+        "1": 4,
+        "3": 14,
+        "10": 4,
+        "2": 4
+      },
+      "pings": []
+    },
+    {
+      "sha256": "e0e0a0294059514fbc56f59a1fc3355c5354c1569e151619bd65f50707dc013a",
+      "build": 98858,
+      "records": [
+        {
+          "cycle": 1,
+          "born": 0,
+          "activated": 2731,
+          "died": 3618,
+          "tag": [
+            52,
+            1
+          ],
+          "previous_dragon_tag": null,
+          "x": 124,
+          "y": 112,
+          "owner": 0,
+          "upkeep": 0
+        },
+        {
+          "cycle": 2,
+          "born": 5538,
+          "activated": 10540,
+          "died": 11740,
+          "tag": [
+            125,
+            22
+          ],
+          "previous_dragon_tag": [
+            52,
+            1
+          ],
+          "x": 124,
+          "y": 112,
+          "owner": 0,
+          "upkeep": 0,
+          "predictions": {
+            "reuse_previous_dragon_slot_next_generation": [
+              52,
+              2
+            ],
+            "next_slot_above_visible_high_water": [
+              243,
+              1
+            ],
+            "most_recent_visible_death_next_generation": [
+              125,
+              22
+            ]
+          },
+          "previous_visible_birth_same_slot": {
+            "loop": 4938,
+            "unit": "FootmanMinion",
+            "generation": 21
+          },
+          "previous_death_same_slot": {
+            "loop": 5534,
+            "generation": 21
+          },
+          "visible_generation_prediction_with_oracle_slot": 22
+        },
+        {
+          "cycle": 3,
+          "born": 13660,
+          "activated": 15510,
+          "died": 16212,
+          "tag": [
+            79,
+            153
+          ],
+          "previous_dragon_tag": [
+            125,
+            22
+          ],
+          "x": 124,
+          "y": 112,
+          "owner": 0,
+          "upkeep": 0,
+          "predictions": {
+            "reuse_previous_dragon_slot_next_generation": [
+              125,
+              23
+            ],
+            "next_slot_above_visible_high_water": [
+              243,
+              1
+            ],
+            "most_recent_visible_death_next_generation": [
+              57,
+              19
+            ]
+          },
+          "previous_visible_birth_same_slot": {
+            "loop": 13519,
+            "unit": "ExperienceGlobeMinion",
+            "generation": 147
+          },
+          "previous_death_same_slot": {
+            "loop": 13615,
+            "generation": 147
+          },
+          "visible_generation_prediction_with_oracle_slot": 148
+        },
+        {
+          "cycle": 4,
+          "born": 18132,
+          "activated": 19997,
+          "died": null,
+          "tag": [
+            202,
+            162
+          ],
+          "previous_dragon_tag": [
+            79,
+            153
+          ],
+          "x": 124,
+          "y": 112,
+          "owner": 0,
+          "upkeep": 0,
+          "predictions": {
+            "reuse_previous_dragon_slot_next_generation": [
+              79,
+              154
+            ],
+            "next_slot_above_visible_high_water": [
+              243,
+              1
+            ],
+            "most_recent_visible_death_next_generation": [
+              59,
+              49
+            ]
+          },
+          "previous_visible_birth_same_slot": {
+            "loop": 17917,
+            "unit": "ExperienceGlobeMinion",
+            "generation": 152
+          },
+          "previous_death_same_slot": {
+            "loop": 18013,
+            "generation": 152
+          },
+          "visible_generation_prediction_with_oracle_slot": 153
+        }
+      ],
+      "physical_tracker_frames": {
+        "1": 4,
+        "3": 18,
+        "10": 4,
+        "2": 3
+      },
+      "pings": []
+    }
+  ],
+  "respawn_timing": {
+    "respawn_seconds": 90,
+    "warning_seconds": 30,
+    "loops": 1920
+  },
+  "later_native_cycles": 16,
+  "native_shortcut_matches": {
+    "reuse_previous_dragon_slot_next_generation": 0,
+    "next_slot_above_visible_high_water": 0,
+    "most_recent_visible_death_next_generation": 1
+  },
+  "oracle_slot_visible_generation_matches": 2,
+  "equal_prior_and_map_state_case_pairs": 10,
+  "differing_tags_under_equal_prior_and_map_state": 10,
+  "equal_prior_witnesses": [
+    {
+      "recordings": [
+        "4420b31e760c5f7b84be9a13b3482cff782443b79e7cb1312e68947071b18430",
+        "4dc5914f8f6ee3d8a2d12617aeac7430e01932442c29ce49731bf94eddce4afd"
+      ],
+      "cycle": 2,
+      "prior": [
+        52,
+        1
+      ],
+      "observed": [
+        [
+          180,
+          54
+        ],
+        [
+          201,
+          127
+        ]
+      ]
+    },
+    {
+      "recordings": [
+        "4420b31e760c5f7b84be9a13b3482cff782443b79e7cb1312e68947071b18430",
+        "a5a1ea962634a363637ca4188646f4f749a548221b20b337e68abdea536eba2c"
+      ],
+      "cycle": 2,
+      "prior": [
+        52,
+        1
+      ],
+      "observed": [
+        [
+          180,
+          54
+        ],
+        [
+          102,
+          93
+        ]
+      ]
+    },
+    {
+      "recordings": [
+        "4420b31e760c5f7b84be9a13b3482cff782443b79e7cb1312e68947071b18430",
+        "d8e531923e8e9c91773085c1dcda6ef404a81503a21ce1d41032d591b3ab942e"
+      ],
+      "cycle": 2,
+      "prior": [
+        52,
+        1
+      ],
+      "observed": [
+        [
+          180,
+          54
+        ],
+        [
+          103,
+          31
+        ]
+      ]
+    },
+    {
+      "recordings": [
+        "4420b31e760c5f7b84be9a13b3482cff782443b79e7cb1312e68947071b18430",
+        "e0e0a0294059514fbc56f59a1fc3355c5354c1569e151619bd65f50707dc013a"
+      ],
+      "cycle": 2,
+      "prior": [
+        52,
+        1
+      ],
+      "observed": [
+        [
+          180,
+          54
+        ],
+        [
+          125,
+          22
+        ]
+      ]
+    },
+    {
+      "recordings": [
+        "4dc5914f8f6ee3d8a2d12617aeac7430e01932442c29ce49731bf94eddce4afd",
+        "a5a1ea962634a363637ca4188646f4f749a548221b20b337e68abdea536eba2c"
+      ],
+      "cycle": 2,
+      "prior": [
+        52,
+        1
+      ],
+      "observed": [
+        [
+          201,
+          127
+        ],
+        [
+          102,
+          93
+        ]
+      ]
+    },
+    {
+      "recordings": [
+        "4dc5914f8f6ee3d8a2d12617aeac7430e01932442c29ce49731bf94eddce4afd",
+        "d8e531923e8e9c91773085c1dcda6ef404a81503a21ce1d41032d591b3ab942e"
+      ],
+      "cycle": 2,
+      "prior": [
+        52,
+        1
+      ],
+      "observed": [
+        [
+          201,
+          127
+        ],
+        [
+          103,
+          31
+        ]
+      ]
+    },
+    {
+      "recordings": [
+        "4dc5914f8f6ee3d8a2d12617aeac7430e01932442c29ce49731bf94eddce4afd",
+        "e0e0a0294059514fbc56f59a1fc3355c5354c1569e151619bd65f50707dc013a"
+      ],
+      "cycle": 2,
+      "prior": [
+        52,
+        1
+      ],
+      "observed": [
+        [
+          201,
+          127
+        ],
+        [
+          125,
+          22
+        ]
+      ]
+    },
+    {
+      "recordings": [
+        "a5a1ea962634a363637ca4188646f4f749a548221b20b337e68abdea536eba2c",
+        "d8e531923e8e9c91773085c1dcda6ef404a81503a21ce1d41032d591b3ab942e"
+      ],
+      "cycle": 2,
+      "prior": [
+        52,
+        1
+      ],
+      "observed": [
+        [
+          102,
+          93
+        ],
+        [
+          103,
+          31
+        ]
+      ]
+    },
+    {
+      "recordings": [
+        "a5a1ea962634a363637ca4188646f4f749a548221b20b337e68abdea536eba2c",
+        "e0e0a0294059514fbc56f59a1fc3355c5354c1569e151619bd65f50707dc013a"
+      ],
+      "cycle": 2,
+      "prior": [
+        52,
+        1
+      ],
+      "observed": [
+        [
+          102,
+          93
+        ],
+        [
+          125,
+          22
+        ]
+      ]
+    },
+    {
+      "recordings": [
+        "d8e531923e8e9c91773085c1dcda6ef404a81503a21ce1d41032d591b3ab942e",
+        "e0e0a0294059514fbc56f59a1fc3355c5354c1569e151619bd65f50707dc013a"
+      ],
+      "cycle": 2,
+      "prior": [
+        52,
+        1
+      ],
+      "observed": [
+        [
+          103,
+          31
+        ],
+        [
+          125,
+          22
+        ]
+      ]
+    }
+  ],
+  "leave_one_recording_out": {
+    "4420b31e760c5f7b84be9a13b3482cff782443b79e7cb1312e68947071b18430": {
+      "later_cycles": 4,
+      "with_prior_matched_in_training": 1,
+      "exact_pair_seen_in_training": 0
+    },
+    "4dc5914f8f6ee3d8a2d12617aeac7430e01932442c29ce49731bf94eddce4afd": {
+      "later_cycles": 3,
+      "with_prior_matched_in_training": 1,
+      "exact_pair_seen_in_training": 0
+    },
+    "a5a1ea962634a363637ca4188646f4f749a548221b20b337e68abdea536eba2c": {
+      "later_cycles": 3,
+      "with_prior_matched_in_training": 1,
+      "exact_pair_seen_in_training": 0
+    },
+    "d8e531923e8e9c91773085c1dcda6ef404a81503a21ce1d41032d591b3ab942e": {
+      "later_cycles": 3,
+      "with_prior_matched_in_training": 1,
+      "exact_pair_seen_in_training": 0
+    },
+    "e0e0a0294059514fbc56f59a1fc3355c5354c1569e151619bd65f50707dc013a": {
+      "later_cycles": 3,
+      "with_prior_matched_in_training": 1,
+      "exact_pair_seen_in_training": 0
+    }
+  },
+  "fourth_cycle_command_references": {
+    "cycle": 4,
+    "source_occurrences_by_field": {
+      "ping": 4,
+      "updated_target": 179,
+      "selection": 1,
+      "unit_click": 40,
+      "command_target": 31
+    },
+    "source_ordinals": 255,
+    "known_projection_ordinals": 20545,
+    "known_projection_ledger_sha256": "9502352a3c6fda64899c75cbb121773c2cc00f08c5c4cee21d65cac7429b47ba",
+    "overlapping_projected_ordinals": []
+  },
+  "source_later_four_target_tag": null,
+  "additional_complete_ten_pings": 0
+}
