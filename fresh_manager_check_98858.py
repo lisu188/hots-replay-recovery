@@ -13,6 +13,7 @@ from command_chain_controls_98858 import candidates
 from direct_manager_closes_98858 import OLD_FLAG, NEW_FLAG
 from first_point_commands import COMMANDS, first_issue
 from implicit_point_issues import eligible
+from isolated_order_controls_98858 import final_recordings
 from literal_inputs_98785 import SOURCE, check, digest, native_row
 from mpq_mixed_sectors import read_member
 from mpq_reader import MPQArchive
@@ -131,10 +132,7 @@ def measure(paths, source, parent, workers, final_six=None):
     if final_six is None:
         check(files.keys() == json.loads(pinned)["controls"].keys(), "Different physical cohort")
     else:
-        control = final_six.read_bytes()
-        check(digest(control) == "c1da2e577e8dfbc60e9fce5fc760c8fb720915bf8397ac766fef03f4b3b9b2fe",
-              "Different additional recordings")
-        files = {k:files[k] for k in json.loads(control)}
+        files = {k:files[k] for k in final_recordings(final_six)}
     jobs = [(k, Path(v),patterns,None) for k,v in sorted(files.items())] + [(SOURCE,source,patterns,parent)]
     with ProcessPoolExecutor(workers) as pool:
         cases = dict(pool.map(examine,jobs))

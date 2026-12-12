@@ -104,13 +104,18 @@ def pinned_receipts():
     return data
 
 
+def final_recordings(receipts):
+    # Git stores JSON as LF. The original acquisition produced CRLF on Windows.
+    raw = receipts.read_bytes().replace(b"\r\n", b"\n")
+    check(digest(raw) == "16b143173c63407edac65cb045635dc3f37ad21f6869fd3eb38ba18eea53bd5a",
+          "Different final six recordings")
+    return json.loads(raw)
+
+
 def measure(paths, original, additional, fresh, receipts, workers):
     files = json.loads(paths.read_bytes())
     proofs = pinned_receipts()
-    raw = receipts.read_bytes()
-    check(digest(raw) == "c1da2e577e8dfbc60e9fce5fc760c8fb720915bf8397ac766fef03f4b3b9b2fe",
-          "Different final six recordings")
-    final = json.loads(raw)
+    final = final_recordings(receipts)
     check(len(proofs)==58 and len(final)==6 and not proofs.keys() & final.keys() and
           proofs.keys() | final.keys() == files.keys(), "Different control set")
     if not fresh.exists():
