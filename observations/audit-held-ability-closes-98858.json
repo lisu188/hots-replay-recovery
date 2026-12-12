@@ -1,0 +1,26 @@
+{
+  "anchors_sha256": "647e702a064d1a66d136891a2c8bca63cf8fa317e9b257a290c27071c49c3f8c",
+  "baseline": 26715,
+  "events": {
+    "adjacent": 32,
+    "single_skip": 3
+  },
+  "intervals": 35,
+  "ledger_sha256": "ee3538960733847d3bf09044071b0e3c0febe18cbf31719d776b864e4346f067",
+  "previous_in_parent": 88,
+  "prior_overlap": 0,
+  "rejected": [
+    "key",
+    "close",
+    "tick",
+    "user",
+    "issuer",
+    "ordinal",
+    "boundary",
+    "next",
+    "missing",
+    "foreign_close"
+  ],
+  "wire_bytes": 278,
+  "wire_sha256": "e8bc46ccbbe1b51a1dc7e1762fd2076642a3a7664085ed8bf48b252877124a07"
+}

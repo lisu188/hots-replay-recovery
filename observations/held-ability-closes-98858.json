@@ -1,0 +1,119 @@
+{
+  "actors": {
+    "HeroAnubarak": 35
+  },
+  "anchors_sha256": "647e702a064d1a66d136891a2c8bca63cf8fa317e9b257a290c27071c49c3f8c",
+  "baseline": 26715,
+  "calibration": {
+    "after_tap_1": {
+      "missing": 0,
+      "observed": 885,
+      "physical_modes": {
+        "200": 13,
+        "201": 25,
+        "213": 30,
+        "215": 7,
+        "259": 0,
+        "260": 1
+      },
+      "recordings": {
+        "200": 1,
+        "201": 1,
+        "213": 6,
+        "215": 5,
+        "259": 0,
+        "260": 1
+      }
+    },
+    "after_tap_2": {
+      "missing": 0,
+      "observed": 350,
+      "physical_modes": {
+        "200": 8,
+        "201": 6,
+        "213": 29,
+        "215": 2,
+        "259": 0,
+        "260": 0
+      },
+      "recordings": {
+        "200": 1,
+        "201": 1,
+        "213": 7,
+        "215": 1,
+        "259": 0,
+        "260": 0
+      }
+    },
+    "direct_1": {
+      "missing": 109,
+      "observed": 1082,
+      "physical_modes": {
+        "200": 7,
+        "201": 5,
+        "213": 2,
+        "215": 18,
+        "259": 0,
+        "260": 0
+      },
+      "recordings": {
+        "200": 1,
+        "201": 1,
+        "213": 1,
+        "215": 6,
+        "259": 0,
+        "260": 0
+      }
+    },
+    "direct_2": {
+      "missing": 3,
+      "observed": 154,
+      "physical_modes": {
+        "200": 5,
+        "201": 0,
+        "213": 1,
+        "215": 3,
+        "259": 0,
+        "260": 0
+      },
+      "recordings": {
+        "200": 1,
+        "201": 0,
+        "213": 1,
+        "215": 3,
+        "259": 0,
+        "260": 0
+      }
+    }
+  },
+  "geometry": {
+    "MapInfo": {
+      "bytes": 1069,
+      "sha256": "ce391782dbafe292da064b6c33963f43e99d479551d14a67bf1a4ade12953d1b"
+    },
+    "t3SyncHeightMap": {
+      "bytes": 208228,
+      "sha256": "1e40648f6489f131dfac23717ae530fa32ca6858975e401c9f480df28b166c5f"
+    }
+  },
+  "ledger_bytes": 602,
+  "ledger_sha256": "ee3538960733847d3bf09044071b0e3c0febe18cbf31719d776b864e4346f067",
+  "modes": {
+    "213": 18,
+    "215": 17
+  },
+  "playback_verified": false,
+  "rows": 35,
+  "source": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "sync_added": 0,
+  "windows": {
+    "after_tap_delta_1": 17,
+    "after_tap_delta_2": 2,
+    "direct_delta_1": 15,
+    "direct_delta_2": 1,
+    "next_activation": 9,
+    "next_order": 26
+  },
+  "wire_bytes": 278,
+  "wire_sha256": "e8bc46ccbbe1b51a1dc7e1762fd2076642a3a7664085ed8bf48b252877124a07"
+}
