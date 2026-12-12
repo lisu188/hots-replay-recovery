@@ -1,0 +1,196 @@
+{
+  "build": 98858,
+  "semantic_reference": 98348,
+  "binary_pins": [
+    [
+      53573840,
+      "efdf5a2f13dfe4f66a63f525f4d4ae3c953064232c60da74b4e6540aa534dca9"
+    ],
+    [
+      36581376,
+      "3ef739d3cda2f8c592fcbeb3a2fdb690224458c13916f1abc8d525191a32df83"
+    ],
+    [
+      53588176,
+      "979c24d87e60a40c36d540bbe39a926bfa55497ffc3dd6ef1bf5991b70fbf3e1"
+    ]
+  ],
+  "old_windows": {
+    "0x97d870": "ccfb0c949883da1052a11733f8cda09c8f98af54fdc6b2f55fe8ef0bc2be4586",
+    "0x9a3b80": "9e7d84903a61808cb3f60c092c16a873491ac26abc15d60e619c3f71c494bb15",
+    "0x9a2c30": "a9cd770f28ffa984eb960adc60747531a8b9e52128b8bc5633596a2cc2b15136",
+    "0x98afc0": "02bfed2f06c855debb7d80d9e0bc713932f60d13b9f0773a5d786aa81d7fc9d4",
+    "0x30b960": "154ef6611cf6d8eeaeaf0e74c3aefc98fd6c925c4846d3e39fa65d16ccfcd664",
+    "0x594621": "5866c34122df25807f946a5d5fde23428beec175713e6c767ff25cefdb5c3d9a",
+    "0x97b090": "5c0dba1d813e87092c5a0289b6cebc163f903154311e7edee6b8f700b6bbb27f"
+  },
+  "current_candidates": {
+    "0x97d976": {
+      "rva": "0x97c246",
+      "same_raw_16": false
+    },
+    "0x9a3bf7": {
+      "rva": "0x9a3107",
+      "same_raw_16": false
+    },
+    "0x9a2d95": {
+      "rva": "0x9a22a5",
+      "same_raw_16": false
+    },
+    "0x9a2e04": {
+      "rva": "0x9a2314",
+      "same_raw_16": false
+    },
+    "0x98b8c0": {
+      "rva": "0x98add0",
+      "same_raw_16": false
+    },
+    "0x594645": {
+      "rva": "0x593f55",
+      "same_raw_16": false
+    },
+    "0x97b0d5": {
+      "rva": "0x9799a5",
+      "same_raw_16": false
+    }
+  },
+  "member_hashes": [
+    "e313828c13bf3b053abd3d58e5d78da72b111202977f0873617eefbfadc61bd5",
+    "27c1faadf9776d18b5157e089749d8aef8aed5f52148d1b3c1f50b3c4709dff3"
+  ],
+  "owner_filtered_unit_lookup": true,
+  "separate_derived_view_skip_branch": true,
+  "shape": "Footprint2x2ContourBlockLOS",
+  "vertices": 8,
+  "max_squared_distance": 20971520,
+  "shape_radius_ceil": 4580,
+  "authored_radius": 4096,
+  "conditional_radius": 4608,
+  "conditional_towers": 24,
+  "conditional_changes": [
+    {
+      "slot": 0,
+      "conditional_descriptor": "000003055800380000120000",
+      "mask": "ffffffdfffffffffffffffff"
+    },
+    {
+      "slot": 1,
+      "conditional_descriptor": "01c012053400300000120000",
+      "mask": "ffffffdfffffffffffffffff"
+    },
+    {
+      "slot": 2,
+      "conditional_descriptor": "02c0120535002c0000120000",
+      "mask": "ffffffdfffffffffffffffff"
+    },
+    {
+      "slot": 7,
+      "conditional_descriptor": "07c012052000210000120000",
+      "mask": "ffffffdfffffffffffffffff"
+    },
+    {
+      "slot": 10,
+      "conditional_descriptor": "0a0013054700300000120000",
+      "mask": "ffffffdfffffffffffffffff"
+    },
+    {
+      "slot": 12,
+      "conditional_descriptor": "0c00130546002c0000120000",
+      "mask": "ffffffdfffffffffffffffff"
+    },
+    {
+      "slot": 17,
+      "conditional_descriptor": "110093054800480000120000",
+      "mask": "ffffffdfffffffffffffffff"
+    },
+    {
+      "slot": 18,
+      "conditional_descriptor": "1200130548001e0000120000",
+      "mask": "ffffffdfffffffffffffffff"
+    },
+    {
+      "slot": 20,
+      "conditional_descriptor": "1400130547001a0000120000",
+      "mask": "ffffffdfffffffffffffffff"
+    },
+    {
+      "slot": 22,
+      "conditional_descriptor": "16c0020527002c0000120000",
+      "mask": "ffffffdfffffffffffffffff"
+    },
+    {
+      "slot": 23,
+      "conditional_descriptor": "17c002052700300000120000",
+      "mask": "ffffffdfffffffffffffffff"
+    },
+    {
+      "slot": 24,
+      "conditional_descriptor": "180093054700440000120000",
+      "mask": "ffffffdfffffffffffffffff"
+    },
+    {
+      "slot": 28,
+      "conditional_descriptor": "1c00030555002c0000120000",
+      "mask": "ffffffdfffffffffffffffff"
+    },
+    {
+      "slot": 31,
+      "conditional_descriptor": "1fc0120533001e0000120000",
+      "mask": "ffffffdfffffffffffffffff"
+    },
+    {
+      "slot": 32,
+      "conditional_descriptor": "20c092053300480000120000",
+      "mask": "ffffffdfffffffffffffffff"
+    },
+    {
+      "slot": 33,
+      "conditional_descriptor": "21c0120534001a0000120000",
+      "mask": "ffffffdfffffffffffffffff"
+    },
+    {
+      "slot": 34,
+      "conditional_descriptor": "220003055500300000120000",
+      "mask": "ffffffdfffffffffffffffff"
+    },
+    {
+      "slot": 35,
+      "conditional_descriptor": "23c092053400440000120000",
+      "mask": "ffffffdfffffffffffffffff"
+    },
+    {
+      "slot": 38,
+      "conditional_descriptor": "26c002052400380000120000",
+      "mask": "ffffffdfffffffffffffffff"
+    },
+    {
+      "slot": 39,
+      "conditional_descriptor": "27c0020521003b0000120000",
+      "mask": "ffffffdfffffffffffffffff"
+    },
+    {
+      "slot": 42,
+      "conditional_descriptor": "2ac012052300240000120000",
+      "mask": "ffffffdfffffffffffffffff"
+    },
+    {
+      "slot": 44,
+      "conditional_descriptor": "2c0013055800240000120000",
+      "mask": "ffffffdfffffffffffffffff"
+    },
+    {
+      "slot": 45,
+      "conditional_descriptor": "2d0003055b003b0000120000",
+      "mask": "ffffffdfffffffffffffffff"
+    },
+    {
+      "slot": 47,
+      "conditional_descriptor": "2f0013055b00210000120000",
+      "mask": "ffffffdfffffffffffffffff"
+    }
+  ],
+  "active_owner_verified": false,
+  "actual_insertion_verified": false,
+  "new_footprint_bits": 0,
+  "new_sync_markers": 0
+}
