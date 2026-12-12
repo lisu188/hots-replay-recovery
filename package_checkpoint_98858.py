@@ -162,6 +162,7 @@ def seal(projection, original, message_dir, message_receipt, tracker, tracker_re
         from opening_birth_wire import target_protocol
         raw_fields = add("game/unit-targets/receipt.json", unit_target_fields/"report.json")
         if digest(raw_fields) not in {
+                "62ccc5d6e5f9b9c7d7171515bc7db691f7ffb253825e9fbe532b9a052f6cdd96",
                 "d6b2fc41ff856c1439ad900d6e79771ce618711909e3e74cc85c96b401462bad",
                 "d477163ac1974d96f04950cd73dded113e5255a699f4c2d3d9491664af6d362c",
                 "425b605c3b2d43a85c52cb13159079696493e7ad10bb6c020ad80b54257bbcde",
@@ -177,9 +178,14 @@ def seal(projection, original, message_dir, message_receipt, tracker, tracker_re
         p = target_protocol()
         outer,_ = p.game_event_types[105]
         child, = [c for name,c,_ in p.typeinfos[outer][1][0] if name=="m_target"]
+        conflicts = set(field_report.get("prior_position_conflicts", ()))
+        if not conflicts.issubset(fields):
+            raise ValueError("Missing excluded target")
         complete_with_field = 0
         for (i,t,k),row in zip(json.loads(paths["game/source-ordinals.json"]),
                                p.decode_replay_game_events(paths["game/sparse-game-inputs.bin"]),strict=True):
+            if i in conflicts:
+                raise ValueError("Complete input uses a conflicting snapshot")
             if i in fields:
                 loc = fields[i]
                 start = loc["offset"]

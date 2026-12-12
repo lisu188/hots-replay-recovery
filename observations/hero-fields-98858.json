@@ -1,0 +1,112 @@
+{
+  "added": {
+    "HeroAnubarak": 415,
+    "HeroBarbarian": 367,
+    "HeroFaerieDragon": 379,
+    "HeroGreymane": 614,
+    "HeroKaelthas": 552,
+    "HeroTyrande": 264
+  },
+  "added_sequences": {
+    "absent": 1509,
+    "present": 1082
+  },
+  "admitted": {
+    "HeroAnubarak": 448,
+    "HeroBarbarian": 442,
+    "HeroFaerieDragon": 379,
+    "HeroGreymane": 687,
+    "HeroKaelthas": 666,
+    "HeroTyrande": 293,
+    "KingsCore": 222,
+    "TownCannonTowerL2": 377,
+    "TownCannonTowerL3": 33,
+    "TownCannonTowerL3Standalone": 78,
+    "TownGateL215BLUR": 76,
+    "TownGateL215BRUL": 27,
+    "TownGateL3BRULTRVisionBlocked": 6,
+    "TownGateL3VerticalRightVisionBlocked": 8,
+    "TownMoonwellL2": 353,
+    "TownMoonwellL3": 127,
+    "TownTownHallL2": 293,
+    "TownTownHallL3": 240,
+    "TownWallRadial14L3": 6,
+    "TownWallRadial19L2": 11,
+    "TownWallRadial5L2": 14
+  },
+  "baseline_wire": "8bb05b9e0426b23b638694ffa0f9ddc84e5722213c00b75c5393042086828d88",
+  "build": 98858,
+  "complete_inputs_added": 0,
+  "controls": {
+    "HeroAnubarak": {
+      "link": 468,
+      "replays": 4,
+      "updates": 40
+    },
+    "HeroBarbarian": {
+      "link": 542,
+      "replays": 1,
+      "updates": 10
+    },
+    "HeroFaerieDragon": {
+      "link": 470,
+      "replays": 6,
+      "updates": 20
+    },
+    "HeroGreymane": {
+      "link": 614,
+      "replays": 4,
+      "updates": 22
+    },
+    "HeroKaelthas": {
+      "link": 632,
+      "replays": 1,
+      "updates": 1
+    },
+    "HeroTyrande": {
+      "link": 850,
+      "replays": 1,
+      "updates": 5
+    }
+  },
+  "index_sha256": "fa02c1902baf57dbf4ba1474067afdc93b61058fd03df80b79e8c25ec48a570a",
+  "outside_parent": 4759,
+  "parent_complete": 27,
+  "peer_confirmed": {
+    "HeroFaerieDragon": 25
+  },
+  "positions_simulated": false,
+  "prior_position_conflicts": [
+    11069,
+    21095,
+    28498,
+    39824,
+    39842,
+    39860,
+    47504,
+    49073,
+    49110,
+    53348,
+    63049,
+    69030,
+    69078,
+    88848,
+    96402,
+    98189,
+    100102,
+    100131
+  ],
+  "prior_receipt": "d6b2fc41ff856c1439ad900d6e79771ce618711909e3e74cc85c96b401462bad",
+  "root": "38e51a5494abb1b49d61d36343cf9ec3",
+  "source": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "source_updates": 10851,
+  "target_fields": 4786,
+  "wire_bytes": 95720,
+  "wire_sha256": "dc7889dda055c239ef95738f9f5ff3cc870cc226ad244d142ab2625aa4aba849",
+  "withheld": {
+    "different_same_tick_position": 615,
+    "no_live_primary": 4852,
+    "outside_match": 3,
+    "type_owner_or_height": 595
+  }
+}
