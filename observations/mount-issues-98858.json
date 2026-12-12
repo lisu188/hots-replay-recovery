@@ -1,0 +1,409 @@
+{
+  "bytes": 2848,
+  "cast_outcomes_verified": false,
+  "current_links": {
+    "Dismount": 110,
+    "Hearthstone": 115,
+    "Mount": 111
+  },
+  "inputs": 197,
+  "ledger_bytes": 3243,
+  "ledger_sha256": "4900d3876b4f5a6997f4f116d91cb7c7703845225bde16921933b9dff0d24494",
+  "original_manager_starts_inferred": 0,
+  "playback_verified": false,
+  "recordings": {
+    "1b23baea5a8297ec0c477af7fa11273aff2c98d0587b778a8d5d7d52c4a0e483": {
+      "build": 65006,
+      "camera_returns": {
+        "Hearthstone": 6
+      },
+      "counts": {
+        "Dismount": 9,
+        "Hearthstone": 26,
+        "Mount": 404
+      },
+      "flags": {
+        "Dismount": {
+          "524544": 9
+        },
+        "Hearthstone": {
+          "524544": 23,
+          "34078976": 3
+        },
+        "Mount": {
+          "524544": 338,
+          "34078976": 66
+        }
+      },
+      "state1": {
+        "Dismount": 0,
+        "Hearthstone": 0,
+        "Mount": 0
+      },
+      "state2": {
+        "Dismount": 1,
+        "Hearthstone": 7,
+        "Mount": 166
+      },
+      "transitions": {
+        "mount_then_dismount": 8
+      }
+    },
+    "24227a6540853e7b2ec21a1b5bcf22708fb4d8aeeb0f0d5ed87ef2a03454e27a": {
+      "build": 98858,
+      "camera_returns": {
+        "Hearthstone": 3
+      },
+      "counts": {
+        "Hearthstone": 22,
+        "Mount": 589
+      },
+      "flags": {
+        "Hearthstone": {
+          "256": 18,
+          "33554688": 4
+        },
+        "Mount": {
+          "256": 470,
+          "33554688": 119
+        }
+      },
+      "state1": {
+        "Dismount": 0,
+        "Hearthstone": 0,
+        "Mount": 0
+      },
+      "state2": {
+        "Dismount": 0,
+        "Hearthstone": 0,
+        "Mount": 0
+      },
+      "transitions": {}
+    },
+    "61eb4dbe95e4593a77f722e479c6bc015f6d0ec625b2329c088e1f559e4e996a": {
+      "build": 98858,
+      "camera_returns": {
+        "Hearthstone": 4
+      },
+      "counts": {
+        "Dismount": 3,
+        "Hearthstone": 19,
+        "Mount": 552
+      },
+      "flags": {
+        "Dismount": {
+          "524544": 3
+        },
+        "Hearthstone": {
+          "256": 17,
+          "33554688": 2
+        },
+        "Mount": {
+          "256": 462,
+          "33554688": 90
+        }
+      },
+      "state1": {
+        "Dismount": 0,
+        "Hearthstone": 0,
+        "Mount": 0
+      },
+      "state2": {
+        "Dismount": 0,
+        "Hearthstone": 0,
+        "Mount": 0
+      },
+      "transitions": {
+        "mount_then_dismount": 1
+      }
+    },
+    "68b02ec053e9507adc74d79d80a93303cacdc18c35185db4f0023dfc7f92d67f": {
+      "build": 42178,
+      "camera_returns": {
+        "Hearthstone": 11
+      },
+      "counts": {
+        "Dismount": 9,
+        "Hearthstone": 33,
+        "Mount": 43
+      },
+      "flags": {
+        "Dismount": {
+          "1048832": 9
+        },
+        "Hearthstone": {
+          "1048832": 33
+        },
+        "Mount": {
+          "1048832": 43
+        }
+      },
+      "state1": {
+        "Dismount": 0,
+        "Hearthstone": 0,
+        "Mount": 0
+      },
+      "state2": {
+        "Dismount": 0,
+        "Hearthstone": 1,
+        "Mount": 0
+      },
+      "transitions": {
+        "mount_then_dismount": 3
+      }
+    },
+    "95e82736b508c35a9eaa9c379b02b2274d94182ddfb3211b2310023c14436cf5": {
+      "build": 98858,
+      "camera_returns": {
+        "Hearthstone": 5
+      },
+      "counts": {
+        "Dismount": 1,
+        "Hearthstone": 20,
+        "Mount": 156
+      },
+      "flags": {
+        "Dismount": {
+          "524544": 1
+        },
+        "Hearthstone": {
+          "256": 20
+        },
+        "Mount": {
+          "256": 144,
+          "33554688": 12
+        }
+      },
+      "state1": {
+        "Dismount": 0,
+        "Hearthstone": 0,
+        "Mount": 0
+      },
+      "state2": {
+        "Dismount": 0,
+        "Hearthstone": 0,
+        "Mount": 0
+      },
+      "transitions": {}
+    },
+    "a6c7c6232f19b9b264ef39bf36b4ce7dfcad56e59c470731b53c28700b9d2603": {
+      "build": 41810,
+      "camera_returns": {
+        "Hearthstone": 31
+      },
+      "counts": {
+        "Dismount": 5,
+        "Hearthstone": 34,
+        "Mount": 186
+      },
+      "flags": {
+        "Dismount": {
+          "1048832": 5
+        },
+        "Hearthstone": {
+          "1048832": 34
+        },
+        "Mount": {
+          "1048832": 186
+        }
+      },
+      "state1": {
+        "Dismount": 0,
+        "Hearthstone": 0,
+        "Mount": 0
+      },
+      "state2": {
+        "Dismount": 0,
+        "Hearthstone": 4,
+        "Mount": 66
+      },
+      "transitions": {
+        "mount_then_dismount": 3
+      }
+    },
+    "ad75b0a30e029c9b3c25a9bb3f89ac2a2ed6a9144ea0c5e3587475fc68ae2868": {
+      "build": 98858,
+      "camera_returns": {
+        "Hearthstone": 9
+      },
+      "counts": {
+        "Dismount": 3,
+        "Hearthstone": 32,
+        "Mount": 472
+      },
+      "flags": {
+        "Dismount": {
+          "524544": 2,
+          "34078976": 1
+        },
+        "Hearthstone": {
+          "256": 7,
+          "33554688": 25
+        },
+        "Mount": {
+          "256": 174,
+          "33554688": 298
+        }
+      },
+      "state1": {
+        "Dismount": 0,
+        "Hearthstone": 0,
+        "Mount": 0
+      },
+      "state2": {
+        "Dismount": 0,
+        "Hearthstone": 0,
+        "Mount": 0
+      },
+      "transitions": {
+        "mount_then_dismount": 1
+      }
+    },
+    "dbf6a4586c36ec0f2d123a0cb77e5e8e715371314740fe8353e6c4b8ef3ef92e": {
+      "build": 66488,
+      "camera_returns": {
+        "Hearthstone": 2
+      },
+      "counts": {
+        "Hearthstone": 23,
+        "Mount": 247
+      },
+      "flags": {
+        "Hearthstone": {
+          "524544": 19,
+          "34078976": 4
+        },
+        "Mount": {
+          "524544": 215,
+          "34078976": 32
+        }
+      },
+      "state1": {
+        "Dismount": 0,
+        "Hearthstone": 0,
+        "Mount": 0
+      },
+      "state2": {
+        "Dismount": 0,
+        "Hearthstone": 0,
+        "Mount": 0
+      },
+      "transitions": {}
+    },
+    "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824": {
+      "build": 41810,
+      "camera_returns": {
+        "Hearthstone": 23
+      },
+      "counts": {
+        "Dismount": 1,
+        "Hearthstone": 29,
+        "Mount": 167
+      },
+      "flags": {
+        "Dismount": {
+          "1048832": 1
+        },
+        "Hearthstone": {
+          "1048832": 29
+        },
+        "Mount": {
+          "1048832": 167
+        }
+      },
+      "state1": {
+        "Dismount": 0,
+        "Hearthstone": 0,
+        "Mount": 0
+      },
+      "state2": {
+        "Dismount": 0,
+        "Hearthstone": 7,
+        "Mount": 55
+      },
+      "transitions": {
+        "mount_then_dismount": 1
+      }
+    },
+    "efae33cc2b3e66afc3cff542c37613a80b6e6380a9a8ba5f19ca137c5a8e3892": {
+      "build": 98858,
+      "camera_returns": {},
+      "counts": {
+        "Dismount": 1,
+        "Hearthstone": 9,
+        "Mount": 362
+      },
+      "flags": {
+        "Dismount": {
+          "524544": 1
+        },
+        "Hearthstone": {
+          "256": 6,
+          "33554688": 3
+        },
+        "Mount": {
+          "256": 293,
+          "33554688": 69
+        }
+      },
+      "state1": {
+        "Dismount": 0,
+        "Hearthstone": 0,
+        "Mount": 0
+      },
+      "state2": {
+        "Dismount": 0,
+        "Hearthstone": 0,
+        "Mount": 0
+      },
+      "transitions": {
+        "mount_then_dismount": 1
+      }
+    },
+    "f74d52fbb13044b006c6d523972d4ef1129c3ba9725373a90b6b35db3a51f7b1": {
+      "build": 68509,
+      "camera_returns": {
+        "Hearthstone": 23
+      },
+      "counts": {
+        "Dismount": 15,
+        "Hearthstone": 36,
+        "Mount": 570
+      },
+      "flags": {
+        "Dismount": {
+          "524544": 15
+        },
+        "Hearthstone": {
+          "256": 32,
+          "33554688": 4
+        },
+        "Mount": {
+          "256": 533,
+          "258": 2,
+          "33554688": 35
+        }
+      },
+      "state1": {
+        "Dismount": 0,
+        "Hearthstone": 0,
+        "Mount": 0
+      },
+      "state2": {
+        "Dismount": 0,
+        "Hearthstone": 0,
+        "Mount": 0
+      },
+      "transitions": {
+        "mount_then_dismount": 11
+      }
+    }
+  },
+  "root": "38e51a5494abb1b49d61d36343cf9ec3",
+  "source_links": {
+    "Dismount": 347,
+    "Hearthstone": 391,
+    "Mount": 348
+  },
+  "wire_sha256": "b28c29389b8af1da03d9aa9d97fb36a8ba7fdedaebb2666211156db9777f8d5a"
+}
