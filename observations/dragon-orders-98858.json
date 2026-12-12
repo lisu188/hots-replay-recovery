@@ -1,0 +1,54 @@
+{
+  "baseline": 25259,
+  "cast_execution_verified": false,
+  "evidence": {
+    "24227a6540853e7b2ec21a1b5bcf22708fb4d8aeeb0f0d5ed87ef2a03454e27a": {
+      "active_dragons": 4,
+      "counts": {
+        "89/1048832": 3,
+        "89/256": 6,
+        "89/33554688": 3,
+        "98/1048832": 11,
+        "98/256": 10,
+        "98/33554688": 7
+      }
+    },
+    "d8e531923e8e9c91773085c1dcda6ef404a81503a21ce1d41032d591b3ab942e": {
+      "active_dragons": 4,
+      "counts": {
+        "89/256": 4,
+        "89/34603264": 6,
+        "98/256": 12,
+        "98/34603264": 18
+      }
+    },
+    "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824": {
+      "active_dragons": 4,
+      "counts": {
+        "274/256": 12,
+        "286/256": 22
+      }
+    }
+  },
+  "excluded": {
+    "HeroBarbarian": 1,
+    "HeroFaerieDragon": 1,
+    "HeroNova": 1
+  },
+  "game_bytes": 827,
+  "game_sha256": "15c03937e24a2aa34a196377f38553e59a38a42ac7111874907f49e5cfcdbfd6",
+  "ledger_sha256": "8e185c9f9cd84e7c53394e0ce365d469adde7efc1acdccab08c0444f484f2c21",
+  "map_sha256": "3e76baaf8905017fc36a782a80fde8db620552d585ab0e2a0596cb9dd6ad489e",
+  "playback_verified": false,
+  "roles": {
+    "HeroBarbarian": 3,
+    "HeroGreymane": 3,
+    "HeroKaelthas": 1,
+    "HeroTyrande": 2,
+    "point": 22
+  },
+  "rows": 31,
+  "source": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "synchronization_verified": false,
+  "vehicle_state_projected": false
+}
