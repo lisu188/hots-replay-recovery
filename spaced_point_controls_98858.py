@@ -3,6 +3,7 @@ from argparse import ArgumentParser
 from collections import Counter, defaultdict
 from concurrent.futures import ProcessPoolExecutor
 from contextlib import closing
+from functools import partial
 import json
 from pathlib import Path
 
@@ -66,7 +67,7 @@ def score(masked,truth,stats,examples):
         counts["complete"] += not missing
 
 
-def modern(job):
+def modern(job, evaluator=None):
     key,path,index,proof = job
     meta,users,h = table(index)
     build = 98785 if proof["group"]=="98785" else 98858
@@ -88,6 +89,9 @@ def modern(job):
                 check(state==0,"Different manager state")
             masked.append((tick,kind,q if kind==27 else None,shape))
             truth.append((ordinal,q))
+        if evaluator is not None:
+            evaluator(masked,truth,stats,examples,(raw,rows,int(uid)))
+            continue
         # All participants in the scored intervals have their actual fields
         # checked against the member, including preceding and following frames.
         for i,c,*_ in windows(masked):
@@ -99,7 +103,7 @@ def modern(job):
     return key,dict(build=build,game=meta["game"],group=proof["group"],stats=stats,examples=examples)
 
 
-def intermediate(job):
+def intermediate(job, evaluator=None):
     key,path,build,game = job
     check(digest(path.read_bytes())==key,"Wrong transition replay")
     p = load_protocol(build)
@@ -120,6 +124,9 @@ def intermediate(job):
         if k==27 and r["m_cmdFlags"]==0x80108 and all(r.get(f) is None for f in
                 ("m_abil","m_otherUnit","m_unitGroup","m_vector")):
             shape = {"TargetPoint":"P","TargetUnit":"U"}.get(next(iter(r["m_data"])))
+        classify=getattr(evaluator,"classify_explicit",None)
+        if k==27 and classify and classify(r):
+            shape="tap"
         if k==103:
             check(r["m_state"]==0,"Nonzero manager in transition controls")
         histories[user].append((r["_gameloop"],k,q if k==27 else None,shape))
@@ -127,11 +134,11 @@ def intermediate(job):
     check(bits==len(raw)*8,"Partial transition decode")
     stats,examples = defaultdict(Counter),{}
     for u,masked in histories.items():
-        score(masked,truth[u],stats,examples)
+        (evaluator or score)(masked,truth[u],stats,examples)
     return key,dict(build=build,game=game,group="transition",stats=stats,examples=examples)
 
 
-def measure(paths,original,additional,fresh,holdout,previous,public,hanamura,workers):
+def measure(paths,original,additional,fresh,holdout,previous,public,hanamura,workers,evaluator=None):
     files = json.loads(paths.read_bytes())
     report = previous.read_bytes()
     check(digest(report)==REPORT,"Different reference inventory")
@@ -151,10 +158,11 @@ def measure(paths,original,additional,fresh,holdout,previous,public,hanamura,wor
             other.append((ref["replay_sha256"],public/(ref["git_blob_sha1"]+".private.StormReplay"),
                           ref["physical_build"],ref["game_member_sha256"]))
     with ProcessPoolExecutor(max_workers=workers) as pool:
-        cases = dict(pool.map(intermediate,other))
-        for case in cases.values():
-            print(case["build"],dict(case["stats"]["spaced"]),flush=True)
-        cases.update(pool.map(modern,jobs))
+        cases = dict(pool.map(partial(intermediate,evaluator=evaluator),other))
+        if evaluator is None:
+            for case in cases.values():
+                print(case["build"],dict(case["stats"]["spaced"]),flush=True)
+        cases.update(pool.map(partial(modern,evaluator=evaluator),jobs))
     check(Counter(c["build"] for c in cases.values())=={66488:1,67679:1,68509:1,75589:1,98785:14,98858:57}
           and len({c["game"] for c in cases.values()})==75,"Different controls")
     groups = defaultdict(lambda:defaultdict(Counter))

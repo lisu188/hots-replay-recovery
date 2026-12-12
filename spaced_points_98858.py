@@ -109,6 +109,10 @@ def verify_points(points, planes, gaps, offsets):
 
 
 def project(source, gate, wells, intervals, parent_dir, output):
+    return project_runs(source,gate,wells,intervals,parent_dir,output,BASE,INDEX,runs)
+
+
+def project_runs(source, gate, wells, intervals, parent_dir, output, base, index_pin, selector, accept=None):
     check(not output.exists(),"Use a fresh output directory")
     pinned(source,635140,SOURCE)
     binding=verify_map(gate,wells)
@@ -118,7 +122,7 @@ def project(source, gate, wells, intervals, parent_dir, output):
     with closing(MPQArchive(source)) as arc:
         states=timeline(old.decode_replay_tracker_events(read_member(arc,"replay.tracker.events")))
     target=target_protocol()
-    parent=read_parent(parent_dir,BASE,INDEX,target)
+    parent=read_parent(parent_dir,base,index_pin,target)
     tracks=defaultdict(lambda:defaultdict(list))
     for n,r in parent.items():
         if r["_eventid"] in FAMILY:
@@ -140,10 +144,12 @@ def project(source, gate, wells, intervals, parent_dir, output):
                     selected=set(survivors)|set(delta["m_addUnitTags"])
             if k==27:
                 by_order[i]=selected
-        for seq,link in runs(items,parent,tracks[u]):
+        for seq,link in selector(items,parent,tracks[u]):
             i,z,b,key,q,updates,missing=link
             body=seq[1:3+len(updates)]
             check(body[-1][0]==z and body[0][0]==i,"Wrong body")
+            if accept is not None and not accept(body[0][1],by_order[i],states):
+                continue
             actors[actor(body,by_order[i],users[u],states,conflicts)]+=1
             points=[body[0][1]["m_data"]["TargetPoint"],*[r["m_target"] for n,r in body[1:-1]]]
             verify_points(points,planes,gaps,offsets)
