@@ -14,6 +14,14 @@ from well_resources_98785 import WELLS
 BUILD = 98858
 ROOT = "38e51a5494abb1b49d61d36343cf9ec3"
 BRANCHES = {
+    "hero_closures": ((47, "8f1afe7b6c222de0852074ac0ec60db411d33f7f854c5f79a7746fce534481fc"),
+                      (106, "d13e03e4ffa0d183f6a42d348d58eaf6f02f0edcc19c6e26121abbdc9e4e07c3")),
+    "nova_selection": ((50, "6b82288a69eded6f15637167502dd73f13cdb487c3209834948a9b4b59d557ee"),
+                       (30, "578abd58169a8cf68c6221b39884dab5fab12056d0c707e846943d9c11646b2a")),
+    "slam_altitude": ((471, "25f84c64558bc04a1c0964e0857c3e5fd102173d34def149adab6e771b05578f"),
+                      (231, "89c3b1be3645da7cb444c00be53cd7bc48268a83905691a6c470565f118073f6")),
+    "darkflight_targets": ((136, "1592c630a1355c43d803579b90062c4b5e4cdf27c53d418be0724883456e384f"),
+                           (65, "6191235fb4e4b5608308a1bee499485bd9cee41d54b22aa682919869886aef44")),
     "brightwing_attack_orders": ((404, "00e1be9a24a39c3b1c8a3b928f103e84db58dc820fcc611e84b320997b36bfae"),
                                  (194, "59e90e4dd72d9a24561586abdd1be66238c57a5645eec6d5d89d17ce748f131e")),
     "brightwing_altitude": ((916, "9c73b5c31e5f391954809b6f2b68f7e5d899d1a023fb6efcd56c74b03fd99da8"),
@@ -238,6 +246,9 @@ def generate(source, branches, output):
     if "brightwing_altitude" in branches:
         check("hero_snapshot_orders" in branches,
               "Brightwing flight orders require the 26,057-event baseline")
+    if {"darkflight_targets", "slam_altitude", "nova_selection", "hero_closures"} & branches.keys():
+        check({"brightwing_attack_orders", "brightwing_altitude"} <= branches.keys(),
+              "New hero orders and manager closures require the 26,099-event baseline")
     source_codec, raw = game(source, SOURCE, 41810)
     check(digest(raw) == SOURCE_GAME_SHA256, "Different TEN game member")
     target = target_protocol()
@@ -374,6 +385,10 @@ if __name__ == "__main__":
     cli.add_argument("--hero-snapshot-orders", type=Path, help="Original orders targeting primary heroes")
     cli.add_argument("--brightwing-attack-orders", type=Path, help="Recorded attacks on Brightwing at flight height")
     cli.add_argument("--brightwing-altitude", type=Path, help="Implicit orders targeting Brightwing at flight height")
+    cli.add_argument("--darkflight-targets", type=Path, help="Greymane Darkflight attempts targeting Brightwing")
+    cli.add_argument("--slam-altitude", type=Path, help="Slam, Living Bomb and Dragon Knight attempts on Brightwing or Tyrande")
+    cli.add_argument("--nova-selection", type=Path, help="Nova selection and a Darkflight attempt")
+    cli.add_argument("--hero-closures", type=Path, help="Six state-zero manager records after ordinary unit orders")
     args = cli.parse_args()
     report = generate(args.source, {k:getattr(args,k) for k in BRANCHES if getattr(args,k) is not None}, args.output)
     print(json.dumps({k:report[k] for k in ("projected","missing","first_gap","wire_sha256","accounting_sha256")}))
