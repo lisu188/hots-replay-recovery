@@ -1,0 +1,723 @@
+{
+  "control_scores": {
+    "anchored_closes/one/ordinary_TargetPoint/point/next_and_first_pair": {
+      "hits": 3302
+    },
+    "anchored_closes/one/ordinary_TargetPoint/point/next_and_isolated_ends": {
+      "hits": 2892
+    },
+    "anchored_closes/one/ordinary_TargetUnit/point/contiguous": {
+      "hits": 2098
+    },
+    "anchored_closes/one/ordinary_TargetUnit/point/next_and_closing_pair": {
+      "hits": 984
+    },
+    "anchored_closes/one/ordinary_TargetUnit/point/next_and_first_pair": {
+      "hits": 68
+    },
+    "anchored_closes/one/ordinary_TargetUnit/point/next_and_isolated_ends": {
+      "hits": 61
+    },
+    "anchored_closes/one/ordinary_TargetUnit/point/next_and_solitary_close": {
+      "hits": 705
+    },
+    "anchored_closes/one/ordinary_TargetUnit/point/next_consecutive": {
+      "hits": 1937
+    },
+    "anchored_closes/one/ordinary_TargetUnit/point/next_single_update_isolated_close": {
+      "hits": 1235
+    },
+    "anchored_closes/one/ordinary_TargetUnit/unit/closed_previous_and_next": {
+      "hits": 191
+    },
+    "anchored_closes/one/ordinary_TargetUnit/unit/contiguous": {
+      "hits": 293
+    },
+    "anchored_closes/one/ordinary_TargetUnit/unit/first_close_after_initial_pair": {
+      "hits": 14
+    },
+    "anchored_closes/one/ordinary_TargetUnit/unit/first_close_isolated_ends": {
+      "hits": 11
+    },
+    "anchored_closes/one/ordinary_TargetUnit/unit/next_and_closing_pair": {
+      "hits": 117
+    },
+    "anchored_closes/one/ordinary_TargetUnit/unit/next_and_first_pair": {
+      "hits": 14
+    },
+    "anchored_closes/one/ordinary_TargetUnit/unit/next_and_isolated_ends": {
+      "hits": 11
+    },
+    "anchored_closes/one/ordinary_TargetUnit/unit/next_and_solitary_close": {
+      "hits": 112
+    },
+    "anchored_closes/one/ordinary_TargetUnit/unit/next_consecutive": {
+      "hits": 257
+    },
+    "anchored_closes/one/ordinary_TargetUnit/unit/next_single_update_isolated_close": {
+      "hits": 212
+    },
+    "anchored_closes/one/ordinary_TargetUnit/unit/previous_closed": {
+      "hits": 204
+    },
+    "direct_manager_closes/same_loop": {
+      "hits": 351
+    },
+    "manager_closes/all/80108/issuing_pair_single_close": {
+      "hits": 805,
+      "misses": 1
+    },
+    "manager_closes/all/80108/issuing_pair_terminal_consecutive": {
+      "hits": 1545
+    },
+    "manager_closes/one/ordinary_TargetPoint/point/next_and_first_pair": {
+      "hits": 3302
+    },
+    "manager_closes/one/ordinary_TargetPoint/point/next_and_isolated_ends": {
+      "hits": 2892
+    },
+    "manager_closes/two/80108/issuing_pair_single_close": {
+      "hits": 805,
+      "misses": 1
+    },
+    "manager_closes/two/80108/issuing_pair_terminal_consecutive": {
+      "hits": 1545
+    },
+    "pending_point/following_issue/final_close": {
+      "hits": 2282
+    },
+    "point/opening": {
+      "hits": 2101
+    }
+  },
+  "controls": {
+    "3685bce131a4f1642209230cf1fca80c5f5ccf13f5320ed160e7633749037a9b": {
+      "cancel_link_issues": 0,
+      "distinct": 1600,
+      "examples": {
+        "manager_closes/all/80108/issuing_pair_single_close": [
+          64015,
+          7768,
+          1654,
+          1653,
+          "4da856ed3f632429b398b61f38446f6db5f0644c94fc565b2d10370dd8ef14d0"
+        ],
+        "manager_closes/two/80108/issuing_pair_single_close": [
+          64015,
+          7768,
+          1654,
+          1653,
+          "4da856ed3f632429b398b61f38446f6db5f0644c94fc565b2d10370dd8ef14d0"
+        ]
+      },
+      "scores": {
+        "anchored_closes/one/ordinary_TargetPoint/point/next_and_first_pair": {
+          "hits": 656
+        },
+        "anchored_closes/one/ordinary_TargetPoint/point/next_and_isolated_ends": {
+          "hits": 580
+        },
+        "anchored_closes/one/ordinary_TargetUnit/point/contiguous": {
+          "hits": 530
+        },
+        "anchored_closes/one/ordinary_TargetUnit/point/next_and_closing_pair": {
+          "hits": 256
+        },
+        "anchored_closes/one/ordinary_TargetUnit/point/next_and_first_pair": {
+          "hits": 22
+        },
+        "anchored_closes/one/ordinary_TargetUnit/point/next_and_isolated_ends": {
+          "hits": 21
+        },
+        "anchored_closes/one/ordinary_TargetUnit/point/next_and_solitary_close": {
+          "hits": 213
+        },
+        "anchored_closes/one/ordinary_TargetUnit/point/next_consecutive": {
+          "hits": 514
+        },
+        "anchored_closes/one/ordinary_TargetUnit/point/next_single_update_isolated_close": {
+          "hits": 363
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/closed_previous_and_next": {
+          "hits": 52
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/contiguous": {
+          "hits": 75
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/first_close_after_initial_pair": {
+          "hits": 3
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/first_close_isolated_ends": {
+          "hits": 3
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/next_and_closing_pair": {
+          "hits": 27
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/next_and_first_pair": {
+          "hits": 3
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/next_and_isolated_ends": {
+          "hits": 3
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/next_and_solitary_close": {
+          "hits": 35
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/next_consecutive": {
+          "hits": 67
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/next_single_update_isolated_close": {
+          "hits": 59
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/previous_closed": {
+          "hits": 57
+        },
+        "direct_manager_closes/same_loop": {
+          "hits": 34
+        },
+        "manager_closes/all/80108/issuing_pair_single_close": {
+          "hits": 205,
+          "misses": 1
+        },
+        "manager_closes/all/80108/issuing_pair_terminal_consecutive": {
+          "hits": 387
+        },
+        "manager_closes/one/ordinary_TargetPoint/point/next_and_first_pair": {
+          "hits": 656
+        },
+        "manager_closes/one/ordinary_TargetPoint/point/next_and_isolated_ends": {
+          "hits": 580
+        },
+        "manager_closes/two/80108/issuing_pair_single_close": {
+          "hits": 205,
+          "misses": 1
+        },
+        "manager_closes/two/80108/issuing_pair_terminal_consecutive": {
+          "hits": 387
+        },
+        "pending_point/following_issue/final_close": {
+          "hits": 426
+        },
+        "point/opening": {
+          "hits": 315
+        }
+      },
+      "uncovered_in_parent": 0
+    },
+    "467ed99b1fbe6281f242a007cbddcde67e7bb86b72b8ab7511b5c0b551b3d2ed": {
+      "cancel_link_issues": 0,
+      "distinct": 1612,
+      "examples": {},
+      "scores": {
+        "anchored_closes/one/ordinary_TargetPoint/point/next_and_first_pair": {
+          "hits": 780
+        },
+        "anchored_closes/one/ordinary_TargetPoint/point/next_and_isolated_ends": {
+          "hits": 676
+        },
+        "anchored_closes/one/ordinary_TargetUnit/point/contiguous": {
+          "hits": 417
+        },
+        "anchored_closes/one/ordinary_TargetUnit/point/next_and_closing_pair": {
+          "hits": 178
+        },
+        "anchored_closes/one/ordinary_TargetUnit/point/next_and_first_pair": {
+          "hits": 10
+        },
+        "anchored_closes/one/ordinary_TargetUnit/point/next_and_isolated_ends": {
+          "hits": 10
+        },
+        "anchored_closes/one/ordinary_TargetUnit/point/next_and_solitary_close": {
+          "hits": 124
+        },
+        "anchored_closes/one/ordinary_TargetUnit/point/next_consecutive": {
+          "hits": 361
+        },
+        "anchored_closes/one/ordinary_TargetUnit/point/next_single_update_isolated_close": {
+          "hits": 205
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/closed_previous_and_next": {
+          "hits": 29
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/contiguous": {
+          "hits": 51
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/first_close_after_initial_pair": {
+          "hits": 1
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/first_close_isolated_ends": {
+          "hits": 1
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/next_and_closing_pair": {
+          "hits": 18
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/next_and_first_pair": {
+          "hits": 1
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/next_and_isolated_ends": {
+          "hits": 1
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/next_and_solitary_close": {
+          "hits": 17
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/next_consecutive": {
+          "hits": 41
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/next_single_update_isolated_close": {
+          "hits": 34
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/previous_closed": {
+          "hits": 33
+        },
+        "direct_manager_closes/same_loop": {
+          "hits": 86
+        },
+        "manager_closes/all/80108/issuing_pair_single_close": {
+          "hits": 160
+        },
+        "manager_closes/all/80108/issuing_pair_terminal_consecutive": {
+          "hits": 309
+        },
+        "manager_closes/one/ordinary_TargetPoint/point/next_and_first_pair": {
+          "hits": 780
+        },
+        "manager_closes/one/ordinary_TargetPoint/point/next_and_isolated_ends": {
+          "hits": 676
+        },
+        "manager_closes/two/80108/issuing_pair_single_close": {
+          "hits": 160
+        },
+        "manager_closes/two/80108/issuing_pair_terminal_consecutive": {
+          "hits": 309
+        },
+        "pending_point/following_issue/final_close": {
+          "hits": 554
+        },
+        "point/opening": {
+          "hits": 282
+        }
+      },
+      "uncovered_in_parent": 0
+    },
+    "574f1454f96f0f029484ee91d14fe40081e8c996287520b701b428b7db2eff3c": {
+      "cancel_link_issues": 0,
+      "distinct": 1345,
+      "examples": {},
+      "scores": {
+        "anchored_closes/one/ordinary_TargetPoint/point/next_and_first_pair": {
+          "hits": 636
+        },
+        "anchored_closes/one/ordinary_TargetPoint/point/next_and_isolated_ends": {
+          "hits": 512
+        },
+        "anchored_closes/one/ordinary_TargetUnit/point/contiguous": {
+          "hits": 222
+        },
+        "anchored_closes/one/ordinary_TargetUnit/point/next_and_closing_pair": {
+          "hits": 97
+        },
+        "anchored_closes/one/ordinary_TargetUnit/point/next_and_first_pair": {
+          "hits": 4
+        },
+        "anchored_closes/one/ordinary_TargetUnit/point/next_and_isolated_ends": {
+          "hits": 2
+        },
+        "anchored_closes/one/ordinary_TargetUnit/point/next_and_solitary_close": {
+          "hits": 59
+        },
+        "anchored_closes/one/ordinary_TargetUnit/point/next_consecutive": {
+          "hits": 201
+        },
+        "anchored_closes/one/ordinary_TargetUnit/point/next_single_update_isolated_close": {
+          "hits": 101
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/closed_previous_and_next": {
+          "hits": 15
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/contiguous": {
+          "hits": 27
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/first_close_after_initial_pair": {
+          "hits": 3
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/first_close_isolated_ends": {
+          "hits": 2
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/next_and_closing_pair": {
+          "hits": 11
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/next_and_first_pair": {
+          "hits": 3
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/next_and_isolated_ends": {
+          "hits": 2
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/next_and_solitary_close": {
+          "hits": 11
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/next_consecutive": {
+          "hits": 23
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/next_single_update_isolated_close": {
+          "hits": 19
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/previous_closed": {
+          "hits": 15
+        },
+        "direct_manager_closes/same_loop": {
+          "hits": 112
+        },
+        "manager_closes/all/80108/issuing_pair_single_close": {
+          "hits": 111
+        },
+        "manager_closes/all/80108/issuing_pair_terminal_consecutive": {
+          "hits": 265
+        },
+        "manager_closes/one/ordinary_TargetPoint/point/next_and_first_pair": {
+          "hits": 636
+        },
+        "manager_closes/one/ordinary_TargetPoint/point/next_and_isolated_ends": {
+          "hits": 512
+        },
+        "manager_closes/two/80108/issuing_pair_single_close": {
+          "hits": 111
+        },
+        "manager_closes/two/80108/issuing_pair_terminal_consecutive": {
+          "hits": 265
+        },
+        "pending_point/following_issue/final_close": {
+          "hits": 411
+        },
+        "point/opening": {
+          "hits": 351
+        }
+      },
+      "uncovered_in_parent": 0
+    },
+    "7c8eb405e31aba0163626e3add6bc59144e3901e881e5d5e6d5b5dcda4942fc3": {
+      "cancel_link_issues": 0,
+      "distinct": 855,
+      "examples": {},
+      "scores": {
+        "anchored_closes/one/ordinary_TargetPoint/point/next_and_first_pair": {
+          "hits": 188
+        },
+        "anchored_closes/one/ordinary_TargetPoint/point/next_and_isolated_ends": {
+          "hits": 169
+        },
+        "anchored_closes/one/ordinary_TargetUnit/point/contiguous": {
+          "hits": 232
+        },
+        "anchored_closes/one/ordinary_TargetUnit/point/next_and_closing_pair": {
+          "hits": 140
+        },
+        "anchored_closes/one/ordinary_TargetUnit/point/next_and_first_pair": {
+          "hits": 1
+        },
+        "anchored_closes/one/ordinary_TargetUnit/point/next_and_isolated_ends": {
+          "hits": 1
+        },
+        "anchored_closes/one/ordinary_TargetUnit/point/next_and_solitary_close": {
+          "hits": 62
+        },
+        "anchored_closes/one/ordinary_TargetUnit/point/next_consecutive": {
+          "hits": 216
+        },
+        "anchored_closes/one/ordinary_TargetUnit/point/next_single_update_isolated_close": {
+          "hits": 168
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/closed_previous_and_next": {
+          "hits": 26
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/contiguous": {
+          "hits": 41
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/next_and_closing_pair": {
+          "hits": 21
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/next_and_solitary_close": {
+          "hits": 15
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/next_consecutive": {
+          "hits": 37
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/next_single_update_isolated_close": {
+          "hits": 32
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/previous_closed": {
+          "hits": 27
+        },
+        "direct_manager_closes/same_loop": {
+          "hits": 39
+        },
+        "manager_closes/all/80108/issuing_pair_single_close": {
+          "hits": 42
+        },
+        "manager_closes/all/80108/issuing_pair_terminal_consecutive": {
+          "hits": 76
+        },
+        "manager_closes/one/ordinary_TargetPoint/point/next_and_first_pair": {
+          "hits": 188
+        },
+        "manager_closes/one/ordinary_TargetPoint/point/next_and_isolated_ends": {
+          "hits": 169
+        },
+        "manager_closes/two/80108/issuing_pair_single_close": {
+          "hits": 42
+        },
+        "manager_closes/two/80108/issuing_pair_terminal_consecutive": {
+          "hits": 76
+        },
+        "pending_point/following_issue/final_close": {
+          "hits": 139
+        },
+        "point/opening": {
+          "hits": 355
+        }
+      },
+      "uncovered_in_parent": 0
+    },
+    "aa93696e68649aabd0c75c366f9c76bb443fcc737d20dcf529e27b3a4878d21a": {
+      "cancel_link_issues": 0,
+      "distinct": 1200,
+      "examples": {},
+      "scores": {
+        "anchored_closes/one/ordinary_TargetPoint/point/next_and_first_pair": {
+          "hits": 446
+        },
+        "anchored_closes/one/ordinary_TargetPoint/point/next_and_isolated_ends": {
+          "hits": 409
+        },
+        "anchored_closes/one/ordinary_TargetUnit/point/contiguous": {
+          "hits": 292
+        },
+        "anchored_closes/one/ordinary_TargetUnit/point/next_and_closing_pair": {
+          "hits": 131
+        },
+        "anchored_closes/one/ordinary_TargetUnit/point/next_and_first_pair": {
+          "hits": 8
+        },
+        "anchored_closes/one/ordinary_TargetUnit/point/next_and_isolated_ends": {
+          "hits": 7
+        },
+        "anchored_closes/one/ordinary_TargetUnit/point/next_and_solitary_close": {
+          "hits": 87
+        },
+        "anchored_closes/one/ordinary_TargetUnit/point/next_consecutive": {
+          "hits": 261
+        },
+        "anchored_closes/one/ordinary_TargetUnit/point/next_single_update_isolated_close": {
+          "hits": 153
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/closed_previous_and_next": {
+          "hits": 16
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/contiguous": {
+          "hits": 32
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/first_close_after_initial_pair": {
+          "hits": 1
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/next_and_closing_pair": {
+          "hits": 12
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/next_and_first_pair": {
+          "hits": 1
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/next_and_solitary_close": {
+          "hits": 7
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/next_consecutive": {
+          "hits": 24
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/next_single_update_isolated_close": {
+          "hits": 18
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/previous_closed": {
+          "hits": 18
+        },
+        "direct_manager_closes/same_loop": {
+          "hits": 61
+        },
+        "manager_closes/all/80108/issuing_pair_single_close": {
+          "hits": 87
+        },
+        "manager_closes/all/80108/issuing_pair_terminal_consecutive": {
+          "hits": 160
+        },
+        "manager_closes/one/ordinary_TargetPoint/point/next_and_first_pair": {
+          "hits": 446
+        },
+        "manager_closes/one/ordinary_TargetPoint/point/next_and_isolated_ends": {
+          "hits": 409
+        },
+        "manager_closes/two/80108/issuing_pair_single_close": {
+          "hits": 87
+        },
+        "manager_closes/two/80108/issuing_pair_terminal_consecutive": {
+          "hits": 160
+        },
+        "pending_point/following_issue/final_close": {
+          "hits": 343
+        },
+        "point/opening": {
+          "hits": 383
+        }
+      },
+      "uncovered_in_parent": 0
+    },
+    "d3bf0ffb3a756a1aa7e523df6293deee5050906ee6dff000cf49d1c4cdb6d3eb": {
+      "cancel_link_issues": 0,
+      "distinct": 1483,
+      "examples": {},
+      "scores": {
+        "anchored_closes/one/ordinary_TargetPoint/point/next_and_first_pair": {
+          "hits": 596
+        },
+        "anchored_closes/one/ordinary_TargetPoint/point/next_and_isolated_ends": {
+          "hits": 546
+        },
+        "anchored_closes/one/ordinary_TargetUnit/point/contiguous": {
+          "hits": 405
+        },
+        "anchored_closes/one/ordinary_TargetUnit/point/next_and_closing_pair": {
+          "hits": 182
+        },
+        "anchored_closes/one/ordinary_TargetUnit/point/next_and_first_pair": {
+          "hits": 23
+        },
+        "anchored_closes/one/ordinary_TargetUnit/point/next_and_isolated_ends": {
+          "hits": 20
+        },
+        "anchored_closes/one/ordinary_TargetUnit/point/next_and_solitary_close": {
+          "hits": 160
+        },
+        "anchored_closes/one/ordinary_TargetUnit/point/next_consecutive": {
+          "hits": 384
+        },
+        "anchored_closes/one/ordinary_TargetUnit/point/next_single_update_isolated_close": {
+          "hits": 245
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/closed_previous_and_next": {
+          "hits": 53
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/contiguous": {
+          "hits": 67
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/first_close_after_initial_pair": {
+          "hits": 6
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/first_close_isolated_ends": {
+          "hits": 5
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/next_and_closing_pair": {
+          "hits": 28
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/next_and_first_pair": {
+          "hits": 6
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/next_and_isolated_ends": {
+          "hits": 5
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/next_and_solitary_close": {
+          "hits": 27
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/next_consecutive": {
+          "hits": 65
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/next_single_update_isolated_close": {
+          "hits": 50
+        },
+        "anchored_closes/one/ordinary_TargetUnit/unit/previous_closed": {
+          "hits": 54
+        },
+        "direct_manager_closes/same_loop": {
+          "hits": 19
+        },
+        "manager_closes/all/80108/issuing_pair_single_close": {
+          "hits": 200
+        },
+        "manager_closes/all/80108/issuing_pair_terminal_consecutive": {
+          "hits": 348
+        },
+        "manager_closes/one/ordinary_TargetPoint/point/next_and_first_pair": {
+          "hits": 596
+        },
+        "manager_closes/one/ordinary_TargetPoint/point/next_and_isolated_ends": {
+          "hits": 546
+        },
+        "manager_closes/two/80108/issuing_pair_single_close": {
+          "hits": 200
+        },
+        "manager_closes/two/80108/issuing_pair_terminal_consecutive": {
+          "hits": 348
+        },
+        "pending_point/following_issue/final_close": {
+          "hits": 409
+        },
+        "point/opening": {
+          "hits": 415
+        }
+      },
+      "uncovered_in_parent": 0
+    }
+  },
+  "source": {
+    "cancel_link_issues": 49,
+    "distinct": 185,
+    "examples": {},
+    "scores": {
+      "anchored_closes/one/ordinary_TargetPoint/point/next_and_first_pair": {
+        "hits": 22
+      },
+      "anchored_closes/one/ordinary_TargetPoint/point/next_and_isolated_ends": {
+        "hits": 22
+      },
+      "anchored_closes/one/ordinary_TargetUnit/unit/contiguous": {
+        "hits": 5
+      },
+      "anchored_closes/one/ordinary_TargetUnit/unit/first_close_after_initial_pair": {
+        "hits": 1
+      },
+      "anchored_closes/one/ordinary_TargetUnit/unit/first_close_isolated_ends": {
+        "hits": 1
+      },
+      "anchored_closes/one/ordinary_TargetUnit/unit/next_and_closing_pair": {
+        "hits": 4
+      },
+      "anchored_closes/one/ordinary_TargetUnit/unit/next_consecutive": {
+        "hits": 5
+      },
+      "anchored_closes/one/ordinary_TargetUnit/unit/next_single_update_isolated_close": {
+        "hits": 1
+      },
+      "direct_manager_closes/same_loop": {
+        "hits": 62
+      },
+      "manager_closes/all/80108/issuing_pair_single_close": {
+        "hits": 93
+      },
+      "manager_closes/all/80108/issuing_pair_terminal_consecutive": {
+        "hits": 17
+      },
+      "manager_closes/one/ordinary_TargetPoint/point/next_and_first_pair": {
+        "hits": 22
+      },
+      "manager_closes/one/ordinary_TargetPoint/point/next_and_isolated_ends": {
+        "hits": 22
+      },
+      "manager_closes/two/80108/issuing_pair_single_close": {
+        "hits": 93
+      },
+      "manager_closes/two/80108/issuing_pair_terminal_consecutive": {
+        "hits": 17
+      },
+      "pending_point/following_issue/final_close": {
+        "hits": 11
+      },
+      "point/opening": {
+        "hits": 9
+      }
+    },
+    "uncovered_in_parent": 41
+  }
+}
