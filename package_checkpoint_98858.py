@@ -19,7 +19,8 @@ def digest(raw):
 def seal(projection, original, message_dir, message_receipt, tracker, tracker_receipt, wells,
          setup, opening, output, talent_awards=None, talent_receipt=None, lobby_projection=None,
          dialog_projection=None, loadout_projection=None, match_objectives=None, match_scores=None,
-         match_end_score=None, terminal_players=None, input_life_windows=None, unit_target_fields=None):
+         match_end_score=None, terminal_players=None, input_life_windows=None, unit_target_fields=None,
+         sound_bindings=None):
     if output.exists():
         raise ValueError("Choose a fresh backup name")
     paths = {}
@@ -202,6 +203,22 @@ def seal(projection, original, message_dir, message_receipt, tracker, tracker_re
         add("game/through-loop"+name+".bin", opening/stem,
             {"64":"438cba8bf1d5ab43c2486f7858e300125fc1a2008902976be4bdbef29f2a390a",
              "65":"bbbaffff41fcf56963aaa5751db3ce2ded7487495d65eaf12b672b06c5484ca5"}[name])
+    if sound_bindings is not None:
+        from audit_sound_bindings_98858 import reconstruct, serialized
+        sound_info = json.loads(add("game/sound-roles/receipt.json",sound_bindings/"receipt.json",
+                                    "27b985dc47ec196a6cfcdd56e9b5da82c4418dcd0b7b64c3837c47297db669e0"))
+        sound_rows = add("game/sound-roles/source-index.jsonl",sound_bindings/"source-sound-bindings.private.jsonl",
+                         sound_info["ledger_sha256"])
+        if (loadout_projection is None or digest(paths["loadout/choices.json"])!=sound_info["choices"] or
+                sound_info["source"]!=receipt["source_sha256"] or sound_info["build"]!=receipt["build"] or
+                serialized(reconstruct(original))!=sound_rows):
+            raise ValueError("Source sound reports or projected announcer choices differ")
+        identities = {r[0]:r[1:3] for r in map(json.loads,sound_rows.splitlines())}
+        accounted = {r[0]:r[1:3] for r in map(json.loads,paths["game/all-source-inputs.jsonl"].splitlines())
+                     if r[3]==46 and r[4] is None}
+        if (identities!=accounted or len(identities)!=sound_info["source_reports"] or
+                any(kind==46 for _,_,kind in json.loads(paths["game/source-ordinals.json"]))):
+            raise ValueError("Symbolic sound data cannot substitute for projected event 46")
     manifest = dict(build=receipt["build"], root=receipt["root"], original_sha256=receipt["source_sha256"],
                     projected_game_inputs=receipt["projected"], missing_game_inputs=receipt["missing"],
                     source_game_inputs=receipt["source_inputs"], first_gap=receipt["first_gap"],
@@ -246,6 +263,11 @@ def seal(projection, original, message_dir, message_receipt, tracker, tracker_re
         manifest["unit_target_fields"] = dict(fields=len(fields), part_of_complete_input=complete_with_field,
                                               outside_projected_inputs=len(fields)-complete_with_field,
                                               complete_inputs_added=0)
+    if sound_bindings is not None:
+        manifest["sound_roles"] = dict(source_reports=sound_info["source_reports"],
+            recognized=sound_info["bound_occurrences"],unbound=sound_info["categories"]["no_role"],
+            conditional_permutation=sound_info["categories"]["two_cycle_candidate"],
+            target_handle_values=0,complete_inputs_added=0,target_timing_verified=False)
     paths["manifest.json"] = (json.dumps(manifest, indent=2)+"\n").encode()
     with TemporaryDirectory(dir=output.parent) as tmp:
         archive = Path(tmp)/"checkpoint.zip"
@@ -281,4 +303,5 @@ if __name__ == "__main__":
     cli.add_argument("--terminal-players", type=Path, help="Terminal death and talent digests on the original match timeline")
     cli.add_argument("--input-life-windows", type=Path, help="Input ordinals affected by changed normal revival timing")
     cli.add_argument("--unit-target-fields",type=Path,help="Detached unit-update targets bound to original ordinals")
+    cli.add_argument("--sound-bindings",type=Path,help="Symbolic sound reports with no projected handles")
     print(json.dumps(seal(**vars(cli.parse_args()))))
