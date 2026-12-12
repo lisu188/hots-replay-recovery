@@ -1,0 +1,147 @@
+{
+  "historical_wrapper_known": false,
+  "images": [
+    {
+      "bytes": 53573840,
+      "listener": "0xb58e70",
+      "manager_pair_rva": "0x2f36d30",
+      "sha256": "efdf5a2f13dfe4f66a63f525f4d4ae3c953064232c60da74b4e6540aa534dca9",
+      "slots": {
+        "factory": "0x6d1020",
+        "state_slot": "0x2031620",
+        "target_slot": "0x20320c0"
+      }
+    },
+    {
+      "bytes": 53571792,
+      "listener": "0xb58dd0",
+      "manager_pair_rva": "0x2f36d30",
+      "sha256": "e85cd9bd26746c0404956ccd187595dc5abfcb2c1a12c3c27ea06396ce360255",
+      "slots": {
+        "factory": "0x6d2140",
+        "state_slot": "0x2031660",
+        "target_slot": "0x2032100"
+      }
+    },
+    {
+      "bytes": 53588176,
+      "listener": "0xb58440",
+      "manager_pair_rva": "0x2f39d30",
+      "sha256": "979c24d87e60a40c36d540bbe39a926bfa55497ffc3dd6ef1bf5991b70fbf3e1",
+      "slots": {
+        "factory": "0x6d18a0",
+        "state_slot": "0x2034890",
+        "target_slot": "0x2035330"
+      }
+    }
+  ],
+  "instruction_builds": [
+    98348
+  ],
+  "legacy_issue_target_verified": false,
+  "metadata_only": [
+    98785,
+    98858
+  ],
+  "promoted_inputs": 0,
+  "rvas": {
+    "active": [
+      "0x2031620",
+      "0x2031660",
+      "0x2034890"
+    ],
+    "assign": [
+      "0x20320c0",
+      "0x2032100",
+      "0x2035330"
+    ],
+    "basic": [
+      "0x202af70",
+      "0x202afb0",
+      "0x202e1e0"
+    ],
+    "compare": [
+      "0x202b590",
+      "0x202b5d0",
+      "0x202e800"
+    ],
+    "install": [
+      "0x2031900",
+      "0x2031940",
+      "0x2034b70"
+    ],
+    "read_ref": [
+      "0x6d0ec0",
+      "0x6d1fe0",
+      "0x6d1740"
+    ],
+    "shape": [
+      "0x2031c50",
+      "0x2031c90",
+      "0x2034ec0"
+    ],
+    "target_class": [
+      "0x20317b0",
+      "0x20317f0",
+      "0x2034a20"
+    ],
+    "valid": [
+      "0x2031c20",
+      "0x2031c60",
+      "0x2034e90"
+    ],
+    "write_ref": [
+      "0x6d0ee0",
+      "0x6d2000",
+      "0x6d1760"
+    ]
+  },
+  "slots": {
+    "8": "install",
+    "16": "read_ref",
+    "24": "write_ref",
+    "40": "active",
+    "48": "assign"
+  },
+  "successful_ordinary": {
+    "0/0": {
+      "27": 8
+    },
+    "0/1": {
+      "104": 3,
+      "105": 3,
+      "unchanged": 2
+    },
+    "1/0": {
+      "27": 8
+    },
+    "1/1": {
+      "104": 3,
+      "105": 3,
+      "unchanged": 2
+    },
+    "4/0": {
+      "103": 2,
+      "104+103": 3,
+      "105+103": 3
+    },
+    "4/1": {
+      "104": 3,
+      "105": 3,
+      "unchanged": 2
+    },
+    "5/0": {
+      "27": 8
+    },
+    "5/1": {
+      "104": 3,
+      "105": 3,
+      "unchanged": 2
+    }
+  },
+  "text98348": [
+    36581376,
+    "3ef739d3cda2f8c592fcbeb3a2fdb690224458c13916f1abc8d525191a32df83"
+  ],
+  "verified_spans": 17
+}
