@@ -1,0 +1,38 @@
+{
+  "build": 98348,
+  "pe_sha256": "efdf5a2f13dfe4f66a63f525f4d4ae3c953064232c60da74b4e6540aa534dca9",
+  "text_sha256": "3ef739d3cda2f8c592fcbeb3a2fdb690224458c13916f1abc8d525191a32df83",
+  "header": {
+    "first_saved_global": "0x2f3d130",
+    "next_world_offsets": [
+      4,
+      8,
+      12,
+      16
+    ],
+    "encoded_world_pointer": "0x34f01d0",
+    "pointer_readers": [
+      "restore",
+      "save",
+      "getter",
+      "reset",
+      "fast"
+    ],
+    "getter_destination_offset": 156,
+    "reset_word": "ffffffff",
+    "fast_operand_index": 2,
+    "verified_windows": 7
+  },
+  "synthetic_replacements": {
+    "0": {
+      "slot_xor": "842a3990",
+      "counted_vector_crc_xor": "6e7105a4"
+    },
+    "64": {
+      "slot_xor": "b4498e60",
+      "counted_vector_crc_xor": "7946d06d"
+    }
+  },
+  "sampled_ten_word": null,
+  "verified_98858_markers": 0
+}
