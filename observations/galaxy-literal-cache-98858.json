@@ -1,0 +1,78 @@
+{
+  "added": 0,
+  "empty_arguments": 4,
+  "first_report": {
+    "historical_word": 3804283,
+    "loop": 68,
+    "ordinal": 33
+  },
+  "hook_order": "527a1d9201feb059f385c77e5ee193b4eab9c4436b4c2359aeaf31f51cff81d4",
+  "hooks": 1202,
+  "hypotheses": {
+    "callback_names": {
+      "conditional_live": 5416,
+      "literal_boxes": 1202,
+      "next_virgin_at_least": 5418,
+      "wrap_minimum": 70952
+    },
+    "distinct_values": {
+      "conditional_live": 6020,
+      "literal_boxes": 1806,
+      "next_virgin_at_least": 6022,
+      "wrap_minimum": 71556
+    },
+    "separate_sites": {
+      "conditional_live": 6143,
+      "literal_boxes": 1929,
+      "next_virgin_at_least": 6145,
+      "wrap_minimum": 71679
+    }
+  },
+  "latest_candidates": {
+    "append": "0x20135b0",
+    "emit": "0x1fec8a0",
+    "node": "0x201bb4a",
+    "opcode": "0x1ffc710",
+    "release": "0x1ff7bc0",
+    "reserve": "0x20130b0",
+    "retire": "0x1ffa420"
+  },
+  "literal_order": "1d47362acf6aee841810298d95823ea0b5dd5d2d013155fb3f32c0b93c17bf4a",
+  "operand_indices": {
+    "114": [
+      3
+    ],
+    "118": [
+      5
+    ],
+    "125": [
+      3
+    ],
+    "126": [
+      1,
+      4
+    ],
+    "132": [
+      4
+    ],
+    "3": [
+      1
+    ],
+    "78": [
+      3
+    ],
+    "79": [
+      3
+    ]
+  },
+  "other_arguments": 731,
+  "parent_base": 4214,
+  "pinned_code_bytes": 2858,
+  "reference": 98348,
+  "table_bytes": 572,
+  "target": 98858,
+  "target_execution_known": false,
+  "target_instructions_verified": false,
+  "target_sound_word": null,
+  "verified_sync": 0
+}

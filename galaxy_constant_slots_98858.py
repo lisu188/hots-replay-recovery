@@ -45,7 +45,7 @@ WINDOWS = (
 )
 
 
-def registered_scripts(candidate,files):
+def direct_triggers(candidate,files):
     """Expand only the direct InitTriggers calls in the actual adapted map."""
     prefixes={"nativelib":"Ntve",**LIBS}
     libs={p:files[k+".galaxy"] for k,p in prefixes.items()}
@@ -65,7 +65,7 @@ def registered_scripts(candidate,files):
         for m in re.finditer(r"^void (\w+) \(\) \{\n(.*?)\n\}",source,flags=re.M|re.S):
             check(m[1] not in handlers,"Duplicate definition")
             handlers[m[1]]=m[2]
-    expanded=[]
+    direct=[]
     counts=Counter()
     for k in (*keys,"Map"):
         if k!="Map":
@@ -82,9 +82,15 @@ def registered_scripts(candidate,files):
             created=re.findall(r'^(?: +)(\w+) = TriggerCreate\("(\w+)"\);',hook,flags=re.M)
             check(len(created)==hook.count("TriggerCreate(")==1 and
                   not re.search(r"\b(if|while|return|for|TriggerDestroy)\b",hook),"Branched registration")
-            expanded.append(created[0])
+            direct.append((*created[0],hook))
             counts[k]+=1
-    check(len(expanded)==len({n for n,fn in expanded})==1202,"Trigger inventory")
+    check(len(direct)==len({n for n,fn,body in direct})==1202,"Trigger inventory")
+    return direct,counts
+
+
+def registered_scripts(candidate,files):
+    direct,counts=direct_triggers(candidate,files)
+    expanded=[(n,fn) for n,fn,body in direct]
     countdown=expanded.index(("libGame_gt_AnnounceCountdown","libGame_gt_AnnounceCountdown_Func"))
     return dict(calls=len(expanded),groups=dict(counts),countdown_zero_based=countdown,
                 ordered_sha256=digest(json.dumps(expanded,separators=(",",":")).encode()))
