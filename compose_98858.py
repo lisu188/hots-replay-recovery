@@ -14,6 +14,8 @@ from well_resources_98785 import WELLS
 BUILD = 98858
 ROOT = "38e51a5494abb1b49d61d36343cf9ec3"
 BRANCHES = {
+    "common_attack_orders": ((3916, "a9fe704b86ed39d3434be3e9291a8ce49e8b492a104645d01fb6d99d809102ee"),
+                             (2486, "54368a425041a61dfa593f35840512c6dad56fd6f5a369e32f8978c25c27971a")),
     "isolated_recheck": ((141, "479776a0675aa3d72856d0d9eed92f76dcb77b77df2edbdc2043db89e1241b72"),
                           (315, "29e3439d74f327936120b6be979626cda7ef24f5f80b818c39f304947397904f")),
     "fractional_spell_orders": ((1451, "8454f5d2273a7fa480b5db9c0b83c0a5e682b7cf2fae0847db0f448efec7b715"),
@@ -196,6 +198,9 @@ def generate(source, branches, output):
     if "isolated_recheck" in branches:
         check("fractional_spell_orders" in branches,
               "Rechecked manager closes require the 25,087-event baseline")
+    if "common_attack_orders" in branches:
+        check("isolated_recheck" in branches,
+              "Greymane shared Attack orders require the 25,105-event baseline")
     source_codec, raw = game(source, SOURCE, 41810)
     check(digest(raw) == SOURCE_GAME_SHA256, "Different TEN game member")
     target = target_protocol()
@@ -323,6 +328,7 @@ if __name__ == "__main__":
     cli.add_argument("--fractional-unit-orders", type=Path, help="Recorded implicit unit orders on sloped terrain")
     cli.add_argument("--fractional-spell-orders", type=Path, help="Recorded explicit ability orders on sloped terrain")
     cli.add_argument("--isolated-recheck", type=Path, help="Manager closes with complete reconstructed point updates")
+    cli.add_argument("--common-attack-orders", type=Path, help="Greymane shared Attack orders")
     args = cli.parse_args()
     report = generate(args.source, {k:getattr(args,k) for k in BRANCHES if getattr(args,k) is not None}, args.output)
     print(json.dumps({k:report[k] for k in ("projected","missing","first_gap","wire_sha256","accounting_sha256")}))
