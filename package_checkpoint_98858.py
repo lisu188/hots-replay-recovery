@@ -20,7 +20,7 @@ def seal(projection, original, message_dir, message_receipt, tracker, tracker_re
          setup, opening, output, talent_awards=None, talent_receipt=None, lobby_projection=None,
          dialog_projection=None, loadout_projection=None, match_objectives=None, match_scores=None,
          match_end_score=None, terminal_players=None, input_life_windows=None, unit_target_fields=None,
-         sound_bindings=None):
+         sound_bindings=None, constant_slots=None):
     if output.exists():
         raise ValueError("Choose a fresh backup name")
     paths = {}
@@ -225,6 +225,14 @@ def seal(projection, original, message_dir, message_receipt, tracker, tracker_re
         if (identities!=accounted or len(identities)!=sound_info["source_reports"] or
                 any(kind==46 for _,_,kind in json.loads(paths["game/source-ordinals.json"]))):
             raise ValueError("Symbolic sound data cannot substitute for projected event 46")
+    if constant_slots is not None:
+        from galaxy_constant_slots_98858 import first_sound
+        data = add("game/sound-roles/constant-slots.json",constant_slots,
+                   "4e7f80d8b544eefd24fc61b40b91f3a215cd679f595403a85c32a7aaa4852a1b",crlf=True)
+        proof = json.loads(data)
+        if (sound_bindings is None or proof["latest"]!=receipt["build"]
+                or proof["first_report"]!=first_sound(original) or proof["ten_sound_word"] is not None):
+            raise ValueError("Constant-slot evidence requires the original unsolved sound report")
     manifest = dict(build=receipt["build"], root=receipt["root"], original_sha256=receipt["source_sha256"],
                     projected_game_inputs=receipt["projected"], missing_game_inputs=receipt["missing"],
                     source_game_inputs=receipt["source_inputs"], first_gap=receipt["first_gap"],
@@ -274,6 +282,8 @@ def seal(projection, original, message_dir, message_receipt, tracker, tracker_re
             recognized=sound_info["bound_occurrences"],unbound=sound_info["categories"]["no_role"],
             conditional_permutation=sound_info["categories"]["two_cycle_candidate"],
             target_handle_values=0,complete_inputs_added=0,target_timing_verified=False)
+    if constant_slots is not None:
+        manifest["sound_roles"]["constant_slots"] = proof["model"]
     paths["manifest.json"] = (json.dumps(manifest, indent=2)+"\n").encode()
     with TemporaryDirectory(dir=output.parent) as tmp:
         archive = Path(tmp)/"checkpoint.zip"
@@ -310,4 +320,5 @@ if __name__ == "__main__":
     cli.add_argument("--input-life-windows", type=Path, help="Input ordinals affected by changed normal revival timing")
     cli.add_argument("--unit-target-fields",type=Path,help="Detached unit-update targets bound to original ordinals")
     cli.add_argument("--sound-bindings",type=Path,help="Symbolic sound reports with no projected handles")
+    cli.add_argument("--constant-slots",type=Path,help="Conditional count of script objects without a target sound word")
     print(json.dumps(seal(**vars(cli.parse_args()))))

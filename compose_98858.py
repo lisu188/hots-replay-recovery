@@ -14,6 +14,14 @@ from well_resources_98785 import WELLS
 BUILD = 98858
 ROOT = "38e51a5494abb1b49d61d36343cf9ec3"
 BRANCHES = {
+    "abathur_attach": ((850, "f3eda77fae34f760b13b865571e0fac58e39206255d24f86786c9318e04a4bbc"),
+                       (410, "8f9eb3de8c806d6fec0f1b8cd4ef78bbbf82ff8fec86b25fd5320a21fd93c024")),
+    "tower_dead_clicks": ((172, "9ff25bf748336de839ba4c45d7b15fdd314d28804a032933b1d0b3f97983607e"),
+                          (386, "c2adc0ef158112ec5fe02c2f717495f5e4f3572bd22b62de37e4f2c5395f9f46")),
+    "click_extension": ((358, "2f28be27507096d7d5a5119ed4f461a9f93560bf2e4b5b246da9c2141492199f"),
+                        (816, "60064bb5ac6fc8a92a6a64f134ff32021ac466339b6b70e62259496d003f512e")),
+    "two_loop_aim": ((669, "08044061fe9e6f2a15b198dff3ac23663811412cef90763b3ff7aa6aa47b09cc"),
+                     (933, "c55b1fa8267f40ac84fba74b34b5b534cdd9818d310c8cacc3c15ee5852f5831")),
     "unit_point_runs": ((493, "8fb4306ad6954f30e49f3c68b585b55e98b86b88215476d7c1ad6d252f0d6917"),
                         (663, "1a69703c82cc0a70e98b96ec13ccc6965522665a21f4f0258faddfbea09bd144")),
     "bounded_aim": ((2428, "9c44dba4839bd2edafba847db8c404c97cecf65bb192ee539e7d2fa157805557"),
@@ -260,6 +268,9 @@ def generate(source, branches, output):
     if {"nova_orders", "tyrande_mark", "bounded_aim", "unit_point_runs"} & branches.keys():
         check({"darkflight_targets", "slam_altitude", "nova_selection", "hero_closures"} <= branches.keys(),
               "Additional orders and point runs require the 26,125-event baseline")
+    if {"two_loop_aim", "click_extension", "tower_dead_clicks", "abathur_attach"} & branches.keys():
+        check({"nova_orders", "tyrande_mark", "bounded_aim", "unit_point_runs"} <= branches.keys(),
+              "New click, attachment and aim branches require the 26,365-event baseline")
     source_codec, raw = game(source, SOURCE, 41810)
     check(digest(raw) == SOURCE_GAME_SHA256, "Different TEN game member")
     target = target_protocol()
@@ -404,6 +415,10 @@ if __name__ == "__main__":
     cli.add_argument("--tyrande-mark", type=Path, help="Hunter mark attempts by the selected Tyrande")
     cli.add_argument("--bounded-aim", type=Path, help="Point updates and a close after a separated point order")
     cli.add_argument("--unit-point-runs", type=Path, help="Point updates and a close after an ordinary unit order")
+    cli.add_argument("--two-loop-aim", type=Path, help="Two-loop point runs after explicit orders")
+    cli.add_argument("--click-extension", type=Path, help="Clicks on the tracked primary Nova")
+    cli.add_argument("--tower-dead-clicks", type=Path, help="Clicks on transformed towers before retirement")
+    cli.add_argument("--abathur-attach", type=Path, help="Attachments followed by owned Symbiote births")
     args = cli.parse_args()
     report = generate(args.source, {k:getattr(args,k) for k in BRANCHES if getattr(args,k) is not None}, args.output)
     print(json.dumps({k:report[k] for k in ("projected","missing","first_gap","wire_sha256","accounting_sha256")}))
