@@ -17,7 +17,7 @@ from repair_r8_command_sequences import iter_frames
 from unit_updates_98858 import json_report
 
 
-def audit(source, baseline, issue_report, fort_report, fields):
+def audit(source, baseline, issue_report, fort_report, fields, stock_updates=None):
     pinned(source,635140,SOURCE)
     original = load_protocol(41810)
     p = target_protocol()
@@ -35,6 +35,22 @@ def audit(source, baseline, issue_report, fort_report, fields):
     index = (fields/"unit-targets.private.jsonl").read_bytes()
     wire = (fields/"unit-targets.private.bin").read_bytes()
     report = json.loads((fields/"report.json").read_bytes())
+    if stock_updates:
+        refs = json_report(stock_updates,61258,"eb1662dabb48972fcd88b508f50ede1791e697310a931428234089861ea1f078")
+        for unit,counts in report["additional_stock_types"].items():
+            matches = Counter()
+            grounded = Counter()
+            for record in refs:
+                if record["build"]==98858:
+                    for field,total in (("snapshots",matches),("geometries",grounded)):
+                        for (name,link,flags,timer),n in record[field]:
+                            if name==unit and flags==111 and timer==0:
+                                total[link]+=n
+            label, = matches
+            check(unit not in links and matches[label]==counts["current_labelled_updates"] and
+                  grounded[label]==counts["stock_grounded_updates"]>0 and label==counts["type_link"],
+                  "Stock updates disagree with published assignment")
+            links[unit]=label
     entries = iter(map(json.loads,index.splitlines()))
     current = next(entries,None)
     cursor = total = 0
@@ -81,4 +97,5 @@ if __name__=="__main__":
     cli=argparse.ArgumentParser(description=__doc__)
     for key in ("source","baseline","issue_report","fort_report","fields"):
         cli.add_argument(key,type=Path)
+    cli.add_argument("--stock-updates",type=Path)
     print(json.dumps(audit(**vars(cli.parse_args()))))

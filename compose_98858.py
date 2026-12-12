@@ -14,6 +14,10 @@ from well_resources_98785 import WELLS
 BUILD = 98858
 ROOT = "38e51a5494abb1b49d61d36343cf9ec3"
 BRANCHES = {
+    "symbiote_closes": ((328, "9f86fcddf034da0b530e4df50ee1f382f82cc2f63ea56a4822b5bb0078271099"),
+                        (705, "8b7e04cbb64ab02beea55a62979f83fc2721d3a7b3d0cafcdaf1aa2ca8a088e9")),
+    "tower_attachments": ((68, "ee3b1f4cf0dbcdcf8578fa6cec9d8703fe6b76a81592a370547bc5b97f96842a"),
+                          (35, "b36ee3c17786cc5ffdbec7fc6e395d6fc8358378ccc7e0b2447f6ca2b6401a06")),
     "abathur": ((7130, "c5494f6612405f303f5fa33aa60faad1334598823d5e5773ea26315d705e7881"),
                  (6306, "4ede0fdb46218d1bcefc534dfc7b8d295ee6865e9f79606c4c44659a19ad6a92")),
     "direct_manager_closes": ((485, "a8acfce3f19ac5b99b0b61bdefe7eaa8fd086d64c5718277a7fb708f7298b3af"),
@@ -135,6 +139,8 @@ def generate(source, branches, output):
           "The point runs require their initial additional point updates")
     check("manager_closes" not in branches or "more_points" in branches,
           "The manager closes require the verified point updates and their interval anchors")
+    check("symbiote_closes" not in branches or "abathur" in branches,
+          "Symbiote closures require the corresponding Cancel orders")
     source_codec, raw = game(source, SOURCE, 41810)
     check(digest(raw) == SOURCE_GAME_SHA256, "Different TEN game member")
     target = target_protocol()
@@ -245,6 +251,8 @@ if __name__ == "__main__":
     cli.add_argument("--direct-manager-closes", type=Path, help="Direct state-zero closures of verified point orders")
     cli.add_argument("--delayed-points", type=Path, help="Delayed target-point updates between consecutive orders")
     cli.add_argument("--abathur", type=Path, help="Abathur selection, nests, attachments and Symbiote commands")
+    cli.add_argument("--symbiote-closes", type=Path, help="Manager closures after selected Symbiote cancellations")
+    cli.add_argument("--tower-attachments", type=Path, help="Abathur attachments to two opening level-three towers")
     args = cli.parse_args()
     report = generate(args.source, {k:getattr(args,k) for k in BRANCHES if getattr(args,k) is not None}, args.output)
     print(json.dumps({k:report[k] for k in ("projected","missing","first_gap","wire_sha256","accounting_sha256")}))

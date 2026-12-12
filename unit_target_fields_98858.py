@@ -87,6 +87,25 @@ class TargetField:
         return dict(frames=sum(shapes.values()), bits=shapes, links=links)
 
 
+def stock_links(path):
+    refs = json_report(path,61258,"eb1662dabb48972fcd88b508f50ede1791e697310a931428234089861ea1f078")
+    current = [r for r in refs if r["build"]==BUILD]
+    check(len(current)==len({r["sha256"] for r in current})==17,"Wrong unit-update controls")
+    # Require both a live tracker identity and a stock map position for the same tuple.
+    grounded = {tuple(key) for r in current for key,n in r["geometries"] if n and key[2:]==[111,0]}
+    observed = [key for r in current for key,n in r["snapshots"] if n]
+    result = {}
+    for role in sorted(grounded):
+        name,link,_,_ = role
+        if {k[1] for k in observed if k[0]==name}!={link} or {k[0] for k in observed if k[1]==link}!={name}:
+            continue
+        counts = [sum(n for k,n in r["snapshots"] if tuple(k)==role) for r in current]
+        result[name] = dict(type_link=link,current_labelled_updates=sum(counts),
+                            current_recordings=sum(bool(n) for n in counts),
+                            stock_grounded_updates=sum(n for r in current for k,n in r["geometries"] if tuple(k)==role))
+    return result
+
+
 def project(a):
     field = TargetField()
     ctrl = {}
@@ -100,6 +119,15 @@ def project(a):
     fort = json_report(a.fort_report, 4365, "4078f1048a5a383568bf53f1a2c7272e15e4e7a1e59c1fe232dc4a81671ce831")
     links = {k:v["type_link"] for k,v in issues["confirmed_source_snapshot_types"].items()}
     links["TownTownHallL2"] = fort["label"]
+    extra = {}
+    if a.stock_updates:
+        for name,stats in stock_links(a.stock_updates).items():
+            if name in links:
+                check(links[name]==stats["type_link"], "Stock type contradicts an earlier link")
+                continue
+            links[name] = stats["type_link"]
+            previous["snapshot_witnesses"][name] = stats
+            extra[name] = stats
     wire = pinned(a.baseline/"game-inputs.private.bin", *BASE_WIRE)
     index = json.loads(pinned(a.baseline/"ordinals.private.json", *BASE_INDEX))
     parent = {}
@@ -138,6 +166,8 @@ def project(a):
                   parent_complete=len(parent), outside_parent=total-len(parent), complete_inputs_added=0,
                   admitted=admitted, withheld=excluded, controls=ctrl, baseline_wire=BASE_WIRE[1],
                   index_sha256=digest(index), wire_sha256=digest(payload), wire_bytes=len(payload))
+    if a.stock_updates:
+        report["additional_stock_types"] = {name:v for name,v in extra.items() if admitted[name]}
     with TemporaryDirectory(dir=a.output.parent) as tmp:
         stage = Path(tmp)/"fields"
         stage.mkdir()
@@ -153,5 +183,6 @@ if __name__ == "__main__":
     for key in ("source","gate","wells","curve","catalogs","baseline","issue_report","fort_report","update_report"):
         cli.add_argument(key, type=Path)
     cli.add_argument("--controls", type=Path, nargs=3, required=True)
+    cli.add_argument("--stock-updates", type=Path, help="Pinned live and grounded update measurements")
     cli.add_argument("--output", type=Path, required=True)
     project(cli.parse_args())
