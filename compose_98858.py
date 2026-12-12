@@ -14,6 +14,10 @@ from well_resources_98785 import WELLS
 BUILD = 98858
 ROOT = "38e51a5494abb1b49d61d36343cf9ec3"
 BRANCHES = {
+    "dragon_attacks": ((530, "c51b0b425613e40327a4370532523b1ef43045986635c4dadf03d7bb567eb903"),
+                       (283, "c73e8057df2a73bc0cefd54f09db8600362be221700c3bdd9805a056a1883e8a")),
+    "successive_aim": ((691, "fccd753e83c7a08a3bcdf948a46ff1e85619d34af01ed3501943ef224c712209"),
+                       (1023, "484c0e87b553a57b3116d14b1a30aba44fbd00eef4df60ebcea22f5237666dfe")),
     "fixed_attacks": ((371, "c4dee34a4799142d8c095cce878410414cd702c116064ecba686c624dd20acad"),
                       (175, "4868eb00fb42df83fb1f0effec813b10d77d125494edbe5d1f4ec29526e46d06")),
     "interrupted_aim": ((1557, "fc99876e1ca468bbbc4270e6a6d5a588aadb28c794574742a3549a9e16532cbc"),
@@ -278,6 +282,9 @@ def generate(source, branches, output):
     if {"interrupted_aim", "fixed_attacks"} & branches.keys():
         check({"two_loop_aim", "click_extension", "tower_dead_clicks", "abathur_attach"} <= branches.keys(),
               "New structure attacks and aim branches require the 26,517-event baseline")
+    if {"successive_aim", "dragon_attacks"} & branches.keys():
+        check({"interrupted_aim", "fixed_attacks"} <= branches.keys(),
+              "New Dragon Knight attacks and aim branches require the 26,639-event baseline")
     source_codec, raw = game(source, SOURCE, 41810)
     check(digest(raw) == SOURCE_GAME_SHA256, "Different TEN game member")
     target = target_protocol()
@@ -428,6 +435,8 @@ if __name__ == "__main__":
     cli.add_argument("--abathur-attach", type=Path, help="Attachments followed by owned Symbiote births")
     cli.add_argument("--interrupted-aim", type=Path, help="Point sequences after a non-hold prefix")
     cli.add_argument("--fixed-attacks", type=Path, help="Fixed gate, wall or tower attack attempts")
+    cli.add_argument("--successive-aim", type=Path, help="Point updates and closes after an explicit ability")
+    cli.add_argument("--dragon-attacks", type=Path, help="Physical Dragon Knight attack attempts")
     args = cli.parse_args()
     report = generate(args.source, {k:getattr(args,k) for k in BRANCHES if getattr(args,k) is not None}, args.output)
     print(json.dumps({k:report[k] for k in ("projected","missing","first_gap","wire_sha256","accounting_sha256")}))
