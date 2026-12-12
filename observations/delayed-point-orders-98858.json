@@ -1,0 +1,69 @@
+{
+  "build": 98858,
+  "source": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "baseline": 22433,
+  "geometry": {
+    "MapInfo": {
+      "bytes": 1069,
+      "sha256": "ce391782dbafe292da064b6c33963f43e99d479551d14a67bf1a4ade12953d1b"
+    },
+    "t3SyncHeightMap": {
+      "bytes": 208228,
+      "sha256": "1e40648f6489f131dfac23717ae530fa32ca6858975e401c9f480df28b166c5f"
+    }
+  },
+  "controls_sha256": "6e6369631548bea7fc68a37a404ec9ccc48e12ecfc069ea51357ab780a902653",
+  "original": {
+    "build": 41810,
+    "sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+    "physical_by_rule": {
+      "isolated_close": {
+        "absent": 36
+      },
+      "paired_close": {
+        "absent": 99
+      },
+      "previous_close_closed": {
+        "absent": 90
+      },
+      "previous_close_open": {
+        "absent": 137
+      }
+    },
+    "blind_latest_issue": {
+      "absent": 1905
+    },
+    "counterexample": null,
+    "withheld_explicit_104": {
+      "state_2/no_issue": 10495,
+      "state_1/no_issue": 382,
+      "state_2/later_issue_only": 13
+    },
+    "skipped": {
+      "qualifying_order_not_in_parent": 155,
+      "already_qualified": 13
+    }
+  },
+  "added": 124,
+  "by_rule": {
+    "previous_close_open": 124
+  },
+  "supported_spans": [
+    {
+      "previous_issue": 86253,
+      "source_close": 86264,
+      "issuer": 86295,
+      "next_issue": 87116,
+      "previous_issue_in_baseline": false,
+      "prefix": 13,
+      "rows": 137
+    }
+  ],
+  "context_sha256": "e731a95e56e59e642f8dacf25b30fc7bdc68741bd17aecb191bfb8e8972baace",
+  "wire_bytes": 1985,
+  "wire_sha256": "4cdc0b128129b71f2684ce93179346166d0fd7889b7d9501ac5acee52a8feaff",
+  "ledger_bytes": 2233,
+  "ledger_sha256": "1217fbd71351cd4a7c441613128fe84165bfb910849d55544c77d332ad46103f",
+  "overlap": 0,
+  "sync_added": 0
+}
