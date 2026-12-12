@@ -1,0 +1,300 @@
+{
+  "callbacks_reconstructed": false,
+  "direct_calls": 25,
+  "historical_manager_verified": false,
+  "images": [
+    {
+      "bytes": 53573840,
+      "listener": "0xb58e70",
+      "manager_pair_rva": "0x2f36d30",
+      "sha256": "efdf5a2f13dfe4f66a63f525f4d4ae3c953064232c60da74b4e6540aa534dca9",
+      "slots": {
+        "factory": "0x6d1020",
+        "state_slot": "0x2031620",
+        "target_slot": "0x20320c0"
+      }
+    },
+    {
+      "bytes": 53571792,
+      "listener": "0xb58dd0",
+      "manager_pair_rva": "0x2f36d30",
+      "sha256": "e85cd9bd26746c0404956ccd187595dc5abfcb2c1a12c3c27ea06396ce360255",
+      "slots": {
+        "factory": "0x6d2140",
+        "state_slot": "0x2031660",
+        "target_slot": "0x2032100"
+      }
+    },
+    {
+      "bytes": 53588176,
+      "listener": "0xb58440",
+      "manager_pair_rva": "0x2f39d30",
+      "sha256": "979c24d87e60a40c36d540bbe39a926bfa55497ffc3dd6ef1bf5991b70fbf3e1",
+      "slots": {
+        "factory": "0x6d18a0",
+        "state_slot": "0x2034890",
+        "target_slot": "0x2035330"
+      }
+    }
+  ],
+  "instruction_builds": [
+    98348
+  ],
+  "matching_user_reader_slots": 16,
+  "metadata_only": [
+    98785,
+    98858
+  ],
+  "ordinary_issue_matrix": {
+    "False": [
+      [
+        true,
+        1
+      ]
+    ],
+    "True": [
+      [
+        true,
+        0
+      ],
+      [
+        null,
+        1
+      ]
+    ]
+  },
+  "ordinary_state_matrix": {
+    "False": [
+      [
+        false,
+        0
+      ],
+      [
+        null,
+        1
+      ],
+      [
+        true,
+        1
+      ],
+      [
+        false,
+        0
+      ]
+    ],
+    "True": [
+      [
+        null,
+        0
+      ],
+      [
+        null,
+        0
+      ],
+      [
+        true,
+        0
+      ],
+      [
+        true,
+        0
+      ]
+    ]
+  },
+  "promoted_inputs": 0,
+  "runtime_admission_verified": false,
+  "sites": {
+    "access": [
+      "0x9d1df0",
+      "0x9d1cb0",
+      "0x9d1300"
+    ],
+    "act": [
+      "0xbf5bd0",
+      "0xbf5700",
+      "0xbf3bd0"
+    ],
+    "allocate": [
+      "0xbf5c60",
+      "0xbf5790",
+      "0xbf3c60"
+    ],
+    "assign": [
+      "0x20320c0",
+      "0x2032100",
+      "0x2035330"
+    ],
+    "base_set": [
+      "0x2031620",
+      "0x2031660",
+      "0x2034890"
+    ],
+    "close": [
+      "0xb60c00",
+      "0xb606a0",
+      "0xb5eb30"
+    ],
+    "compact": [
+      "0xbf58a0",
+      "0xbf53d0",
+      "0xbf38a0"
+    ],
+    "construct": [
+      "0x9d1a50",
+      "0x9d1910",
+      "0x9d0f60"
+    ],
+    "constructor": [
+      "0x2031590",
+      "0x20315d0",
+      "0x2034800"
+    ],
+    "create": [
+      "0x2031640",
+      "0x2031680",
+      "0x20348b0"
+    ],
+    "decode": [
+      "0x202a7e0",
+      "0x202a820",
+      "0x202da50"
+    ],
+    "descriptor": [
+      "0x2031900",
+      "0x2031940",
+      "0x2034b70"
+    ],
+    "dispatch": [
+      "0xbf5a30",
+      "0xbf5560",
+      "0xbf3a30"
+    ],
+    "gate": [
+      "0x202afb0",
+      "0x202aff0",
+      "0x202e220"
+    ],
+    "init": [
+      "0xb68350",
+      "0xb67df0",
+      "0xb66280"
+    ],
+    "inspect_command": [
+      "0xbf64b0",
+      "0xbf5fe0",
+      "0xbf44b0"
+    ],
+    "issue": [
+      "0xb60920",
+      "0xb603c0",
+      "0xb5e850"
+    ],
+    "key_lookup": [
+      "0x2031bf0",
+      "0x2031c30",
+      "0x2034e60"
+    ],
+    "point": [
+      "0xb60a80",
+      "0xb60520",
+      "0xb5e9b0"
+    ],
+    "predicate": [
+      "0x2031dd0",
+      "0x2031e10",
+      "0x2035040"
+    ],
+    "read_ref": [
+      "0xbf5d50",
+      "0xbf5880",
+      "0xbf3d50"
+    ],
+    "release": [
+      "0xbf5e00",
+      "0xbf5930",
+      "0xbf3e00"
+    ],
+    "set_ref": [
+      "0xbf5d70",
+      "0xbf58a0",
+      "0xbf3d70"
+    ],
+    "setter": [
+      "0xbf5850",
+      "0xbf5380",
+      "0xbf3850"
+    ],
+    "setup": [
+      "0xb67890",
+      "0xb67330",
+      "0xb657c0"
+    ],
+    "submit": [
+      "0x97a720",
+      "0x97a6a0",
+      "0x978ff0"
+    ],
+    "unit": [
+      "0xb60b30",
+      "0xb605d0",
+      "0xb5ea60"
+    ],
+    "unit_read": [
+      "0x63dfa0",
+      "0x63ead0",
+      "0x63d8b0"
+    ],
+    "update": [
+      "0xbf5e90",
+      "0xbf59c0",
+      "0xbf3e90"
+    ],
+    "users": [
+      "0xb67ef0",
+      "0xb67990",
+      "0xb65e20"
+    ],
+    "write_unit": [
+      "0x63cd00",
+      "0x63d830",
+      "0x63c610"
+    ]
+  },
+  "slot_roles": {
+    "40542648": {
+      "16": "compact",
+      "56": "allocate"
+    },
+    "40820016": {
+      "8": "descriptor",
+      "16": "read_ref",
+      "24": "set_ref",
+      "32": "inspect_command",
+      "40": "setter",
+      "48": "update",
+      "56": "release"
+    }
+  },
+  "spans": 28,
+  "tables": [
+    {
+      "command": "0x26edd30",
+      "manager": "0x26aa1b8"
+    },
+    {
+      "command": "0x26edd30",
+      "manager": "0x26aa1b8"
+    },
+    {
+      "command": "0x26f0d30",
+      "manager": "0x26ad1b8"
+    }
+  ],
+  "text98348": [
+    36581376,
+    "3ef739d3cda2f8c592fcbeb3a2fdb690224458c13916f1abc8d525191a32df83"
+  ],
+  "unmapped": {
+    "point_read": "0xb5fcd0"
+  }
+}
