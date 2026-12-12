@@ -152,7 +152,8 @@ def string_payload(text):
 
 
 def objects(word_0c,free_head,rows):
-    """Only free slots and ordinary nonempty string boxes are reconstructed here."""
+    """Classes 11, 15, 16, 17, 19, 22 and ordinary free entries."""
+    from galaxy_registry_fields_98858 import payload
     check(len(rows)<=65534 and (free_head==0 or 2<=free_head<len(rows)+2),"Registry dimensions")
     result=bytearray(pack("<III",word_0c,2+len(rows),free_head))
     for generation,link,refs,kind,body in rows:
@@ -160,8 +161,10 @@ def objects(word_0c,free_head,rows):
         if kind==17:
             check(body is not None,"Missing live string payload")
             result.extend(string_payload(body))
+        elif kind==255:
+            check(body is None,"Unrecovered object class")
         else:
-            check(kind==255 and body is None,"Unrecovered object class")
+            result.extend(payload(kind,body))
     return bytes(result)
 
 
