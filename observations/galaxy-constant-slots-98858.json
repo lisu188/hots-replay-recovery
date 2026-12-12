@@ -1,0 +1,57 @@
+{
+  "complete_inputs_added": 0,
+  "direct_registrations": {
+    "calls": 1202,
+    "countdown_zero_based": 87,
+    "groups": {
+      "AIAI": 20,
+      "Core": 24,
+      "GDHL": 475,
+      "Game": 175,
+      "Map": 8,
+      "MapM": 80,
+      "Ntve": 4,
+      "Sond": 12,
+      "Sprt": 167,
+      "StEx": 83,
+      "UIUI": 154
+    },
+    "ordered_sha256": "527a1d9201feb059f385c77e5ee193b4eab9c4436b4c2359aeaf31f51cff81d4"
+  },
+  "distinct_values": 2187,
+  "first_report": {
+    "historical_word": 3804283,
+    "loop": 68,
+    "ordinal": 33
+  },
+  "latest": 98858,
+  "model": {
+    "conditional_live": 4214,
+    "first_possible_virgin_slot": 4216,
+    "minimum_allocations_through_wrapped_generation_one_sound": 69750,
+    "non_audio_globals": 1818,
+    "string_slots": 2396
+  },
+  "name_block_bytes": 203155,
+  "name_block_sha256": "084f21ea51ade4557c5e45d7ca46d105c15ef894954717c1e4a657252c60552e",
+  "name_value_sha256": "9f72a7d4dd74010154effd66885c884ac7b52003f5f015e9d159ee5844189b5f",
+  "native_build": 98348,
+  "native_candidates": {
+    "allocate": "0x1ffa4b0",
+    "box": "0x1ffa630",
+    "constants": "0xaee030",
+    "create": "0x1ff9dc0",
+    "invoke": "0x1ff583c",
+    "pool": "0xabf260",
+    "register": "0xaedf70",
+    "set_callback": "0x82fac0",
+    "store": "0x20126d0",
+    "string": "0x1ff9e50",
+    "trigger": "0x20dfb70"
+  },
+  "ten_sound_word": null,
+  "ten_startup_state_known": false,
+  "verified_instruction_bytes": 128187,
+  "verified_live_instructions": false,
+  "verified_sync": 0
+}

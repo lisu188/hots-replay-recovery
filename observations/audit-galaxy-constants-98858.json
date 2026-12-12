@@ -1,0 +1,46 @@
+{
+  "block_bytes": 203155,
+  "block_rva_98348": "0x26b5208",
+  "block_rva_98858": "0x26b8208",
+  "block_sha256": "084f21ea51ade4557c5e45d7ca46d105c15ef894954717c1e4a657252c60552e",
+  "caller_rva": [
+    "0xaeeaa0",
+    "0xb0d7d0"
+  ],
+  "caller_sha256": "383f8ba0d24b8540fcdc4955faeebaa3ff1ab6cad77c411d49b3b0d76eef46a5",
+  "code_bytes": 126256,
+  "direct_calls_by_rva": {
+    "0xaee9e0": 2396,
+    "0xaeea40": 3258
+  },
+  "distinct_string_arguments": 2187,
+  "entry_calls": 3,
+  "entry_jz_destinations": [
+    "0xaeead7",
+    "0xaeead7"
+  ],
+  "external": 245,
+  "extra_c_names_outside_block": 4,
+  "inline": 1942,
+  "instructions": 22635,
+  "literal_at_different_section_offset": 8,
+  "names": 5654,
+  "on_disk_old_code_equal": false,
+  "ordered_lengths_checked": 5654,
+  "pe98348": [
+    53573840,
+    "efdf5a2f13dfe4f66a63f525f4d4ae3c953064232c60da74b4e6540aa534dca9"
+  ],
+  "pe98858": [
+    53588176,
+    "979c24d87e60a40c36d540bbe39a926bfa55497ffc3dd6ef1bf5991b70fbf3e1"
+  ],
+  "registration_branches": 0,
+  "schema": "galaxy-caller-audit-98858-v1",
+  "text98348": [
+    36581376,
+    "3ef739d3cda2f8c592fcbeb3a2fdb690224458c13916f1abc8d525191a32df83"
+  ],
+  "verified_98858_function": false,
+  "verified_execution": false
+}
