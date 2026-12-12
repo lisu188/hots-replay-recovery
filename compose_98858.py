@@ -14,6 +14,8 @@ from well_resources_98785 import WELLS
 BUILD = 98858
 ROOT = "38e51a5494abb1b49d61d36343cf9ec3"
 BRANCHES = {
+    "abathur": ((7130, "c5494f6612405f303f5fa33aa60faad1334598823d5e5773ea26315d705e7881"),
+                 (6306, "4ede0fdb46218d1bcefc534dfc7b8d295ee6865e9f79606c4c44659a19ad6a92")),
     "direct_manager_closes": ((485, "a8acfce3f19ac5b99b0b61bdefe7eaa8fd086d64c5718277a7fb708f7298b3af"),
                               (1077, "6ba6db54d629e374bcf3a7c27c92c51a6c891c2096b330c16b05140e6d47e5f0")),
     "delayed_points": ((1985, "4cdc0b128129b71f2684ce93179346166d0fd7889b7d9501ac5acee52a8feaff"),
@@ -145,6 +147,7 @@ def generate(source, branches, output):
     wire = named_encode([rows[i] for i in order], target)
     target_rows = target.decode_replay_game_events(wire)
     target_frames = iter_game_events(wire)
+    native_rows = []
     ledger = []
     emitted, missing, changes = Counter(), Counter(), Counter()
     first_gap = None
@@ -167,8 +170,9 @@ def generate(source, branches, output):
                           (tick,uid,kind,old["_event"]), "Source or target identity differs")
                     native = native_row(row, previous, target)
                     size, tail = divmod(row["_bits"], 8)
-                    check(not tail and native == frame.event and
-                          native_encode([native]) == wire[offset:offset+size], "Different physical target frame")
+                    check(not tail and native == frame.event and frame.start_bit == offset*8 and
+                          frame.aligned_end_bit == (offset+size)*8, "Different physical target frame")
+                    native_rows.append(native)
                     delta = list(field_delta(fields(old), fields(row)))
                     for diff in delta:
                         changes[f"{kind} {diff[0]} {diff[1]}"] += 1
@@ -185,6 +189,8 @@ def generate(source, branches, output):
         check(source_count == 104257 and original_end == len(raw) and len(ledger) == len(rows) and
               offset == len(wire) and next(target_rows,None) is None and next(target_frames,None) is None,
               "Incomplete accounting")
+        # The native writer aligns each frame. Check the combined bytes after validating every boundary.
+        check(native_encode(native_rows) == wire, "Different physical target encoding")
         ledger_raw = json.dumps(ledger, separators=(",", ":")).encode()
         (stage/"ordinals.private.json").write_bytes(ledger_raw)
         (stage/"game-inputs.private.bin").write_bytes(wire)
@@ -238,6 +244,7 @@ if __name__ == "__main__":
     cli.add_argument("--greymane-units", type=Path, help="Darkflight and Go for the Throat attempts with unit snapshots")
     cli.add_argument("--direct-manager-closes", type=Path, help="Direct state-zero closures of verified point orders")
     cli.add_argument("--delayed-points", type=Path, help="Delayed target-point updates between consecutive orders")
+    cli.add_argument("--abathur", type=Path, help="Abathur selection, nests, attachments and Symbiote commands")
     args = cli.parse_args()
     report = generate(args.source, {k:getattr(args,k) for k in BRANCHES if getattr(args,k) is not None}, args.output)
     print(json.dumps({k:report[k] for k in ("projected","missing","first_gap","wire_sha256","accounting_sha256")}))
