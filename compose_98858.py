@@ -14,6 +14,8 @@ from well_resources_98785 import WELLS
 BUILD = 98858
 ROOT = "38e51a5494abb1b49d61d36343cf9ec3"
 BRANCHES = {
+    "fractional_unit_orders": ((185, "270c36956ccb946869ab671035496e826804637c979b85190b4db0132f534084"),
+                               (100, "5c39e38dbf750050cab28279e352acd9313923fd24b9fb0086ea4decaa3cbb5e")),
     "mount_issues": ((2848, "b28c29389b8af1da03d9aa9d97fb36a8ba7fdedaebb2666211156db9777f8d5a"),
                       (3243, "4900d3876b4f5a6997f4f116d91cb7c7703845225bde16921933b9dff0d24494")),
     "symbiote_boundary": ((15, "863050981ababf416124f89e9097be2c77a64b0f48c4b3e1514d802649632b49"),
@@ -181,6 +183,9 @@ def generate(source, branches, output):
     if "mount_issues" in branches:
         check({"gap_orders", "symbiote_boundary"} <= branches.keys(),
               "Mount and Hearthstone inputs require the 24,841-event baseline")
+    if "fractional_unit_orders" in branches:
+        check("mount_issues" in branches,
+              "Implicit unit orders on sloped terrain require the 25,038-event baseline")
     source_codec, raw = game(source, SOURCE, 41810)
     check(digest(raw) == SOURCE_GAME_SHA256, "Different TEN game member")
     target = target_protocol()
@@ -305,6 +310,7 @@ if __name__ == "__main__":
     cli.add_argument("--gap-orders", type=Path, help="Point updates and closes after an observed gap")
     cli.add_argument("--symbiote-boundary", type=Path, help="One Spike Burst order on the last Symbiote loop")
     cli.add_argument("--mount-issues", type=Path, help="Mount, Dismount and Hearthstone attempts")
+    cli.add_argument("--fractional-unit-orders", type=Path, help="Recorded implicit unit orders on sloped terrain")
     args = cli.parse_args()
     report = generate(args.source, {k:getattr(args,k) for k in BRANCHES if getattr(args,k) is not None}, args.output)
     print(json.dumps({k:report[k] for k in ("projected","missing","first_gap","wire_sha256","accounting_sha256")}))
