@@ -1,0 +1,63 @@
+{
+  "delta_z": {
+    "0": 25,
+    "21": 1,
+    "111": 1,
+    "161": 1,
+    "335": 1
+  },
+  "ledger_sha256": "8f9eb3de8c806d6fec0f1b8cd4ef78bbbf82ff8fec86b25fd5320a21fd93c024",
+  "matching_control_attachments": {
+    "HeroBarbarian": 0,
+    "HeroGreymane": 0,
+    "HeroKaelthas": 0,
+    "HeroTyrande": 1
+  },
+  "orders": {
+    "HeroBarbarian": 8,
+    "HeroGreymane": 4,
+    "HeroKaelthas": 6,
+    "HeroTyrande": 7
+  },
+  "playback_verified": false,
+  "rejected": [
+    "omitted order",
+    "m_abilLink",
+    "m_abilCmdIndex",
+    "m_sequence",
+    "m_cmdFlags",
+    "m_timer",
+    "m_tag",
+    "m_snapshotUnitLink",
+    "z"
+  ],
+  "rows": 25,
+  "source_frames_restored": 25,
+  "source_mode": [
+    166,
+    256
+  ],
+  "target_mode": [
+    199,
+    256
+  ],
+  "typed": {
+    "HeroBarbarian": [
+      542,
+      167
+    ],
+    "HeroGreymane": [
+      614,
+      43
+    ],
+    "HeroKaelthas": [
+      632,
+      51
+    ],
+    "HeroTyrande": [
+      850,
+      13
+    ]
+  },
+  "wire_sha256": "f3eda77fae34f760b13b865571e0fac58e39206255d24f86786c9318e04a4bbc"
+}

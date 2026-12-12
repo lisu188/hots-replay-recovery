@@ -1,0 +1,84 @@
+{
+  "accepted": {
+    "HeroBarbarian": 8,
+    "HeroGreymane": 4,
+    "HeroKaelthas": 6,
+    "HeroTyrande": 7
+  },
+  "added_cell_comparison": {
+    "different_cell": 9,
+    "same_cell": 16
+  },
+  "baseline": 26365,
+  "build": 98858,
+  "control": {
+    "counts": {
+      "active_or_missing_birth": 4,
+      "hero_orders": 29,
+      "physical": 90,
+      "selection_frames": 156,
+      "symbiote_added": 76,
+      "symbiote_removed": 75,
+      "with_birth_and_selection": 25
+    },
+    "flags": 256,
+    "hero_types": {
+      "HeroChen": 9,
+      "HeroJunkrat": 4,
+      "HeroTyrael": 11,
+      "HeroTyrande": 1
+    },
+    "link": 199,
+    "signed_cell_offsets": {
+      "-1,0": 1,
+      "-1,1": 1,
+      "0,-1": 2,
+      "0,0": 13,
+      "0,1": 1,
+      "1,0": 6,
+      "1,1": 1
+    },
+    "until_exclusive": 16394
+  },
+  "excluded": {
+    "parent": 3,
+    "type_or_height": 4
+  },
+  "game_bytes": 850,
+  "game_sha256": "f3eda77fae34f760b13b865571e0fac58e39206255d24f86786c9318e04a4bbc",
+  "ledger_sha256": "8f9eb3de8c806d6fec0f1b8cd4ef78bbbf82ff8fec86b25fd5320a21fd93c024",
+  "map_sha256": "3e76baaf8905017fc36a782a80fde8db620552d585ab0e2a0596cb9dd6ad489e",
+  "playback_verified": false,
+  "reference": "ad75b0a30e029c9b3c25a9bb3f89ac2a2ed6a9144ea0c5e3587475fc68ae2868",
+  "root": "38e51a5494abb1b49d61d36343cf9ec3",
+  "rows": 25,
+  "source": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "synchronization_verified": false,
+  "target_allocation_verified": false,
+  "ten": {
+    "counts": {
+      "hero_orders": 32,
+      "physical": 64,
+      "selection_frames": 141,
+      "symbiote_added": 69,
+      "symbiote_removed": 69,
+      "with_birth_and_selection": 32
+    },
+    "flags": 256,
+    "hero_types": {
+      "HeroBarbarian": 8,
+      "HeroGreymane": 6,
+      "HeroKaelthas": 10,
+      "HeroTyrande": 8
+    },
+    "link": 166,
+    "signed_cell_offsets": {
+      "-1,0": 3,
+      "0,-1": 3,
+      "0,0": 22,
+      "1,0": 3,
+      "1,1": 1
+    },
+    "until_exclusive": 19681
+  }
+}
