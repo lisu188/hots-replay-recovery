@@ -14,6 +14,8 @@ from well_resources_98785 import WELLS
 BUILD = 98858
 ROOT = "38e51a5494abb1b49d61d36343cf9ec3"
 BRANCHES = {
+    "ordinary_closures": ((3764, "3509026000595daec41ff754231556bf84e1c912b83ceb2bfce2dfbe64c55023"),
+                           (9186, "e6b38148667074ad947818656077cf9333b39eef96a580ac9d34e337877a2d0f")),
     "bracket_orders": ((92, "3b8bb49c48942be8055c1711158caacb1aa767d02a568cab6c295de37ce58f1d"),
                        (51, "7aef639f9eb115f11b7e8523a55b6926e0ac33ee145626b02cf743005ff16cdb")),
     "dragon_orders": ((827, "15c03937e24a2aa34a196377f38553e59a38a42ac7111874907f49e5cfcdbfd6"),
@@ -208,6 +210,9 @@ def generate(source, branches, output):
     if branches.keys() & {"dragon_orders", "bracket_orders"}:
         check("common_attack_orders" in branches,
               "Dragon Knight and bracketed orders require the 25,259-event baseline")
+    if "ordinary_closures" in branches:
+        check({"bracket_orders", "dragon_orders"} <= branches.keys(),
+              "State-zero closes before fresh ordinary activations require the 25,293-event baseline")
     source_codec, raw = game(source, SOURCE, 41810)
     check(digest(raw) == SOURCE_GAME_SHA256, "Different TEN game member")
     target = target_protocol()
@@ -338,6 +343,7 @@ if __name__ == "__main__":
     cli.add_argument("--common-attack-orders", type=Path, help="Greymane shared Attack orders")
     cli.add_argument("--dragon-orders", type=Path, help="Dragon Knight ability orders")
     cli.add_argument("--bracket-orders", type=Path, help="Implicit orders with matching earlier and later snapshots")
+    cli.add_argument("--ordinary-closures", type=Path, help="State-zero closes before fresh ordinary activations")
     args = cli.parse_args()
     report = generate(args.source, {k:getattr(args,k) for k in BRANCHES if getattr(args,k) is not None}, args.output)
     print(json.dumps({k:report[k] for k in ("projected","missing","first_gap","wire_sha256","accounting_sha256")}))
