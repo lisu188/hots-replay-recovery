@@ -1,0 +1,56 @@
+{
+  "accepted": {
+    "26/256/TownGateL215BRUL": 2,
+    "26/256/TownWallRadial4L2": 2,
+    "387/1048832/TownCannonTowerL2": 4,
+    "387/256/TownCannonTowerL2": 3
+  },
+  "baseline": 26517,
+  "build": 98858,
+  "cast_execution_verified": false,
+  "controls": {
+    "3b8e4755a42ef8797d4388d4507d238d141b0e7d5323b7f8dd25af4fa7ad4741": {
+      "actor_modes": {},
+      "typed": {
+        "26/256/TownGateL215BRUL": 2,
+        "26/256/TownWallRadial4L2": 1
+      }
+    },
+    "61eb4dbe95e4593a77f722e479c6bc015f6d0ec625b2329c088e1f559e4e996a": {
+      "actor_modes": {
+        "387/256": 149
+      },
+      "typed": {
+        "387/256/TownCannonTowerL2": 5
+      }
+    },
+    "d8e531923e8e9c91773085c1dcda6ef404a81503a21ce1d41032d591b3ab942e": {
+      "actor_modes": {
+        "26/256": 339
+      },
+      "typed": {}
+    },
+    "efae33cc2b3e66afc3cff542c37613a80b6e6380a9a8ba5f19ca137c5a8e3892": {
+      "actor_modes": {
+        "387/1048832": 118
+      },
+      "typed": {
+        "387/1048832/TownCannonTowerL2": 3
+      }
+    }
+  },
+  "game_bytes": 371,
+  "game_sha256": "c4dee34a4799142d8c095cce878410414cd702c116064ecba686c624dd20acad",
+  "labels": {
+    "TownCannonTowerL2": 294,
+    "TownGateL215BRUL": 267,
+    "TownWallRadial4L2": 356
+  },
+  "ledger_sha256": "4868eb00fb42df83fb1f0effec813b10d77d125494edbe5d1f4ec29526e46d06",
+  "map_sha256": "3e76baaf8905017fc36a782a80fde8db620552d585ab0e2a0596cb9dd6ad489e",
+  "playback_verified": false,
+  "root": "38e51a5494abb1b49d61d36343cf9ec3",
+  "rows": 11,
+  "source": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "synchronization_verified": false
+}
