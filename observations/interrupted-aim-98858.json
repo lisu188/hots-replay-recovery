@@ -1,0 +1,73 @@
+{
+  "actors": {
+    "HeroAbathur": 1,
+    "HeroAnubarak": 1,
+    "HeroFaerieDragon": 1,
+    "HeroGreymane": 20,
+    "HeroKaelthas": 2,
+    "HeroTyrande": 4
+  },
+  "aim_minus_ground": [
+    -16,
+    178
+  ],
+  "anchors_sha256": "ceedf59ae0dbab05c04893a5ef7ba73c130b767be8249c15131ee49caf6cee8d",
+  "baseline": 26517,
+  "calibration": {
+    "P_closed": {
+      "closes": 64912,
+      "max_points": 555,
+      "points": 248539,
+      "windows": 65490
+    },
+    "P_interrupted": {
+      "closes": 0,
+      "max_points": 309,
+      "points": 45368,
+      "windows": 2953
+    },
+    "U_closed": {
+      "closes": 2404,
+      "max_points": 40,
+      "points": 4062,
+      "windows": 2437
+    },
+    "U_interrupted": {
+      "closes": 0,
+      "max_points": 16,
+      "points": 291,
+      "windows": 100
+    }
+  },
+  "closes": 27,
+  "geometry": {
+    "MapInfo": {
+      "bytes": 1069,
+      "sha256": "ce391782dbafe292da064b6c33963f43e99d479551d14a67bf1a4ade12953d1b"
+    },
+    "t3SyncHeightMap": {
+      "bytes": 208228,
+      "sha256": "1e40648f6489f131dfac23717ae530fa32ca6858975e401c9f480df28b166c5f"
+    }
+  },
+  "ledger_bytes": 1911,
+  "ledger_sha256": "016e00ec48f8d08c9d8918544e9a64d51d74204f739b4a7ecdb8d53d485adebb",
+  "minimum_xy_squared": 67106,
+  "playback_verified": false,
+  "rows": 111,
+  "source": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "sync_added": 0,
+  "updates": 84,
+  "windows": {
+    "P_closed": 23,
+    "P_interrupted": 1,
+    "U_closed": 4,
+    "U_interrupted": 1,
+    "existing_points": 33,
+    "next_activation": 19,
+    "next_order": 10,
+    "state_one_pairs": 29
+  },
+  "wire_bytes": 1557,
+  "wire_sha256": "fc99876e1ca468bbbc4270e6a6d5a588aadb28c794574742a3549a9e16532cbc"
+}
