@@ -14,6 +14,8 @@ from well_resources_98785 import WELLS
 BUILD = 98858
 ROOT = "38e51a5494abb1b49d61d36343cf9ec3"
 BRANCHES = {
+    "hero_snapshot_orders": ((4584, "44e44f894cff268f7e1844d399b7436122c8104823edab06c862295efe41635c"),
+                              (2470, "ac151ab3093949ab2edcab3567e6caf25ea4900a01b39d3f085dbdf965334b12")),
     "interposed_closes": ((40, "4c2e626fc44a587e535607cd2498f868e51c284be84447c1c6216ebf2cef9cbb"),
                            (84, "d5a60a62223889187229b7d08b2c477c048d95dce559b48e288f6e9dbc0c5335")),
     "spaced_points": ((1256, "804c27d5305710021f551106153bfe0c9f1d777e3f6bdeba093a5fb86d779fbb"),
@@ -223,6 +225,9 @@ def generate(source, branches, output):
     if "interposed_closes" in branches:
         check("spaced_points" in branches,
               "Closes before a single projected ability order require the 25,901-event baseline")
+    if "hero_snapshot_orders" in branches:
+        check("interposed_closes" in branches,
+              "Original orders targeting primary heroes require the 25,906-event baseline")
     source_codec, raw = game(source, SOURCE, 41810)
     check(digest(raw) == SOURCE_GAME_SHA256, "Different TEN game member")
     target = target_protocol()
@@ -356,6 +361,7 @@ if __name__ == "__main__":
     cli.add_argument("--ordinary-closures", type=Path, help="State-zero closes before fresh ordinary activations")
     cli.add_argument("--spaced-points", type=Path, help="Separated ordinary point updates and their closes")
     cli.add_argument("--interposed-closes", type=Path, help="Closes before a single projected ability order")
+    cli.add_argument("--hero-snapshot-orders", type=Path, help="Original orders targeting primary heroes")
     args = cli.parse_args()
     report = generate(args.source, {k:getattr(args,k) for k in BRANCHES if getattr(args,k) is not None}, args.output)
     print(json.dumps({k:report[k] for k in ("projected","missing","first_gap","wire_sha256","accounting_sha256")}))
