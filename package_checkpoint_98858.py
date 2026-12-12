@@ -161,6 +161,7 @@ def seal(projection, original, message_dir, message_receipt, tracker, tracker_re
         from opening_birth_wire import target_protocol
         raw_fields = add("game/unit-targets/receipt.json", unit_target_fields/"report.json")
         if digest(raw_fields) not in {
+                "d6b2fc41ff856c1439ad900d6e79771ce618711909e3e74cc85c96b401462bad",
                 "d477163ac1974d96f04950cd73dded113e5255a699f4c2d3d9491664af6d362c",
                 "425b605c3b2d43a85c52cb13159079696493e7ad10bb6c020ad80b54257bbcde",
                 "52bd3446e0e907dc17d2cf108ebe1785315ff23cf7b13d7df64451d9b2fb1e5c"}:

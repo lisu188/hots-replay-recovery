@@ -1,6 +1,7 @@
 """Verify the complete source ledger, reproduce each detached addition and recover the protected parent bytes."""
 import argparse
 from collections import Counter
+from copy import deepcopy
 import json
 from pathlib import Path
 from encoders import encode_game_events
@@ -10,6 +11,9 @@ from opening_birth_wire import target_protocol
 from replay_accounting_98858 import edit
 
 PARENTS={
+    23790:((235883, "f855832b5cffcb2ab10528b80af48738c32f49b130a5ad6a4dbc1fab70f65c66"),
+           (392563, "798335b903d26e72953fda290822171c22e9bdf8a87029c12475519c2d9fdf4b"),
+           (3081000, "c03ac9b2199cbd10a89e865f40fcb98e96248b8c9de2b07b8f439dd551bc1ded")),
     23049:((223922, "edf662a8002a393d881663dcc0fda2d521b4f4cd38be80e416471c6dbd39ef8c"),
            (379817, "a1772099ca8ec995d74463a4818d9fa6f4ff2386155edc0b4532200dbbe3d007"),
            (3040930, "cfcf1d33058cb93fe840e103ab96b5a0b9d29a0b561ef538304f4b1ba26b0dc8")),
@@ -57,7 +61,18 @@ def verify(source,base_rows,baseline,result,branches):
             check(i not in new_ids,"Duplicate additional ordinal")
             new_ids[i]=name
     old_ids={r[0] for r in before}
-    check(len(old_ids)==base_rows==len(before) and old_ids.isdisjoint(new_ids),"Overlap with protected inputs")
+    former=set()
+    if base_rows==23790:
+        from compose_98858 import BRANCHES
+        former={i for i,line in enumerate(base_lines) if json.loads(line)[4]==["manager_closes"]}
+        retained={i for i,name in new_ids.items() if name=="corrected_manager_closes"}
+        check(len(former)==88 and len(retained)==16 and former & new_ids.keys()==retained and
+              "manager_closes" not in totals and "isolated_orders" in branches,"Unexpected close correction")
+        for name in branches:
+            check(totals[name]==[list(pair) for pair in BRANCHES[name]],"Different addition pins")
+    withdrawn=former-new_ids.keys()
+    check(len(old_ids)==base_rows==len(before) and (old_ids-former).isdisjoint(new_ids),
+          "Overlap with protected inputs")
     p,events=game(source,SOURCE,41810);target=target_protocol()
     emitted=[];ledger=[];protected=[];changes=Counter()
     lines=(result/"source-accounting.private.jsonl").read_bytes().splitlines()
@@ -65,7 +80,16 @@ def verify(source,base_rows,baseline,result,branches):
     for i,(r,prev,cur) in enumerate(zip(p.decode_replay_game_events(events),base_lines,lines,strict=True)):
         account=json.loads(cur)
         check(account[:4]==[i,r["_gameloop"],r["_userid"]["m_userId"],r["_eventid"]],"Source identity mismatch")
-        if i in new_ids:
+        if i in former:
+            original=json.loads(prev)
+            restored=deepcopy(r)
+            restored.pop("_bits")
+            for patch in original[5]:
+                edit(restored,patch)
+            protected.append(restored)
+            expected=original[:4]+([None] if i in withdrawn else [["corrected_manager_closes"],original[5]])
+            check(account==expected,"Unsupported close retained or supported edit changed")
+        elif i in new_ids:
             check(json.loads(prev)==account[:4]+[None] and account[4]==[new_ids[i]],"New ordinal was not an omission")
         else:check(prev==cur,"Unrelated source accounting changed")
         if len(account)==5:
@@ -79,7 +103,7 @@ def verify(source,base_rows,baseline,result,branches):
         if i in new_ids:new_values[new_ids[i]].append(r)
         else:protected.append(r)
     check(ledger==json.loads((result/"ordinals.private.json").read_bytes()) and
-          [row for row in ledger if row[0] in old_ids]==before,"Composed or prior ledger differs")
+          [row for row in ledger if row[0] in old_ids]==[row for row in before if row[0] not in withdrawn],"Composed or prior ledger differs")
     encoded=encode_game_events(emitted,target)
     check(encoded==(result/"game-inputs.private.bin").read_bytes() and
           encode_game_events(protected,target)==base_wire,"Combined or recovered parent bytes differ")
@@ -87,8 +111,9 @@ def verify(source,base_rows,baseline,result,branches):
         check([r for r in ledger if new_ids.get(r[0])==name]==new_ledgers[name] and
               encode_game_events(rows,target)==detached[name],"Detached stream or ledger differs")
     return dict(previous=base_rows,recovered_parent_bytes=len(base_wire),recovered_parent_sha256=digest(base_wire),
-                source_rows=len(lines),combined=len(ledger),missing=len(lines)-len(ledger),old_accounting_unchanged=len(lines)-len(new_ids),
-                added={name:len(rows) for name,rows in new_values.items()},changes=changes,field_changes=changes.total(),
+                source_rows=len(lines),combined=len(ledger),missing=len(lines)-len(ledger),old_accounting_unchanged=len(lines)-len(new_ids)-len(withdrawn),
+                **(dict(withdrawn=len(withdrawn),requalified=len(former)-len(withdrawn)) if former else {}),
+                added={name:len(rows) for name,rows in new_values.items() if name!="corrected_manager_closes"},changes=changes,field_changes=changes.total(),
                 bytes=len(encoded),sha256=digest(encoded),sync_added=0)
 
 

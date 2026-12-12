@@ -17,7 +17,8 @@ from repair_r8_command_sequences import iter_frames
 from unit_updates_98858 import json_report
 
 
-def audit(source, baseline, issue_report, fort_report, fields, stock_updates=None, standalone_orders=None):
+def audit(source, baseline, issue_report, fort_report, fields, stock_updates=None, standalone_orders=None,
+          wells=None):
     pinned(source,635140,SOURCE)
     original = load_protocol(41810)
     p = target_protocol()
@@ -35,6 +36,24 @@ def audit(source, baseline, issue_report, fort_report, fields, stock_updates=Non
     index = (fields/"unit-targets.private.jsonl").read_bytes()
     wire = (fields/"unit-targets.private.bin").read_bytes()
     report = json.loads((fields/"report.json").read_bytes())
+    check(bool(wells)==("fractional_hero_fields" in report),"Different fractional height mode")
+    additions = Counter()
+    if wells:
+        import struct
+        from collections import defaultdict
+        check(standalone_orders,"Need the standalone baseline")
+        pinned(wells,2240899,"3e76baaf8905017fc36a782a80fde8db620552d585ab0e2a0596cb9dd6ad489e")
+        with closing(MPQArchive(wells)) as arc:
+            grid = read_member(arc,"t3SyncHeightMap")
+        width,height = struct.unpack_from("<II",grid,8)
+        peers = defaultdict(set)
+        for event in original.decode_replay_game_events(game):
+            point = (event["m_data"].get("TargetUnit") if event["_eventid"]==27 else
+                     event["m_target"] if event["_eventid"]==105 else None)
+            if point:
+                pos = tuple(point["m_snapshotPoint"][k] for k in "xyz")
+                peers[event["_gameloop"],point["m_tag"]].add((event["_userid"]["m_userId"],pos))
+        prior_index,prior_wire = bytearray(),bytearray()
     if stock_updates:
         refs = json_report(stock_updates,61258,"eb1662dabb48972fcd88b508f50ede1791e697310a931428234089861ea1f078")
         for unit,counts in report["additional_stock_types"].items():
@@ -96,7 +115,31 @@ def audit(source, baseline, issue_report, fort_report, fields, stock_updates=Non
               "Physical source and reconstructed target differ")
         if i in complete:
             seen_parent.add(i)
-        if standalone_orders:
+        added = False
+        if wells and state[1].startswith("Hero"):
+            x,y,z = [src["m_snapshotPoint"][k] for k in "xyz"]
+            left,dx = divmod(x,4096)
+            top,dy = divmod(y,4096)
+            check(0<=left<width-1 and 0<=top<height-1,"Hero outside map")
+            rows = []
+            for v in (top,top+1):
+                a,b = struct.unpack_from("<HxxH",grid,64+(v*width+left)*4)
+                rows.append((4096-dx)*a*16+dx*b*16)
+            rem = ((4096-dy)*rows[0]+dy*rows[1])%(4096**2)
+            if rem:
+                others = {q for u,q in peers[tick,src["m_tag"]] if u!=current["user"]}
+                height_xy = ((4096-dy)*(rows[0]>>12)+dy*(rows[1]>>12))>>12
+                check(others=={(x,y,z)} and height_xy==z and i not in complete and state[0]<tick and
+                      (src["m_targetUnitFlags"],src["m_timer"])==(111,0) and
+                      state[2]==src["m_snapshotControlPlayerId"]==src["m_snapshotUpkeepPlayerId"],
+                      "Uncorroborated fractional hero target")
+                additions[state[1]]+=1
+                added = True
+        if wells and not added:
+            prior_index.extend(json.dumps(dict(current,offset=len(prior_wire)),separators=(",",":"),
+                                          sort_keys=True).encode()+b"\n")
+            prior_wire.extend(data)
+        if standalone_orders and not added:
             if state[1]==tower:
                 check(state[0]<tick and src["m_snapshotUnitLink"]==534 and i not in complete
                       and state[2]==src["m_snapshotControlPlayerId"]==src["m_snapshotUpkeepPlayerId"]
@@ -114,8 +157,14 @@ def audit(source, baseline, issue_report, fort_report, fields, stock_updates=Non
           and names.total()+sum(report["withheld"].values())==total and report["complete_inputs_added"]==0
           and report["index_sha256"]==digest(index) and report["wire_sha256"]==digest(wire)
           and report["outside_parent"]==names.total()-len(seen_parent),"Detached receipt mismatch")
+    if wells:
+        check(additions and additions==report["fractional_hero_fields"] and len(prior_index)==454518
+              and len(prior_wire)==42700
+              and digest(prior_index)=="f5678b32eafce769e75218b39cacbda75f08f2d13c8c84bbeca2a47b31195bd3"
+              and digest(prior_wire)=="efc1f10538066c316b9b4ba805f59cd2162a3feaa069a10f9dca118b572e6a91",
+              "The 2,135-field baseline changed")
     if standalone_orders:
-        check(names[tower]==78 and names.total()==2135 and len(old_index)==436888 and len(old_wire)==41140
+        check(names[tower]==78 and names.total()==2135+additions.total() and len(old_index)==436888 and len(old_wire)==41140
               and digest(old_index)=="b7e624aeefd85599cffe230e0331af2be736908442f959cf546f5ad178448a94"
               and digest(old_wire)=="d85f2c29e6cb36b347c980bc8f29a6a77336cdf9357831ae853223e454b73fb1",
               "The 2,057 original fields or their ordinal ledger changed")
@@ -129,4 +178,5 @@ if __name__=="__main__":
         cli.add_argument(key,type=Path)
     cli.add_argument("--stock-updates",type=Path)
     cli.add_argument("--standalone-orders",type=Path)
+    cli.add_argument("--wells",type=Path,help="Verify peer-supported fractional hero fields against this map")
     print(json.dumps(audit(**vars(cli.parse_args()))))

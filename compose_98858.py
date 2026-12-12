@@ -14,6 +14,14 @@ from well_resources_98785 import WELLS
 BUILD = 98858
 ROOT = "38e51a5494abb1b49d61d36343cf9ec3"
 BRANCHES = {
+    "fractional_slam": ((668, "9dd7af8cf0bd40dfb3bab26ffdcae3d1bac56b55dc7594321ec44e8f8a46358f"),
+                         (333, "8fdfdc0921210270ec03a860921347beea0c8da4984549954a58acf1c13829ea")),
+    "tyrande_orders": ((1904, "6862b92ca0f34b2daad426a2b59e92509a1d1233b86a363c841d85cbe2180d2e"),
+                        (1308, "0f9cc14362d25e72d4f25280a57edad5fab547e83de65c4098f2dcd0dd16db66")),
+    "isolated_orders": ((4075, "bd30da1a4c3bf9ac2faae7c7fe37b7c630a876272de02dfdf8469617598ef2d4"),
+                         (5072, "5cefcf3c32be23c8f6be717439020198c48e8887886c1eedcc729b807212d87f")),
+    "corrected_manager_closes": ((127, "7202068d7529bd1b6e2f9f268ea8a5b2f8184d60a25843625ea84d2f88383afb"),
+                                  (275, "ef4b41c7f1dbe866ff1565512c210b58c0e6373836af2aa7b0ce8ae2b8318079")),
     "closed_point_runs": ((11728, "0ea91ac36465266b910d1b3b24f0b09238e5999738e70d09a4bd18b82a787950"),
                            (12530, "0dc8811cfd10572785bb57d843756d16fcc4bea2f5203eb5ea246ef00fba330a")),
     "standalone_tower": ((63, "1c3e7b5db9e8dab67ec4be784e7a2e6e890f32c5a1a19c42fc45ec131c6e8d95"),
@@ -149,6 +157,11 @@ def generate(source, branches, output):
           "Symbiote closures require the corresponding Cancel orders")
     check("closed_point_runs" not in branches or "point" in branches,
           "Missing ordinary point issues")
+    if branches.keys() & {"isolated_orders", "corrected_manager_closes", "tyrande_orders", "fractional_slam"}:
+        check("manager_closes" not in branches, "Superseded close predictions in new checkpoint")
+    if branches.keys() & {"isolated_orders", "corrected_manager_closes"}:
+        check({"corrected_manager_closes", "more_points", "closed_point_runs"} <= branches.keys(),
+              "Missing requalified closes or supporting updates")
     source_codec, raw = game(source, SOURCE, 41810)
     check(digest(raw) == SOURCE_GAME_SHA256, "Different TEN game member")
     target = target_protocol()
@@ -252,7 +265,7 @@ if __name__ == "__main__":
     cli.add_argument("--kael-bomb-recorded", type=Path, help="Living Bomb orders retaining recorded hero target positions")
     cli.add_argument("--selections", type=Path, help="Primary-hero and first Dragon Knight selection deltas")
     cli.add_argument("--anub-orders", type=Path, help="Anub'arak Impale, Harden Carapace and Burrow Charge orders")
-    cli.add_argument("--manager-closes", type=Path, help="State-zero closes from bounded command and point-update sequences")
+    cli.add_argument("--manager-closes", type=Path, help="Historical only: 72 of 88 unsupported after new controls")
     cli.add_argument("--brightwing-support", type=Path, help="Brightwing's recorded Pixie Dust, Polymorph and Phase Shift attempts")
     cli.add_argument("--gate-wall-clicks", type=Path, help="Recorded clicks on four Dragon Shire gate and wall types")
     cli.add_argument("--greymane-units", type=Path, help="Darkflight and Go for the Throat attempts with unit snapshots")
@@ -264,6 +277,10 @@ if __name__ == "__main__":
     cli.add_argument("--deep-tunnel", type=Path, help="Eleven Deep Tunnel attempts")
     cli.add_argument("--standalone-tower", type=Path, help="Orders on a free-standing level-three tower")
     cli.add_argument("--closed-point-runs", type=Path, help="Closed intervals after recorded point orders")
+    cli.add_argument("--corrected-manager-closes", type=Path, help="Retained closes backed by isolated updates")
+    cli.add_argument("--isolated-orders", type=Path, help="Isolated point updates and closes")
+    cli.add_argument("--tyrande-orders", type=Path, help="Ordinary Tyrande point orders")
+    cli.add_argument("--fractional-slam", type=Path, help="Seismic Slams with verified fractional heights")
     args = cli.parse_args()
     report = generate(args.source, {k:getattr(args,k) for k in BRANCHES if getattr(args,k) is not None}, args.output)
     print(json.dumps({k:report[k] for k in ("projected","missing","first_gap","wire_sha256","accounting_sha256")}))

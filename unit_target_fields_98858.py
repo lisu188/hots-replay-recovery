@@ -145,10 +145,44 @@ def tower_field(row,geo,proof):
     return dict(expected,m_snapshotUnitLink=proof["type_link"],m_tag=(key[0]<<22)+key[1])
 
 
+def fractional_field(row, geo, links, witnesses):
+    """Keep the original point only when another user and the height grid agree."""
+    from slam_height_controls_98858 import heights
+    from unit_updates_98858 import at, components, OWNER_FIELDS, pack
+    owners,peers,old_links,reverse,selections,_,_,heroes,cut,plane = geo
+    src = row["m_target"]
+    key = components(src["m_tag"],18)
+    tick,user = row["_gameloop"],row["_userid"]["m_userId"]
+    name,pair,predicted,physical = heroes[key]
+    life = at(predicted,tick)
+    points = {pt for u,items in peers[key,tick].items() if u!=user for pt in items}
+    check(tick<=cut and life and life==at(physical,tick) and life[0]<tick and life[1] and len(points)==1,
+          "Different source position or lifetime")
+    (x,y,z), = points
+    if not (0<=x<(plane.width-1)*4096 and 0<=y<(plane.height-1)*4096):
+        return None
+    xy,base,yx,rem = heights(plane,x,y)
+    if not rem or xy!=z or name not in links or not witnesses[name]["current_labelled_updates"]:
+        return None
+    label = src["m_snapshotUnitLink"]
+    owner,status = owners.lookup(src["m_tag"],tick,18)
+    if (old_links[name]!={label} or selections[name]!={label} or reverse[label]!={name}
+            or owner!=pair or status not in ("alive","revived")):
+        return None
+    if src!=dict(m_targetUnitFlags=111,m_timer=0,m_tag=pack(*key,18),m_snapshotUnitLink=label,
+                 **dict(zip(OWNER_FIELDS,pair)),m_snapshotPoint=dict(x=x,y=y,z=z)):
+        return None
+    return name,dict(src,m_tag=pack(*key,22),m_snapshotUnitLink=links[name])
+
+
 def project(a):
     field = TargetField()
     extra_orders = getattr(a,"standalone_orders",None)
     proof = order_proof(extra_orders,field.p) if extra_orders else None
+    fractional = getattr(a,"fractional",False)
+    if fractional:
+        check(proof,"Fractional heights require the full standalone baseline")
+    additional = Counter()
     if proof:
         from standalone_tower_98858 import placements
         check(a.stock_updates and placements(a.gate)==placements(a.wells),"Need stock evidence and identical towers")
@@ -191,6 +225,13 @@ def project(a):
         if row["_eventid"] != 105:
             continue
         name, snap = reconstruct(row, geo, links, previous["snapshot_witnesses"])
+        if fractional and name=="hero_terrain":
+            result = fractional_field(row,geo,links,previous["snapshot_witnesses"])
+            if result:
+                check(snap is None and i not in parent and encode_physical(old,row,prev)==frame,
+                      "Overlap or different historical physical update")
+                name,snap = result
+                additional[name]+=1
         if proof:
             tower = tower_field(row,geo,proof)
             if tower is not None:
@@ -219,8 +260,11 @@ def project(a):
     if a.stock_updates:
         report["additional_stock_types"] = {name:v for name,v in extra.items() if admitted[name]}
     if proof:
-        check(admitted[TOWER]==78 and total==2135,"Unexpected standalone field coverage")
+        check(admitted[TOWER]==78 and total==2135+sum(additional.values()),"Unexpected standalone field coverage")
         report["standalone_order_evidence"] = proof
+    if fractional:
+        check(additional,"No corroborated fractional heights")
+        report["fractional_hero_fields"] = additional
     with TemporaryDirectory(dir=a.output.parent) as tmp:
         stage = Path(tmp)/"fields"
         stage.mkdir()
@@ -239,4 +283,5 @@ if __name__ == "__main__":
     cli.add_argument("--stock-updates", type=Path, help="Pinned live and grounded update measurements")
     cli.add_argument("--standalone-orders",type=Path, help="Pinned type-27 order evidence for shared target fields")
     cli.add_argument("--output", type=Path, required=True)
+    cli.add_argument("--fractional",action="store_true",help="Require peer position and fixed-point ground")
     project(cli.parse_args())
