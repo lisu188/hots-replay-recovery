@@ -1,0 +1,82 @@
+{
+  "attack_execution_verified": false,
+  "baseline": 25105,
+  "evidence": {
+    "24227a6540853e7b2ec21a1b5bcf22708fb4d8aeeb0f0d5ed87ef2a03454e27a": {
+      "counts": {
+        "24/TargetPoint": 1877,
+        "26/TargetPoint": 1382,
+        "26/TargetUnit": 2453,
+        "greymane_caster_boundary": 1,
+        "greymane_updates_24": 12321,
+        "point_updates_24": 12479
+      },
+      "selected_greymane": {
+        "24/TargetPoint/1573120": 1613,
+        "24/TargetPoint/1605888": 17,
+        "26/TargetPoint/1048832": 426,
+        "26/TargetUnit/1048832": 374
+      }
+    },
+    "2b50eb34c9c090401330c699a3a89662bcc24eaab3e10c33a95dd56e04936172": {
+      "counts": {
+        "26/TargetPoint": 2291,
+        "26/TargetUnit": 1519
+      },
+      "selected_greymane": {}
+    },
+    "61eb4dbe95e4593a77f722e479c6bc015f6d0ec625b2329c088e1f559e4e996a": {
+      "counts": {
+        "26/TargetPoint": 3214,
+        "26/TargetUnit": 1244
+      },
+      "selected_greymane": {}
+    },
+    "aa1bbeb5ac8c30a77434b701faefe3d54882cb888b533e6282934ab334cd7ca9": {
+      "counts": {
+        "26/TargetPoint": 2213,
+        "26/TargetUnit": 2501
+      },
+      "selected_greymane": {}
+    },
+    "d8e531923e8e9c91773085c1dcda6ef404a81503a21ce1d41032d591b3ab942e": {
+      "counts": {
+        "26/TargetPoint": 1071,
+        "26/TargetUnit": 889
+      },
+      "selected_greymane": {
+        "26/TargetPoint/256": 440,
+        "26/TargetUnit/256": 362
+      }
+    },
+    "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824": {
+      "counts": {
+        "31/TargetPoint": 129,
+        "31/TargetUnit": 124,
+        "greymane_caster_boundary": 1,
+        "old_state1": 428
+      },
+      "selected_greymane": {
+        "31/TargetPoint/256": 121,
+        "31/TargetUnit/256": 94
+      }
+    }
+  },
+  "game_bytes": 3916,
+  "game_sha256": "a9fe704b86ed39d3434be3e9291a8ce49e8b492a104645d01fb6d99d809102ee",
+  "ledger_sha256": "54368a425041a61dfa593f35840512c6dad56fd6f5a369e32f8978c25c27971a",
+  "map_sha256": "3e76baaf8905017fc36a782a80fde8db620552d585ab0e2a0596cb9dd6ad489e",
+  "playback_verified": false,
+  "roles": {
+    "HeroAnubarak": 15,
+    "HeroGreymane": 8,
+    "HeroKaelthas": 5,
+    "TownTownHallL2": 2,
+    "TownWallRadial5L2": 3,
+    "point": 121
+  },
+  "rows": 154,
+  "source": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "synchronization_verified": false,
+  "withheld": 99
+}
