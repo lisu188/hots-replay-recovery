@@ -1,0 +1,106 @@
+{
+  "build": 98858,
+  "semantic_reference": 98348,
+  "binary_pins": [
+    [
+      53573840,
+      "efdf5a2f13dfe4f66a63f525f4d4ae3c953064232c60da74b4e6540aa534dca9"
+    ],
+    [
+      36581376,
+      "3ef739d3cda2f8c592fcbeb3a2fdb690224458c13916f1abc8d525191a32df83"
+    ],
+    [
+      53588176,
+      "979c24d87e60a40c36d540bbe39a926bfa55497ffc3dd6ef1bf5991b70fbf3e1"
+    ]
+  ],
+  "old_windows": {
+    "0x9a2c30": "0b9fcc3dbb1a93310a6a8b7dba84250d869a6db6afc96acd86580da25725e540",
+    "0x9a3b80": "9e7d84903a61808cb3f60c092c16a873491ac26abc15d60e619c3f71c494bb15",
+    "0x201a130": "85d73f81d92b2d6d65ee56fd3a28eb7d0a5184cabd2f7fe7aee762214005d4d1",
+    "0x201a5a0": "5c2e7061aa1904351cbe87a05cecdd86ffcfde70fa2e6125c5ab8a52885d85bb",
+    "0x1607b10": "550eb5d585baa6f4e7c0ae6345aac8a89e6328fb916171546515ff6e49756b87",
+    "0x1608180": "096d6d36af5ac7a300388237cf5a9640dde9c9c8dd1fb215bd7c80fdcf791dc3",
+    "0x1605da0": "8646f88cb557269f9b74268b6c3177cb2cb9f79d48b6066b85c5a40e413df7d6"
+  },
+  "current_candidates": {
+    "0x9a2c30": {
+      "matches_5_7_9": [
+        1,
+        1,
+        1
+      ],
+      "candidate": "0x9a2140",
+      "same_raw_16": false
+    },
+    "0x9a3b80": {
+      "matches_5_7_9": [
+        1,
+        1,
+        1
+      ],
+      "candidate": "0x9a3090",
+      "same_raw_16": false
+    },
+    "0x201a130": {
+      "matches_5_7_9": [
+        1,
+        1,
+        1
+      ],
+      "candidate": "0x201d3a0",
+      "same_raw_16": false
+    },
+    "0x201a5a0": {
+      "matches_5_7_9": [
+        7,
+        5,
+        1
+      ],
+      "candidate": "0x201d810",
+      "same_raw_16": false
+    },
+    "0x1607b10": {
+      "matches_5_7_9": [
+        1,
+        1,
+        1
+      ],
+      "candidate": "0x1607400",
+      "same_raw_16": false
+    },
+    "0x1608180": {
+      "matches_5_7_9": [
+        1,
+        1,
+        1
+      ],
+      "candidate": "0x1607a70",
+      "same_raw_16": false
+    },
+    "0x1605da0": {
+      "matches_5_7_9": [
+        1,
+        1,
+        1
+      ],
+      "candidate": "0x1605690",
+      "same_raw_16": false
+    }
+  },
+  "reference": {
+    "required_clear_mask": 1,
+    "selected_slot": 16,
+    "expanded_aliases": 17,
+    "expansion_requires_positive_type_b8": true,
+    "second_rounding_preserves": [
+      4096,
+      4608
+    ]
+  },
+  "actual_owner_verified": false,
+  "actual_row_verified": false,
+  "new_footprint_bits": 0,
+  "new_sync_markers": 0
+}

@@ -1,0 +1,268 @@
+{
+  "build": 98858,
+  "mndx_inventory_sha256": "d8774f6488b50ce60ac2648ab84adace098b42f03f4f9d8248c47cdb0ae8afe5",
+  "bytes": 79275585,
+  "xml": 5518,
+  "root": "38e51a5494abb1b49d61d36343cf9ec3",
+  "selector_counts": {
+    "CFootprint": 2,
+    "CUnit": 24
+  },
+  "selected": [
+    {
+      "path": "mods/core.stormmod/base.stormdata/gamedata/footprintdata.xml",
+      "group": "Core/HeroesData",
+      "tag": "CFootprint",
+      "attrs": {
+        "default": "1"
+      },
+      "direct_fields": []
+    },
+    {
+      "path": "mods/core.stormmod/base.stormdata/gamedata/unitdata.xml",
+      "group": "Core/HeroesData",
+      "tag": "CUnit",
+      "attrs": {
+        "default": "1"
+      },
+      "direct_fields": [
+        "Radius"
+      ]
+    },
+    {
+      "path": "mods/heroes.stormmod/base.stormmaps/maps/heroes/singleplayermaps/startingexperience/tutorial01.stormmap/base.stormdata/gamedata/unitdata.xml",
+      "group": "other",
+      "tag": "CUnit",
+      "attrs": {
+        "id": "TownCannonTowerL2"
+      },
+      "direct_fields": []
+    },
+    {
+      "path": "mods/heroes.stormmod/base.stormmaps/maps/heroes/singleplayermaps/startingexperience/tutorial01.stormmap/base.stormdata/gamedata/unitdata.xml",
+      "group": "other",
+      "tag": "CUnit",
+      "attrs": {
+        "id": "TownCannonTowerL3"
+      },
+      "direct_fields": []
+    },
+    {
+      "path": "mods/heroes.stormmod/base.stormmaps/maps/heroes/singleplayermaps/startingexperience/tutorialmapmechanics.stormmap/base.stormdata/gamedata/unitdata.xml",
+      "group": "other",
+      "tag": "CUnit",
+      "attrs": {
+        "id": "TownCannonTowerL2"
+      },
+      "direct_fields": []
+    },
+    {
+      "path": "mods/heroes.stormmod/base.stormmaps/maps/heroes/singleplayermaps/startingexperience/tutorialmapmechanics.stormmap/base.stormdata/gamedata/unitdata.xml",
+      "group": "other",
+      "tag": "CUnit",
+      "attrs": {
+        "id": "TownCannonTowerL3"
+      },
+      "direct_fields": []
+    },
+    {
+      "path": "mods/heroes.stormmod/base.stormmaps/maps/heroes/singleplayermaps/startingexperience/tutorialveteran.stormmap/base.stormdata/gamedata/unitdata.xml",
+      "group": "other",
+      "tag": "CUnit",
+      "attrs": {
+        "id": "TownCannonTowerL3"
+      },
+      "direct_fields": []
+    },
+    {
+      "path": "mods/heroesbrawlmods/brawlmapmods/blackheartsrevenge.stormmod/base.stormdata/gamedata/unitdata.xml",
+      "group": "other",
+      "tag": "CUnit",
+      "attrs": {
+        "id": "TownCannonTowerL3"
+      },
+      "direct_fields": []
+    },
+    {
+      "path": "mods/heroesbrawlmods/brawlmapmods/coop/deadmansstand.stormmod/base.stormdata/gamedata/unitdata.xml",
+      "group": "other",
+      "tag": "CUnit",
+      "attrs": {
+        "id": "TownCannonTowerL3"
+      },
+      "direct_fields": []
+    },
+    {
+      "path": "mods/heroesdata.stormmod/base.stormdata/gamedata/footprintdata.xml",
+      "group": "Core/HeroesData",
+      "tag": "CFootprint",
+      "attrs": {
+        "id": "Footprint2x2ContourBlockLOS"
+      },
+      "direct_fields": [
+        "Shape"
+      ]
+    },
+    {
+      "path": "mods/heroesdata.stormmod/base.stormdata/gamedata/unitdata.xml",
+      "group": "Core/HeroesData",
+      "tag": "CUnit",
+      "attrs": {
+        "default": "1"
+      },
+      "direct_fields": []
+    },
+    {
+      "path": "mods/heroesdata.stormmod/base.stormdata/gamedata/unitdata.xml",
+      "group": "Core/HeroesData",
+      "tag": "CUnit",
+      "attrs": {
+        "default": "1",
+        "id": "StormBaseTownStructure"
+      },
+      "direct_fields": [
+        "Radius"
+      ]
+    },
+    {
+      "path": "mods/heroesdata.stormmod/base.stormdata/gamedata/unitdata.xml",
+      "group": "Core/HeroesData",
+      "tag": "CUnit",
+      "attrs": {
+        "id": "TownCannonTowerL2",
+        "parent": "StormBaseTownStructure"
+      },
+      "direct_fields": [
+        "Footprint",
+        "PlacementFootprint",
+        "Radius"
+      ]
+    },
+    {
+      "path": "mods/heroesdata.stormmod/base.stormdata/gamedata/unitdata.xml",
+      "group": "Core/HeroesData",
+      "tag": "CUnit",
+      "attrs": {
+        "id": "TownCannonTowerL3",
+        "parent": "StormBaseTownStructure"
+      },
+      "direct_fields": [
+        "Footprint",
+        "PlacementFootprint",
+        "Radius"
+      ]
+    },
+    {
+      "path": "mods/heroesmapmods/battlegroundmapmods/braxisholdoutdata.stormmod/base.stormdata/gamedata/unitdata.xml",
+      "group": "other",
+      "tag": "CUnit",
+      "attrs": {
+        "id": "TownCannonTowerL2"
+      },
+      "direct_fields": []
+    },
+    {
+      "path": "mods/heroesmapmods/battlegroundmapmods/braxisholdoutdata.stormmod/base.stormdata/gamedata/unitdata.xml",
+      "group": "other",
+      "tag": "CUnit",
+      "attrs": {
+        "id": "TownCannonTowerL3"
+      },
+      "direct_fields": []
+    },
+    {
+      "path": "mods/heroesmapmods/battlegroundmapmods/dragonshire.stormmod/base.stormdata/gamedata/unitdata.xml",
+      "group": "other",
+      "tag": "CUnit",
+      "attrs": {
+        "id": "TownCannonTowerL2"
+      },
+      "direct_fields": []
+    },
+    {
+      "path": "mods/heroesmapmods/battlegroundmapmods/dragonshire.stormmod/base.stormdata/gamedata/unitdata.xml",
+      "group": "other",
+      "tag": "CUnit",
+      "attrs": {
+        "id": "TownCannonTowerL3"
+      },
+      "direct_fields": []
+    },
+    {
+      "path": "mods/heroesmapmods/battlegroundmapmods/gardenofterrordata.stormmod/base.stormdata/gamedata/unitdata.xml",
+      "group": "other",
+      "tag": "CUnit",
+      "attrs": {
+        "id": "TownCannonTowerL2"
+      },
+      "direct_fields": []
+    },
+    {
+      "path": "mods/heroesmapmods/battlegroundmapmods/gardenofterrordata.stormmod/base.stormdata/gamedata/unitdata.xml",
+      "group": "other",
+      "tag": "CUnit",
+      "attrs": {
+        "id": "TownCannonTowerL3"
+      },
+      "direct_fields": []
+    },
+    {
+      "path": "mods/heroesmapmods/battlegroundmapmods/gardenofterrordata_classic.stormmod/base.stormdata/gamedata/unitdata.xml",
+      "group": "other",
+      "tag": "CUnit",
+      "attrs": {
+        "id": "TownCannonTowerL2"
+      },
+      "direct_fields": []
+    },
+    {
+      "path": "mods/heroesmapmods/battlegroundmapmods/gardenofterrordata_classic.stormmod/base.stormdata/gamedata/unitdata.xml",
+      "group": "other",
+      "tag": "CUnit",
+      "attrs": {
+        "id": "TownCannonTowerL3"
+      },
+      "direct_fields": []
+    },
+    {
+      "path": "mods/heroesmapmods/battlegroundmapmods/tombofthespiderqueen.stormmod/base.stormdata/gamedata/unitdata.xml",
+      "group": "other",
+      "tag": "CUnit",
+      "attrs": {
+        "id": "TownCannonTowerL2"
+      },
+      "direct_fields": []
+    },
+    {
+      "path": "mods/heroesmapmods/battlegroundmapmods/tombofthespiderqueen.stormmod/base.stormdata/gamedata/unitdata.xml",
+      "group": "other",
+      "tag": "CUnit",
+      "attrs": {
+        "id": "TownCannonTowerL3"
+      },
+      "direct_fields": []
+    },
+    {
+      "path": "mods/heroesmapmods/battlegroundmapmods/towersofdoom.stormmod/base.stormdata/gamedata/unitdata.xml",
+      "group": "other",
+      "tag": "CUnit",
+      "attrs": {
+        "id": "TownCannonTowerL2"
+      },
+      "direct_fields": []
+    },
+    {
+      "path": "mods/heroesmapmods/battlegroundmapmods/towersofdoom.stormmod/base.stormdata/gamedata/unitdata.xml",
+      "group": "other",
+      "tag": "CUnit",
+      "attrs": {
+        "id": "TownCannonTowerL3"
+      },
+      "direct_fields": []
+    }
+  ],
+  "named_footprint_declarations": 1,
+  "additional_tower_declarations": 19,
+  "direct_radius_or_link_overrides": 0,
+  "active_owner_verified": false
+}
