@@ -1,0 +1,71 @@
+{
+  "common_delays": [
+    1,
+    2,
+    3
+  ],
+  "controls": {
+    "4b7533cf38861a0990586a1dfcbf03d87a5473cd4d05d7eb956021e0000e4f7d": {
+      "build": 98785,
+      "gap_counts": {
+        "1": 12,
+        "2": 21,
+        "3": 1
+      },
+      "live_cancels": 54,
+      "other_two_instants": {
+        "same": 144
+      },
+      "pairs": 34,
+      "physical_pair_bytes": 714
+    },
+    "9d043256a861b99564b0ae5bd80da495a1141144d2f0b2c698bd194f403abce1": {
+      "build": 98785,
+      "gap_counts": {
+        "1": 28,
+        "2": 28,
+        "3": 1
+      },
+      "live_cancels": 61,
+      "other_two_instants": {
+        "different": 74,
+        "same": 41
+      },
+      "pairs": 57,
+      "physical_pair_bytes": 1197
+    },
+    "ad75b0a30e029c9b3c25a9bb3f89ac2a2ed6a9144ea0c5e3587475fc68ae2868": {
+      "build": 98858,
+      "gap_counts": {
+        "1": 5,
+        "2": 38,
+        "3": 2
+      },
+      "live_cancels": 65,
+      "other_two_instants": {
+        "different": 25,
+        "same": 175
+      },
+      "pairs": 45,
+      "physical_pair_bytes": 945
+    }
+  },
+  "game_bytes": 328,
+  "game_sha256": "9f86fcddf034da0b530e4df50ee1f382f82cc2f63ea56a4822b5bb0078271099",
+  "index_bytes": 705,
+  "index_sha256": "8b7e04cbb64ab02beea55a62979f83fc2721d3a7b3d0cafcdaf1aa2ca8a088e9",
+  "new_inputs": 41,
+  "parent": "755ca8fbb59fe8477a74ccc688e227bb5a4f7739fe78f0d85cbfc55b4249c24b",
+  "source": {
+    "build": 41810,
+    "gap_counts": {
+      "1": 28,
+      "2": 13
+    },
+    "live_cancels": 49,
+    "other_two_instants": {},
+    "pairs": 41,
+    "physical_pair_bytes": null
+  },
+  "sync_added": 0
+}
