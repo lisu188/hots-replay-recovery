@@ -20,7 +20,7 @@ def seal(projection, original, message_dir, message_receipt, tracker, tracker_re
          setup, opening, output, talent_awards=None, talent_receipt=None, lobby_projection=None,
          dialog_projection=None, loadout_projection=None, match_objectives=None, match_scores=None,
          match_end_score=None, terminal_players=None, input_life_windows=None, unit_target_fields=None,
-         sound_bindings=None, constant_slots=None):
+         sound_bindings=None, constant_slots=None, literal_cache=None):
     if output.exists():
         raise ValueError("Choose a fresh backup name")
     paths = {}
@@ -233,6 +233,14 @@ def seal(projection, original, message_dir, message_receipt, tracker, tracker_re
         if (sound_bindings is None or proof["latest"]!=receipt["build"]
                 or proof["first_report"]!=first_sound(original) or proof["ten_sound_word"] is not None):
             raise ValueError("Constant-slot evidence requires the original unsolved sound report")
+    if literal_cache is not None:
+        cache = json.loads(add("game/sound-roles/literal-cache.json", literal_cache,
+                           "8b9bbab8de9a5e1c285efcda493fce5168b2ed556fc5fe3298110883ca5fcb74",crlf=True))
+        if (constant_slots is None or cache["target"]!=receipt["build"]
+                or cache["parent_base"]!=proof["model"]["conditional_live"]
+                or cache["hook_order"]!=proof["direct_registrations"]["ordered_sha256"]
+                or cache["first_report"]!=proof["first_report"] or cache["target_sound_word"] is not None):
+            raise ValueError("Literal hypotheses require the matching unsolved sound and constant evidence")
     manifest = dict(build=receipt["build"], root=receipt["root"], original_sha256=receipt["source_sha256"],
                     projected_game_inputs=receipt["projected"], missing_game_inputs=receipt["missing"],
                     source_game_inputs=receipt["source_inputs"], first_gap=receipt["first_gap"],
@@ -284,6 +292,8 @@ def seal(projection, original, message_dir, message_receipt, tracker, tracker_re
             target_handle_values=0,complete_inputs_added=0,target_timing_verified=False)
     if constant_slots is not None:
         manifest["sound_roles"]["constant_slots"] = proof["model"]
+    if literal_cache is not None:
+        manifest["sound_roles"]["literal_cache_hypotheses"] = cache["hypotheses"]
     paths["manifest.json"] = (json.dumps(manifest, indent=2)+"\n").encode()
     with TemporaryDirectory(dir=output.parent) as tmp:
         archive = Path(tmp)/"checkpoint.zip"
@@ -321,4 +331,5 @@ if __name__ == "__main__":
     cli.add_argument("--unit-target-fields",type=Path,help="Detached unit-update targets bound to original ordinals")
     cli.add_argument("--sound-bindings",type=Path,help="Symbolic sound reports with no projected handles")
     cli.add_argument("--constant-slots",type=Path,help="Conditional count of script objects without a target sound word")
+    cli.add_argument("--literal-cache",type=Path,help="Conditional literal models without a target sound word")
     print(json.dumps(seal(**vars(cli.parse_args()))))

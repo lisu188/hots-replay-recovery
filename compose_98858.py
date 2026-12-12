@@ -14,6 +14,10 @@ from well_resources_98785 import WELLS
 BUILD = 98858
 ROOT = "38e51a5494abb1b49d61d36343cf9ec3"
 BRANCHES = {
+    "fixed_attacks": ((371, "c4dee34a4799142d8c095cce878410414cd702c116064ecba686c624dd20acad"),
+                      (175, "4868eb00fb42df83fb1f0effec813b10d77d125494edbe5d1f4ec29526e46d06")),
+    "interrupted_aim": ((1557, "fc99876e1ca468bbbc4270e6a6d5a588aadb28c794574742a3549a9e16532cbc"),
+                        (1911, "016e00ec48f8d08c9d8918544e9a64d51d74204f739b4a7ecdb8d53d485adebb")),
     "abathur_attach": ((850, "f3eda77fae34f760b13b865571e0fac58e39206255d24f86786c9318e04a4bbc"),
                        (410, "8f9eb3de8c806d6fec0f1b8cd4ef78bbbf82ff8fec86b25fd5320a21fd93c024")),
     "tower_dead_clicks": ((172, "9ff25bf748336de839ba4c45d7b15fdd314d28804a032933b1d0b3f97983607e"),
@@ -271,6 +275,9 @@ def generate(source, branches, output):
     if {"two_loop_aim", "click_extension", "tower_dead_clicks", "abathur_attach"} & branches.keys():
         check({"nova_orders", "tyrande_mark", "bounded_aim", "unit_point_runs"} <= branches.keys(),
               "New click, attachment and aim branches require the 26,365-event baseline")
+    if {"interrupted_aim", "fixed_attacks"} & branches.keys():
+        check({"two_loop_aim", "click_extension", "tower_dead_clicks", "abathur_attach"} <= branches.keys(),
+              "New structure attacks and aim branches require the 26,517-event baseline")
     source_codec, raw = game(source, SOURCE, 41810)
     check(digest(raw) == SOURCE_GAME_SHA256, "Different TEN game member")
     target = target_protocol()
@@ -419,6 +426,8 @@ if __name__ == "__main__":
     cli.add_argument("--click-extension", type=Path, help="Clicks on the tracked primary Nova")
     cli.add_argument("--tower-dead-clicks", type=Path, help="Clicks on transformed towers before retirement")
     cli.add_argument("--abathur-attach", type=Path, help="Attachments followed by owned Symbiote births")
+    cli.add_argument("--interrupted-aim", type=Path, help="Point sequences after a non-hold prefix")
+    cli.add_argument("--fixed-attacks", type=Path, help="Fixed gate, wall or tower attack attempts")
     args = cli.parse_args()
     report = generate(args.source, {k:getattr(args,k) for k in BRANCHES if getattr(args,k) is not None}, args.output)
     print(json.dumps({k:report[k] for k in ("projected","missing","first_gap","wire_sha256","accounting_sha256")}))
