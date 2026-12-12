@@ -1,0 +1,79 @@
+{
+  "control": "ad75b0a30e029c9b3c25a9bb3f89ac2a2ed6a9144ea0c5e3587475fc68ae2868",
+  "current_evidence": {
+    "actions": {
+      "154": 55,
+      "188": 53,
+      "199": 60,
+      "200": 101,
+      "201": 109,
+      "202": 232
+    },
+    "attachments": 60,
+    "nests": 39,
+    "spike_multi_kills": [
+      [
+        11560,
+        2
+      ]
+    ]
+  },
+  "earlier_attachment_ordinals_excluded": [
+    71533,
+    71902
+  ],
+  "earlier_orders_compared": 386,
+  "events": 387,
+  "execution_verified": false,
+  "flag_changes": [
+    {
+      "current": "0x80100",
+      "orders": 215,
+      "previous": "0x2080100"
+    },
+    {
+      "current": "0x100",
+      "orders": 171,
+      "previous": "0x2100100"
+    }
+  ],
+  "index_bytes": 6306,
+  "index_sha256": "4ede0fdb46218d1bcefc534dfc7b8d295ee6865e9f79606c4c44659a19ad6a92",
+  "matched_fields_except_flags": 386,
+  "original": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "parent_overlap": 0,
+  "rejected_mutations": [
+    "sequence",
+    "previous_flags",
+    "target_point",
+    "attachment_generation",
+    "issuer",
+    "ordinal"
+  ],
+  "selection_ordinal": 397,
+  "source_evidence": {
+    "actions": {
+      "154": 63,
+      "188": 49,
+      "199": 6,
+      "200": 71,
+      "201": 95,
+      "202": 102
+    },
+    "attachments": 54,
+    "nests": 49,
+    "spike_multi_kills": [
+      [
+        9954,
+        2
+      ],
+      [
+        14633,
+        2
+      ]
+    ]
+  },
+  "sync_records_added": 0,
+  "wire_bytes": 7130,
+  "wire_sha256": "c5494f6612405f303f5fa33aa60faad1334598823d5e5773ea26315d705e7881"
+}
