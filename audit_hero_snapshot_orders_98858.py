@@ -128,7 +128,27 @@ def expanded(word):
     return index << 22 | recycle
 
 
-def recover(old, game, states, users, parent, live, current, grid):
+def height_agrees(grid, xyz, name, elevation, offsets=None):
+    if elevation != (4096 if name == "HeroFaerieDragon" else 0):
+        return False
+    ground = height(grid, *xyz[:2])
+    if offsets is not None:
+        offsets[None if ground is None else xyz[2] - ground] += 1
+    return ground is not None and xyz[2] == ground + elevation
+
+
+def ordinary_unit_issue(r):
+    return (r["_eventid"] == 27 and r["m_cmdFlags"] == 0x100108 and r["m_abil"] is None
+            and r["m_unitGroup"] is None and r["m_otherUnit"] is None
+            and set(r["m_data"]) == {"TargetUnit"})
+
+
+def snapshot_agrees(src, pair):
+    return (pair == (src["m_snapshotControlPlayerId"], src["m_snapshotUpkeepPlayerId"])
+            and src["m_targetUnitFlags"] == 111 and src["m_timer"] == 0)
+
+
+def recover(old, game, states, users, parent, live, current, grid, *, elevation=0, peers=None, offsets=None):
     banks, anchors, uses = defaultdict(tuple), {}, Counter()
     names, labels, selected = defaultdict(set), defaultdict(set), defaultdict(set)
     positions = defaultdict(set)
@@ -161,9 +181,7 @@ def recover(old, game, states, users, parent, live, current, grid):
                     link = snap["m_snapshotUnitLink"]
                     names[link].add(row[1])
                     labels[row[1]].add(link)
-                if (k == 27 and i not in parent and r["m_cmdFlags"] == 0x100108 and r["m_abil"] is None
-                        and r["m_unitGroup"] is None and r["m_otherUnit"] is None
-                        and banks[u] and len(banks[u]) == 1):
+                if ordinary_unit_issue(r) and i not in parent and banks[u] and len(banks[u]) == 1:
                     candidates.append((i,r,previous,game[start:start+size],banks[u][0],anchors[u]))
         previous, start = t, start + size
     check(start == len(game) and i+1 == 104257, "Source coverage")
@@ -185,13 +203,17 @@ def recover(old, game, states, users, parent, live, current, grid):
             continue
         name, pair = target
         link = src["m_snapshotUnitLink"]
-        if (pair[1] != src["m_snapshotUpkeepPlayerId"] or src["m_targetUnitFlags"] != 111 or src["m_timer"]
+        if (not snapshot_agrees(src, pair)
                 or names[link] != {name} or labels[name] != selected[name] or selected[name] != {link}):
             continue
         xyz = tuple(src["m_snapshotPoint"][c] for c in "xyz")
-        if {point for _,point in positions[word,t]} != {xyz} or height(grid,*xyz[:2]) != xyz[2]:
+        if {point for _,point in positions[word,t]} != {xyz}:
             continue
-        check(positions[word,t] == {(u,xyz)}, "Unexpected peer corroboration")
+        if not height_agrees(grid, xyz, name, elevation, offsets):
+            continue
+        if any(other != u for other,_ in positions[word,t]):
+            check(peers is not None, "Unexpected peer corroboration")
+            peers.add(i)
         check(encode_game_events([dict(r, _gameloop=t-before)], old) == frame, "Physical 41810 frame")
         translated = dict(src, m_tag=expanded(word), m_snapshotUnitLink=current[name])
         orders.append(dict(r, m_cmdFlags=0x80108, m_vector=None, m_data={"TargetUnit":translated}))

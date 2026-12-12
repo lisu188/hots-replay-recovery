@@ -158,7 +158,7 @@ def observe(pair):
     return key,counts,shapes,typed,rows
 
 
-def resolve(row,obj,geo,witnesses,good,bad):
+def resolve(row,obj,geo,witnesses,good,bad,*,brightwing=False):
     if not obj:
         return None
     tag,name,pair=obj
@@ -187,7 +187,9 @@ def resolve(row,obj,geo,witnesses,good,bad):
         x,y,z=xyz
         if other and other!={xyz} or not(0<=x<(plane.width-1)*4096 and 0<=y<(plane.height-1)*4096):
             return None
-        if heights(plane,x,y)[0]!=z:
+        if brightwing and name!="HeroFaerieDragon":
+            return None
+        if heights(plane,x,y)[0]+(4096 if brightwing else 0)!=z:
             return None
     else:
         return None

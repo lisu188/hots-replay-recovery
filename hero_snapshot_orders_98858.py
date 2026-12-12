@@ -97,6 +97,31 @@ def unchanged_position(peers, src):
     return {p for points in peers.values() for p in points}=={xyz}
 
 
+BBASE=(269768,"7bcd66596e4a88f6d696decb8c23ca65064cc8134b40273c0e28eb7bfdac12d1")
+BINDEX=(431226,"9fb1e0aaad6920a82c8ee325dd6a52234b2d0866259a2185edb0dd08674de725")
+BRIGHTWING="HeroFaerieDragon"
+ALTITUDE="c4b201353b72be41c1aaa862c1a661fb5725183c953c271e83128fcfdf4af4fc"
+
+
+def wing_link(observations,receipt,parent):
+    data=report_file(receipt,ALTITUDE)
+    check(data["root"]==ROOT and data["equal_legacy_height_bytes"] and
+          (data["catalog"]["unit"],data["catalog"]["height"])==(BRIGHTWING,1),"Catalog or terrain")
+    current=[r for r in data["controls"].values() if r["build"]==98858]
+    check(len(current)==2 and all(r["link"]==470 and r["plus_4096"]["ordinary"]>0 for r in current)
+          and data["controls"][SOURCE]["link"]==64,"Unverified height or link")
+    cases=report_file(observations/"slam-snapshots-98858.json",
+                      "1ecf62d3407ccd1ec63fda03567f4efb5bd21e9b8ec3794d06599d3b9e0f9279")
+    evidence=cases["targets"][BRIGHTWING]
+    link=evidence["link"]
+    check(link==470 and evidence["roles"]["implicit_flags111_timer0"]==111
+          and evidence["roles"]["updates"]==5,"Current Brightwing identity")
+    for n in (23,48444):
+        check(parent[n]["_eventid"]==28 and parent[n]["m_delta"]["m_addSubgroups"][0]["m_unitLink"]==link,
+              "Translated Brightwing selection")
+    return {(BRIGHTWING,link)}
+
+
 def project(a):
     pinned(a.source,635140,SOURCE)
     binding,geo=geometry(a.source,a.gate,a.wells,a.curve,a.catalogs)
@@ -108,7 +133,11 @@ def project(a):
         states=timeline(old.decode_replay_tracker_events(read_member(arc,"replay.tracker.events")))
     histories,frames=history(old,raw)
     target=target_protocol()
-    parent=read_parent(a.parent,BASE,INDEX,target)
+    extended=getattr(a,"brightwing",None) is not None
+    base,index=(BBASE,BINDEX) if extended else (BASE,INDEX)
+    parent=read_parent(a.parent,base,index,target)
+    if extended:
+        native=wing_link(a.observations,a.brightwing,parent)
     by_target,by_actor,counts=Counter(),Counter(),Counter()
     chosen={}
     for u,items in histories.items():
@@ -144,7 +173,10 @@ def project(a):
             if not unchanged_position(seen,src):
                 counts["position_conflict"]+=1
                 continue
-            snap=resolve(row,obj,geo,native,good,bad)
+            if extended and name!=BRIGHTWING:
+                counts["other_primary"]+=1
+                continue
+            snap=resolve(row,obj,geo,native,good,bad,brightwing=extended)
             if snap is None:
                 counts["link_lifetime_or_ground"]+=1
                 continue
@@ -156,7 +188,7 @@ def project(a):
             by_target[name]+=1
             by_actor[heroes[actor][0]]+=1
             counts["corroborating_user" if any(v!=u for v in seen) else "issuer_only"]+=1
-    check(counts["physical"]==740 and counts["parent"]==86 and sum(counts.values())==1480,"Population")
+    check(counts["physical"]==740 and counts["parent"]==(237 if extended else 86) and sum(counts.values())==1480,"Population")
     check(chosen and not set(chosen).intersection(parent),"Branch")
     order=sorted(chosen)
     rows=[chosen[i] for i in order]
@@ -170,6 +202,8 @@ def project(a):
                 counts=counts,actors=by_actor,targets=by_target,added=len(chosen),
                 wire_bytes=len(wire),wire_sha256=digest(wire),index_bytes=len(idx),index_sha256=digest(idx),
                 world_positions_recomputed=False,execution_verified=False,synchronization_verified=False)
+    if extended:
+        report.update(altitude_sha256=ALTITUDE,terrain_offset=4096)
     a.output.mkdir()
     (a.output/"game-inputs.private.bin").write_bytes(wire)
     (a.output/"ordinals.private.json").write_bytes(idx)
@@ -181,4 +215,5 @@ if __name__=="__main__":
     cli=ArgumentParser(description=__doc__)
     for key in ("source","gate","wells","curve","catalogs","observations","intervals","parent","output"):
         cli.add_argument(key,type=Path)
+    cli.add_argument("--brightwing",type=Path,help="Use the 26,057 parent and verified Brightwing flight evidence")
     project(cli.parse_args())
