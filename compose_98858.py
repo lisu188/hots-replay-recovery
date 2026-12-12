@@ -14,6 +14,14 @@ from well_resources_98785 import WELLS
 BUILD = 98858
 ROOT = "38e51a5494abb1b49d61d36343cf9ec3"
 BRANCHES = {
+    "unit_point_runs": ((493, "8fb4306ad6954f30e49f3c68b585b55e98b86b88215476d7c1ad6d252f0d6917"),
+                        (663, "1a69703c82cc0a70e98b96ec13ccc6965522665a21f4f0258faddfbea09bd144")),
+    "bounded_aim": ((2428, "9c44dba4839bd2edafba847db8c404c97cecf65bb192ee539e7d2fa157805557"),
+                    (2892, "0d8658bb92f3d1d1dd9c80c89745d31d46f48f811e0b0a52e8ed2e7b06c06384")),
+    "tyrande_mark": ((374, "1cc449feb0aedd8fcfb0ec7d4a3771c39fdd155b6e2aa321dd5d85787645f2ae"),
+                     (181, "3daf15de119d81e4c187af0f1fe6ee2aa10d9b74c4db70a9808103ce57b19800")),
+    "nova_orders": ((799, "3e7cd84ac40c5b02165f5ed6c1687751bd4248060678ab84b246badaf5120cd7"),
+                    (407, "2658191c5db4dbc0813bbe22ea332754810863e4ea839fc696608d725ecdf713")),
     "hero_closures": ((47, "8f1afe7b6c222de0852074ac0ec60db411d33f7f854c5f79a7746fce534481fc"),
                       (106, "d13e03e4ffa0d183f6a42d348d58eaf6f02f0edcc19c6e26121abbdc9e4e07c3")),
     "nova_selection": ((50, "6b82288a69eded6f15637167502dd73f13cdb487c3209834948a9b4b59d557ee"),
@@ -249,6 +257,9 @@ def generate(source, branches, output):
     if {"darkflight_targets", "slam_altitude", "nova_selection", "hero_closures"} & branches.keys():
         check({"brightwing_attack_orders", "brightwing_altitude"} <= branches.keys(),
               "New hero orders and manager closures require the 26,099-event baseline")
+    if {"nova_orders", "tyrande_mark", "bounded_aim", "unit_point_runs"} & branches.keys():
+        check({"darkflight_targets", "slam_altitude", "nova_selection", "hero_closures"} <= branches.keys(),
+              "Additional orders and point runs require the 26,125-event baseline")
     source_codec, raw = game(source, SOURCE, 41810)
     check(digest(raw) == SOURCE_GAME_SHA256, "Different TEN game member")
     target = target_protocol()
@@ -389,6 +400,10 @@ if __name__ == "__main__":
     cli.add_argument("--slam-altitude", type=Path, help="Slam, Living Bomb and Dragon Knight attempts on Brightwing or Tyrande")
     cli.add_argument("--nova-selection", type=Path, help="Nova selection and a Darkflight attempt")
     cli.add_argument("--hero-closures", type=Path, help="Six state-zero manager records after ordinary unit orders")
+    cli.add_argument("--nova-orders", type=Path, help="Ordinary and explicit orders on the original Nova")
+    cli.add_argument("--tyrande-mark", type=Path, help="Hunter mark attempts by the selected Tyrande")
+    cli.add_argument("--bounded-aim", type=Path, help="Point updates and a close after a separated point order")
+    cli.add_argument("--unit-point-runs", type=Path, help="Point updates and a close after an ordinary unit order")
     args = cli.parse_args()
     report = generate(args.source, {k:getattr(args,k) for k in BRANCHES if getattr(args,k) is not None}, args.output)
     print(json.dumps({k:report[k] for k in ("projected","missing","first_gap","wire_sha256","accounting_sha256")}))
