@@ -1,0 +1,43 @@
+{
+  "build": 98858,
+  "closes": 228,
+  "excluded_pairs": {
+    "missing_field": 836,
+    "no_separated_close": 57,
+    "nonconsecutive": 94,
+    "other_key_use": 26,
+    "unprojected_order": 1981,
+    "unsupported_shape_or_link": 8
+  },
+  "hypothesis": "paired_unit_start_and_exact_repetitions",
+  "links_bytes": 31417,
+  "links_sha256": "2df85d53e06cfdcaacf3a3636cc080c0dd9d3c83ac54df7324ed378f30b60cfa",
+  "pairs": 513,
+  "playback_verified": false,
+  "promoted_inputs": 0,
+  "repeats": 420,
+  "source": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "source_bytes_recovered": 26853,
+  "source_frames_recovered": 1674,
+  "sync_added": 0,
+  "units": {
+    "HeroAnubarak": 1,
+    "HeroGreymane": 6,
+    "HeroKaelthas": 11,
+    "HeroTyrande": 1,
+    "KingsCore": 60,
+    "TownCannonTowerL2": 85,
+    "TownCannonTowerL3": 2,
+    "TownCannonTowerL3Standalone": 23,
+    "TownGateL215BLUR": 16,
+    "TownGateL215BRUL": 8,
+    "TownMoonwellL2": 107,
+    "TownMoonwellL3": 44,
+    "TownTownHallL2": 69,
+    "TownTownHallL3": 73,
+    "TownWallRadial19L2": 2,
+    "TownWallRadial5L2": 5
+  },
+  "wire_bytes": 17043,
+  "wire_sha256": "10ed4de4e2f8827f1e5198a7d88c313906c2953bb75bf8498423fac7da8da70d"
+}

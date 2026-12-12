@@ -36,7 +36,7 @@ def history(p, raw):
     return users, frames
 
 
-def candidates(items, parent, reasons):
+def candidates(items, parent, reasons, kind=104):
     counts = Counter(e["m_sequence"] for _, e in items if e["_eventid"] in FAMILY)
     actor = None
     highest = 0
@@ -49,7 +49,7 @@ def candidates(items, parent, reasons):
         high = highest
         if k in FAMILY and q is not None:
             highest = max(highest, q)
-        if k != 104 or q is None or j+1 == len(items):
+        if k != kind or q is None or j+1 == len(items):
             continue
         end, state = items[j+1]
         tick = event["_gameloop"]
