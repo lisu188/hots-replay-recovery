@@ -1,0 +1,154 @@
+{
+  "conditional_flags_mask": "0x1fb",
+  "conditional_flags_value": 3,
+  "current": "979c24d87e60a40c36d540bbe39a926bfa55497ffc3dd6ef1bf5991b70fbf3e1",
+  "current_bytes": 53588176,
+  "current_candidates": {
+    "GamePauseAllCharges": "0x977a40",
+    "GamePauseAllCooldowns": "0x977f30",
+    "GameSetAbsoluteTimeRemainingPaused": "0x989390",
+    "GameSetMissionTimePaused": "0x989770",
+    "GameSetReplayKeyframesEnabled": "0x9897c0",
+    "GameSetSpeedLocked": "0x989440",
+    "GameTimeOfDayPause": "0x988f10"
+  },
+  "current_instructions_verified": false,
+  "fast_differences": {
+    "0x1": {
+      "cases": 159,
+      "slot0_xor": "0xccaa009e",
+      "vector_crc_xor": "0x7f5b97ca"
+    },
+    "0x2": {
+      "cases": 159,
+      "slot0_xor": "0x4225077d",
+      "vector_crc_xor": "0x66bf2525"
+    },
+    "0x3": {
+      "cases": 159,
+      "slot0_xor": "0x8e8f07e3",
+      "vector_crc_xor": "0x19e4b2ef"
+    }
+  },
+  "opening": {
+    "option_rows": 10,
+    "replays": 1,
+    "requested_mask_histogram": {
+      "0": 10
+    }
+  },
+  "reference": "efdf5a2f13dfe4f66a63f525f4d4ae3c953064232c60da74b4e6540aa534dca9",
+  "reference_bytes": 53573840,
+  "scripts": {
+    "included": 22,
+    "map_sha256": "3e76baaf8905017fc36a782a80fde8db620552d585ab0e2a0596cb9dd6ad489e",
+    "mentions": {
+      "GamePauseAllCharges": {
+        "nativelib.galaxy": [
+          1831,
+          1846
+        ]
+      },
+      "GamePauseAllCooldowns": {},
+      "GameSetAbsoluteTimeRemainingPaused": {},
+      "GameSetMissionTimePaused": {
+        "nativelib.galaxy": [
+          1834,
+          1849
+        ]
+      },
+      "GameSetPauseable": {},
+      "GameSetReplayKeyframesEnabled": {
+        "gamelib.galaxy": [
+          5725
+        ]
+      },
+      "GameSetSpeedLocked": {
+        "heroeslib.galaxy": [
+          4915
+        ],
+        "nativelib.galaxy": [
+          1829,
+          1844
+        ],
+        "startingexperiencelib.galaxy": [
+          746
+        ]
+      },
+      "GameTimeOfDayPause": {
+        "gamelib.galaxy": [
+          12747
+        ]
+      }
+    },
+    "root_sha256": "aba0c84432c32cb565e02011deb2265f1a380930859f51ec45d2fe3fbd4073ff"
+  },
+  "setters": {
+    "GamePauseAllCharges": {
+      "adapter": "0xaccbf0",
+      "bit": 9,
+      "case": "0x1fffe5a",
+      "id": 716,
+      "registration": "0x2305b5",
+      "setter": "0x979170"
+    },
+    "GamePauseAllCooldowns": {
+      "adapter": "0xaccc00",
+      "bit": 10,
+      "case": "0x1fffe6d",
+      "id": 717,
+      "registration": "0x2305d3",
+      "setter": "0x979660"
+    },
+    "GameSetAbsoluteTimeRemainingPaused": {
+      "adapter": "0xacd0f0",
+      "bit": 2,
+      "case": "0x1fffe3a",
+      "id": 714,
+      "registration": "0x230579",
+      "setter": "0x989e80"
+    },
+    "GameSetMissionTimePaused": {
+      "adapter": "0xacd110",
+      "bit": 11,
+      "case": "0x1fffc88",
+      "id": 692,
+      "registration": "0x2302e0",
+      "setter": "0x98a260"
+    },
+    "GameSetPauseable": {
+      "adapter": "0x9863e0",
+      "bit": 16,
+      "case": "0x20000de",
+      "id": 750,
+      "registration": "0x2309e8",
+      "setter": "0x9863e0"
+    },
+    "GameSetReplayKeyframesEnabled": {
+      "adapter": "0xacd490",
+      "bit": 17,
+      "case": "0x1fffcb4",
+      "id": 695,
+      "registration": "0x23033a",
+      "setter": "0x98a2b0"
+    },
+    "GameSetSpeedLocked": {
+      "adapter": "0xacd4c0",
+      "bit": 1,
+      "case": "0x1fffd0f",
+      "id": 701,
+      "registration": "0x2303ee",
+      "setter": "0x989f30"
+    },
+    "GameTimeOfDayPause": {
+      "adapter": "0x209c6f0",
+      "bit": 0,
+      "case": "0x1fff67d",
+      "id": 640,
+      "registration": "0x22fb2e",
+      "setter": "0x989a00"
+    }
+  },
+  "target_sync_verified": 0,
+  "text_sha256": "3ef739d3cda2f8c592fcbeb3a2fdb690224458c13916f1abc8d525191a32df83"
+}

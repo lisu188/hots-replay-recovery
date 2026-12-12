@@ -1,0 +1,114 @@
+{
+  "build_order": [
+    98348,
+    98785,
+    98858
+  ],
+  "checks": {
+    "conversions": 5,
+    "dispatch": 16,
+    "receipt": 3
+  },
+  "disabled": 4294967295,
+  "end_mode": 1,
+  "inferred_target_handles": 0,
+  "inputs": [
+    {
+      "bytes": 53573840,
+      "sha256": "efdf5a2f13dfe4f66a63f525f4d4ae3c953064232c60da74b4e6540aa534dca9"
+    },
+    {
+      "bytes": 53571792,
+      "sha256": "e85cd9bd26746c0404956ccd187595dc5abfcb2c1a12c3c27ea06396ce360255"
+    },
+    {
+      "bytes": 53588176,
+      "sha256": "979c24d87e60a40c36d540bbe39a926bfa55497ffc3dd6ef1bf5991b70fbf3e1"
+    },
+    {
+      "bytes": 36581376,
+      "sha256": "3ef739d3cda2f8c592fcbeb3a2fdb690224458c13916f1abc8d525191a32df83"
+    }
+  ],
+  "native_wait_ordinal": 1250,
+  "new_inputs": 0,
+  "new_sync_records": 0,
+  "object_offsets": {
+    "active": 192,
+    "mode": 200,
+    "received": 208,
+    "required": 160,
+    "threshold": 204
+  },
+  "sites_as_rvas": {
+    "arm": [
+      "0xac64b0",
+      "0xac63e0",
+      "0xac5a40"
+    ],
+    "constant_names": [
+      "0xaf0b58",
+      "0xaf0a88",
+      "0xaf00e8"
+    ],
+    "convert": [
+      "0x989d00",
+      "0x989bc0",
+      "0x989210"
+    ],
+    "dispatch": [
+      "0x77bb60",
+      "0x77c5c0",
+      "0x77ae60"
+    ],
+    "gate": [
+      "0x6899e0",
+      "0x68aad0",
+      "0x68a210"
+    ],
+    "invoke_wait": [
+      "0x20035d9",
+      "0x2003619",
+      "0x2006849"
+    ],
+    "limit": [
+      "0x13e09f0",
+      "0x13da500",
+      "0x13de0e0"
+    ],
+    "periodic": [
+      "0xac6080",
+      "0xac5fb0",
+      "0xac5610"
+    ],
+    "play": [
+      "0xac6750",
+      "0xac6680",
+      "0xac5ce0"
+    ],
+    "position": [
+      "0x13e0bc0",
+      "0x13da6d0",
+      "0x13de2b0"
+    ],
+    "receive": [
+      "0xac61b0",
+      "0xac60e0",
+      "0xac5740"
+    ],
+    "register_constant": [
+      "0xaeea40",
+      "0xaee970",
+      "0xaedfd0"
+    ],
+    "wait": [
+      "0x20d5480",
+      "0x20d5550",
+      "0x20d87a0"
+    ]
+  },
+  "start_mode": 0,
+  "verified_instruction_builds": [
+    98348
+  ]
+}
