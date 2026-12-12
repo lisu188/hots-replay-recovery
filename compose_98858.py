@@ -14,6 +14,10 @@ from well_resources_98785 import WELLS
 BUILD = 98858
 ROOT = "38e51a5494abb1b49d61d36343cf9ec3"
 BRANCHES = {
+    "bracket_orders": ((92, "3b8bb49c48942be8055c1711158caacb1aa767d02a568cab6c295de37ce58f1d"),
+                       (51, "7aef639f9eb115f11b7e8523a55b6926e0ac33ee145626b02cf743005ff16cdb")),
+    "dragon_orders": ((827, "15c03937e24a2aa34a196377f38553e59a38a42ac7111874907f49e5cfcdbfd6"),
+                      (515, "8e185c9f9cd84e7c53394e0ce365d469adde7efc1acdccab08c0444f484f2c21")),
     "common_attack_orders": ((3916, "a9fe704b86ed39d3434be3e9291a8ce49e8b492a104645d01fb6d99d809102ee"),
                              (2486, "54368a425041a61dfa593f35840512c6dad56fd6f5a369e32f8978c25c27971a")),
     "isolated_recheck": ((141, "479776a0675aa3d72856d0d9eed92f76dcb77b77df2edbdc2043db89e1241b72"),
@@ -201,6 +205,9 @@ def generate(source, branches, output):
     if "common_attack_orders" in branches:
         check("isolated_recheck" in branches,
               "Greymane shared Attack orders require the 25,105-event baseline")
+    if branches.keys() & {"dragon_orders", "bracket_orders"}:
+        check("common_attack_orders" in branches,
+              "Dragon Knight and bracketed orders require the 25,259-event baseline")
     source_codec, raw = game(source, SOURCE, 41810)
     check(digest(raw) == SOURCE_GAME_SHA256, "Different TEN game member")
     target = target_protocol()
@@ -329,6 +336,8 @@ if __name__ == "__main__":
     cli.add_argument("--fractional-spell-orders", type=Path, help="Recorded explicit ability orders on sloped terrain")
     cli.add_argument("--isolated-recheck", type=Path, help="Manager closes with complete reconstructed point updates")
     cli.add_argument("--common-attack-orders", type=Path, help="Greymane shared Attack orders")
+    cli.add_argument("--dragon-orders", type=Path, help="Dragon Knight ability orders")
+    cli.add_argument("--bracket-orders", type=Path, help="Implicit orders with matching earlier and later snapshots")
     args = cli.parse_args()
     report = generate(args.source, {k:getattr(args,k) for k in BRANCHES if getattr(args,k) is not None}, args.output)
     print(json.dumps({k:report[k] for k in ("projected","missing","first_gap","wire_sha256","accounting_sha256")}))
