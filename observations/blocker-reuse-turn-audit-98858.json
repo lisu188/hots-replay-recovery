@@ -1,0 +1,59 @@
+{
+  "source": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "conditional_prefix": "5561ee2827766bf6be4793adf2df06e8c4fa4b40ed45523debe6bf95c20f43b6",
+  "verified_bounds": {
+    "wave": {
+      "identities": {
+        "total": 42,
+        "min_changed_in_wire_order": 22,
+        "min_changed_with_tick_permutations": 19
+      },
+      "game_references": {
+        "total": 228,
+        "min_changed_in_wire_order": 53,
+        "min_changed_with_tick_permutations": 40
+      }
+    },
+    "entire_match": {
+      "identities": {
+        "total": 48,
+        "min_changed_in_wire_order": 28,
+        "min_changed_with_tick_permutations": 25
+      },
+      "game_references": {
+        "total": 230,
+        "min_changed_in_wire_order": 55,
+        "min_changed_with_tick_permutations": 42
+      }
+    }
+  },
+  "scenarios_if_first_visible_reuse_is_a_final_pair_member": [
+    {
+      "zero_based_removal_rank": 28,
+      "slot": 121,
+      "generation": 2,
+      "frame_sha256": "06bec9d86895c5daef66c6eed21aeb4c1242feefdddf9b997ad3ab22c329fc10"
+    },
+    {
+      "zero_based_removal_rank": 29,
+      "slot": 122,
+      "generation": 2,
+      "frame_sha256": "cdaf632c034318fc1b10c3b95bed00167476b7ffd8fb561142e6cc3de8c22ee6"
+    },
+    {
+      "zero_based_removal_rank": 52,
+      "slot": 133,
+      "generation": 2,
+      "frame_sha256": "378d005fa96c77ab0ba6f6a69fd1354799e593e9ef9d81a24b7e3315ced3b426"
+    },
+    {
+      "zero_based_removal_rank": 53,
+      "slot": 134,
+      "generation": 2,
+      "frame_sha256": "f408185a0e4bcfac9dc39778fd69426dbce90d570ebc15f28e1375736c779683"
+    }
+  ],
+  "source_first_removal_rank": 9,
+  "target_first_tag": null,
+  "complete_records_added": 0
+}
