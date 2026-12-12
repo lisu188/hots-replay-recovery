@@ -1,0 +1,160 @@
+{
+  "data_context_sha256": "2e8abaeaf382932803bd35dec6785aeef687418cfdaf1d0894cda90139817687",
+  "images": [
+    {
+      "bytes": 53573840,
+      "listener": "0xb58e70",
+      "manager_pair_rva": "0x2f36d30",
+      "sha256": "efdf5a2f13dfe4f66a63f525f4d4ae3c953064232c60da74b4e6540aa534dca9",
+      "slots": {
+        "factory": "0x6d1020",
+        "state_slot": "0x2031620",
+        "target_slot": "0x20320c0"
+      }
+    },
+    {
+      "bytes": 53571792,
+      "listener": "0xb58dd0",
+      "manager_pair_rva": "0x2f36d30",
+      "sha256": "e85cd9bd26746c0404956ccd187595dc5abfcb2c1a12c3c27ea06396ce360255",
+      "slots": {
+        "factory": "0x6d2140",
+        "state_slot": "0x2031660",
+        "target_slot": "0x2032100"
+      }
+    },
+    {
+      "bytes": 53588176,
+      "listener": "0xb58440",
+      "manager_pair_rva": "0x2f39d30",
+      "sha256": "979c24d87e60a40c36d540bbe39a926bfa55497ffc3dd6ef1bf5991b70fbf3e1",
+      "slots": {
+        "factory": "0x6d18a0",
+        "state_slot": "0x2034890",
+        "target_slot": "0x2035330"
+      }
+    }
+  ],
+  "legacy_producer_verified": false,
+  "metadata_only": [
+    98785,
+    98858
+  ],
+  "new_inputs": 0,
+  "radius": 256,
+  "radius_rvas": [
+    "0x2fac298",
+    "0x2fac298",
+    "0x2faf298"
+  ],
+  "sites": {
+    "compare": [
+      "0x6d1c21",
+      "0x6d2d41",
+      "0x6d24a1"
+    ],
+    "decide": [
+      "0x6d1b00",
+      "0x6d2c20",
+      "0x6d2380"
+    ],
+    "descriptor": [
+      "0x202adb0",
+      "0x202adf0",
+      "0x202e020"
+    ],
+    "emit_issue": [
+      "0x6d4385",
+      "0x6d54a5",
+      "0x6d4c05"
+    ],
+    "emit_point": [
+      "0x6d4789",
+      "0x6d58a9",
+      "0x6d5009"
+    ],
+    "emit_unit": [
+      "0x6d4839",
+      "0x6d5959",
+      "0x6d50b9"
+    ],
+    "equal_target": [
+      "0x63dc60",
+      "0x63e790",
+      "0x63d570"
+    ],
+    "issue": [
+      "0x6d1b6d",
+      "0x6d2c8d",
+      "0x6d23ed"
+    ],
+    "issue_point": [
+      "0x202ae86",
+      "0x202aec6",
+      "0x202e0f6"
+    ],
+    "issue_unit": [
+      "0x202aed3",
+      "0x202af13",
+      "0x202e143"
+    ],
+    "pack_point": [
+      "0x63d0d0",
+      "0x63dc00",
+      "0x63c9e0"
+    ],
+    "pack_unit": [
+      "0x63cd00",
+      "0x63d830",
+      "0x63c610"
+    ],
+    "read_xy": [
+      "0x63d600",
+      "0x63e130",
+      "0x63cf10"
+    ],
+    "retain": [
+      "0x6d55f0",
+      "0x6d6710",
+      "0x6d5e70"
+    ],
+    "shadow_active": [
+      "0x6d1d9c",
+      "0x6d2ebc",
+      "0x6d261c"
+    ],
+    "shadow_target": [
+      "0x6d4866",
+      "0x6d5986",
+      "0x6d50e6"
+    ],
+    "square": [
+      "0x63dd12",
+      "0x63e842",
+      "0x63d622"
+    ],
+    "state": [
+      "0x6d1cc8",
+      "0x6d2de8",
+      "0x6d2548"
+    ],
+    "unit": [
+      "0x63dd45",
+      "0x63e875",
+      "0x63d655"
+    ],
+    "update": [
+      "0x6d1c4e",
+      "0x6d2d6e",
+      "0x6d24ce"
+    ]
+  },
+  "squared_cutoff": 65536,
+  "text98348": [
+    36581376,
+    "3ef739d3cda2f8c592fcbeb3a2fdb690224458c13916f1abc8d525191a32df83"
+  ],
+  "verified_instruction_builds": [
+    98348
+  ]
+}
