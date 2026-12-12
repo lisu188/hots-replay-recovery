@@ -14,6 +14,10 @@ from well_resources_98785 import WELLS
 BUILD = 98858
 ROOT = "38e51a5494abb1b49d61d36343cf9ec3"
 BRANCHES = {
+    "brightwing_attack_orders": ((404, "00e1be9a24a39c3b1c8a3b928f103e84db58dc820fcc611e84b320997b36bfae"),
+                                 (194, "59e90e4dd72d9a24561586abdd1be66238c57a5645eec6d5d89d17ce748f131e")),
+    "brightwing_altitude": ((916, "9c73b5c31e5f391954809b6f2b68f7e5d899d1a023fb6efcd56c74b03fd99da8"),
+                            (494, "e03f80eadd690e83ed0c52a8e1f814450318cbb6c3d30fee5ae50187b8a0bf75")),
     "hero_snapshot_orders": ((4584, "44e44f894cff268f7e1844d399b7436122c8104823edab06c862295efe41635c"),
                               (2470, "ac151ab3093949ab2edcab3567e6caf25ea4900a01b39d3f085dbdf965334b12")),
     "interposed_closes": ((40, "4c2e626fc44a587e535607cd2498f868e51c284be84447c1c6216ebf2cef9cbb"),
@@ -228,6 +232,12 @@ def generate(source, branches, output):
     if "hero_snapshot_orders" in branches:
         check("interposed_closes" in branches,
               "Original orders targeting primary heroes require the 25,906-event baseline")
+    if "brightwing_attack_orders" in branches:
+        check("hero_snapshot_orders" in branches,
+              "Attacks on Brightwing require the 26,057-event baseline")
+    if "brightwing_altitude" in branches:
+        check("hero_snapshot_orders" in branches,
+              "Brightwing flight orders require the 26,057-event baseline")
     source_codec, raw = game(source, SOURCE, 41810)
     check(digest(raw) == SOURCE_GAME_SHA256, "Different TEN game member")
     target = target_protocol()
@@ -362,6 +372,8 @@ if __name__ == "__main__":
     cli.add_argument("--spaced-points", type=Path, help="Separated ordinary point updates and their closes")
     cli.add_argument("--interposed-closes", type=Path, help="Closes before a single projected ability order")
     cli.add_argument("--hero-snapshot-orders", type=Path, help="Original orders targeting primary heroes")
+    cli.add_argument("--brightwing-attack-orders", type=Path, help="Recorded attacks on Brightwing at flight height")
+    cli.add_argument("--brightwing-altitude", type=Path, help="Implicit orders targeting Brightwing at flight height")
     args = cli.parse_args()
     report = generate(args.source, {k:getattr(args,k) for k in BRANCHES if getattr(args,k) is not None}, args.output)
     print(json.dumps({k:report[k] for k in ("projected","missing","first_gap","wire_sha256","accounting_sha256")}))
