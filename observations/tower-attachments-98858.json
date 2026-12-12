@@ -1,0 +1,123 @@
+{
+  "added": 2,
+  "added_ordinals": [
+    71533,
+    71902
+  ],
+  "baseline": "6584282cb4d7e598d597360e5ee6001ea605b5a3fa66ae49aba9d8447117b233",
+  "build": 98858,
+  "confirmed_source_snapshot_types": {
+    "TownCannonTowerL3": {
+      "type_link": 296
+    }
+  },
+  "execution_verified": false,
+  "index_bytes": 35,
+  "index_sha256": "b36ee3c17786cc5ffdbec7fc6e395d6fc8358378ccc7e0b2447f6ca2b6401a06",
+  "map_sha256": "3e76baaf8905017fc36a782a80fde8db620552d585ab0e2a0596cb9dd6ad489e",
+  "matched_source_attempts": 54,
+  "new_stock_controls": [
+    {
+      "counts": {
+        "grounded_orders": 14,
+        "grounded_updates": 1,
+        "ordinary_orders": 14,
+        "updates": 1
+      },
+      "observed_aliases": [],
+      "sha256": "24227a6540853e7b2ec21a1b5bcf22708fb4d8aeeb0f0d5ed87ef2a03454e27a",
+      "updates": [
+        {
+          "frame_sha256": "18aff402055cf6abbc20cf02b7dac9f68c591e2e14926d2b87e5c87b31259143",
+          "grounded": true,
+          "loop": 15986,
+          "ordinal": 118452
+        }
+      ]
+    },
+    {
+      "counts": {
+        "grounded_orders": 50,
+        "grounded_updates": 3,
+        "ordinary_orders": 50,
+        "updates": 3
+      },
+      "observed_aliases": [],
+      "sha256": "e4ea38615186e82141a1baebee46f3cf27d6613f385754ae24483b74eb0b9ca8",
+      "updates": [
+        {
+          "frame_sha256": "06ba22faa393f73c855ed772e2199aee5bd794534a9d46d55b5b8d95aaffd82b",
+          "grounded": true,
+          "loop": 14441,
+          "ordinal": 124200
+        },
+        {
+          "frame_sha256": "82331fb88ce9e3cda6b09bef575face8de052ed04cda6f70a1cdd78447c4e67f",
+          "grounded": true,
+          "loop": 14461,
+          "ordinal": 124420
+        },
+        {
+          "frame_sha256": "4bb92611caf6801b051ccefca2cf8087633fe906e306a1691978d9b8469ba111",
+          "grounded": true,
+          "loop": 27302,
+          "ordinal": 239580
+        }
+      ]
+    }
+  ],
+  "original": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "original_cohort": {
+    "0a6580361c326ab91001e221d2ca1ce94ef36ed5d9136bcf8ec261c73bf183e2": {
+      "geometries": 0,
+      "snapshots": 1
+    },
+    "111471de14fec653217a19f7e985324ff4948f4cfc249b440fd81bbcafb9f99f": {
+      "geometries": 0,
+      "snapshots": 1
+    },
+    "4420b31e760c5f7b84be9a13b3482cff782443b79e7cb1312e68947071b18430": {
+      "geometries": 3,
+      "snapshots": 3
+    },
+    "4dc5914f8f6ee3d8a2d12617aeac7430e01932442c29ce49731bf94eddce4afd": {
+      "geometries": 1,
+      "snapshots": 1
+    },
+    "7419ed4915d7e5212383239721923fa31be2bd9f9f5f2d8904642ed4a66017c5": {
+      "geometries": 0,
+      "snapshots": 1
+    },
+    "98186e9a3511794a9b9ee2f1e85451ab160b7be1f5389a7672bdfdd4ded5c1b5": {
+      "geometries": 0,
+      "snapshots": 2
+    },
+    "dab7290da3e39a7e74b8ff5a356ddcaba81b7f77863911afb440a9b909a9489e": {
+      "geometries": 0,
+      "snapshots": 1
+    },
+    "efae33cc2b3e66afc3cff542c37613a80b6e6380a9a8ba5f19ca137c5a8e3892": {
+      "geometries": 0,
+      "snapshots": 1
+    }
+  },
+  "prior_attachments": 6,
+  "root": "38e51a5494abb1b49d61d36343cf9ec3",
+  "snapshot_witnesses": {
+    "TownCannonTowerL3": {
+      "current_labelled_updates": 15,
+      "current_recordings": 10,
+      "stock_grounded_updates": 8
+    }
+  },
+  "stock": "f557190f8aaab160789272ce086b8b69d6a8037b152de150332603dae3dc098f",
+  "sync_added": 0,
+  "wire_bytes": 68,
+  "wire_sha256": "ee3b1f4cf0dbcdcf8578fa6cec9d8703fe6b76a81592a370547bc5b97f96842a",
+  "withheld": {
+    "hero_terrain": 3,
+    "missing_live_placement_or_primary_hero": 26,
+    "same_loop_independent_hero_position": 16,
+    "unconfirmed_catalog_link": 1
+  }
+}
