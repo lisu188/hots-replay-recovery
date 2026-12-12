@@ -1,0 +1,65 @@
+{
+  "build": 67679,
+  "bytes": 1128928,
+  "events": 186978,
+  "examples": {
+    "no_points_three": {
+      "actual": 1957,
+      "actual_issue": 151694,
+      "event": 151711,
+      "frame_sha256": "279be3df9189a04379f9b536fa1c6fc39e034492417447f379eb71609938085f",
+      "gap": 3,
+      "issue": 151709,
+      "issue_loop": 21921,
+      "issue_loop_actual": 21918,
+      "loop": 21921,
+      "predicted": 1958
+    }
+  },
+  "game_bytes": 2257092,
+  "game_roundtrip": true,
+  "game_sha256": "a255953eefdb4bb1a336c7d59f58e7bd4e53941eca000a3540968fc07020dff1",
+  "git_blob": "e30c5683b917a0e2206a69cb92418f75b776154e",
+  "issues": 35439,
+  "legacy_creator_proven": false,
+  "mask_counts": {
+    "initial_update": 106,
+    "next_order": 3159,
+    "no_points_next": 2037,
+    "no_points_three": 785,
+    "one_per_tick": 6494,
+    "preceding_order": 6288
+  },
+  "mask_errors": {
+    "initial_update": 0,
+    "next_order": 0,
+    "no_points_next": 0,
+    "no_points_three": 1,
+    "one_per_tick": 0,
+    "preceding_order": 0
+  },
+  "maximum_points": {
+    "initial_update": 111,
+    "next_order": 188,
+    "no_points_next": 1,
+    "no_points_three": 1,
+    "one_per_tick": 39,
+    "preceding_order": 146
+  },
+  "protocol_commit": "9af3ea7150f1a8acb53464c92519a9bbcc7a3594",
+  "protocol_lf_sha256": {
+    "66488": "c2c264dbe4d1ba21e5c4d1702f17b48477482217951b51ebd1984174130d1b90",
+    "67679": "a2cd7a34b6d8869a13da50bfef2b4921195dce15aa1c236b238d65b464891e9c",
+    "68509": "a2cd7a34b6d8869a13da50bfef2b4921195dce15aa1c236b238d65b464891e9c"
+  },
+  "public_url": "https://raw.githubusercontent.com/HeroesToolChest/Heroes.StormReplayParser/d381dd9c273205c0fd7ac402c75eef98c6fa6c78/Tests/Heroes.StormReplayParser.Tests/Replays/HanamuraTemple2_67679.StormR",
+  "replay_sha256": "8bd047ca45dd74760049aece6e11b82a05602e1aee46a9df5e31e6762baf8140",
+  "states": {
+    "0": 28558
+  },
+  "unique_earlier": {
+    "103": 28558,
+    "104": 42185,
+    "105": 208
+  }
+}

@@ -20,10 +20,15 @@ from repair_r8_command_sequences import encode_physical, iter_frames
 
 PARENT = (235883,"f855832b5cffcb2ab10528b80af48738c32f49b130a5ad6a4dbc1fab70f65c66")
 INDEX = (392563,"798335b903d26e72953fda290822171c22e9bdf8a87029c12475519c2d9fdf4b")
+PARENTS = {
+    23790:(PARENT,INDEX),
+    25087:((255381,"7dcc422e4944f214750c7571a958d8564910e0ffc08f157d4d12c1cd2ab7c50b"),
+           (414686,"016bb3ddfb4312aa139b42e1a95c507f7320006efc33bb249e53e2daeb3a2068")),
+}
 REPORT = "6f9c5ad948bd1b03584cda9658f62d9ab12a9afba3610b2c9c560bfdb5f75fa1"
 
 
-def project(source, parent, frames, gate, wells, report, output):
+def project(source, parent, frames, gate, wells, report, output, parent_rows=23790):
     check(not output.exists() and digest(report.read_bytes()) == REPORT, "Different controls or existing result")
     proofs = json.loads(report.read_bytes())
     accepted = set(proofs["accepted"])
@@ -34,7 +39,7 @@ def project(source, parent, frames, gate, wells, report, output):
           "Different source command index")
     geometry = verify_map(gate, wells)
     target = target_protocol()
-    baseline = read_parent(parent, PARENT, INDEX, target)
+    baseline = read_parent(parent, *PARENTS[parent_rows], target)
     protocol, raw = game(source, SOURCE, 41810)
     check(digest(raw) == SOURCE_GAME_SHA256, "Wrong original member")
     hits, issues, backing = {}, {}, {}
@@ -101,7 +106,7 @@ def project(source, parent, frames, gate, wells, report, output):
           and [strip(e) for e in target.decode_replay_game_events(encoded)] == projected, "Failed physical check")
     index = json.dumps(ledger,separators=(",",":")).encode()
     anchors = json.dumps(links,separators=(",",":")).encode()
-    receipt = dict(build=98858,source=SOURCE,baseline=23790,geometry=geometry,controls_sha256=REPORT,
+    receipt = dict(build=98858,source=SOURCE,baseline=parent_rows,geometry=geometry,controls_sha256=REPORT,
                    supporting_parent_updates=len(backing),
                    added=added, count=len(projected), overlap=covered, maximum_points=longest,
                    distinct_issues=len({r[1] for r in links}), anchors_sha256=digest(anchors),
@@ -122,4 +127,5 @@ if __name__ == "__main__":
     cli = ArgumentParser()
     for item in ("source","parent","frames","gate","wells","report","output"):
         cli.add_argument(item,type=Path)
+    cli.add_argument("--parent-rows",type=int,choices=sorted(PARENTS),default=23790)
     print(json.dumps(project(**vars(cli.parse_args()))))

@@ -16,23 +16,29 @@ from protocol_loader import load_protocol
 
 BASE = (235883,"f855832b5cffcb2ab10528b80af48738c32f49b130a5ad6a4dbc1fab70f65c66")
 INDEX = (392563,"798335b903d26e72953fda290822171c22e9bdf8a87029c12475519c2d9fdf4b")
+PARENTS = {
+    23790:(BASE,INDEX),
+    25087:((255381,"7dcc422e4944f214750c7571a958d8564910e0ffc08f157d4d12c1cd2ab7c50b"),
+           (414686,"016bb3ddfb4312aa139b42e1a95c507f7320006efc33bb249e53e2daeb3a2068")),
+}
 FILTER = {25,27,28,29,101,102,103,104,105}
 
 
-def load_parent(path,p):
-    data = pinned(path/"game-inputs.private.bin",*BASE)
-    ids = json.loads(pinned(path/"ordinals.private.json",*INDEX))
+def load_parent(path,p,parent_rows=23790):
+    wire,ledger = PARENTS[parent_rows]
+    data = pinned(path/"game-inputs.private.bin",*wire)
+    ids = json.loads(pinned(path/"ordinals.private.json",*ledger))
     rows = {}
     for (i,t,k),r in zip(ids,p.decode_replay_game_events(data),strict=True):
         check((t,k)==(r["_gameloop"],r["_eventid"]) and i not in rows,"Parent ordinal mismatch")
         r.pop("_bits")
         rows[i] = r
-    check(len(rows)==23790 and list(rows)==sorted(rows),"Incorrect parent")
+    check(len(rows)==parent_rows and list(rows)==sorted(rows),"Incorrect parent")
     return rows
 
 
-def predict(source,parent):
-    baseline = load_parent(parent,target_protocol())
+def predict(source,parent,parent_rows=23790):
+    baseline = load_parent(parent,target_protocol(),parent_rows)
     pinned(source,635140,SOURCE)
     original = load_protocol(41810)
     with closing(MPQArchive(source)) as arc:
@@ -148,8 +154,8 @@ def compare(wire,ledger,expected,index,p):
         check(r==t,"Projected fields differ")
 
 
-def audit(source,parent,branch):
-    expected,index,stats = predict(source,parent)
+def audit(source,parent,branch,parent_rows=23790):
+    expected,index,stats = predict(source,parent,parent_rows)
     check(expected,"No projected inputs")
     p = target_protocol()
     wire = (branch/"game-inputs.private.bin").read_bytes()
@@ -186,4 +192,5 @@ if __name__=="__main__":
     cli = ArgumentParser(description=__doc__)
     for key in ("source","parent","branch"):
         cli.add_argument(key,type=Path)
+    cli.add_argument("--parent-rows",type=int,choices=sorted(PARENTS),default=23790)
     print(json.dumps(audit(**vars(cli.parse_args())),indent=2,sort_keys=True))
