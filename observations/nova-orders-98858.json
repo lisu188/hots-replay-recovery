@@ -1,0 +1,55 @@
+{
+  "baseline": 26125,
+  "build": 98858,
+  "by_current_link": {
+    "26": 7,
+    "261": 3,
+    "269": 1,
+    "387": 2,
+    "implicit": 12
+  },
+  "excluded": {
+    "baseline_darkflight": 1,
+    "coordinate_conflict": 2,
+    "issue_key_reuse": 2,
+    "outside_witnessed_modes": 6
+  },
+  "execution_verified": false,
+  "game_bytes": 799,
+  "game_sha256": "3e7cd84ac40c5b02165f5ed6c1687751bd4248060678ab84b246badaf5120cd7",
+  "ledger_sha256": "2658191c5db4dbc0813bbe22ea332754810863e4ea839fc696608d725ecdf713",
+  "map_sha256": "3e76baaf8905017fc36a782a80fde8db620552d585ab0e2a0596cb9dd6ad489e",
+  "physical_mode_controls": {
+    "4dc5914f8f6ee3d8a2d12617aeac7430e01932442c29ce49731bf94eddce4afd": {
+      "counts": {
+        "269": 11
+      },
+      "game_sha256": "0a085c8fe44f637aeb632c8acbfa4f0f38654923da9b41c823f7817ec005beaf"
+    },
+    "d8e531923e8e9c91773085c1dcda6ef404a81503a21ce1d41032d591b3ab942e": {
+      "counts": {
+        "26": 141
+      },
+      "game_sha256": "5fc6f326d6615eb7d150d5901afbc81f555a38d8a635af34d6f21b5f1de60c29"
+    },
+    "efae33cc2b3e66afc3cff542c37613a80b6e6380a9a8ba5f19ca137c5a8e3892": {
+      "counts": {
+        "261": 149,
+        "387": 36
+      },
+      "game_sha256": "196bfab8f6e074d28d9193af18f32d47a6c7f7065b5cc8e501182c9500ea09eb"
+    }
+  },
+  "playback_verified": false,
+  "root": "38e51a5494abb1b49d61d36343cf9ec3",
+  "rows": 25,
+  "selection_control": "95e82736b508c35a9eaa9c379b02b2274d94182ddfb3211b2310023c14436cf5",
+  "source": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "source_game_sha256": "ea69dd77edd02f3ed2c42a2def1faab6dc4d0eb46da291c44f76bfb49a65eed6",
+  "source_orders": {
+    "explicit": 20,
+    "implicit": 16
+  },
+  "synchronization_verified": false,
+  "world_positions_recomputed": false
+}
