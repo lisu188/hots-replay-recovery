@@ -14,6 +14,12 @@ from well_resources_98785 import WELLS
 BUILD = 98858
 ROOT = "38e51a5494abb1b49d61d36343cf9ec3"
 BRANCHES = {
+    "closed_point_runs": ((11728, "0ea91ac36465266b910d1b3b24f0b09238e5999738e70d09a4bd18b82a787950"),
+                           (12530, "0dc8811cfd10572785bb57d843756d16fcc4bea2f5203eb5ea246ef00fba330a")),
+    "standalone_tower": ((63, "1c3e7b5db9e8dab67ec4be784e7a2e6e890f32c5a1a19c42fc45ec131c6e8d95"),
+                          (35, "25c203a86c5dc8459961cba2f8358f56198813eeb0d76732d5337b725c7bbec0")),
+    "deep_tunnel": ((264, "792aca3eb503e2249bc1e2d53f0725f43cb217392cd6035dbe1ef1df8f953520"),
+                     (184, "3d00d9371f668b077d3842f60c6441516ffe10f89038fe3c326db04e8f6279a5")),
     "symbiote_closes": ((328, "9f86fcddf034da0b530e4df50ee1f382f82cc2f63ea56a4822b5bb0078271099"),
                         (705, "8b7e04cbb64ab02beea55a62979f83fc2721d3a7b3d0cafcdaf1aa2ca8a088e9")),
     "tower_attachments": ((68, "ee3b1f4cf0dbcdcf8578fa6cec9d8703fe6b76a81592a370547bc5b97f96842a"),
@@ -141,6 +147,8 @@ def generate(source, branches, output):
           "The manager closes require the verified point updates and their interval anchors")
     check("symbiote_closes" not in branches or "abathur" in branches,
           "Symbiote closures require the corresponding Cancel orders")
+    check("closed_point_runs" not in branches or "point" in branches,
+          "Missing ordinary point issues")
     source_codec, raw = game(source, SOURCE, 41810)
     check(digest(raw) == SOURCE_GAME_SHA256, "Different TEN game member")
     target = target_protocol()
@@ -253,6 +261,9 @@ if __name__ == "__main__":
     cli.add_argument("--abathur", type=Path, help="Abathur selection, nests, attachments and Symbiote commands")
     cli.add_argument("--symbiote-closes", type=Path, help="Manager closures after selected Symbiote cancellations")
     cli.add_argument("--tower-attachments", type=Path, help="Abathur attachments to two opening level-three towers")
+    cli.add_argument("--deep-tunnel", type=Path, help="Eleven Deep Tunnel attempts")
+    cli.add_argument("--standalone-tower", type=Path, help="Orders on a free-standing level-three tower")
+    cli.add_argument("--closed-point-runs", type=Path, help="Closed intervals after recorded point orders")
     args = cli.parse_args()
     report = generate(args.source, {k:getattr(args,k) for k in BRANCHES if getattr(args,k) is not None}, args.output)
     print(json.dumps({k:report[k] for k in ("projected","missing","first_gap","wire_sha256","accounting_sha256")}))
