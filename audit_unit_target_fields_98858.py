@@ -17,7 +17,7 @@ from repair_r8_command_sequences import iter_frames
 from unit_updates_98858 import json_report
 
 
-def audit(source, baseline, issue_report, fort_report, fields, stock_updates=None):
+def audit(source, baseline, issue_report, fort_report, fields, stock_updates=None, standalone_orders=None):
     pinned(source,635140,SOURCE)
     original = load_protocol(41810)
     p = target_protocol()
@@ -51,6 +51,22 @@ def audit(source, baseline, issue_report, fort_report, fields, stock_updates=Non
                   grounded[label]==counts["stock_grounded_updates"]>0 and label==counts["type_link"],
                   "Stock updates disagree with published assignment")
             links[unit]=label
+    tower = "TownCannonTowerL3Standalone"
+    old_index,old_wire = bytearray(),bytearray()
+    check(bool(standalone_orders)==("standalone_order_evidence" in report),"Standalone evidence mode differs")
+    if standalone_orders:
+        from audit_standalone_tower_98858 import shared_target_type
+        sha = "2be64883bbbb82b0fe52a44ce77b5cd6aab704ed6bd96ec28eb43073a4eca884"
+        ref = json_report(standalone_orders,6793,sha)
+        check(stock_updates and shared_target_type(p)==(91,145) and tower not in links
+              and all(c["label"]==297 for c in ref["controls"].values()),"Unverified tower link")
+        proof = report["standalone_order_evidence"]
+        counts = Counter(hit["implicit"] for c in ref["controls"].values() for hit in c["hits"]
+                         if hit["kind"]==27 and hit["label"]==297)
+        check(counts=={True:11,False:5} and proof==dict(unit=tower,type_link=297,report_sha256=sha,
+              named_type=91,native_type=145,grounded_orders=16,implicit_orders=11,recordings=2,
+              labelled_updates=0),"Standalone order proof differs")
+        links[tower]=297
     entries = iter(map(json.loads,index.splitlines()))
     current = next(entries,None)
     cursor = total = 0
@@ -80,6 +96,15 @@ def audit(source, baseline, issue_report, fort_report, fields, stock_updates=Non
               "Physical source and reconstructed target differ")
         if i in complete:
             seen_parent.add(i)
+        if standalone_orders:
+            if state[1]==tower:
+                check(state[0]<tick and src["m_snapshotUnitLink"]==534 and i not in complete
+                      and state[2]==src["m_snapshotControlPlayerId"]==src["m_snapshotUpkeepPlayerId"]
+                      and (src["m_targetUnitFlags"],src["m_timer"])==(111,0),"Tower target differs")
+            else:
+                prior = dict(current,offset=len(old_wire))
+                old_index.extend(json.dumps(prior,separators=(",",":"),sort_keys=True).encode()+b"\n")
+                old_wire.extend(data)
         names[state[1]]+=1
         cursor+=n
         current=next(entries,None)
@@ -89,6 +114,11 @@ def audit(source, baseline, issue_report, fort_report, fields, stock_updates=Non
           and names.total()+sum(report["withheld"].values())==total and report["complete_inputs_added"]==0
           and report["index_sha256"]==digest(index) and report["wire_sha256"]==digest(wire)
           and report["outside_parent"]==names.total()-len(seen_parent),"Detached receipt mismatch")
+    if standalone_orders:
+        check(names[tower]==78 and names.total()==2135 and len(old_index)==436888 and len(old_wire)==41140
+              and digest(old_index)=="b7e624aeefd85599cffe230e0331af2be736908442f959cf546f5ad178448a94"
+              and digest(old_wire)=="d85f2c29e6cb36b347c980bc8f29a6a77336cdf9357831ae853223e454b73fb1",
+              "The 2,057 original fields or their ordinal ledger changed")
     return dict(detached_fields=names.total(), new_fields=names.total()-len(seen_parent), wire_bytes=len(wire),
                 historical_unit_types=len(names), complete_inputs_added=0)
 
@@ -98,4 +128,5 @@ if __name__=="__main__":
     for key in ("source","baseline","issue_report","fort_report","fields"):
         cli.add_argument(key,type=Path)
     cli.add_argument("--stock-updates",type=Path)
+    cli.add_argument("--standalone-orders",type=Path)
     print(json.dumps(audit(**vars(cli.parse_args()))))

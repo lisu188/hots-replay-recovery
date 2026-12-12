@@ -106,8 +106,52 @@ def stock_links(path):
     return result
 
 
+TOWER = "TownCannonTowerL3Standalone"
+ORDER_PROOF = (6793,"2be64883bbbb82b0fe52a44ce77b5cd6aab704ed6bd96ec28eb43073a4eca884")
+
+
+def order_proof(path,p):
+    from audit_standalone_tower_98858 import shared_target_type
+    named,native = shared_target_type(p)
+    evidence = json_report(path,*ORDER_PROOF)
+    controls = evidence["controls"]
+    hits = [r for c in controls.values() for r in c["hits"]]
+    implicit = [sum(r["implicit"] for r in c["hits"]) for c in controls.values()]
+    check((named,native)==(91,145) and evidence["build"]==BUILD and evidence["root"]==ROOT
+          and evidence["source"]==SOURCE and evidence["orders"]==2 and evidence["label"]==297
+          and sorted(implicit)==[5,6] and len(hits)==16 and all(r["kind"]==27 and r["label"]==297 for r in hits),
+          "Unexpected physical order evidence")
+    return dict(unit=TOWER,type_link=297,report_sha256=ORDER_PROOF[1],named_type=named,native_type=native,
+                grounded_orders=len(hits),implicit_orders=sum(implicit),recordings=len(controls),
+                labelled_updates=0)
+
+
+def tower_field(row,geo,proof):
+    from unit_issues_98785 import OWNER_FIELDS
+    src = row["m_target"]
+    key = divmod(src["m_tag"],1<<18)
+    owners,_,_,_,_,fixed,ends,_,cut,_ = geo
+    item = fixed.get(key)
+    if not item or item[0]!=TOWER:
+        return None
+    _,xyz,pair = item
+    tick = row["_gameloop"]
+    live,reason = owners.lookup(src["m_tag"],tick,18)
+    check(0<tick<=cut and tick<ends.get(key,cut+1) and live==pair and reason=="alive",
+          "Standalone placement lifetime or ownership differs")
+    expected = dict(m_targetUnitFlags=111,m_timer=0,m_tag=src["m_tag"],m_snapshotUnitLink=534,
+                    **dict(zip(OWNER_FIELDS,pair)),m_snapshotPoint=dict(zip("xyz",xyz)))
+    check(src==expected,"Original standalone target differs from the placed tower")
+    return dict(expected,m_snapshotUnitLink=proof["type_link"],m_tag=(key[0]<<22)+key[1])
+
+
 def project(a):
     field = TargetField()
+    extra_orders = getattr(a,"standalone_orders",None)
+    proof = order_proof(extra_orders,field.p) if extra_orders else None
+    if proof:
+        from standalone_tower_98858 import placements
+        check(a.stock_updates and placements(a.gate)==placements(a.wells),"Need stock evidence and identical towers")
     ctrl = {}
     for path in a.controls:
         sha = digest(path.read_bytes())
@@ -143,10 +187,16 @@ def project(a):
     excluded, admitted = Counter(), Counter()
     seen_parent = set()
     index, payload = bytearray(), bytearray()
-    for i, (row, _, frame) in enumerate(iter_frames(old, raw)):
+    for i, (row, prev, frame) in enumerate(iter_frames(old, raw)):
         if row["_eventid"] != 105:
             continue
         name, snap = reconstruct(row, geo, links, previous["snapshot_witnesses"])
+        if proof:
+            tower = tower_field(row,geo,proof)
+            if tower is not None:
+                check(snap is None and i not in parent and encode_physical(old,row,prev)==frame,
+                      "Overlap or different historical physical tower update")
+                name,snap = TOWER,tower
         if snap is None:
             excluded[name] += 1
             continue
@@ -168,6 +218,9 @@ def project(a):
                   index_sha256=digest(index), wire_sha256=digest(payload), wire_bytes=len(payload))
     if a.stock_updates:
         report["additional_stock_types"] = {name:v for name,v in extra.items() if admitted[name]}
+    if proof:
+        check(admitted[TOWER]==78 and total==2135,"Unexpected standalone field coverage")
+        report["standalone_order_evidence"] = proof
     with TemporaryDirectory(dir=a.output.parent) as tmp:
         stage = Path(tmp)/"fields"
         stage.mkdir()
@@ -184,5 +237,6 @@ if __name__ == "__main__":
         cli.add_argument(key, type=Path)
     cli.add_argument("--controls", type=Path, nargs=3, required=True)
     cli.add_argument("--stock-updates", type=Path, help="Pinned live and grounded update measurements")
+    cli.add_argument("--standalone-orders",type=Path, help="Pinned type-27 order evidence for shared target fields")
     cli.add_argument("--output", type=Path, required=True)
     project(cli.parse_args())
