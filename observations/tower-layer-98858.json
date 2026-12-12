@@ -1,0 +1,81 @@
+{
+  "build": 98858,
+  "semantic_reference": 98348,
+  "files_sha256": [
+    "efdf5a2f13dfe4f66a63f525f4d4ae3c953064232c60da74b4e6540aa534dca9",
+    "3ef739d3cda2f8c592fcbeb3a2fdb690224458c13916f1abc8d525191a32df83",
+    "979c24d87e60a40c36d540bbe39a926bfa55497ffc3dd6ef1bf5991b70fbf3e1",
+    "3e76baaf8905017fc36a782a80fde8db620552d585ab0e2a0596cb9dd6ad489e"
+  ],
+  "descriptors": {
+    "98348": {
+      "enum_rva": "0x2bd3f50",
+      "values": {
+        "Unknown": 4294967295,
+        "Air": 0,
+        "Glide": 1,
+        "Ground": 2
+      },
+      "avoid_descriptor_rva": "0x2bc7730",
+      "classes": [
+        [
+          "CMoverAvoid",
+          "CMover",
+          1,
+          "0x532c00"
+        ],
+        [
+          "CMover",
+          "",
+          0,
+          "0x532a80"
+        ]
+      ]
+    },
+    "98858": {
+      "enum_rva": "0x2bd7150",
+      "values": {
+        "Unknown": 4294967295,
+        "Air": 0,
+        "Glide": 1,
+        "Ground": 2
+      },
+      "avoid_descriptor_rva": "0x2bca930",
+      "classes": [
+        [
+          "CMoverAvoid",
+          "CMover",
+          1,
+          "0x532510"
+        ],
+        [
+          "CMover",
+          "",
+          0,
+          "0x532390"
+        ]
+      ]
+    }
+  },
+  "catalog_json_sha256": "af8f97b06d574729cd5cd98d0d3133b3f223d4afb27912148533cd20d08a8d6a",
+  "catalogs": 5518,
+  "catalog_bytes": 79275585,
+  "selected_declarations": 18,
+  "adapted_map_xml_files": 17,
+  "first_tower_slot": 0,
+  "placed_towers": 12,
+  "authored_mover": "Ground",
+  "authored_height_enum": 2,
+  "mover_class": 1,
+  "reference_ordinary_registered_classes": [
+    3,
+    4,
+    5
+  ],
+  "reference_ordinary_registration_mask": 56,
+  "table_height_trials": 25,
+  "reference_hash_for_authored_footprint_spelling": "0x9fe587b",
+  "trained_on_sync_records": 0,
+  "new_target_footprint_bits": 0,
+  "new_target_markers": 0
+}

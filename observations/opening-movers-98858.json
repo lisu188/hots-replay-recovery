@@ -1,0 +1,315 @@
+{
+  "build": 98858,
+  "current_catalogs": 5518,
+  "changed_xmls": 53,
+  "qualified_placements": 154,
+  "authored_movers": {
+    "Ground": 154
+  },
+  "named_footprints": 158,
+  "colliding_named_hashes": 0,
+  "unique_named_live_lookup_keys": {
+    "Footprint2x2Contour": {
+      "placements": 14,
+      "hash_for_authored_bytes": "0x24df5e5",
+      "catalog_names_with_hash": 1
+    },
+    "Footprint2x2ContourBlockLOS": {
+      "placements": 24,
+      "hash_for_authored_bytes": "0x9fe587b",
+      "catalog_names_with_hash": 1
+    },
+    "Footprint3x3Contour": {
+      "placements": 12,
+      "hash_for_authored_bytes": "0xaf1e1e0d",
+      "catalog_names_with_hash": 1
+    },
+    "Footprint5x5Contour": {
+      "placements": 6,
+      "hash_for_authored_bytes": "0x8812db",
+      "catalog_names_with_hash": 1
+    },
+    "Footprint6x6Contour": {
+      "placements": 6,
+      "hash_for_authored_bytes": "0x9ec32a4d",
+      "catalog_names_with_hash": 1
+    },
+    "Footprint6x6ContourWithNotches": {
+      "placements": 2,
+      "hash_for_authored_bytes": "0x453610d5",
+      "catalog_names_with_hash": 1
+    },
+    "StormGateBlockerFootprint": {
+      "placements": 30,
+      "hash_for_authored_bytes": "0xc61d2dbc",
+      "catalog_names_with_hash": 1
+    },
+    "StormGateStartPathingBlockerDiagonal": {
+      "placements": 24,
+      "hash_for_authored_bytes": "0x5bad021",
+      "catalog_names_with_hash": 1
+    },
+    "TownGateFootprint15BLUR": {
+      "placements": 3,
+      "hash_for_authored_bytes": "0x38ba1cb3",
+      "catalog_names_with_hash": 1
+    },
+    "TownGateFootprint15BRUL": {
+      "placements": 3,
+      "hash_for_authored_bytes": "0x228d7070",
+      "catalog_names_with_hash": 1
+    },
+    "TownGateFootprintBLURBRVisionBlocked": {
+      "placements": 1,
+      "hash_for_authored_bytes": "0xaa3cbe12",
+      "catalog_names_with_hash": 1
+    },
+    "TownGateFootprintBLURTLVisionBlocked": {
+      "placements": 1,
+      "hash_for_authored_bytes": "0x85a81694",
+      "catalog_names_with_hash": 1
+    },
+    "TownGateFootprintBRULBLVisionBlocked": {
+      "placements": 1,
+      "hash_for_authored_bytes": "0xb28915a4",
+      "catalog_names_with_hash": 1
+    },
+    "TownGateFootprintBRULTRVisionBlocked": {
+      "placements": 1,
+      "hash_for_authored_bytes": "0x211f0ecb",
+      "catalog_names_with_hash": 1
+    },
+    "TownGateFootprintVerticalLeftVisionBlocked": {
+      "placements": 1,
+      "hash_for_authored_bytes": "0xc12e8f33",
+      "catalog_names_with_hash": 1
+    },
+    "TownGateFootprintVerticalRightVisionBlocked": {
+      "placements": 1,
+      "hash_for_authored_bytes": "0xaac9439f",
+      "catalog_names_with_hash": 1
+    },
+    "WallRadial02": {
+      "placements": 1,
+      "hash_for_authored_bytes": "0x8d0b7b1c",
+      "catalog_names_with_hash": 1
+    },
+    "WallRadial03": {
+      "placements": 1,
+      "hash_for_authored_bytes": "0xf0f170ec",
+      "catalog_names_with_hash": 1
+    },
+    "WallRadial04": {
+      "placements": 3,
+      "hash_for_authored_bytes": "0x1a0ac346",
+      "catalog_names_with_hash": 1
+    },
+    "WallRadial05": {
+      "placements": 4,
+      "hash_for_authored_bytes": "0x1e2e589c",
+      "catalog_names_with_hash": 1
+    },
+    "WallRadial06": {
+      "placements": 1,
+      "hash_for_authored_bytes": "0x39dab64f",
+      "catalog_names_with_hash": 1
+    },
+    "WallRadial08": {
+      "placements": 1,
+      "hash_for_authored_bytes": "0xc3ab340",
+      "catalog_names_with_hash": 1
+    },
+    "WallRadial09": {
+      "placements": 1,
+      "hash_for_authored_bytes": "0xd5250ea4",
+      "catalog_names_with_hash": 1
+    },
+    "WallRadial14": {
+      "placements": 1,
+      "hash_for_authored_bytes": "0x1034de92",
+      "catalog_names_with_hash": 1
+    },
+    "WallRadial15": {
+      "placements": 1,
+      "hash_for_authored_bytes": "0xceddcb2e",
+      "catalog_names_with_hash": 1
+    },
+    "WallRadial17": {
+      "placements": 1,
+      "hash_for_authored_bytes": "0x3ba826bd",
+      "catalog_names_with_hash": 1
+    },
+    "WallRadial18": {
+      "placements": 4,
+      "hash_for_authored_bytes": "0xc5f8123b",
+      "catalog_names_with_hash": 1
+    },
+    "WallRadial19": {
+      "placements": 3,
+      "hash_for_authored_bytes": "0x7639484",
+      "catalog_names_with_hash": 1
+    },
+    "WallRadial20": {
+      "placements": 1,
+      "hash_for_authored_bytes": "0xd890055f",
+      "catalog_names_with_hash": 1
+    },
+    "WallRadial21": {
+      "placements": 1,
+      "hash_for_authored_bytes": "0x2b71b3d1",
+      "catalog_names_with_hash": 1
+    }
+  },
+  "unit_types": {
+    "DragonShireShrineMoon": {
+      "mover": "Ground",
+      "placements": 1
+    },
+    "DragonShireShrineSun": {
+      "mover": "Ground",
+      "placements": 1
+    },
+    "KingsCore": {
+      "mover": "Ground",
+      "placements": 2
+    },
+    "StormGameStartPathingBlocker": {
+      "mover": "Ground",
+      "placements": 30
+    },
+    "StormGameStartPathingBlockerDiagonal": {
+      "mover": "Ground",
+      "placements": 24
+    },
+    "TownCannonTowerL2": {
+      "mover": "Ground",
+      "placements": 12
+    },
+    "TownCannonTowerL2Standalone": {
+      "mover": "Ground",
+      "placements": 6
+    },
+    "TownCannonTowerL3": {
+      "mover": "Ground",
+      "placements": 12
+    },
+    "TownCannonTowerL3Standalone": {
+      "mover": "Ground",
+      "placements": 6
+    },
+    "TownGateL215BLUR": {
+      "mover": "Ground",
+      "placements": 3
+    },
+    "TownGateL215BRUL": {
+      "mover": "Ground",
+      "placements": 3
+    },
+    "TownGateL3BLURBRVisionBlocked": {
+      "mover": "Ground",
+      "placements": 1
+    },
+    "TownGateL3BLURTLVisionBlocked": {
+      "mover": "Ground",
+      "placements": 1
+    },
+    "TownGateL3BRULBLVisionBlocked": {
+      "mover": "Ground",
+      "placements": 1
+    },
+    "TownGateL3BRULTRVisionBlocked": {
+      "mover": "Ground",
+      "placements": 1
+    },
+    "TownGateL3VerticalLeftVisionBlocked": {
+      "mover": "Ground",
+      "placements": 1
+    },
+    "TownGateL3VerticalRightVisionBlocked": {
+      "mover": "Ground",
+      "placements": 1
+    },
+    "TownMoonwellL2": {
+      "mover": "Ground",
+      "placements": 6
+    },
+    "TownMoonwellL3": {
+      "mover": "Ground",
+      "placements": 6
+    },
+    "TownTownHallL2": {
+      "mover": "Ground",
+      "placements": 6
+    },
+    "TownTownHallL3": {
+      "mover": "Ground",
+      "placements": 6
+    },
+    "TownWallRadial14L3": {
+      "mover": "Ground",
+      "placements": 1
+    },
+    "TownWallRadial15L3": {
+      "mover": "Ground",
+      "placements": 1
+    },
+    "TownWallRadial17L3": {
+      "mover": "Ground",
+      "placements": 1
+    },
+    "TownWallRadial18L2": {
+      "mover": "Ground",
+      "placements": 3
+    },
+    "TownWallRadial18L3": {
+      "mover": "Ground",
+      "placements": 1
+    },
+    "TownWallRadial19L2": {
+      "mover": "Ground",
+      "placements": 3
+    },
+    "TownWallRadial20L3": {
+      "mover": "Ground",
+      "placements": 1
+    },
+    "TownWallRadial21L3": {
+      "mover": "Ground",
+      "placements": 1
+    },
+    "TownWallRadial2L3": {
+      "mover": "Ground",
+      "placements": 1
+    },
+    "TownWallRadial3L3": {
+      "mover": "Ground",
+      "placements": 1
+    },
+    "TownWallRadial4L2": {
+      "mover": "Ground",
+      "placements": 3
+    },
+    "TownWallRadial5L2": {
+      "mover": "Ground",
+      "placements": 3
+    },
+    "TownWallRadial5L3": {
+      "mover": "Ground",
+      "placements": 1
+    },
+    "TownWallRadial6L3": {
+      "mover": "Ground",
+      "placements": 1
+    },
+    "TownWallRadial8L3": {
+      "mover": "Ground",
+      "placements": 1
+    },
+    "TownWallRadial9L3": {
+      "mover": "Ground",
+      "placements": 1
+    }
+  },
+  "new_target_footprint_bits": 0,
+  "new_target_sync_markers": 0
+}
