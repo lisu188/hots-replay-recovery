@@ -1,0 +1,166 @@
+{
+  "current_instructions_verified": false,
+  "direct_and_two_step_agree": true,
+  "generator_instructions_verified": [
+    98348
+  ],
+  "historical_41810_generator_verified": false,
+  "images": {
+    "98348": {
+      "bytes": 53573840,
+      "listener": "0xb58e70",
+      "manager_pair_rva": "0x2f36d30",
+      "sha256": "efdf5a2f13dfe4f66a63f525f4d4ae3c953064232c60da74b4e6540aa534dca9",
+      "slots": {
+        "factory": "0x6d1020",
+        "state_slot": "0x2031620",
+        "target_slot": "0x20320c0"
+      }
+    },
+    "98785": {
+      "bytes": 53571792,
+      "listener": "0xb58dd0",
+      "manager_pair_rva": "0x2f36d30",
+      "sha256": "e85cd9bd26746c0404956ccd187595dc5abfcb2c1a12c3c27ea06396ce360255",
+      "slots": {
+        "factory": "0x6d2140",
+        "state_slot": "0x2031660",
+        "target_slot": "0x2032100"
+      }
+    },
+    "98858": {
+      "bytes": 53588176,
+      "listener": "0xb58440",
+      "manager_pair_rva": "0x2f39d30",
+      "sha256": "979c24d87e60a40c36d540bbe39a926bfa55497ffc3dd6ef1bf5991b70fbf3e1",
+      "slots": {
+        "factory": "0x6d18a0",
+        "state_slot": "0x2034890",
+        "target_slot": "0x2035330"
+      }
+    }
+  },
+  "new_inputs": 0,
+  "new_sync_records": 0,
+  "sites_as_rvas": {
+    "cleanup": [
+      "0x2031ea0",
+      "0x2031ee0",
+      "0x2035110"
+    ],
+    "command_issue": [
+      "0xb60920",
+      "0xb603c0",
+      "0xb5e850"
+    ],
+    "constructor": [
+      "0x2031590",
+      "0x20315d0",
+      "0x2034800"
+    ],
+    "create_key": [
+      "0x6d3d00",
+      "0x6d4e20",
+      "0x6d4580"
+    ],
+    "factory": [
+      "0x6d1020",
+      "0x6d2140",
+      "0x6d18a0"
+    ],
+    "find_or_create": [
+      "0x2031640",
+      "0x2031680",
+      "0x20348b0"
+    ],
+    "first_use": [
+      "0x6d3d98",
+      "0x6d4eb8",
+      "0x6d4618"
+    ],
+    "high_water": [
+      "0x20316f1",
+      "0x2031731",
+      "0x2034961"
+    ],
+    "increment": [
+      "0x6d3d32",
+      "0x6d4e52",
+      "0x6d45b2"
+    ],
+    "key_seed": [
+      "0x6d20ba",
+      "0x6d31da",
+      "0x6d293a"
+    ],
+    "lookup_leaf": [
+      "0x2031bf0",
+      "0x2031c30",
+      "0x2034e60"
+    ],
+    "manager_copy": [
+      "0x2031bd3",
+      "0x2031c13",
+      "0x2034e43"
+    ],
+    "manager_producer": [
+      "0x6d45ab",
+      "0x6d56cb",
+      "0x6d4e2b"
+    ],
+    "owner_gate": [
+      "0x2031c20",
+      "0x2031c60",
+      "0x2034e90"
+    ],
+    "paired_cleanup": [
+      "0x6d415c",
+      "0x6d527c",
+      "0x6d49dc"
+    ],
+    "second_use": [
+      "0x6d3dac",
+      "0x6d4ecc",
+      "0x6d462c"
+    ],
+    "seed_start": [
+      "0x6d2060",
+      "0x6d3180",
+      "0x6d28e0"
+    ],
+    "sequence_copy": [
+      "0x202a897",
+      "0x202a8d7",
+      "0x202db07"
+    ],
+    "state_slot": [
+      "0x2031620",
+      "0x2031660",
+      "0x2034890"
+    ],
+    "target_slot": [
+      "0x20320c0",
+      "0x2032100",
+      "0x2035330"
+    ],
+    "update_manager": [
+      "0xb60c00",
+      "0xb606a0",
+      "0xb5eb30"
+    ],
+    "update_point": [
+      "0xb60a80",
+      "0xb60520",
+      "0xb5e9b0"
+    ],
+    "update_unit": [
+      "0xb60b30",
+      "0xb605d0",
+      "0xb5ea60"
+    ]
+  },
+  "text_98348": {
+    "bytes": 36581376,
+    "sha256": "3ef739d3cda2f8c592fcbeb3a2fdb690224458c13916f1abc8d525191a32df83"
+  }
+}
