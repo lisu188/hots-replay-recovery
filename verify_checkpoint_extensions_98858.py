@@ -11,6 +11,9 @@ from opening_birth_wire import target_protocol
 from replay_accounting_98858 import edit
 
 PARENTS={
+    24278:((243557, "2c1ee1c00d4ca39e9e19a3e326ae7183362ea6e224646b11e99ace6f78c899c4"),
+           (400877, "5ac38c9e408436fc7238bad26b8748b05de212c64a80cc281f319e75749b97cb"),
+           (3111461, "fbb44027e31164f3efd7a5cccadd0108f92d76844b0717d1cfb13382223e9fdc")),
     24111:((241856, "002192edda96a1e3de2e6451757a01772a4d9a9e221642372f7360fd910ec563"),
            (398039, "185acc7131d909491525974347171f2a8bae4265d495c1dfb2368802232bbc2e"),
            (3103173, "f90e8091de2d83b634fa070ee7070ceabb2d0e4777cf54737b02f7f95fec95fb")),
@@ -70,7 +73,7 @@ def verify(source,base_rows,baseline,result,branches):
         retained={i for i,name in new_ids.items() if name=="corrected_manager_closes"}
         check(len(former)==88 and len(retained)==16 and former & new_ids.keys()==retained and
               "manager_closes" not in totals and "isolated_orders" in branches,"Unexpected close correction")
-    if base_rows in (23790,24111):
+    if base_rows in (23790,24111,24278):
         from compose_98858 import BRANCHES
         for name in branches:
             check(totals[name]==[list(pair) for pair in BRANCHES[name]],"Different addition pins")

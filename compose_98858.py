@@ -14,6 +14,10 @@ from well_resources_98785 import WELLS
 BUILD = 98858
 ROOT = "38e51a5494abb1b49d61d36343cf9ec3"
 BRANCHES = {
+    "symbiote_boundary": ((15, "863050981ababf416124f89e9097be2c77a64b0f48c4b3e1514d802649632b49"),
+                           (16, "9ca58f8ae70cba95cd4a188ccc1fbdc6c3007c21e71daf8452da84803e8e7b69")),
+    "gap_orders": ((7541, "a61a032ecaf8fe9b868d246cd22d84fdfb94d16dbcfddc8bc88124056a261810"),
+                    (9761, "354740a5e2737466a0b16644da28fedfd984df27a0af255733df33d1554ad6d3")),
     "first_unit_switch": ((28, "09b83afbafed2cf68d63469f1bb0c789d358b5855976b81a3f8a45b3a826263a"),
                            (20, "ae913f8299cd36021217411f580bd5351a123a2a4b70cd5370458e7aae8c3973")),
     "single_prefix": ((1737, "9f77ec7ce26777a8eba8fab2b9c01566f579ea48b0209594f6981c6d1d051538"),
@@ -169,6 +173,9 @@ def generate(source, branches, output):
     if branches.keys() & {"single_prefix", "first_unit_switch"}:
         check({"corrected_manager_closes", "isolated_orders", "tyrande_orders", "fractional_slam"} <= branches.keys(),
               "New branches require the corrected 24,111-input baseline")
+    if branches.keys() & {"gap_orders", "symbiote_boundary"}:
+        check({"single_prefix", "first_unit_switch"} <= branches.keys(),
+              "New branches require the corrected 24,278-input baseline")
     source_codec, raw = game(source, SOURCE, 41810)
     check(digest(raw) == SOURCE_GAME_SHA256, "Different TEN game member")
     target = target_protocol()
@@ -290,6 +297,8 @@ if __name__ == "__main__":
     cli.add_argument("--fractional-slam", type=Path, help="Seismic Slams with verified fractional heights")
     cli.add_argument("--single-prefix", type=Path, help="Point runs before any ambiguous command activity")
     cli.add_argument("--first-unit-switch", type=Path, help="First verified change of unit target")
+    cli.add_argument("--gap-orders", type=Path, help="Point updates and closes after an observed gap")
+    cli.add_argument("--symbiote-boundary", type=Path, help="One Spike Burst order on the last Symbiote loop")
     args = cli.parse_args()
     report = generate(args.source, {k:getattr(args,k) for k in BRANCHES if getattr(args,k) is not None}, args.output)
     print(json.dumps({k:report[k] for k in ("projected","missing","first_gap","wire_sha256","accounting_sha256")}))
