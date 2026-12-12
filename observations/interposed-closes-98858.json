@@ -1,0 +1,40 @@
+{
+  "anchors_sha256": "1c123a674a0fa6985e9ebbd4d4fac0bdc972a4a00604d7499cf4466005ba66c5",
+  "baseline": 25901,
+  "build": 98858,
+  "classes": {
+    "100/None/3/same": 1,
+    "100/TargetPoint/1/later": 1,
+    "100/TargetPoint/2/later": 1,
+    "100100/TargetPoint/0/later": 2
+  },
+  "control_support": {
+    "100/None/3/same": {
+      "matches": 1,
+      "recordings": 1
+    },
+    "100/TargetPoint/1/later": {
+      "matches": 3092,
+      "recordings": 52
+    },
+    "100/TargetPoint/2/later": {
+      "matches": 1170,
+      "recordings": 49
+    },
+    "100100/TargetPoint/0/later": {
+      "matches": 3071,
+      "recordings": 55
+    }
+  },
+  "evidence": "03a0220059ba62c4b595794b5e300a0d375162f5441a687f7150620137f37af9",
+  "ledger_bytes": 84,
+  "ledger_sha256": "d5a60a62223889187229b7d08b2c477c048d95dce559b48e288f6e9dbc0c5335",
+  "other_rows_added": 0,
+  "playback_verified": false,
+  "prefix_updates": 6,
+  "rows": 5,
+  "source": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "sync_added": 0,
+  "wire_bytes": 40,
+  "wire_sha256": "4c2e626fc44a587e535607cd2498f868e51c284be84447c1c6216ebf2cef9cbb"
+}

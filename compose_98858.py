@@ -14,6 +14,8 @@ from well_resources_98785 import WELLS
 BUILD = 98858
 ROOT = "38e51a5494abb1b49d61d36343cf9ec3"
 BRANCHES = {
+    "interposed_closes": ((40, "4c2e626fc44a587e535607cd2498f868e51c284be84447c1c6216ebf2cef9cbb"),
+                           (84, "d5a60a62223889187229b7d08b2c477c048d95dce559b48e288f6e9dbc0c5335")),
     "spaced_points": ((1256, "804c27d5305710021f551106153bfe0c9f1d777e3f6bdeba093a5fb86d779fbb"),
                        (1441, "1df52af349433ebc4a48e41447a25e40409a82c98ed3bb3f01322e4f524b3a24")),
     "ordinary_closures": ((3764, "3509026000595daec41ff754231556bf84e1c912b83ceb2bfce2dfbe64c55023"),
@@ -218,6 +220,9 @@ def generate(source, branches, output):
     if "spaced_points" in branches:
         check("ordinary_closures" in branches,
               "Separated ordinary point updates and their closes require the 25,819-event baseline")
+    if "interposed_closes" in branches:
+        check("spaced_points" in branches,
+              "Closes before a single projected ability order require the 25,901-event baseline")
     source_codec, raw = game(source, SOURCE, 41810)
     check(digest(raw) == SOURCE_GAME_SHA256, "Different TEN game member")
     target = target_protocol()
@@ -350,6 +355,7 @@ if __name__ == "__main__":
     cli.add_argument("--bracket-orders", type=Path, help="Implicit orders with matching earlier and later snapshots")
     cli.add_argument("--ordinary-closures", type=Path, help="State-zero closes before fresh ordinary activations")
     cli.add_argument("--spaced-points", type=Path, help="Separated ordinary point updates and their closes")
+    cli.add_argument("--interposed-closes", type=Path, help="Closes before a single projected ability order")
     args = cli.parse_args()
     report = generate(args.source, {k:getattr(args,k) for k in BRANCHES if getattr(args,k) is not None}, args.output)
     print(json.dumps({k:report[k] for k in ("projected","missing","first_gap","wire_sha256","accounting_sha256")}))
