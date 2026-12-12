@@ -1,0 +1,66 @@
+{
+  "baseline": 26639,
+  "build": 98858,
+  "controls": {
+    "3b8e4755a42ef8797d4388d4507d238d141b0e7d5323b7f8dd25af4fa7ad4741": {
+      "activation": 2580,
+      "counts": {
+        "opposing_explicit_256": 3,
+        "opposing_implicit": 36,
+        "pilot_attack_TargetPoint": 15,
+        "pilot_attack_TargetUnit": 33,
+        "pilot_implicit": 92
+      },
+      "team": 2
+    },
+    "4dc5914f8f6ee3d8a2d12617aeac7430e01932442c29ce49731bf94eddce4afd": {
+      "activation": 11575,
+      "counts": {
+        "opposing_implicit": 37,
+        "pilot_implicit": 109
+      },
+      "team": 1
+    },
+    "d8e531923e8e9c91773085c1dcda6ef404a81503a21ce1d41032d591b3ab942e": {
+      "activation": 2294,
+      "counts": {
+        "opposing_implicit": 18,
+        "pilot_attack_TargetPoint": 1,
+        "pilot_attack_TargetUnit": 2,
+        "pilot_implicit": 69
+      },
+      "team": 2
+    }
+  },
+  "excluded": {
+    "key": 1,
+    "outside_active_first": 1,
+    "pilot_unresolved_target": 7,
+    "target_xyz": 2,
+    "unsupported_ability": 2
+  },
+  "execution_verified": false,
+  "first_activation": 2514,
+  "first_death": 3362,
+  "first_pilot": 8,
+  "first_upkeep": 12,
+  "game_bytes": 530,
+  "game_sha256": "c51b0b425613e40327a4370532523b1ef43045986635c4dadf03d7bb567eb903",
+  "later_vehicle_allocation_verified": false,
+  "ledger_sha256": "c73e8057df2a73bc0cefd54f09db8600362be221700c3bdd9805a056a1883e8a",
+  "map_sha256": "3e76baaf8905017fc36a782a80fde8db620552d585ab0e2a0596cb9dd6ad489e",
+  "orders": {
+    "incoming_bomb": 3,
+    "incoming_implicit": 4,
+    "pilot_attack_HeroBarbarian": 2,
+    "pilot_attack_TownTownHallL2": 4,
+    "pilot_implicit_HeroBarbarian": 1,
+    "pilot_implicit_HeroKaelthas": 1,
+    "pilot_point": 2
+  },
+  "playback_verified": false,
+  "root": "38e51a5494abb1b49d61d36343cf9ec3",
+  "rows": 17,
+  "source": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "synchronization_verified": false
+}
