@@ -1,0 +1,115 @@
+{
+  "chunk_size": 16,
+  "descriptor_helpers": [
+    "0x310520",
+    "0x3105e0",
+    "0x310690",
+    "0x310750",
+    "0x310810",
+    "0x3108d0",
+    "0x310990",
+    "0x310a50",
+    "0x310b10",
+    "0x310bd0",
+    "0x310c80",
+    "0x310d30",
+    "0x310df0",
+    "0x310ea0",
+    "0x310f50",
+    "0x311010"
+  ],
+  "images": [
+    {
+      "bytes": 53573840,
+      "listener": "0xb58e70",
+      "manager_pair_rva": "0x2f36d30",
+      "sha256": "efdf5a2f13dfe4f66a63f525f4d4ae3c953064232c60da74b4e6540aa534dca9",
+      "slots": {
+        "factory": "0x6d1020",
+        "state_slot": "0x2031620",
+        "target_slot": "0x20320c0"
+      }
+    },
+    {
+      "bytes": 53571792,
+      "listener": "0xb58dd0",
+      "manager_pair_rva": "0x2f36d30",
+      "sha256": "e85cd9bd26746c0404956ccd187595dc5abfcb2c1a12c3c27ea06396ce360255",
+      "slots": {
+        "factory": "0x6d2140",
+        "state_slot": "0x2031660",
+        "target_slot": "0x2032100"
+      }
+    },
+    {
+      "bytes": 53588176,
+      "listener": "0xb58440",
+      "manager_pair_rva": "0x2f39d30",
+      "sha256": "979c24d87e60a40c36d540bbe39a926bfa55497ffc3dd6ef1bf5991b70fbf3e1",
+      "slots": {
+        "factory": "0x6d18a0",
+        "state_slot": "0x2034890",
+        "target_slot": "0x2035330"
+      }
+    }
+  ],
+  "metadata_only": [
+    98785,
+    98858
+  ],
+  "same_tag_flag111_synthetic": {
+    "descriptor": 895,
+    "unit": 129
+  },
+  "sampled_ten_position_source": null,
+  "sites": {
+    "emit_unit": [
+      "0x6d4839",
+      "0x6d5959",
+      "0x6d50b9"
+    ],
+    "issue_unit": [
+      "0x202aed3",
+      "0x202af13",
+      "0x202e143"
+    ],
+    "pack_point": [
+      "0x63d0d0",
+      "0x63dc00",
+      "0x63c9e0"
+    ],
+    "pack_unit": [
+      "0x63cd00",
+      "0x63d830",
+      "0x63c610"
+    ]
+  },
+  "slot_index_shift": 22,
+  "text98348": [
+    36581376,
+    "3ef739d3cda2f8c592fcbeb3a2fdb690224458c13916f1abc8d525191a32df83"
+  ],
+  "unit_bytes": 752,
+  "unit_helpers": [
+    "0x314b70",
+    "0x314c20",
+    "0x314cd0",
+    "0x314d80",
+    "0x314e30",
+    "0x314ee0",
+    "0x314f90",
+    "0x315040",
+    "0x3150f0",
+    "0x3151a0",
+    "0x315250",
+    "0x3152f0",
+    "0x3153a0",
+    "0x315450",
+    "0x315500",
+    "0x3155b0"
+  ],
+  "verified_instruction_builds": [
+    98348
+  ],
+  "verified_markers": 0
+}
