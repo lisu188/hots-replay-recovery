@@ -14,6 +14,10 @@ from well_resources_98785 import WELLS
 BUILD = 98858
 ROOT = "38e51a5494abb1b49d61d36343cf9ec3"
 BRANCHES = {
+    "first_unit_switch": ((28, "09b83afbafed2cf68d63469f1bb0c789d358b5855976b81a3f8a45b3a826263a"),
+                           (20, "ae913f8299cd36021217411f580bd5351a123a2a4b70cd5370458e7aae8c3973")),
+    "single_prefix": ((1737, "9f77ec7ce26777a8eba8fab2b9c01566f579ea48b0209594f6981c6d1d051538"),
+                       (2820, "24a9aba62794a3a427fe3ca6cb2837c7cc4db719f96887ac0024c12def232947")),
     "fractional_slam": ((668, "9dd7af8cf0bd40dfb3bab26ffdcae3d1bac56b55dc7594321ec44e8f8a46358f"),
                          (333, "8fdfdc0921210270ec03a860921347beea0c8da4984549954a58acf1c13829ea")),
     "tyrande_orders": ((1904, "6862b92ca0f34b2daad426a2b59e92509a1d1233b86a363c841d85cbe2180d2e"),
@@ -162,6 +166,9 @@ def generate(source, branches, output):
     if branches.keys() & {"isolated_orders", "corrected_manager_closes"}:
         check({"corrected_manager_closes", "more_points", "closed_point_runs"} <= branches.keys(),
               "Missing requalified closes or supporting updates")
+    if branches.keys() & {"single_prefix", "first_unit_switch"}:
+        check({"corrected_manager_closes", "isolated_orders", "tyrande_orders", "fractional_slam"} <= branches.keys(),
+              "New branches require the corrected 24,111-input baseline")
     source_codec, raw = game(source, SOURCE, 41810)
     check(digest(raw) == SOURCE_GAME_SHA256, "Different TEN game member")
     target = target_protocol()
@@ -281,6 +288,8 @@ if __name__ == "__main__":
     cli.add_argument("--isolated-orders", type=Path, help="Isolated point updates and closes")
     cli.add_argument("--tyrande-orders", type=Path, help="Ordinary Tyrande point orders")
     cli.add_argument("--fractional-slam", type=Path, help="Seismic Slams with verified fractional heights")
+    cli.add_argument("--single-prefix", type=Path, help="Point runs before any ambiguous command activity")
+    cli.add_argument("--first-unit-switch", type=Path, help="First verified change of unit target")
     args = cli.parse_args()
     report = generate(args.source, {k:getattr(args,k) for k in BRANCHES if getattr(args,k) is not None}, args.output)
     print(json.dumps({k:report[k] for k in ("projected","missing","first_gap","wire_sha256","accounting_sha256")}))
