@@ -1,0 +1,420 @@
+{
+  "actual_order_known": false,
+  "complete_inputs_added": 0,
+  "empty_initializers": 36,
+  "initializer_hook_shared_values": 3,
+  "initializer_values": 33,
+  "models": {
+    "callbacks": {
+      "all_links": {
+        "class_counts": {
+          "11": 358,
+          "16": 288,
+          "17": 3598,
+          "19": 713,
+          "22": 747
+        },
+        "class_runs": 182,
+        "conditional_live": 5704,
+        "differs_from_globals_first": 444,
+        "final_global_rank": 4505,
+        "first_callback_rank": 2483,
+        "literals_before_last_global": 4,
+        "ordered_class_sha256": "39fa3cd23dc8a56b7d33d5625443b8780f3dd81deec39b88e304cfb94fe8c98c"
+      },
+      "no_links": {
+        "class_counts": {
+          "11": 358,
+          "17": 3598,
+          "19": 713,
+          "22": 747
+        },
+        "class_runs": 151,
+        "conditional_live": 5416,
+        "differs_from_globals_first": 350,
+        "final_global_rank": 4217,
+        "first_callback_rank": 2483,
+        "literals_before_last_global": 4,
+        "ordered_class_sha256": "c99cc743278d438359a7a718432c1c44afe4672c6a3e27b34e03812659042b11"
+      },
+      "optional_link_envelope": {
+        "invariant_class_ranks": 3601,
+        "mask_counts": {
+          "0x20000": 3310,
+          "0x20001": 288,
+          "0x20800": 19,
+          "0x400000": 159,
+          "0x400800": 9,
+          "0x480000": 153,
+          "0x480800": 1032,
+          "0x490000": 30,
+          "0x490800": 258,
+          "0x4a0800": 268,
+          "0x800": 70,
+          "0x80000": 62,
+          "0x90000": 45,
+          "0xa0800": 1
+        },
+        "optional_length_ranks": 288,
+        "ordered_mask_sha256": "f3b6dfa71b13adbbbbf2fef1bcbacb3f13ae8c2584f446d49c3adc32b3699fd3"
+      }
+    },
+    "hook_sites": {
+      "all_links": {
+        "class_counts": {
+          "11": 358,
+          "16": 288,
+          "17": 4325,
+          "19": 713,
+          "22": 747
+        },
+        "class_runs": 182,
+        "conditional_live": 6431,
+        "differs_from_globals_first": 444,
+        "final_global_rank": 4505,
+        "first_callback_rank": 2483,
+        "literals_before_last_global": 4,
+        "ordered_class_sha256": "ea3abf28920040d5daa769942a7a6637b0cb25de28f613b6b1c8011a03005061"
+      },
+      "no_links": {
+        "class_counts": {
+          "11": 358,
+          "17": 4325,
+          "19": 713,
+          "22": 747
+        },
+        "class_runs": 151,
+        "conditional_live": 6143,
+        "differs_from_globals_first": 350,
+        "final_global_rank": 4217,
+        "first_callback_rank": 2483,
+        "literals_before_last_global": 4,
+        "ordered_class_sha256": "010c1a1cbfd3ef53bad22e05b4c1196898c21796518621074718039162944b44"
+      },
+      "optional_link_envelope": {
+        "invariant_class_ranks": 4328,
+        "mask_counts": {
+          "0x20000": 4037,
+          "0x20001": 288,
+          "0x20800": 19,
+          "0x400000": 159,
+          "0x400800": 9,
+          "0x480000": 153,
+          "0x480800": 1032,
+          "0x490000": 30,
+          "0x490800": 258,
+          "0x4a0800": 268,
+          "0x800": 70,
+          "0x80000": 62,
+          "0x90000": 45,
+          "0xa0800": 1
+        },
+        "optional_length_ranks": 288,
+        "ordered_mask_sha256": "07da4ff33f1b668beb78ed77c5ab7a7c836434a5487dd199eeb00909462b9680"
+      }
+    },
+    "initializer_sites": {
+      "all_links": {
+        "class_counts": {
+          "11": 358,
+          "16": 288,
+          "17": 4364,
+          "19": 713,
+          "22": 747
+        },
+        "class_runs": 204,
+        "conditional_live": 6470,
+        "differs_from_globals_first": 755,
+        "final_global_rank": 4542,
+        "first_callback_rank": 2487,
+        "literals_before_last_global": 41,
+        "ordered_class_sha256": "437ac0fec87f6b562ae3b1ad2f7772944abfb6c4fe2ecdaf2fd821426d9658a3"
+      },
+      "no_links": {
+        "class_counts": {
+          "11": 358,
+          "17": 4364,
+          "19": 713,
+          "22": 747
+        },
+        "class_runs": 174,
+        "conditional_live": 6182,
+        "differs_from_globals_first": 659,
+        "final_global_rank": 4254,
+        "first_callback_rank": 2487,
+        "literals_before_last_global": 41,
+        "ordered_class_sha256": "4cadc35ae5204fd89ea6745ae8f325e0056f1425f5a59ba6bf6b6ad41455f0b1"
+      },
+      "optional_link_envelope": {
+        "invariant_class_ranks": 4336,
+        "mask_counts": {
+          "0x20000": 4045,
+          "0x20001": 288,
+          "0x20800": 21,
+          "0x400000": 159,
+          "0x420000": 1,
+          "0x420800": 17,
+          "0x480000": 6,
+          "0x4a0000": 151,
+          "0x4a0800": 1316,
+          "0x4b0000": 30,
+          "0x4b0800": 255,
+          "0x800": 70,
+          "0x80000": 62,
+          "0x90000": 45,
+          "0xa0800": 1,
+          "0xb0000": 3
+        },
+        "optional_length_ranks": 288,
+        "ordered_mask_sha256": "f71c87a48dc643cdf416930ec5c37b8f0e9e5885f65b92b3454bd07155225713"
+      }
+    },
+    "shared_values": {
+      "all_links": {
+        "class_counts": {
+          "11": 358,
+          "16": 288,
+          "17": 4287,
+          "19": 713,
+          "22": 747
+        },
+        "class_runs": 203,
+        "conditional_live": 6393,
+        "differs_from_globals_first": 669,
+        "final_global_rank": 4536,
+        "first_callback_rank": 2486,
+        "literals_before_last_global": 35,
+        "ordered_class_sha256": "b8cc4a6793bd8908b977859d36c023d85646222c4364f582946a29a09988c084"
+      },
+      "no_links": {
+        "class_counts": {
+          "11": 358,
+          "17": 4287,
+          "19": 713,
+          "22": 747
+        },
+        "class_runs": 173,
+        "conditional_live": 6105,
+        "differs_from_globals_first": 573,
+        "final_global_rank": 4248,
+        "first_callback_rank": 2486,
+        "literals_before_last_global": 35,
+        "ordered_class_sha256": "a079657059155396ba3f67408a0c16ec9891b697f3a81b69a0d040a7bbfd75e8"
+      },
+      "optional_link_envelope": {
+        "invariant_class_ranks": 4264,
+        "mask_counts": {
+          "0x20000": 3973,
+          "0x20001": 288,
+          "0x20800": 20,
+          "0x400000": 159,
+          "0x420000": 1,
+          "0x420800": 15,
+          "0x480000": 6,
+          "0x4a0000": 150,
+          "0x4a0800": 1315,
+          "0x4b0000": 30,
+          "0x4b0800": 255,
+          "0x800": 70,
+          "0x80000": 62,
+          "0x90000": 45,
+          "0xa0800": 1,
+          "0xb0000": 3
+        },
+        "optional_length_ranks": 288,
+        "ordered_mask_sha256": "e463476c9aa8e6feb96eda1f0251aab4ef8e1cc9d31c45d2e67f081701bd4a62"
+      }
+    },
+    "wrapper_constants": {
+      "all_links": {
+        "class_counts": {
+          "11": 358,
+          "16": 288,
+          "17": 4419,
+          "19": 713,
+          "22": 747
+        },
+        "class_runs": 204,
+        "conditional_live": 6525,
+        "differs_from_globals_first": 755,
+        "final_global_rank": 4542,
+        "first_callback_rank": 2487,
+        "literals_before_last_global": 41,
+        "ordered_class_sha256": "df449a98438347e8a894842f218e830d0d095e9c6fe22e6482194e9893454be1"
+      },
+      "no_links": {
+        "class_counts": {
+          "11": 358,
+          "17": 4419,
+          "19": 713,
+          "22": 747
+        },
+        "class_runs": 174,
+        "conditional_live": 6237,
+        "differs_from_globals_first": 659,
+        "final_global_rank": 4254,
+        "first_callback_rank": 2487,
+        "literals_before_last_global": 41,
+        "ordered_class_sha256": "5b13483c9a7d6b34a0f8fae7cb1463631be57819086f8b6e9b5c740fa6a6a53b"
+      },
+      "optional_link_envelope": {
+        "invariant_class_ranks": 4391,
+        "mask_counts": {
+          "0x20000": 4100,
+          "0x20001": 288,
+          "0x20800": 21,
+          "0x400000": 159,
+          "0x420000": 1,
+          "0x420800": 17,
+          "0x480000": 6,
+          "0x4a0000": 151,
+          "0x4a0800": 1316,
+          "0x4b0000": 30,
+          "0x4b0800": 255,
+          "0x800": 70,
+          "0x80000": 62,
+          "0x90000": 45,
+          "0xa0800": 1,
+          "0xb0000": 3
+        },
+        "optional_length_ranks": 288,
+        "ordered_mask_sha256": "66c9544a256c4c9fcb3418b9b9ce5a3028cddbe1d445aa5f5f70a3fe1e22b323"
+      }
+    }
+  },
+  "phase_source_offsets": [
+    [
+      "variables",
+      "Ntve",
+      0
+    ],
+    [
+      "hooks",
+      "Ntve",
+      91
+    ],
+    [
+      "variables",
+      "Game",
+      95
+    ],
+    [
+      "variables",
+      "MapM",
+      1008
+    ],
+    [
+      "variables",
+      "AIAI",
+      1160
+    ],
+    [
+      "variables",
+      "UIUI",
+      1581
+    ],
+    [
+      "variables",
+      "StEx",
+      1809
+    ],
+    [
+      "variables",
+      "Sond",
+      1822
+    ],
+    [
+      "variables",
+      "GDHL",
+      1922
+    ],
+    [
+      "variables",
+      "Sprt",
+      2149
+    ],
+    [
+      "variables",
+      "Core",
+      2158
+    ],
+    [
+      "hooks",
+      "Core",
+      2185
+    ],
+    [
+      "hooks",
+      "Game",
+      2213
+    ],
+    [
+      "hooks",
+      "MapM",
+      2485
+    ],
+    [
+      "hooks",
+      "AIAI",
+      2625
+    ],
+    [
+      "hooks",
+      "UIUI",
+      2652
+    ],
+    [
+      "hooks",
+      "StEx",
+      2844
+    ],
+    [
+      "hooks",
+      "Sond",
+      2946
+    ],
+    [
+      "hooks",
+      "GDHL",
+      2962
+    ],
+    [
+      "hooks",
+      "Sprt",
+      3967
+    ],
+    [
+      "hooks",
+      "Map",
+      4281
+    ]
+  ],
+  "prior_normalized_sha256": {
+    "galaxy-constant-slots": "24339ebe26048b7976495d377d4c45ba5fb55657fc2d635c380e87c5fcd5e5f6",
+    "galaxy-literal-cache": "f66228433fb045c931c54c2f130cca06552bc6d153ad0eaae0d5711ade8002b6",
+    "sound-live-globals": "5f02de120bd43767d67d6b073b55a609003113d047d667cc1d577b809ba6a948"
+  },
+  "source_events": {
+    "callback": 1202,
+    "event": 175,
+    "global": 2106,
+    "hook": 731,
+    "init": 75
+  },
+  "target_sound_word": null,
+  "variable_calls": {
+    "AIAI": 8,
+    "Core": 9,
+    "GDHL": 6,
+    "Game": 9,
+    "MapM": 8,
+    "Ntve": 10,
+    "Sond": 7,
+    "Sprt": 7,
+    "StEx": 9,
+    "UIUI": 8
+  },
+  "variable_guard_skips": 71,
+  "verified_sync": 0,
+  "wrapper_constants": 55
+}
