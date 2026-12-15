@@ -1,0 +1,86 @@
+{
+  "argument_types_checked": false,
+  "arity_counts": {
+    "0": 248,
+    "1": 476,
+    "2": 626,
+    "3": 371,
+    "4": 168,
+    "5": 69,
+    "6": 34,
+    "7": 18,
+    "8": 3,
+    "10": 1,
+    "12": 1,
+    "13": 1
+  },
+  "call_sites": 30790,
+  "candidate_sites": {
+    "dispatch": "0x1ffdc01",
+    "initializer": "0x229230"
+  },
+  "collisions_with_script_definitions": 0,
+  "complete_inputs_added": 0,
+  "constructor_bytes": 72893,
+  "constructor_sha256": "1ca553d61303639ac335e2db001b3cbfdec8fe4e26761b56d82845c19ce621d4",
+  "dispatch_table_sha256": "0b3a513b4ab3b5cf26f238391e7339e2409735785806fa604b34e249fa75ad76",
+  "examples": {
+    "TimerCreate": {
+      "calls": 92,
+      "case_rva": "0x20042b7",
+      "parameters": "",
+      "reference_index": 1361,
+      "return_code": "t"
+    },
+    "TriggerAddEventMapInit": {
+      "calls": 4,
+      "case_rva": "0x2000104",
+      "parameters": "T",
+      "reference_index": 752,
+      "return_code": "-"
+    },
+    "TriggerCreate": {
+      "calls": 1303,
+      "case_rva": "0x20048d2",
+      "parameters": "s",
+      "reference_index": 1414,
+      "return_code": "T"
+    },
+    "TriggerEnable": {
+      "calls": 1578,
+      "case_rva": "0x2004919",
+      "parameters": "T?",
+      "reference_index": 1417,
+      "return_code": "-"
+    },
+    "TriggerExecute": {
+      "calls": 276,
+      "case_rva": "0x2004a1d",
+      "parameters": "T??",
+      "reference_index": 1424,
+      "return_code": "-"
+    },
+    "UnitCreate": {
+      "calls": 23,
+      "case_rva": "0x2004cf2",
+      "parameters": "4s44p3U",
+      "reference_index": 1453,
+      "return_code": "u"
+    }
+  },
+  "external_names": 866,
+  "literal_rva_shifts": {
+    "0x2dc0": 11,
+    "0x2f90": 1,
+    "0x3000": 2004
+  },
+  "ordinal_arity_counts_sha256": "4c879a8448f0b8d49733dd9785f597f301c399fcede89ce1077b819c961f5756",
+  "reference": 98348,
+  "reference_signature_sha256": "72d8008431925068a8b5a2f28afb63217a3ab5dca04f422c7d5b27c26f1b92ce",
+  "registrations": 2016,
+  "target": 98858,
+  "target_instruction_proof": false,
+  "unique_dispatch": 2016,
+  "verified_callback_indices": 0,
+  "verified_sync": 0
+}
