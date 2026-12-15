@@ -14,6 +14,8 @@ from well_resources_98785 import WELLS
 BUILD = 98858
 ROOT = "38e51a5494abb1b49d61d36343cf9ec3"
 BRANCHES = {
+    "moving_snapshot_orders": ((649, "63bd9ae544e6e2e117269571a468058ae902f0b340f9c2af6671248f0f66e235"),
+                               (343, "575f04f653664d94e9a17b81951b58e8ee70a7399aa25e75244c2bd388460728")),
     "stop_orders": ((190, "dfd9ccf572d091a82d6adef23c35c3b96e7047a46fb988e3a4e89329c10cbcb4"),
                     (216, "a1af2cd3cabe83539be130b6ec112c4aa64546c364002ede1d014be7452be620")),
     "held_ability_closes": ((278, "e8bc46ccbbe1b51a1dc7e1762fd2076642a3a7664085ed8bf48b252877124a07"),
@@ -292,6 +294,9 @@ def generate(source, branches, output):
     if {"held_ability_closes", "stop_orders"} & branches.keys():
         check({"successive_aim", "dragon_attacks"} <= branches.keys(),
               "New stop orders and held ability closes require the 26,715-event baseline")
+    if "moving_snapshot_orders" in branches:
+        check({"held_ability_closes", "stop_orders"} <= branches.keys(),
+              "Moving hero orders require the 26,763-event baseline")
     source_codec, raw = game(source, SOURCE, 41810)
     check(digest(raw) == SOURCE_GAME_SHA256, "Different TEN game member")
     target = target_protocol()
@@ -446,6 +451,7 @@ if __name__ == "__main__":
     cli.add_argument("--dragon-attacks", type=Path, help="Physical Dragon Knight attack attempts")
     cli.add_argument("--held-ability-closes", type=Path, help="Isolated held ability closes with matching modes")
     cli.add_argument("--stop-orders", type=Path, help="Greymane primary stop orders")
+    cli.add_argument("--moving-snapshot-orders", type=Path, help="Hero orders before a same-loop position change")
     args = cli.parse_args()
     report = generate(args.source, {k:getattr(args,k) for k in BRANCHES if getattr(args,k) is not None}, args.output)
     print(json.dumps({k:report[k] for k in ("projected","missing","first_gap","wire_sha256","accounting_sha256")}))
