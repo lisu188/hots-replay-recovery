@@ -1,0 +1,68 @@
+{
+  "added_to_checkpoint": 0,
+  "admitted": 41,
+  "baseline": 28,
+  "build": 98858,
+  "column_four": [
+    14242,
+    14854,
+    14911
+  ],
+  "current_column_four_at_tier_two_observed": false,
+  "current_instructions_verified": false,
+  "dependent": [
+    23337,
+    25042,
+    36302,
+    40657,
+    50040,
+    56884,
+    65374,
+    67378,
+    84184,
+    85547
+  ],
+  "eligibility_conditional": true,
+  "first_store_checks": {
+    "different_tier": 1,
+    "name_or_definition": 6,
+    "prior_gap": 22,
+    "stored": 41
+  },
+  "map": "3e76baaf8905017fc36a782a80fde8db620552d585ab0e2a0596cb9dd6ad489e",
+  "physical_source": 70,
+  "playback_verified": false,
+  "reproduced": {
+    "current": {
+      "game-inputs.private.bin": {
+        "bytes": 213,
+        "sha256": "aa9e7d9e4b2abf421c956522b535387e7cf72934aa4552771e442299dc140b1b"
+      },
+      "ordinals.private.json": {
+        "bytes": 455,
+        "sha256": "732bdb2c513421c77a69e3c5e395d9f07fbfa2144369ce2f28db7d0c6058b3d5"
+      },
+      "talent-awards.sparse.private.bin": {
+        "bytes": 2988,
+        "sha256": "7a60fb1b59297d12d393a71e66b56598937b085d996172bd8da7141d0bdd3d42"
+      }
+    },
+    "extended": {
+      "game-inputs.private.bin": {
+        "bytes": 309,
+        "sha256": "e58389524750c118833570c42d93520f5fe4fc31eacfdd2d50c6b389db69bad4"
+      },
+      "ordinals.private.json": {
+        "bytes": 680,
+        "sha256": "572e25f569219c4dfc3c67552ccd95a547c0ed9d049a530b4ac772e6683b0014"
+      },
+      "talent-awards.sparse.private.bin": {
+        "bytes": 4455,
+        "sha256": "22e80d88f779576eebee3aaf2c7b26b9188ea85c0907501a1dc38ca744e8de47"
+      }
+    }
+  },
+  "simulation_verified": false,
+  "source": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "trees": "e3649ded29efbcd3ae43a956cb5f6b003206835231184f473ddac3dbf0e446d7"
+}

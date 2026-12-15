@@ -1,0 +1,152 @@
+{
+  "images": [
+    [
+      53573840,
+      "efdf5a2f13dfe4f66a63f525f4d4ae3c953064232c60da74b4e6540aa534dca9"
+    ],
+    [
+      53571792,
+      "e85cd9bd26746c0404956ccd187595dc5abfcb2c1a12c3c27ea06396ce360255"
+    ],
+    [
+      53588176,
+      "979c24d87e60a40c36d540bbe39a926bfa55497ffc3dd6ef1bf5991b70fbf3e1"
+    ]
+  ],
+  "instruction_builds": [
+    98348
+  ],
+  "metadata": [
+    {
+      "event_table": "0x26a77d0",
+      "read": "0x94b300",
+      "tree": "0x2bc5410",
+      "write": "0x94b260"
+    },
+    {
+      "event_table": "0x26a77d0",
+      "read": "0x94b400",
+      "tree": "0x2bc5040",
+      "write": "0x94b360"
+    },
+    {
+      "event_table": "0x26aa7d0",
+      "read": "0x949e40",
+      "tree": "0x2bc8610",
+      "write": "0x949da0"
+    }
+  ],
+  "metadata_only": [
+    98785,
+    98858
+  ],
+  "operations": 65,
+  "regions": 10,
+  "relative_targets": 52,
+  "sites": {
+    "consumer": [
+      "0xb612d0",
+      "0xb60d70",
+      "0xb5f200"
+    ],
+    "copy": [
+      "0x50b800",
+      "0x50c330",
+      "0x50b110"
+    ],
+    "ctor": [
+      "0x1351460",
+      "0x134df40",
+      "0x134f410"
+    ],
+    "entry": [
+      "0x505910",
+      "0x506440",
+      "0x505220"
+    ],
+    "field_init": [
+      "0x509af0",
+      "0x50a620",
+      "0x509400"
+    ],
+    "fields": [
+      "0x50d57c",
+      "0x50e0ac",
+      "0x50ce8c"
+    ],
+    "gate": [
+      "0xb0e870",
+      "0xb0e7a0",
+      "0xb0de00"
+    ],
+    "hero": [
+      "0x505cf0",
+      "0x506820",
+      "0x505600"
+    ],
+    "owner": [
+      "0x9d5080",
+      "0x9d4f40",
+      "0x9d4590"
+    ],
+    "prepare": [
+      "0x94b560",
+      "0x94b660",
+      "0x94a0a0"
+    ],
+    "prereq": [
+      "0xb10220",
+      "0xb10150",
+      "0xb0f7b0"
+    ],
+    "prior_query": [
+      "0xb0faa0",
+      "0xb0f9d0",
+      "0xb0f030"
+    ],
+    "record": [
+      "0x94af40",
+      "0x94b040",
+      "0x949a80"
+    ],
+    "resolve": [
+      "0xb0f160",
+      "0xb0f090",
+      "0xb0e6f0"
+    ],
+    "select": [
+      "0xb0f1f0",
+      "0xb0f120",
+      "0xb0e780"
+    ],
+    "send": [
+      "0x8c0ef0",
+      "0x8c0ff0",
+      "0x8bfa30"
+    ],
+    "set_body": [
+      "0x614460",
+      "0x614f90",
+      "0x613d70"
+    ],
+    "store_tier": [
+      "0xb10934",
+      "0xb10864",
+      "0xb0fec4"
+    ],
+    "tier": [
+      "0xb0e6e0",
+      "0xb0e610",
+      "0xb0dc70"
+    ],
+    "write": [
+      "0xb10720",
+      "0xb10650",
+      "0xb0fcb0"
+    ]
+  },
+  "text98348": [
+    36581376,
+    "3ef739d3cda2f8c592fcbeb3a2fdb690224458c13916f1abc8d525191a32df83"
+  ]
+}
