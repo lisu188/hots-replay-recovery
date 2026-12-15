@@ -148,10 +148,16 @@ def snapshot_agrees(src, pair):
             and src["m_targetUnitFlags"] == 111 and src["m_timer"] == 0)
 
 
-def recover(old, game, states, users, parent, live, current, grid, *, elevation=0, peers=None, offsets=None):
+MOVING_BASE = (281290,"ef0909b0a582993af7298c82d591f2ea4f1f8c395c0322fa64e99159e5dcd975")
+MOVING_INDEX = (443224,"ec2360b37211aa1d0776d19fc3fd513be6fdc0620bb37daad5a484fb795fae80")
+
+
+def recover(old, game, states, users, parent, live, current, grid, *, elevation=0, peers=None, offsets=None,
+            moving=False):
     banks, anchors, uses = defaultdict(tuple), {}, Counter()
     names, labels, selected = defaultdict(set), defaultdict(set), defaultdict(set)
     positions = defaultdict(set)
+    frames = defaultdict(list)
     candidates = []
     start = previous = 0
     for i, r in enumerate(old.decode_replay_game_events(game)):
@@ -176,6 +182,8 @@ def recover(old, game, states, users, parent, live, current, grid, *, elevation=
             if snap:
                 word = snap["m_tag"]
                 positions[word, t].add((u, tuple(snap["m_snapshotPoint"][c] for c in "xyz")))
+                if moving:
+                    frames[word, t].append((i,r,game[start:start+size]))
                 row = at(states.get(divmod(word, 1 << 18), ()), t)
                 if row and row[3] and row[0] < t:
                     link = snap["m_snapshotUnitLink"]
@@ -207,7 +215,21 @@ def recover(old, game, states, users, parent, live, current, grid, *, elevation=
                 or names[link] != {name} or labels[name] != selected[name] or selected[name] != {link}):
             continue
         xyz = tuple(src["m_snapshotPoint"][c] for c in "xyz")
-        if {point for _,point in positions[word,t]} != {xyz}:
+        if moving:
+            pair_rows = frames[word,t]
+            if len(pair_rows)!=2 or pair_rows[0][0]!=i or i+1 in parent:
+                continue
+            j,other,raw = pair_rows[1]
+            if (j!=i+1 or other["_eventid"]!=105 or other["_userid"]!=r["_userid"]
+                    or other["m_sequence"] is not None):
+                continue
+            snapshot = other["m_target"]
+            later = tuple(snapshot["m_snapshotPoint"][c] for c in "xyz")
+            if (later[:2]==xyz[:2] or dict(snapshot,m_snapshotPoint=src["m_snapshotPoint"])!=src
+                    or not height_agrees(grid,later,name,elevation)):
+                continue
+            check(encode_game_events([dict(other,_gameloop=0)],old)==raw,"Following 105 frame")
+        elif {point for _,point in positions[word,t]} != {xyz}:
             continue
         if not height_agrees(grid, xyz, name, elevation, offsets):
             continue
@@ -257,7 +279,7 @@ def corruptions(expected, orders, ledger, protocol):
     return len(mutations)
 
 
-def audit(source, wells, curve, intervals, observations, parent, branch):
+def audit(source, wells, curve, intervals, observations, parent, branch, *, moving=False):
     pinned(source, 635140, SOURCE)
     pinned(wells, 2240899, WELLS)
     old, new = load_protocol(41810), target_protocol()
@@ -272,13 +294,14 @@ def audit(source, wells, curve, intervals, observations, parent, branch):
     predicted = independent_histories(lobby_predictions(source,41810), tracker, source_curve(curve), 19521)
     live = life_test(intervals, predicted, states, OwnerHistory(tracker))
     baseline = {}
-    rows = new.decode_replay_game_events(pinned(parent/"game-inputs.private.bin", *BASE))
-    for (i,t,k),r in zip(json.loads(pinned(parent/"ordinals.private.json", *INDEX)), rows, strict=True):
+    base,index_pin = (MOVING_BASE,MOVING_INDEX) if moving else (BASE,INDEX)
+    rows = new.decode_replay_game_events(pinned(parent/"game-inputs.private.bin", *base))
+    for (i,t,k),r in zip(json.loads(pinned(parent/"ordinals.private.json", *index_pin)), rows, strict=True):
         check(i not in baseline and (t,k) == (r["_gameloop"],r["_eventid"]), "Baseline ledger")
         baseline[i] = r
-    check(len(baseline) == 25906, "Baseline count")
-    orders, ledger, targets, actors = recover(old,game,states,users,baseline,live,links(observations),grid)
-    check(len(orders) == 151, "Coverage")
+    check(len(baseline) == (26763 if moving else 25906), "Baseline count")
+    orders, ledger, targets, actors = recover(old,game,states,users,baseline,live,links(observations),grid,moving=moving)
+    check(len(orders) == (21 if moving else 151), "Coverage")
     native = [native_row(r, orders[j-1]["_gameloop"] if j else 0, new) for j,r in enumerate(orders)]
     wire = native_encode(native)
     check(encode_game_events(orders,new) == wire, "Independent encoding")
@@ -299,4 +322,5 @@ if __name__ == "__main__":
     cli = ArgumentParser(description=__doc__)
     for arg in ("source","wells","curve","intervals","observations","parent","branch"):
         cli.add_argument(arg, type=Path)
+    cli.add_argument("--moving",action="store_true",help="Rebuild the order/update pairs in the 26,763 parent")
     print(json.dumps(audit(**vars(cli.parse_args())), indent=2, sort_keys=True))

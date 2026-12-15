@@ -122,6 +122,41 @@ def wing_link(observations,receipt,parent):
     return {(BRIGHTWING,link)}
 
 
+MOVING_BASE = (281290,"ef0909b0a582993af7298c82d591f2ea4f1f8c395c0322fa64e99159e5dcd975")
+MOVING_INDEX = (443224,"ec2360b37211aa1d0776d19fc3fd513be6fdc0620bb37daad5a484fb795fae80")
+
+
+def unit_observations(histories):
+    """Keep the original frames distinct, including equal positions on the same tag."""
+    table={}
+    for user,items in histories.items():
+        for i,row in items:
+            k=row["_eventid"]
+            src=(row["m_target"] if k==105 else
+                 row["m_data"].get("TargetUnit") if k==27 else None)
+            if src:
+                table.setdefault((src["m_tag"],row["_gameloop"]),[]).append((i,user,row))
+    return table
+
+
+def moving_pair(table,i,user,row):
+    """Require one recorded order and one following keyless update on the same unit."""
+    src=row["m_data"]["TargetUnit"]
+    group=table.get((src["m_tag"],row["_gameloop"]),[])
+    if len(group)!=2 or group[0]!=(i,user,row):
+        return None
+    j,owner,nxt=group[1]
+    if j!=i+1 or user!=owner or nxt["_eventid"]!=105 or nxt["m_sequence"] is not None:
+        return None
+    target=nxt["m_target"]
+    point=target["m_snapshotPoint"]
+    if target!=dict(src,m_snapshotPoint=point):
+        return None
+    if all(point[c]==src["m_snapshotPoint"][c] for c in "xy"):
+        return None
+    return target
+
+
 def project(a):
     pinned(a.source,635140,SOURCE)
     binding,geo=geometry(a.source,a.gate,a.wells,a.curve,a.catalogs)
@@ -134,12 +169,18 @@ def project(a):
     histories,frames=history(old,raw)
     target=target_protocol()
     extended=getattr(a,"brightwing",None) is not None
+    moving=getattr(a,"moving",False)
+    check(not (moving and extended),"Separate source populations")
     base,index=(BBASE,BINDEX) if extended else (BASE,INDEX)
+    if moving:
+        base,index=MOVING_BASE,MOVING_INDEX
+        observations=unit_observations(histories)
     parent=read_parent(a.parent,base,index,target)
     if extended:
         native=wing_link(a.observations,a.brightwing,parent)
     by_target,by_actor,counts=Counter(),Counter(),Counter()
     chosen={}
+    movement=Counter()
     for u,items in histories.items():
         usage=Counter(r["m_sequence"] for _,r in items if r["_eventid"]==27)
         for i,row,actor,anchor in selected_orders(items):
@@ -170,7 +211,19 @@ def project(a):
                 counts["target_life"]+=1
                 continue
             seen=peers[tag,tick]
-            if not unchanged_position(seen,src):
+            if moving:
+                later=moving_pair(observations,i,u,row)
+                if later is None or i+1 in parent or set(seen)!={u}:
+                    counts["outside_pair"]+=1
+                    continue
+                other=dict(row,m_data={"TargetUnit":later})
+                if resolve(other,obj,geo,native,good,bad) is None:
+                    counts["second_snapshot_unresolved"]+=1
+                    continue
+                prev,bits=frames[i+1]
+                following=observations[src["m_tag"],tick][1][2]
+                check(prev==tick and encode_physical(old,following,prev)==bits,"Update frame")
+            elif not unchanged_position(seen,src):
                 counts["position_conflict"]+=1
                 continue
             if extended and name!=BRIGHTWING:
@@ -185,10 +238,18 @@ def project(a):
             flags,={delete_zero_bit(row["m_cmdFlags"],b) for b in range(9,15)}
             check(flags==0x80108 and snap["m_snapshotPoint"]==src["m_snapshotPoint"],"Shape")
             chosen[i]=dict(row,m_cmdFlags=flags,m_vector=None,m_data={"TargetUnit":snap})
+            if moving:
+                first,second=src["m_snapshotPoint"],later["m_snapshotPoint"]
+                d2=sum((first[c]-second[c])**2 for c in "xy")
+                movement["xy_squared_min"]=min(movement.get("xy_squared_min",d2),d2)
+                movement["xy_squared_max"]=max(movement["xy_squared_max"],d2)
             by_target[name]+=1
             by_actor[heroes[actor][0]]+=1
             counts["corroborating_user" if any(v!=u for v in seen) else "issuer_only"]+=1
-    check(counts["physical"]==740 and counts["parent"]==(237 if extended else 86) and sum(counts.values())==1480,"Population")
+    expected=285 if moving else 237 if extended else 86
+    check(counts["physical"]==740 and counts["parent"]==expected and sum(counts.values())==1480,"Population")
+    if moving:
+        check(len(chosen)==21 and counts["issuer_only"]==21,"Changed pair population")
     check(chosen and not set(chosen).intersection(parent),"Branch")
     order=sorted(chosen)
     rows=[chosen[i] for i in order]
@@ -204,6 +265,9 @@ def project(a):
                 world_positions_recomputed=False,execution_verified=False,synchronization_verified=False)
     if extended:
         report.update(altitude_sha256=ALTITUDE,terrain_offset=4096)
+    if moving:
+        report.update(movement=movement,updates_added=0,update_keys_inferred=0,
+                      order_snapshot="first frame",same_loop_different_positions=len(order))
     a.output.mkdir()
     (a.output/"game-inputs.private.bin").write_bytes(wire)
     (a.output/"ordinals.private.json").write_bytes(idx)
@@ -216,4 +280,5 @@ if __name__=="__main__":
     for key in ("source","gate","wells","curve","catalogs","observations","intervals","parent","output"):
         cli.add_argument(key,type=Path)
     cli.add_argument("--brightwing",type=Path,help="Use the 26,057 parent and verified Brightwing flight evidence")
+    cli.add_argument("--moving",action="store_true",help="Use adjacent distinct issuer snapshots and parent 26,763")
     project(cli.parse_args())
