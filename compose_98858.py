@@ -14,6 +14,8 @@ from well_resources_98785 import WELLS
 BUILD = 98858
 ROOT = "38e51a5494abb1b49d61d36343cf9ec3"
 BRANCHES = {
+    "unit_closures": ((586, "0f0a8ea6cd9de14af2b73416da770ee0de4d4315439a906c40799bebdbe73429"),
+                      (1337, "bce8f3e386c56235434afec711d2e71be0978368487eac3824ee5b615762eb5a")),
     "moving_snapshot_orders": ((649, "63bd9ae544e6e2e117269571a468058ae902f0b340f9c2af6671248f0f66e235"),
                                (343, "575f04f653664d94e9a17b81951b58e8ee70a7399aa25e75244c2bd388460728")),
     "stop_orders": ((190, "dfd9ccf572d091a82d6adef23c35c3b96e7047a46fb988e3a4e89329c10cbcb4"),
@@ -297,6 +299,9 @@ def generate(source, branches, output):
     if "moving_snapshot_orders" in branches:
         check({"held_ability_closes", "stop_orders"} <= branches.keys(),
               "Moving hero orders require the 26,763-event baseline")
+    if "unit_closures" in branches:
+        check("moving_snapshot_orders" in branches,
+              "Ordinary unit closures require the 26,784-event baseline")
     source_codec, raw = game(source, SOURCE, 41810)
     check(digest(raw) == SOURCE_GAME_SHA256, "Different TEN game member")
     target = target_protocol()
@@ -452,6 +457,7 @@ if __name__ == "__main__":
     cli.add_argument("--held-ability-closes", type=Path, help="Isolated held ability closes with matching modes")
     cli.add_argument("--stop-orders", type=Path, help="Greymane primary stop orders")
     cli.add_argument("--moving-snapshot-orders", type=Path, help="Hero orders before a same-loop position change")
+    cli.add_argument("--unit-closures", type=Path, help="Closures after recorded unit observations")
     args = cli.parse_args()
     report = generate(args.source, {k:getattr(args,k) for k in BRANCHES if getattr(args,k) is not None}, args.output)
     print(json.dumps({k:report[k] for k in ("projected","missing","first_gap","wire_sha256","accounting_sha256")}))
