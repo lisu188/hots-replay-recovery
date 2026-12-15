@@ -1,0 +1,54 @@
+{
+  "anchors_sha256": "cc582a0a5d2105f0fec231a1337039c3afc95886066a3663b0602fa7f06682bb",
+  "baseline": 26861,
+  "boundaries": {
+    "bare": 2,
+    "point": 65,
+    "unit": 79
+  },
+  "build": 98858,
+  "controls": {
+    "jump": {
+      "anchored": 26119,
+      "intervals": 60860,
+      "no_updates": 34741,
+      "other_close": 0,
+      "other_update": 0,
+      "updates": 71694,
+      "wrong_eligible_close": 0
+    },
+    "next": {
+      "anchored": 809594,
+      "intervals": 1390505,
+      "no_updates": 580809,
+      "other_close": 0,
+      "other_update": 115,
+      "updates": 1755540,
+      "wrong_eligible_close": 0
+    }
+  },
+  "counts": {
+    "existing_updates": 27,
+    "jump_closes": 87,
+    "next_closes": 59,
+    "point_updates": 27,
+    "points_missing": 41,
+    "units_missing": 124
+  },
+  "execution_verified": false,
+  "keys_inferred": true,
+  "ledger_bytes": 3019,
+  "ledger_sha256": "14207d84376557a1785b8c8513a280686437360fd8615f4b0be989aad7652f02",
+  "origins": {
+    "TargetPoint": 53,
+    "TargetUnit": 93
+  },
+  "parent": "6d849b0647cd9a7bc85fb42ac733724aca2f92e29256160d5d98b8b3681c7f02",
+  "playback_verified": false,
+  "rows": 173,
+  "source": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "state_two_translated": false,
+  "sync_added": 0,
+  "wire_bytes": 1529,
+  "wire_sha256": "e722c6ea6805e66f2d487f437b5dd806c04e5776ad69c225aebcb7bd0f6b10a6"
+}
