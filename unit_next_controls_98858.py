@@ -1,5 +1,6 @@
-"""Score masked 105-containing runs under fresh ordinary K and K+1 on 75 physical controls."""
+"""Measure masked closures after unit orders across 75 labelled controls."""
 from argparse import ArgumentParser
+from functools import partial
 from collections import Counter, defaultdict
 from concurrent.futures import ProcessPoolExecutor
 from contextlib import closing
@@ -37,7 +38,7 @@ def windows(masked):
             yield i,c,q,t-masked[i-1][0]
 
 
-def score(rows, read, close):
+def score(rows, read, close, *, endings=False):
     result = Counter()
     masked = [(t,k,q if k==27 else None,s if k==103 else None) for _,t,k,q,_,s,*_ in rows]
     for i,c,q,gap in windows(masked):
@@ -47,8 +48,28 @@ def score(rows, read, close):
         close(rows[c])
         updates = [read(row) for row in rows[i+1:c]]
         roles = ["all"] + (["spaced"] if gap >= 3 else [])
+        if endings and all(r[2]==105 for r in rows[i+1:c]):
+            roles += ["only105"]
+            if gap>=3:
+                roles += ["only105_spaced"]
+            if masked[i-1][1:]==(103,None,0):
+                roles += ["only105_after_close"]
+                if gap>=3:
+                    roles += ["only105_spaced_after_close"]
         for role in roles:
             result[role+"_runs"] += 1
+            if endings:
+                actual = rows[c][3]
+                if actual is None:
+                    result[role+"_unlabelled_close"] += 1
+                else:
+                    result[role+"_labelled_close"] += 1
+                    if actual!=q:
+                        result[role+"_wrong_close"] += 1
+                if any(row[3]!=q for row in rows[i+1:c]):
+                    result[role+"_foreign_runs"] += 1
+                    if actual is not None and actual!=q:
+                        result[role+"_wrong_after_foreign"] += 1
             prev = start
             for event,update in zip(rows[i+1:c],updates,strict=True):
                 suffix = "unit" if update[0] == "U" else "point"
@@ -66,7 +87,7 @@ def score(rows, read, close):
     return result
 
 
-def modern(job):
+def modern(job,*,endings=False):
     key,path,idx,proof = job
     meta,users,h = table(idx)
     build = 98785 if proof['group'] == '98785' else 98858
@@ -77,11 +98,11 @@ def modern(job):
     check(digest(raw)==proof['game']==meta['game'],"Wrong control game member")
     counts = Counter()
     for u,rows in users.items():
-        counts.update(score(rows,lambda r:target(raw,r,int(u)),lambda r:physical(raw,r,int(u),False)))
+        counts.update(score(rows,lambda r:target(raw,r,int(u)),lambda r:physical(raw,r,int(u),False),endings=endings))
     return build,key,counts
 
 
-def transition(job):
+def transition(job,*,endings=False):
     build,path,key,member = job
     check(digest(path.read_bytes())==key,"Wrong transition control")
     p = load_protocol(build)
@@ -109,7 +130,7 @@ def transition(job):
     check(bits==8*len(raw),"Incomplete transition decode")
     counts = Counter()
     for rows in users.values():
-        counts.update(score(rows,lambda row:row[4],lambda row:None))
+        counts.update(score(rows,lambda row:row[4],lambda row:None,endings=endings))
     return build,key,counts
 
 
@@ -131,7 +152,7 @@ def measure(a):
     summary, checks, by_build = defaultdict(Counter),{},Counter()
     with ProcessPoolExecutor(a.workers) as pool:
         for runner,controls in ((transition,others),(modern,jobs)):
-            for build,key,counts in pool.map(runner,controls):
+            for build,key,counts in pool.map(partial(runner,endings=getattr(a,"endings",False)),controls):
                 summary[build].update(counts)
                 checks[key] = dict(build=build,counts=counts)
                 by_build[build] += 1
@@ -145,6 +166,7 @@ if __name__ == '__main__':
     for name in ('paths','original','additional','fresh','holdout','inventory','public','hanamura','output'):
         cli.add_argument(name,type=Path)
     cli.add_argument('--workers',type=int,choices=(1,2,3),default=2)
+    cli.add_argument("--endings",action="store_true",help="Also score closing keys, including unit-only runs")
     args = cli.parse_args()
     result = measure(args)
     with args.output.open('xb') as f:
