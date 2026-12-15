@@ -1,0 +1,54 @@
+{
+  "alternative_source_rows": 62392,
+  "build": 98858,
+  "closes": 9235,
+  "creation_verified": false,
+  "dispatch_verified": false,
+  "files": {
+    "baseline-27034.zip": {
+      "bytes": 4014754,
+      "sha256": "7b3b96d0a36dd2d439ac7cbba4d2354bfb3238c543b2ab8555de500a2bf24002"
+    },
+    "conditional-game-inputs.bin": {
+      "bytes": 655556,
+      "sha256": "d348609df7b16681e974c5ceae11888fcafbd461dba786b85d9c81a0dcb3ec65"
+    },
+    "links.json": {
+      "bytes": 439495,
+      "sha256": "8433980b8b3a1d8f15493c85b626efb933c9d892044c442926f095bac37cde6d"
+    },
+    "source-to-output.json": {
+      "bytes": 570470,
+      "sha256": "a808e28498b4ef834e1e027bec6d86f38e47aa856a23fdeaac20932192e874d5"
+    }
+  },
+  "methods": {
+    "jump": 177,
+    "next": 6076,
+    "point_three": 2740,
+    "point_two_empty": 202,
+    "point_two_long": 40
+  },
+  "missing": 41865,
+  "original_parent_rows": 27034,
+  "original_sync_preserved": 308,
+  "playback_verified": false,
+  "point_pairs": 9060,
+  "point_updates": 5753,
+  "promoted_inputs": 0,
+  "repeated_unit_aliases": 0,
+  "source": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "source_rows": 104257,
+  "start_exclusions": {
+    "no_ordinary_descriptor": 38,
+    "no_separated_close": 319,
+    "nonconsecutive": 503,
+    "other_key_use": 39,
+    "unit_without_field": 800,
+    "unprojected_order": 2139
+  },
+  "status": "conditional",
+  "target_input_rows": 52207,
+  "unit_pairs": 1125,
+  "verified_target_sync": 0
+}
