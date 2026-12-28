@@ -21,6 +21,51 @@ EXTENDED_TERMINAL = "ccb25583cc44cf1c2850bc0fc52d8c8338558f4b0703db2b925cbf4a4b5
 PRIOR_TERMINAL = "e11388be575a9588886366cd64dc216bdb8f311df7c66a65b8b662e4e8c8fa0f"
 
 
+DEFENDER_FIELDS = "1a275d6f92b8a961f26c3bbfb38f89d4c8f1bf2c092f8cd9bd8c537fe73a9454"
+
+
+def validate_defender_orders(receipt, data, ledger, accounting, fields_hash):
+    """Match the historical camp branch within the complete source ledger."""
+    from compose_98858 import BRANCHES
+    from encoders import encode_game_events
+    from opening_birth_wire import target_protocol
+    from point_sessions_98785 import strip
+
+    name = "defender_orders"
+    expected = [list(pair) for pair in BRANCHES[name]]
+    branch = receipt["branches"].get(name)
+    if branch != expected or not {"tyrande_heal","talent_extension"} <= receipt["branches"].keys():
+        raise ValueError("Missing or different defender parent")
+    if fields_hash != DEFENDER_FIELDS:
+        raise ValueError("Missing or different defender fields")
+    wanted = {}
+    seen = 0
+    for i,raw in enumerate(accounting.splitlines()):
+        line = json.loads(raw)
+        if line[4] and name in line[4]:
+            if line[4] != [name] or line[0] != i or line[3] != 27 or len(line) != 6:
+                raise ValueError("Conflicting defender attribution")
+            wanted[i] = line[:4]
+        seen += 1
+    if seen != 104257 or len(wanted) != 201:
+        raise ValueError("Incomplete defender ledger")
+    p = target_protocol()
+    orders, rows = [], []
+    for entry,r in zip(json.loads(ledger),p.decode_replay_game_events(data),strict=True):
+        i,t,k = entry
+        if i not in wanted:
+            continue
+        if (wanted[i] != [i,r["_gameloop"],r["_userid"]["m_userId"],r["_eventid"]] or
+                (t,k) != (r["_gameloop"],27)):
+            raise ValueError("Changed defender order binding")
+        orders.append(strip(r))
+        rows.append(entry)
+    wire = encode_game_events(orders,p)
+    index = json.dumps(rows,separators=(",",":")).encode()
+    if [[len(v),digest(v)] for v in (wire,index)] != expected:
+        raise ValueError("Detached defender branch differs")
+
+
 def validate_talent_branch(receipt, evidence, data, ledger):
     """Check all 41 selectors and both disjoint branches against the sealed TEN stream."""
     from encoders import encode_game_events
@@ -197,6 +242,7 @@ def seal(projection, original, message_dir, message_receipt, tracker, tracker_re
         from opening_birth_wire import target_protocol
         raw_fields = add("game/unit-targets/receipt.json", unit_target_fields/"report.json")
         if digest(raw_fields) not in {
+                DEFENDER_FIELDS,
                 "62ccc5d6e5f9b9c7d7171515bc7db691f7ffb253825e9fbe532b9a052f6cdd96",
                 "d6b2fc41ff856c1439ad900d6e79771ce618711909e3e74cc85c96b401462bad",
                 "d477163ac1974d96f04950cd73dded113e5255a699f4c2d3d9491664af6d362c",
@@ -228,6 +274,11 @@ def seal(projection, original, message_dir, message_receipt, tracker, tracker_re
                 if (k,t)!=(105,loc["loop"]) or row["m_target"]!=decoder.instance(child) or decoder.used_bits()!=loc["bits"]:
                     raise ValueError("Complete event and detached target disagree")
                 complete_with_field += 1
+    if "defender_orders" in receipt["branches"]:
+        validate_defender_orders(receipt,paths["game/sparse-game-inputs.bin"],paths["game/source-ordinals.json"],
+                                 paths["game/all-source-inputs.jsonl"],digest(paths.get("game/unit-targets/receipt.json",b"")))
+    elif "game/unit-targets/receipt.json" in paths and digest(paths["game/unit-targets/receipt.json"]) == DEFENDER_FIELDS:
+        raise ValueError("Defender fields require the matching orders")
     if "talents" in receipt["branches"]:
         if talent_awards is None or talent_receipt is None:
             raise ValueError("Provide the award stream and receipt for the selected talents")

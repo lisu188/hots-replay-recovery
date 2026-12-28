@@ -14,6 +14,8 @@ from well_resources_98785 import WELLS
 BUILD = 98858
 ROOT = "38e51a5494abb1b49d61d36343cf9ec3"
 BRANCHES = {
+    "defender_orders": ((6331, "0410e68d8c6a2496a9da4a21a0f85de625e9a19b344ceb4e5a47dd5fbaee6aac"),
+                        (3288, "b6b0951f2bb38fe9005907e3ee79106ec7502984007b08d50fd6155c495218ba")),
     "talent_extension": ((103, "92c19dbbac270bd7b56524c0fdb90635989b3eba66ced7ea15cab3db55ffeaa7"),
                          (226, "73dd385f65de2b982e93d7ec1c42895d5776652511a8cd575b31dedc5495bd96")),
     "tyrande_heal": ((680, "9523d6735e44e1994b42ed50df940f3da5b9538f42080c38ccdd09ac3755b124"),
@@ -311,6 +313,9 @@ def generate(source, branches, output):
     if "activation_bounds" in branches:
         check("unit_closures" in branches,
               "Activation bounds require the 26,861-event baseline")
+    if "defender_orders" in branches:
+        check({"tyrande_heal","talent_extension"} <= branches.keys(),
+              "Defender orders require the verified 27,067-event parent")
     if "tyrande_heal" in branches:
         check("activation_bounds" in branches and "tyrande_mark" in branches,
               "Healing orders require the verified 27,034-event parent")
@@ -474,6 +479,7 @@ if __name__ == "__main__":
     cli.add_argument("--unit-closures", type=Path, help="Closures after recorded unit observations")
     cli.add_argument("--activation-bounds", type=Path, help="Keys before a higher command activation")
     cli.add_argument("--tyrande-heal", type=Path, help="Light of Elune hero orders in ordinary unit mode")
+    cli.add_argument("--defender-orders", type=Path, help="Recorded attempts targeting neutral camp defenders")
     cli.add_argument("--talent-extension", type=Path, help="Tier two column four and subsequent purchases")
     args = cli.parse_args()
     report = generate(args.source, {k:getattr(args,k) for k in BRANCHES if getattr(args,k) is not None}, args.output)
