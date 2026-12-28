@@ -1,0 +1,200 @@
+{
+  "admitted": 41,
+  "baseline": "5c0ecc44c0559fc2a695a628a2899b25b8570a590a81ad241e0bb3ccf7ba1d0a",
+  "changes": [
+    {
+      "after": 6,
+      "before": 7,
+      "column": 4,
+      "current_coordinate_witnesses": 1,
+      "ordinal": 14242,
+      "talent": "GreymaneGilneanCocktailDraughtOverflow",
+      "tier": 2
+    },
+    {
+      "after": 6,
+      "before": 7,
+      "column": 4,
+      "current_coordinate_witnesses": 1,
+      "ordinal": 14854,
+      "talent": "GreymaneGilneanCocktailDraughtOverflow",
+      "tier": 2
+    },
+    {
+      "after": 6,
+      "before": 7,
+      "column": 4,
+      "current_coordinate_witnesses": 1,
+      "ordinal": 14911,
+      "talent": "GenericTalentMercenaryLord",
+      "tier": 2
+    },
+    {
+      "after": 8,
+      "before": 9,
+      "column": 2,
+      "current_coordinate_witnesses": 256,
+      "ordinal": 23337,
+      "talent": "GreymaneGilneanCocktailIncendiaryElixir",
+      "tier": 3
+    },
+    {
+      "after": 8,
+      "before": 9,
+      "column": 2,
+      "current_coordinate_witnesses": 256,
+      "ordinal": 25042,
+      "talent": "GreymaneGilneanCocktailIncendiaryElixir",
+      "tier": 3
+    },
+    {
+      "after": 10,
+      "before": 11,
+      "column": 1,
+      "current_coordinate_witnesses": 410,
+      "ordinal": 36302,
+      "talent": "GreymaneHeroicAbilityGoForTheThroat",
+      "tier": 4
+    },
+    {
+      "after": 10,
+      "before": 11,
+      "column": 1,
+      "current_coordinate_witnesses": 410,
+      "ordinal": 40657,
+      "talent": "GreymaneHeroicAbilityGoForTheThroat",
+      "tier": 4
+    },
+    {
+      "after": 14,
+      "before": 15,
+      "column": 3,
+      "current_coordinate_witnesses": 292,
+      "ordinal": 50040,
+      "talent": "GreymaneInnerBeastOnTheProwl",
+      "tier": 5
+    },
+    {
+      "after": 12,
+      "before": 13,
+      "column": 1,
+      "current_coordinate_witnesses": 287,
+      "ordinal": 56884,
+      "talent": "GreymaneDarkflightDisengageRunningWild",
+      "tier": 5
+    },
+    {
+      "after": 15,
+      "before": 17,
+      "column": 1,
+      "current_coordinate_witnesses": 248,
+      "ordinal": 65374,
+      "talent": "GreymaneGilneanCocktailConcentratedBlast",
+      "tier": 6
+    },
+    {
+      "after": 15,
+      "before": 17,
+      "column": 1,
+      "current_coordinate_witnesses": 248,
+      "ordinal": 67378,
+      "talent": "GreymaneGilneanCocktailConcentratedBlast",
+      "tier": 6
+    },
+    {
+      "after": 21,
+      "before": 23,
+      "column": 3,
+      "current_coordinate_witnesses": 121,
+      "ordinal": 84184,
+      "talent": "GreymaneHuntersBlunderbuss",
+      "tier": 7
+    },
+    {
+      "after": 21,
+      "before": 23,
+      "column": 3,
+      "current_coordinate_witnesses": 121,
+      "ordinal": 85547,
+      "talent": "GreymaneHuntersBlunderbuss",
+      "tier": 7
+    }
+  ],
+  "checks": {
+    "different_tier": 1,
+    "name_or_definition": 6,
+    "prior_gap": 22,
+    "stored": 41
+  },
+  "current_controls": "29218564fa9e76f47c5ee78a413be431b5c5570016d82d20c95686e422eb4a07",
+  "dependent": [
+    23337,
+    25042,
+    36302,
+    40657,
+    50040,
+    56884,
+    65374,
+    67378,
+    84184,
+    85547
+  ],
+  "direct": [
+    14242,
+    14854,
+    14911
+  ],
+  "execution_verified": false,
+  "extension": {
+    "game-inputs.private.bin": {
+      "bytes": 103,
+      "sha256": "92c19dbbac270bd7b56524c0fdb90635989b3eba66ced7ea15cab3db55ffeaa7"
+    },
+    "ordinals.private.json": {
+      "bytes": 226,
+      "sha256": "73dd385f65de2b982e93d7ec1c42895d5776652511a8cd575b31dedc5495bd96"
+    },
+    "talent-awards.sparse.private.bin": {
+      "bytes": 1474,
+      "sha256": "51ffac19f3a97d2cbae3844d18c7489cca2abefe2a351ebc8acfd0b9f3b34f27"
+    }
+  },
+  "files": {
+    "game-inputs.private.bin": {
+      "bytes": 309,
+      "sha256": "e58389524750c118833570c42d93520f5fe4fc31eacfdd2d50c6b389db69bad4"
+    },
+    "ordinals.private.json": {
+      "bytes": 680,
+      "sha256": "572e25f569219c4dfc3c67552ccd95a547c0ed9d049a530b4ac772e6683b0014"
+    },
+    "talent-awards.sparse.private.bin": {
+      "bytes": 4455,
+      "sha256": "22e80d88f779576eebee3aaf2c7b26b9188ea85c0907501a1dc38ca744e8de47"
+    }
+  },
+  "historical_levels_and_timing_assumed": true,
+  "map_sha256": "3e76baaf8905017fc36a782a80fde8db620552d585ab0e2a0596cb9dd6ad489e",
+  "missing": 29,
+  "original": 70,
+  "playback_verified": false,
+  "prior_files": {
+    "game-inputs.private.bin": {
+      "bytes": 213,
+      "sha256": "aa9e7d9e4b2abf421c956522b535387e7cf72934aa4552771e442299dc140b1b"
+    },
+    "ordinals.private.json": {
+      "bytes": 455,
+      "sha256": "732bdb2c513421c77a69e3c5e395d9f07fbfa2144369ce2f28db7d0c6058b3d5"
+    },
+    "talent-awards.sparse.private.bin": {
+      "bytes": 2988,
+      "sha256": "7a60fb1b59297d12d393a71e66b56598937b085d996172bd8da7141d0bdd3d42"
+    }
+  },
+  "same_hero_required_for_coordinate": false,
+  "selector_six_inferred_from_map": true,
+  "source": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "synchronization_verified": false,
+  "target_build": 98858
+}
