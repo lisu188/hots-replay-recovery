@@ -177,7 +177,7 @@ class Grammar:
         raise ValueError("Too many reductions before shift")
 
 
-def tokens(candidate,files,t,includes,hist):
+def tokens(candidate,files,t,includes,hist,wrapper=None):
     seen = set()
 
     def visit(name,src):
@@ -196,17 +196,28 @@ def tokens(candidate,files,t,includes,hist):
                     pending = here
                 continue
             m = INCLUDE.fullmatch(word)
-            check(rule==70 and m,"Unsupported include")
-            key = m[1].decode("ascii").lower()+".galaxy"
-            check(key in files,"Unknown library")
+            if name=="<wrapper>" and word==b'"MapScript.galaxy"':
+                check(rule==70 and ROOT not in files,"Ambiguous map source")
+                key = ROOT
+            else:
+                if wrapper is not None and m is None:
+                    m = re.fullmatch(rb'"(Lib[A-Za-z0-9_]+)(?:\.galaxy)?"',word)
+                check(rule==70 and m,"Unsupported include")
+                key = m[1].decode("ascii").lower()+".galaxy"
+                check(key in files,"Unknown library")
             includes.append((name,pending,key,key not in seen))
             pending = None
             if key not in seen:
                 seen.add(key)
-                yield from visit(key,files[key])
+                yield from visit(key,candidate if key==ROOT else files[key])
         check(pending is None,"Missing include path")
 
-    yield from visit(ROOT,candidate)
+    if wrapper is None:
+        yield from visit(ROOT,candidate)
+    else:
+        yield from visit("<wrapper>",wrapper)
+        check(ROOT in seen,"Map not included")
+        seen.remove(ROOT)
     check(seen==set(files),"Unreached library")
     yield ROOT,0,-1,b""
 
@@ -232,12 +243,12 @@ def declaration(chunk,definition):
     return chunk[1][3].decode("ascii"),"definition" if definition else "prototype",name,line
 
 
-def parse(candidate,files,t,kinds):
+def parse(candidate,files,t,kinds,wrapper=None):
     advance = lru_cache(120000)(Grammar(t).advance)
     states = {(0,)}
     hist,counts,sizes = Counter(),Counter(),Counter()
     includes,entries,chunk = [],[],[]
-    for name,line,r,w in tokens(candidate,files,t,includes,hist):
+    for name,line,r,w in tokens(candidate,files,t,includes,hist,wrapper):
         options = alternatives(r,w,kinds)
         future,outcomes = set(),set()
         for stack in states:
