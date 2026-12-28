@@ -1,0 +1,418 @@
+{
+  "catalog_state_verified": false,
+  "code": {
+    "binding": "cc3ba07646ea848a5ad2a4e1c1cce141ae9712e58a7cdc1f0d26142e2ba91544",
+    "byte_count": 11632,
+    "callback_writes": {
+      "CAbilAttack": "0xb905a0",
+      "CAbilEffectTarget": "0xba6210",
+      "CAbilMove": "0xb9a4a0",
+      "CAbilRedirectTarget": "0xc09d80"
+    },
+    "default": "0xa27830",
+    "spans": 69,
+    "transfers": 211,
+    "writers": 24
+  },
+  "excluded_helpers": {
+    "inner": "0x201d410",
+    "source1": "0x201d230",
+    "source2": "0x201d320"
+  },
+  "historical_manager_verified": false,
+  "images": {
+    "98348": {
+      "bytes": 53573840,
+      "sha256": "efdf5a2f13dfe4f66a63f525f4d4ae3c953064232c60da74b4e6540aa534dca9",
+      "sizes": [
+        168,
+        1008,
+        208,
+        184,
+        288,
+        424,
+        328,
+        352,
+        1120,
+        1296,
+        536,
+        536,
+        496,
+        296,
+        240,
+        240,
+        2960,
+        512,
+        640
+      ],
+      "tables": [
+        "0x2ba1050",
+        "0x2bda018"
+      ]
+    },
+    "98785": {
+      "bytes": 53571792,
+      "sha256": "e85cd9bd26746c0404956ccd187595dc5abfcb2c1a12c3c27ea06396ce360255",
+      "sizes": [
+        168,
+        1008,
+        208,
+        184,
+        288,
+        424,
+        328,
+        352,
+        1120,
+        1296,
+        536,
+        536,
+        496,
+        296,
+        240,
+        240,
+        2960,
+        512,
+        640
+      ],
+      "tables": [
+        "0x2ba0c80",
+        "0x2bd9c48"
+      ]
+    },
+    "98858": {
+      "bytes": 53588176,
+      "sha256": "979c24d87e60a40c36d540bbe39a926bfa55497ffc3dd6ef1bf5991b70fbf3e1",
+      "sizes": [
+        168,
+        1008,
+        208,
+        184,
+        288,
+        424,
+        328,
+        352,
+        1120,
+        1296,
+        536,
+        536,
+        496,
+        296,
+        240,
+        240,
+        2960,
+        512,
+        640
+      ],
+      "tables": [
+        "0x2ba4250",
+        "0x2bdd218"
+      ]
+    }
+  },
+  "instruction_builds": [
+    98348
+  ],
+  "metadata_only": [
+    98785,
+    98858
+  ],
+  "promoted_inputs": 0,
+  "redirect_resolved": false,
+  "registration": [
+    {
+      "capacity": 0,
+      "custom": [],
+      "index": 0,
+      "name": "CAbil"
+    },
+    {
+      "capacity": 0,
+      "custom": [],
+      "index": 1,
+      "name": "CAbilEffect"
+    },
+    {
+      "capacity": 0,
+      "custom": [],
+      "index": 2,
+      "name": "CAbilQueueable"
+    },
+    {
+      "capacity": 0,
+      "custom": [],
+      "index": 3,
+      "name": "CAbilRedirect"
+    },
+    {
+      "capacity": 20,
+      "custom": [],
+      "index": 4,
+      "name": "CAbilArmMagazine"
+    },
+    {
+      "capacity": 3,
+      "custom": [
+        0,
+        1,
+        2
+      ],
+      "index": 5,
+      "name": "CAbilAttack"
+    },
+    {
+      "capacity": 1,
+      "custom": [],
+      "index": 6,
+      "name": "CAbilAugment"
+    },
+    {
+      "capacity": 2,
+      "custom": [],
+      "index": 7,
+      "name": "CAbilBehavior"
+    },
+    {
+      "capacity": 2,
+      "custom": [],
+      "index": 8,
+      "name": "CAbilEffectInstant"
+    },
+    {
+      "capacity": 4,
+      "custom": [
+        0
+      ],
+      "index": 9,
+      "name": "CAbilEffectTarget"
+    },
+    {
+      "capacity": 2,
+      "custom": [],
+      "index": 10,
+      "name": "CAbilMorph"
+    },
+    {
+      "capacity": 2,
+      "custom": [],
+      "index": 11,
+      "name": "CAbilMorphPlacement"
+    },
+    {
+      "capacity": 5,
+      "custom": [
+        0
+      ],
+      "index": 12,
+      "name": "CAbilMove"
+    },
+    {
+      "capacity": 2,
+      "custom": [],
+      "index": 13,
+      "name": "CAbilQueue"
+    },
+    {
+      "capacity": 1,
+      "custom": [],
+      "index": 14,
+      "name": "CAbilRedirectInstant"
+    },
+    {
+      "capacity": 1,
+      "custom": [
+        0
+      ],
+      "index": 15,
+      "name": "CAbilRedirectTarget"
+    },
+    {
+      "capacity": 30,
+      "custom": [],
+      "index": 16,
+      "name": "CAbilRevive"
+    },
+    {
+      "capacity": 6,
+      "custom": [],
+      "index": 17,
+      "name": "CAbilStop"
+    },
+    {
+      "capacity": 5,
+      "custom": [],
+      "index": 18,
+      "name": "CAbilTransport"
+    }
+  ],
+  "sites": {
+    "CAbilArmMagazine": [
+      "0xbb61d0",
+      "0xbb5cd0",
+      "0xbb4180"
+    ],
+    "CAbilAttack": [
+      "0xb91d80",
+      "0xb91820",
+      "0xb8fcb0"
+    ],
+    "CAbilAttack_keep": [
+      "0xb905a0",
+      "0xb90040",
+      "0xb8e4d0"
+    ],
+    "CAbilAugment": [
+      "0xc03a40",
+      "0xc03570",
+      "0xc01a40"
+    ],
+    "CAbilBehavior": [
+      "0xc07050",
+      "0xc06b80",
+      "0xc05050"
+    ],
+    "CAbilEffectInstant": [
+      "0xba9920",
+      "0xba9420",
+      "0xba78d0"
+    ],
+    "CAbilEffectTarget": [
+      "0xba9a40",
+      "0xba9540",
+      "0xba79f0"
+    ],
+    "CAbilEffectTarget_keep": [
+      "0xba6210",
+      "0xba5d10",
+      "0xba41c0"
+    ],
+    "CAbilMorph": [
+      "0xbc15f0",
+      "0xbc10f0",
+      "0xbbf5a0"
+    ],
+    "CAbilMorphPlacement": [
+      "0xbc16c0",
+      "0xbc11c0",
+      "0xbbf670"
+    ],
+    "CAbilMove": [
+      "0xb996f0",
+      "0xb991c0",
+      "0xb97670"
+    ],
+    "CAbilMove_keep": [
+      "0xb9a4a0",
+      "0xb99f70",
+      "0xb98420"
+    ],
+    "CAbilQueue": [
+      "0xbc7ad0",
+      "0xbc75d0",
+      "0xbc5a80"
+    ],
+    "CAbilRedirectInstant": [
+      "0xc09730",
+      "0xc09260",
+      "0xc07730"
+    ],
+    "CAbilRedirectTarget": [
+      "0xc09790",
+      "0xc092c0",
+      "0xc07790"
+    ],
+    "CAbilRedirectTarget_keep": [
+      "0xc09d80",
+      "0xc098b0",
+      "0xc07d80"
+    ],
+    "CAbilRevive": [
+      "0xc0bb40",
+      "0xc0b670",
+      "0xc09b40"
+    ],
+    "CAbilStop": [
+      "0xc0ee20",
+      "0xc0e950",
+      "0xc0ce20"
+    ],
+    "CAbilTransport": [
+      "0xbd0630",
+      "0xbd0160",
+      "0xbce630"
+    ],
+    "checking": [
+      "0x202af70",
+      "0x202afb0",
+      "0x202e1e0"
+    ],
+    "copy": [
+      "0xa51f10",
+      "0xa51dd0",
+      "0xa51420"
+    ],
+    "driver": [
+      "0x97db00",
+      "0x97da80",
+      "0x97c3d0"
+    ],
+    "entries": [
+      "0xa50b20",
+      "0xa509e0",
+      "0xa50030"
+    ],
+    "form": [
+      "0x2031c50",
+      "0x2031c90",
+      "0x2034ec0"
+    ],
+    "grow": [
+      "0xa51b50",
+      "0xa51a10",
+      "0xa51060"
+    ],
+    "lookup": [
+      "0x2031750",
+      "0x2031790",
+      "0x20349c0"
+    ],
+    "post": [
+      "0xbf5a30",
+      "0xbf5560",
+      "0xbf3a30"
+    ],
+    "redirect": [
+      "0xc09a50",
+      "0xc09580",
+      "0xc07a50"
+    ],
+    "registrar": [
+      "0xa51fe0",
+      "0xa51ea0",
+      "0xa514f0"
+    ],
+    "select": [
+      "0x2031dd0",
+      "0x2031e10",
+      "0x2035040"
+    ],
+    "setter": [
+      "0xa27530",
+      "0xa273f0",
+      "0xa26a40"
+    ],
+    "shrink": [
+      "0xa52940",
+      "0xa52800",
+      "0xa51e50"
+    ],
+    "user": [
+      "0x2031850",
+      "0x2031890",
+      "0x2034ac0"
+    ]
+  },
+  "text98348": [
+    36581376,
+    "3ef739d3cda2f8c592fcbeb3a2fdb690224458c13916f1abc8d525191a32df83"
+  ]
+}
