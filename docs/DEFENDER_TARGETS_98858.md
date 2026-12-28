@@ -20,7 +20,7 @@ This projection adds **201 recorded attempts**. It also recovers **854 detached 
 
 Of the 854 new fields, 508 have no sequence in the source and 346 have an explicit sequence. None has an earlier issued command on that sequence in the projected data. The output contains 5,640 detached targets including 27 targets already represented by full inputs. No field becomes a complete input in this step. The earlier 18 conflicting observations remain excluded. Twelve of the new giant snapshots have a matching second user.
 
-Both independently generated sets of seven files match byte for byte. The audit reconstructs the 6,331 order bytes and the 3,288 ordinal bytes, reads the 154-bit fields with an independent bit layout and restores all previous 4,786 target records. It rejects 22 order or index changes and 23 field or index changes.
+Both independently generated sets of six files match byte for byte. The audit reconstructs the 6,331 order bytes and the 3,288 ordinal bytes, reads the 154-bit fields with an independent bit layout and restores all previous 4,786 target records. It rejects 22 order or index changes and 23 field or index changes.
 
 ```text
 python defender_targets_98858.py TEN LEGACY GATE WELLS CURVE CATALOGS observations INTERVALS INPUTS27067 FIELDS4786 FRESH

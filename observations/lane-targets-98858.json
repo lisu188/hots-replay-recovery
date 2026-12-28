@@ -1,0 +1,72 @@
+{
+  "allocation_verified": false,
+  "branch": {
+    "game_bytes": 6453,
+    "game_sha256": "c35c794fa3ac2b729d2b4eac842d72750d3eb29be823bc1db1df9b5244cb3a4a",
+    "ledger_sha256": "b88e7879c997b0f1e4de382b8e627a068a4638f3e2d2102a6d4ddc5009be0348",
+    "rows": 202
+  },
+  "build": 98858,
+  "captures": "1c07e4330a7025d99e47e6ff1e288eab75e36dc8c74b3af54b58fb113f3fc1a3",
+  "counts": {
+    "admitted": {
+      "105/CatapultMinion": 3,
+      "105/FootmanMinion": 596,
+      "105/MercLanerMeleeKnight": 123,
+      "105/MercLanerRangedMage": 58,
+      "105/MercLanerSiegeGiant": 64,
+      "105/RangedMinion": 782,
+      "105/WizardMinion": 232,
+      "27/FootmanMinion": 78,
+      "27/MercLanerMeleeKnight": 12,
+      "27/MercLanerRangedMage": 5,
+      "27/MercLanerSiegeGiant": 7,
+      "27/RangedMinion": 74,
+      "27/WizardMinion": 26
+    },
+    "exact_repeated_key_pairs": 3,
+    "heights": {
+      "105/exact": 663,
+      "105/fractional": 1195,
+      "27/exact": 69,
+      "27/fractional": 133
+    },
+    "order_evidence": {
+      "implicit": 92,
+      "separate": 15,
+      "typed": 95
+    },
+    "status": {
+      "105/allied": 1,
+      "105/different_height": 492,
+      "105/first_wave": 179,
+      "105/included": 1858,
+      "105/outside_match": 1,
+      "105/same_tick": 53,
+      "27/actor": 8,
+      "27/allied": 25,
+      "27/different_height": 69,
+      "27/first_wave": 9,
+      "27/included": 202,
+      "27/issuer_mode": 7,
+      "27/outside_match": 1,
+      "27/reuse": 2,
+      "27/same_tick": 4
+    },
+    "update_sequences": {
+      "absent": 995,
+      "present": 863
+    }
+  },
+  "detached_updates_promoted": 0,
+  "field_receipt": "8f89580463f7dc779581d90f9e1b3ebeb2042caca585ada3094d459f6a9ac6b7",
+  "map": "3e76baaf8905017fc36a782a80fde8db620552d585ab0e2a0596cb9dd6ad489e",
+  "mobile": "867b4c7914fcf50f680b234fef9913a972bd7a4afc4c63863fa82c86045c35b5",
+  "orders": "8ca81cc097c1c2aa42dbd99d59efeeb32ef63fad7a8eaa8e2d2e33c944d26efc",
+  "parent": "903c14665ba2e0e5c7295aa1b0739eefa2ee28575e79aebb215ef45f1c1dc053",
+  "positions_simulated": false,
+  "prior_fields": "1a275d6f92b8a961f26c3bbfb38f89d4c8f1bf2c092f8cd9bd8c537fe73a9454",
+  "root": "38e51a5494abb1b49d61d36343cf9ec3",
+  "schedule": "11d8e75104b2984c42b5db1036dbd32492543fb839d0fe207202095d7a604096",
+  "source": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824"
+}

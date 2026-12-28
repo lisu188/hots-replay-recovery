@@ -50,7 +50,7 @@ def references(directory):
     check("Kaelthas/26/256" not in extra["counts"]["matches"],"Re-evaluate outstanding attack mode")
 
 
-def read_source(old,game,states):
+def read_source(old,game,states,*,types=TYPES,owners=(15,)):
     active=defaultdict(tuple)
     last={}
     frames={}
@@ -79,8 +79,8 @@ def read_source(old,game,states):
                 xyz=tuple(target["m_snapshotPoint"][c] for c in "xyz")
                 positions[word,t].add((u,xyz))
                 s=at(states.get(divmod(word,1<<18),()),t)
-                if s and s[1] in TYPES and s[3]:
-                    check(s[0]<t and s[2]==15,"Non-neutral or exact birth boundary")
+                if s and s[1] in types and s[3]:
+                    check(s[0]<t and s[2] in owners,"Wrong team or exact birth boundary")
                     candidates.append((i,r,prior,payload,active[u],last.get(u),s[1]))
         prior=t
         offset+=size
@@ -202,12 +202,15 @@ def reject(expected,mutations):
         raise ValueError("Accepted corrupted stream or index")
 
 
-def verify_fields(directory,prior,frames,added,old,new,baseline):
-    old_manifest=json.loads(pinned(prior/"report.json",*PREVIOUS))
-    raw=pinned(prior/"unit-targets.private.bin",*FIELD_BASE)
-    idx=pinned(prior/"unit-targets.private.jsonl",*FIELD_INDEX)
+def verify_fields(directory,prior,frames,added,old,new,baseline,*,
+                  pins=(PREVIOUS,FIELD_BASE,FIELD_INDEX),sizes=(4786,5640)):
+    previous,base,ledger=pins
+    old_count,expected_count=sizes
+    old_manifest=json.loads(pinned(prior/"report.json",*previous))
+    raw=pinned(prior/"unit-targets.private.bin",*base)
+    idx=pinned(prior/"unit-targets.private.jsonl",*ledger)
     before={entry["ordinal"]:entry for entry in map(json.loads,idx.splitlines())}
-    check(len(before)==4786 and before.keys().isdisjoint(added),"Detached overlap")
+    check(len(before)==old_count and before.keys().isdisjoint(added),"Detached overlap")
     old_wire,old_index,wire,index=bytearray(),bytearray(),bytearray(),bytearray()
     counts,peers,seq=Counter(),Counter(),Counter()
     first=None
@@ -252,8 +255,9 @@ def verify_fields(directory,prior,frames,added,old,new,baseline):
     reject(expected,cases)
     report=json.loads((directory/"report.json").read_bytes())
     check((report["wire_sha256"],report["index_sha256"])==(digest(wire),digest(index))
-          and report["wire_bytes"]==len(wire)==112800,"Field report hashes")
-    check(report["target_fields"]==5640 and report["parent_complete"]==27 and report["outside_parent"]==5613
+          and report["wire_bytes"]==len(wire)==expected_count*20,"Field report hashes")
+    check(report["target_fields"]==expected_count and report["parent_complete"]==27
+          and report["outside_parent"]==expected_count-27
           and report["prior_position_conflicts"]==old_manifest["prior_position_conflicts"]
           and report["admitted"]==Counter(old_manifest["admitted"])+counts and report["added"]==counts
           and report["added_sequences"]==seq and report["peer_confirmed"]==peers
