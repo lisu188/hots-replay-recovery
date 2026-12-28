@@ -1,5 +1,9 @@
 # Replay recovery working rules
 
+Work autonomously within the requested scope. Parallelize independent investigations and verify assumptions against primary sources. Trace behavior from the real entry point to the code that owns it. Use the project’s vocabulary and keep changes local, preferably in one file. For bugs, replay the same save, seed, request, or input sequence in a regression test that fails before the fix and passes afterward. Profile before optimizing, compare identical workloads, and verify equivalent outputs. Keep documentation current and review the diff. Commit, push, and merge each small working increment into `origin/main` immediately without waiting for another prompt. Respect required checks, reviews, and branch protections. Report advisory or confirmed unrelated CI failures without delaying the merge. Resume from the merged commit and report exact commands, measured results, and remaining gaps.
+
+**Offline only.** Read the “Current hard constraints - 2026-11-16” section and the latest dated entries at the end of this file before starting. Never launch, attach to, or automate the game, launcher, diagnostic maps, or replays. Use static analysis and independent offline tests.
+
 - Continue the TEN_GREYMANE replay migration; preserve the original replay and earlier checkpoints.
 - Commit and publish each small, coherent, verified milestone immediately. Do not accumulate an entire session before publishing.
 - Use main unless an existing repository rule requires a pull request. Never force-push or discard concurrent changes.
