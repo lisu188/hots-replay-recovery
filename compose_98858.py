@@ -14,6 +14,10 @@ from well_resources_98785 import WELLS
 BUILD = 98858
 ROOT = "38e51a5494abb1b49d61d36343cf9ec3"
 BRANCHES = {
+    "talent_extension": ((103, "92c19dbbac270bd7b56524c0fdb90635989b3eba66ced7ea15cab3db55ffeaa7"),
+                         (226, "73dd385f65de2b982e93d7ec1c42895d5776652511a8cd575b31dedc5495bd96")),
+    "tyrande_heal": ((680, "9523d6735e44e1994b42ed50df940f3da5b9538f42080c38ccdd09ac3755b124"),
+                     (326, "7aa0a575e7288d41023773bf0e9f709ac45727ef6cf71038db16b31099733930")),
     "activation_bounds": ((1529, "e722c6ea6805e66f2d487f437b5dd806c04e5776ad69c225aebcb7bd0f6b10a6"),
                           (3019, "14207d84376557a1785b8c8513a280686437360fd8615f4b0be989aad7652f02")),
     "unit_closures": ((586, "0f0a8ea6cd9de14af2b73416da770ee0de4d4315439a906c40799bebdbe73429"),
@@ -307,6 +311,11 @@ def generate(source, branches, output):
     if "activation_bounds" in branches:
         check("unit_closures" in branches,
               "Activation bounds require the 26,861-event baseline")
+    if "tyrande_heal" in branches:
+        check("activation_bounds" in branches and "tyrande_mark" in branches,
+              "Healing orders require the verified 27,034-event parent")
+    if "talent_extension" in branches:
+        check("talents" in branches, "Extended selectors require their earlier 28 purchases")
     source_codec, raw = game(source, SOURCE, 41810)
     check(digest(raw) == SOURCE_GAME_SHA256, "Different TEN game member")
     target = target_protocol()
@@ -464,6 +473,8 @@ if __name__ == "__main__":
     cli.add_argument("--moving-snapshot-orders", type=Path, help="Hero orders before a same-loop position change")
     cli.add_argument("--unit-closures", type=Path, help="Closures after recorded unit observations")
     cli.add_argument("--activation-bounds", type=Path, help="Keys before a higher command activation")
+    cli.add_argument("--tyrande-heal", type=Path, help="Light of Elune hero orders in ordinary unit mode")
+    cli.add_argument("--talent-extension", type=Path, help="Tier two column four and subsequent purchases")
     args = cli.parse_args()
     report = generate(args.source, {k:getattr(args,k) for k in BRANCHES if getattr(args,k) is not None}, args.output)
     print(json.dumps({k:report[k] for k in ("projected","missing","first_gap","wire_sha256","accounting_sha256")}))

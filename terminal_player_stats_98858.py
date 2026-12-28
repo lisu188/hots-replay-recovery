@@ -20,6 +20,7 @@ from verify_signed_tracker import frames
 
 DEATH_REPORT="fb4049163ccc8a6c6a13585b10bfeab8d6b95f645954a8a4fa02e04667858881"
 TALENTS_REPORT="7bce309203e9be50661a9a42d32c683756efdd5914c0893ecb9780eecfd0758e"
+EXTENDED_TALENTS_REPORT="29bc3c2b0e59aafe79191a8b5ba2458a8e595bb4629c2b8ad46aa95f7e193ac1"
 
 
 def score_slots(original):
@@ -35,7 +36,11 @@ def score_slots(original):
 def generate(original,death_report,death_stream,talent_directory,output):
     pinned(original,635140,SOURCE)
     d=json.loads(pinned(death_report,11089,DEATH_REPORT))
-    t=json.loads(pinned(talent_directory/"receipt.json",1852,TALENTS_REPORT))
+    raw_talents=(talent_directory/"receipt.json").read_bytes()
+    receipt_key=digest(raw_talents)
+    check((len(raw_talents),receipt_key) in ((1852,TALENTS_REPORT),(1959,EXTENDED_TALENTS_REPORT)),
+          "Unknown terminal talent receipt")
+    t=json.loads(raw_talents)
     check((d["source"],d["target_root"],t["original"],t["root"])==(SOURCE,ROOT,SOURCE,ROOT),"Different match or build")
     protocol=target_protocol()
     clock=t["conditional_loop"]
@@ -73,7 +78,7 @@ def generate(original,death_report,death_stream,talent_directory,output):
               complete_talent_digests=t["complete_players"],partial_talent_digests=t["partial_players"],
               death_digests=len(by_player),score_cells=len(values),score_sample_time=None,
               unresolved_xp_digests=10,complete_terminal_batch=False,native_playback_verified=False,
-              dependencies=dict(deaths=DEATH_REPORT,talents=TALENTS_REPORT),
+              dependencies=dict(deaths=DEATH_REPORT,talents=receipt_key),
               files={name:dict(bytes=len(raw),sha256=digest(raw)) for name,raw in files.items()})
     check(not output.exists(),"Choose a fresh output directory")
     with TemporaryDirectory(dir=output.parent) as tmp:

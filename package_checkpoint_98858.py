@@ -16,6 +16,38 @@ def digest(raw):
     return sha256(raw).hexdigest()
 
 
+EXTENDED_TALENT_RECEIPT = "872fce299b3fe59298a7892b3e3ed2745575a31803ae6debab3e63b01468c159"
+EXTENDED_TERMINAL = "ccb25583cc44cf1c2850bc0fc52d8c8338558f4b0703db2b925cbf4a4b51f1a9"
+PRIOR_TERMINAL = "e11388be575a9588886366cd64dc216bdb8f311df7c66a65b8b662e4e8c8fa0f"
+
+
+def validate_talent_branch(receipt, evidence, data, ledger):
+    """Check all 41 selectors and both disjoint branches against the sealed TEN stream."""
+    from encoders import encode_game_events
+    from opening_birth_wire import target_protocol
+    from point_sessions_98785 import strip
+
+    p = target_protocol()
+    pairs = [(idx,strip(row)) for idx,row in zip(json.loads(ledger),p.decode_replay_game_events(data),strict=True)
+             if row["_eventid"] == 110]
+    extra = set(evidence["direct"] + evidence["dependent"])
+    if (len(pairs) != 41 or len(extra) != 13 or
+            len({idx[0] for idx,row in pairs}) != len(pairs) or
+            any(idx[1:] != [r["_gameloop"],110] for idx,r in pairs)):
+        raise ValueError("Inconsistent combined selectors")
+    for key, group, pins in (
+        ("talents", [(i,r) for i,r in pairs if i[0] not in extra], evidence["prior_files"]),
+        ("talent_extension", [(i,r) for i,r in pairs if i[0] in extra], evidence["extension"]),
+        (None,pairs,evidence["files"]),
+    ):
+        wire = encode_game_events([r for _,r in group],p)
+        index = json.dumps([i for i,_ in group],separators=(",",":")).encode()
+        measured = [[len(v),digest(v)] for v in (wire,index)]
+        expected = [[pins[n]["bytes"],pins[n]["sha256"]] for n in ("game-inputs.private.bin","ordinals.private.json")]
+        if measured != expected or (key is not None and receipt["branches"].get(key) != expected):
+            raise ValueError("Inconsistent talent branch")
+
+
 def seal(projection, original, message_dir, message_receipt, tracker, tracker_receipt, wells,
          setup, opening, output, talent_awards=None, talent_receipt=None, lobby_projection=None,
          dialog_projection=None, loadout_projection=None, match_objectives=None, match_scores=None,
@@ -35,6 +67,9 @@ def seal(projection, original, message_dir, message_receipt, tracker, tracker_re
         paths[name] = raw
         return raw
     receipt = json.loads(add("game/receipt.json", projection/"receipt.json"))
+    extended_talents = "talent_extension" in receipt["branches"]
+    if extended_talents and "talents" not in receipt["branches"]:
+        raise ValueError("Missing original talent branch")
     if (original.stat().st_size != 635140 or receipt["source_sha256"] != SOURCE
             or receipt["build"] != 98858 or receipt["root"] != "38e51a5494abb1b49d61d36343cf9ec3"):
         raise ValueError("Unexpected projection build or root")
@@ -141,7 +176,7 @@ def seal(projection, original, message_dir, message_receipt, tracker, tracker_re
             raise ValueError("Terminal score timing belongs to a different match or target")
     if terminal_players is not None:
         terminal = json.loads(add("tracker/terminal/receipt.json", terminal_players/"receipt.json",
-                                  "e11388be575a9588886366cd64dc216bdb8f311df7c66a65b8b662e4e8c8fa0f"))
+                                  EXTENDED_TERMINAL if extended_talents else PRIOR_TERMINAL))
         if (terminal["original"],terminal["root"],terminal["build"]) != (
                 receipt["source_sha256"],receipt["root"],receipt["build"]):
             raise ValueError("Terminal player statistics belong to a different match or target")
@@ -197,10 +232,15 @@ def seal(projection, original, message_dir, message_receipt, tracker, tracker_re
         if talent_awards is None or talent_receipt is None:
             raise ValueError("Provide the award stream and receipt for the selected talents")
         add("tracker/sparse-talent-awards.bin", talent_awards,
+            "22e80d88f779576eebee3aaf2c7b26b9188ea85c0907501a1dc38ca744e8de47" if extended_talents else
             "7a60fb1b59297d12d393a71e66b56598937b085d996172bd8da7141d0bdd3d42")
-        evidence = json.loads(add("tracker/talent-receipt.json", talent_receipt))
+        evidence = json.loads(add("tracker/talent-receipt.json", talent_receipt,
+                                  EXTENDED_TALENT_RECEIPT if extended_talents else None))
+        if extended_talents:
+            validate_talent_branch(receipt,evidence,paths["game/sparse-game-inputs.bin"],paths["game/source-ordinals.json"])
+        base_files = evidence["prior_files"] if extended_talents else evidence["files"]
         if not (evidence["target_build"] == 98858 and evidence["map_sha256"] == receipt["map_sha256"]
-                and evidence["files"]["game-inputs.private.bin"]["sha256"] == receipt["branches"]["talents"][0][1]
+                and base_files["game-inputs.private.bin"]["sha256"] == receipt["branches"]["talents"][0][1]
                 and evidence["files"]["talent-awards.sparse.private.bin"]["sha256"] ==
                     digest(paths["tracker/sparse-talent-awards.bin"])):
             raise ValueError("Inconsistent talent-award receipt")

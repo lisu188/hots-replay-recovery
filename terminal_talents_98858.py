@@ -23,6 +23,7 @@ from well_resources_98785 import WELLS
 
 TALENT_REPORT="2059692d00e7530eb76f9f452186c25fc13709e0f57666af159134654358a0ec"
 DISPATCH_REPORT="071506664509ed4907b682964fd3aecdbecb3d00dbce7805046001bf42afc719"
+EXTENDED_REPORT="e24152e26d889c2a8b320ada4397c86dd41bfb588a293882d046767f9be27dc7"
 
 
 def json_bytes(value):
@@ -109,7 +110,10 @@ def physical_case(path,key,map_id):
 
 def qualified_awards(report,directory):
     raw=report.read_bytes()
-    check(digest(raw)==TALENT_REPORT,"Different projected talent report")
+    from talent_inverse_98858 import PROJECTION
+    fingerprint=digest(raw.replace(b"\r\n",b"\n"))
+    check(digest(raw)==TALENT_REPORT or fingerprint in (PROJECTION,EXTENDED_REPORT),
+          "Different projected talent report")
     data=json.loads(raw)
     check(data["target_build"]==98858 and data["map_sha256"]==WELLS,"Different talent scenario")
     award="talent-awards.sparse.private.bin"
@@ -123,6 +127,8 @@ def qualified_awards(report,directory):
         check(row["m_eventName"]==b"TalentChosen" and len(choices[n])+1==detail["target_tier"]
               and detail["target_talent"]==value,"Discontinuous or mismatched target awards")
         choices[n].append(value)
+    check(sum(map(len,choices.values()))==(41 if fingerprint==EXTENDED_REPORT else 28),
+          "Incomplete terminal talent set")
     return choices
 
 
@@ -159,6 +165,8 @@ def generate(original,package,library,talents,awards,dispatch,output,controls):
               qualified_tier_fields=sum(map(len,known.values())),unresolved_tier_fields=sum(len(r["unresolved_tiers"]) for r in partial),
               controls=observed,wire_bytes=len(wire),wire_sha256=digest(wire),partial_sha256=digest(withheld),
               target_timeline_verified=False,additional_verified_syncs=0)
+    if sum(map(len,known.values()))==41:
+        info["extended_purchases"]=EXTENDED_REPORT
     with TemporaryDirectory(dir=output.parent) as tmp:
         stage=Path(tmp)/"talents"
         stage.mkdir()
