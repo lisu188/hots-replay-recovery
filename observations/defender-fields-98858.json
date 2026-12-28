@@ -1,0 +1,83 @@
+{
+  "added": {
+    "MercDefenderMeleeKnight": 247,
+    "MercDefenderRangedMage": 198,
+    "MercDefenderSiegeGiant": 409
+  },
+  "added_sequences": {
+    "absent": 508,
+    "present": 346
+  },
+  "admitted": {
+    "HeroAnubarak": 448,
+    "HeroBarbarian": 442,
+    "HeroFaerieDragon": 379,
+    "HeroGreymane": 687,
+    "HeroKaelthas": 666,
+    "HeroTyrande": 293,
+    "KingsCore": 222,
+    "MercDefenderMeleeKnight": 247,
+    "MercDefenderRangedMage": 198,
+    "MercDefenderSiegeGiant": 409,
+    "TownCannonTowerL2": 377,
+    "TownCannonTowerL3": 33,
+    "TownCannonTowerL3Standalone": 78,
+    "TownGateL215BLUR": 76,
+    "TownGateL215BRUL": 27,
+    "TownGateL3BRULTRVisionBlocked": 6,
+    "TownGateL3VerticalRightVisionBlocked": 8,
+    "TownMoonwellL2": 353,
+    "TownMoonwellL3": 127,
+    "TownTownHallL2": 293,
+    "TownTownHallL3": 240,
+    "TownWallRadial14L3": 6,
+    "TownWallRadial19L2": 11,
+    "TownWallRadial5L2": 14
+  },
+  "allocation_verified": false,
+  "baseline_wire": "b663bd92c7e7e6a0ee1ef5e3ab75852413c5d92bc2de87e44f257c9d39554ddf",
+  "build": 98858,
+  "complete_inputs_added": 0,
+  "controls": "867b4c7914fcf50f680b234fef9913a972bd7a4afc4c63863fa82c86045c35b5",
+  "index_sha256": "055e592c9c39d082deb7a895e4adde7c80d7a5aff45b9f6bb7d82598808ba4a5",
+  "outside_parent": 5613,
+  "parent_complete": 27,
+  "peer_confirmed": {
+    "MercDefenderSiegeGiant": 12
+  },
+  "positions_simulated": false,
+  "prior_position_conflicts": [
+    11069,
+    21095,
+    28498,
+    39824,
+    39842,
+    39860,
+    47504,
+    49073,
+    49110,
+    53348,
+    63049,
+    69030,
+    69078,
+    88848,
+    96402,
+    98189,
+    100102,
+    100131
+  ],
+  "prior_receipt": "62ccc5d6e5f9b9c7d7171515bc7db691f7ffb253825e9fbe532b9a052f6cdd96",
+  "root": "38e51a5494abb1b49d61d36343cf9ec3",
+  "source": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "source_updates": 10851,
+  "target_fields": 5640,
+  "wire_bytes": 112800,
+  "wire_sha256": "3eb21b71824027f06b322ecb52776eb7645e613d5263619c1a28a9fcf8df25c2",
+  "withheld": {
+    "defender_height": 1,
+    "different_same_tick_position": 615,
+    "no_live_primary": 3997,
+    "outside_match": 3,
+    "type_owner_or_height": 595
+  }
+}
