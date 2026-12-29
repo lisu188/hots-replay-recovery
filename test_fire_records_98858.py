@@ -212,7 +212,7 @@ class Audit(unittest.TestCase):
         return dict(source=source, parent=parent, rows=[{**parent, **added}[n] for n in ordered],
                     mapping=[place[home[i]] if i in home else None for i in range(len(source))], names=names,
                     fate=[names.index(fate[i]) for i in range(len(source))],
-                    links=audit.links_from_parent(source, parent, {8: units[8], 10: units[10]}),
+                    links=audit.links_from_parent(source, parent, {8: units[8], 10: units[10]}), eligible=units,
                     witnessed={k: {"recordings": n} for k, n in WITNESS.items()})
 
     def test_accepts_the_conversion_and_refuses_changes(self):
@@ -225,7 +225,52 @@ class Audit(unittest.TestCase):
             with self.subTest(name), self.assertRaises((ValueError, KeyError, IndexError)):
                 audit.inspect(**changed)
             names.append(name)
-        self.assertEqual(len(names), 18)
+        self.assertEqual(len(names), 22)
+
+    def test_conflicting_detached_rows_are_not_full_orders(self):
+        source, parent, units, _ = converted()
+        eligible = fire.eligible_units(units, parent, [8])
+        added, _, home, _ = fire.convert(source, parent, eligible, WITNESS)
+        self.assertTrue(set(range(8, 12)).isdisjoint(added.keys() | home.keys()))
+        self.assertEqual(set(units), {8, 10})
+        eligible = fire.eligible_units(units, parent, [10])
+        added, _, home, _ = fire.convert(source, parent, eligible, WITNESS)
+        self.assertEqual({8, 9, 11}, set(range(8, 12)).intersection(home))
+        self.assertNotIn(10, added)
+        for excluded in ([8], [10]):
+            with self.assertRaisesRegex(ValueError, "Unit field"):
+                audit.inspect(**dict(self.case(), eligible=fire.eligible_units(units, parent, excluded)))
+
+    def test_exclusion_integrity(self):
+        source, parent, units, _ = converted()
+        for bad in ([8, 8], [10, 8], [12], [8.0], [False]):
+            with self.subTest(bad), self.assertRaises(ValueError):
+                fire.eligible_units(units, parent, bad)
+        with self.assertRaises(ValueError):
+            fire.eligible_units(units, {**parent, 8: units[8]}, [8])
+
+    def test_conflicts_derived_from_both_forms_and_all_users(self):
+        target = unit(7, 40)
+        other = deepcopy(target)
+        other["m_snapshotPoint"]["x"] += 1
+        rows = [update(30, target), order(30, 2, {"TargetUnit": target}, user=2), update(31, other),
+                update(30, unit(7, 40, generation=2))]
+        self.assertFalse(audit.position_conflicts(rows))
+        rows.append(update(30, other))
+        self.assertEqual(audit.position_conflicts(rows), {0, 1, 4})
+
+    def test_cannot_drop_an_unreferenced_parent_or_alias_indices(self):
+        case = self.case()
+        case["mapping"][-1] = None
+        case["rows"].pop()
+        case["fate"][-1] = case["names"].index("not_a_command")
+        with self.assertRaisesRegex(ValueError, "Missing parent"):
+            audit.inspect(**case)
+        for key, value in (("mapping", False), ("fate", -1)):
+            case = self.case()
+            case[key][0] = value
+            with self.assertRaises(ValueError):
+                audit.inspect(**case)
 
     def test_links_must_be_one_to_one(self):
         source, parent, units, _ = converted()

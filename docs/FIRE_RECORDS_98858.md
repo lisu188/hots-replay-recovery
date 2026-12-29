@@ -1,6 +1,10 @@
 # Old fire records as full orders on 98858
 
-**88,424 of TEN's 104,257 recorded inputs (84.8%) now have a place in the converted stream, up from 27,470.** Most missing inputs were never lost. Build 41810 wrote a repeated command in a short form that the current client no longer records, and each short record contains enough to write the full order.
+**Correction on 29 December 2026.** [The revised projection](FIRE_27595_98858.md) respects the 18 excluded historical snapshots. It maps 88,411 inputs on the same parent and 90,032 with the terrain additions. The two v1 receipts and numbers below describe a superseded experiment at commit `ac50dd4`. Use the v2 receipts for subsequent work.
+
+## Historical measurement
+
+The first implementation assigned 88,424 of 104,257 inputs, up from 27,470. Most missing inputs were never lost. Build 41810 wrote a repeated command in a short form that the current client no longer records,.
 
 [Projection](../fire_records_98858.py) · [Independent audit](../audit_fire_records_98858.py) · [Evidence](../observations/fire-record-evidence-98858.json) · [Projection receipt](../observations/fire-records-98858.json) · [Audit receipt](../observations/fire-records-audit-98858.json) · [Parent](CHECKPOINT_27470_98858.md)
 

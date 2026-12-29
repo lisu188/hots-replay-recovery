@@ -14,9 +14,10 @@ from pathlib import Path
 import re
 from zipfile import ZipFile
 
-from fire_records_98858 import PARENTS
+from fire_records_98858 import PARENTS, SHAPE_PIN
 from first_sync_game import game
-from literal_inputs_98785 import SOURCE, check, digest
+from literal_inputs_98785 import SOURCE, check, digest, native_row
+from native_game_events import encode_game_events as native_encode, iter_game_events
 from opening_birth_wire import target_protocol
 
 LIFE = re.compile(r"(?:H[PU]*C?|o)+")
@@ -54,8 +55,23 @@ def links_from_parent(source, parent, detached):
     return backward
 
 
-def inspect(source, parent, rows, mapping, names, fate, links, witnessed):
+def position_conflicts(source):
+    """Derive conflicting ordinals without using the producer's exclusion list."""
+    positions, keys = defaultdict(set), {}
+    for i, row in enumerate(source):
+        unit = unit_of(row)
+        if unit is not None:
+            keys[i] = row["_gameloop"], unit["m_tag"]
+            positions[keys[i]].add(tuple(unit["m_snapshotPoint"][axis] for axis in "xyz"))
+    return {i for i, key in keys.items() if len(positions[key]) > 1}
+
+
+def inspect(source, parent, rows, mapping, names, fate, links, witnessed, eligible):
     check(len(mapping) == len(fate) == len(source), "Incomplete accounting")
+    check(all(type(k) is int and 0 <= k < len(rows) or k is None for k in mapping), "Bad destination")
+    check(all(mapping[i] is not None for i in parent), "Missing parent input")
+    check(len(set(names)) == len(names) and all(type(n) is int and 0 <= n < len(names) for n in fate),
+          "Malformed fate index")
     behind = defaultdict(list)
     for i, k in enumerate(mapping):
         if k is not None:
@@ -92,6 +108,8 @@ def inspect(source, parent, rows, mapping, names, fate, links, witnessed):
         e, user = source[first], row["_userid"]["m_userId"]
         check(all((source[i]["_gameloop"], source[i]["_userid"]) == (row["_gameloop"], row["_userid"]) for i in group),
               "Changed tick or sender")
+        if e["_eventid"] == 105:
+            check(first in eligible and unit_of(row) == eligible[first], "Unit field absent, excluded or changed")
         if first in parent:
             check(len(group) == 1 and row == parent[first] and names[fate[first]] == "parent", "Changed parent row")
             counts["parent"] += 1
@@ -168,11 +186,15 @@ def load(source_path, archive, evidence):
     from heroprotocol.decoders import BitPackedDecoder
     with ZipFile(archive) as z:
         report = json.loads(z.read("fire-records.json"))
-        check(set(z.namelist()) == set(report["files"]) | {"fire-records.json"} and z.testzip() is None, "Unexpected member")
+        check(len(z.namelist()) == len(set(z.namelist())) and
+              set(z.namelist()) == set(report["files"]) | {"fire-records.json"} and z.testzip() is None,
+              "Unexpected member")
         files = {name: z.read(name) for name in report["files"]}
     check(all((len(v), digest(v)) == (report["files"][k]["bytes"], report["files"][k]["sha256"]) for k, v in files.items()),
           "Changed member")
     count = report["parent_inputs"]
+    check(set(files) == {"baseline-%d.zip" % count, "game-inputs.bin", "source-to-output.json",
+                         "source-fate.json"}, "Unexpected declared member")
     base = files["baseline-%d.zip" % count]
     check((len(base), digest(base)) == PARENTS[count][:2], "Different parent")
     p, (old, raw) = target_protocol(), game(source_path, SOURCE, 41810)
@@ -181,16 +203,29 @@ def load(source_path, archive, evidence):
         index, wire = json.loads(z.read("game/source-ordinals.json")), z.read("game/sparse-game-inputs.bin")
         payload = z.read("game/unit-targets/fields.bin")
         places = [json.loads(line) for line in z.read("game/unit-targets/source-index.jsonl").splitlines()]
+        excluded = json.loads(z.read("game/unit-targets/receipt.json"))["prior_position_conflicts"]
     kind = p.typeinfos[p.game_event_types[105][0]][1][0][1][1]
     detached = {v["ordinal"]: BitPackedDecoder(payload[v["offset"]:v["offset"] + 20], p.typeinfos).instance(kind)
                 for v in places}
     check(digest(wire) == PARENTS[count][2], "Different parent stream")
     parent = {i: bare(row) for (i, _, _), row in zip(index, p.decode_replay_game_events(wire), strict=True)}
-    rows = [bare(row) for row in p.decode_replay_game_events(files["game-inputs.bin"])]
+    stream = files["game-inputs.bin"]
+    rows = [bare(row) for row in p.decode_replay_game_events(stream)]
+    expected = [native_row(r, rows[i-1]["_gameloop"] if i else 0, p) for i, r in enumerate(rows)]
+    check(native_encode(expected) == stream and all(f.event == row for f, row in
+          zip(iter_game_events(stream), expected, strict=True)), "Independent input codec mismatch")
     fates = json.loads(files["source-fate.json"])
-    witnessed = json.loads(evidence.read_bytes())["order_shapes"]
+    conflicts = position_conflicts(source)
+    check(len(detached) == len(places) and sorted(conflicts.intersection(detached)) == excluded and
+          len(excluded) == report.get("excluded_position_conflicts", len(excluded)),
+          "Position conflict list differs from recorded snapshots")
+    eligible = {i: unit for i, unit in detached.items() if i not in conflicts}
+    proof = evidence.read_bytes().replace(b"\r\n", b"\n")
+    check((len(proof), digest(proof)) == SHAPE_PIN, "Wrong reference recordings")
+    witnessed = json.loads(proof)["order_shapes"]
     return dict(source=source, parent=parent, rows=rows, mapping=json.loads(files["source-to-output.json"]),
-                names=fates["names"], fate=fates["rows"], links=links_from_parent(source, parent, detached), witnessed=witnessed), report
+                names=fates["names"], fate=fates["rows"], links=links_from_parent(source, parent, detached),
+                witnessed=witnessed, eligible=eligible), report
 
 
 def mutations(case):
@@ -216,6 +251,14 @@ def mutations(case):
         row[path[-1]] = value(row[path[-1]])
 
     up = lambda v: v + 1
+    for label, destination in (("unit order", unit), ("unit follower", child_unit)):
+        index = mapping.index(destination)
+        subset = dict(case["eligible"])
+        del subset[index]
+        yield label + " without approved field", dict(case, eligible=subset)
+        subset = dict(case["eligible"])
+        subset[index] = dict(subset[index], m_timer=subset[index]["m_timer"] + 1)
+        yield label + " with changed field", dict(case, eligible=subset)
     yield "order sequence", edit(point, lambda r: put(r, "m_sequence", value=up))
     yield "order flags", edit(point, lambda r: put(r, "m_cmdFlags", value=lambda v: v ^ 1 << 19))
     yield "order point", edit(point, lambda r: put(r, "m_data", "TargetPoint", "x", value=up))
@@ -249,6 +292,17 @@ def mutations(case):
 def audit(source_path, archive, evidence):
     case, report = load(source_path, archive, evidence)
     result = inspect(**case)
+    conflicts = position_conflicts(case["source"])
+    check(report["format"] == "fire-records-98858-v2" and report["source"] == SOURCE and
+          report["build"] == 98858 and report["order_evidence_sha256"] == SHAPE_PIN[1] and
+          report["source_rows"] == len(case["source"]) and report["eligible_unit_fields"] == len(case["eligible"]) and
+          report["verified_target_sync_records"] == 0 and
+          report["original_sync_records_preserved"] == 308 and report["native_playback_verified"] is False,
+          "Wrong conversion boundaries")
+    check(result["fates"].get("parent") == report["parent_inputs"] == len(case["parent"]) and
+          result["fates"].get("no_target_object", 0) == report["source_rows_without_target_object"] and
+          result["source_rows_with_destination"] + report["source_rows_without_target_object"] +
+          report["source_rows_withheld"] == len(case["source"]), "Report coverage")
     check(result["output_rows"] == report["output_rows"] and
           result["source_rows_with_destination"] == report["source_rows_with_destination"] and
           result["fates"] == report["fate"], "Report differs")
@@ -261,8 +315,11 @@ def audit(source_path, archive, evidence):
         else:
             raise ValueError("Audit accepted a changed file: " + name)
     data = archive.read_bytes()
-    return dict(format="fire-records-audit-98858-v1", source=SOURCE, archive=dict(bytes=len(data), sha256=digest(data)),
-                parent_inputs=report["parent_inputs"], **result, refused_changes=refused,
+    return dict(format="fire-records-audit-98858-v2", source=SOURCE, archive=dict(bytes=len(data), sha256=digest(data)),
+                excluded_position_conflicts=report["excluded_position_conflicts"], eligible_unit_fields=len(case["eligible"]),
+                earlier_full_orders_with_position_disagreements=len(conflicts.intersection(case["parent"])),
+                parent_inputs=report["parent_inputs"], native_codec_rows=len(case["rows"]),
+                **result, refused_changes=refused,
                 original_sync_records_preserved=308, verified_target_sync_records=0, native_playback_verified=False)
 
 

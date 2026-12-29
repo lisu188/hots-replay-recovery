@@ -28,10 +28,13 @@ from unit_target_fields_98858 import TargetField
 ROWS = 104257
 # Accepted parents: projected inputs -> archive length and digest, digest of its sparse stream.
 PARENTS = {
+    27595: (4179570, "f7cb2f097426ef0f92474ef307ed67275a489d27574f72052f9d6198486536a0",
+            "2c546788fb223cd4a30cb4be28318de7d1b23d49287f2de72b8457a584cd4abc"),
     27470: (4136787, "5ac4f5bae0e0a9b400cb164e69b508103e05d7cefa4a861ba8a693ec5042f146",
             "cc43479feed90550089b2ed47a3e505435b6cdf741d4a3b899f23ff97017419c"),
 }
 SHAPES = "observations/fire-record-evidence-98858.json"
+SHAPE_PIN = (6272, "fda02c9a0ee3a314b5ed8ec86d79ec87305b189deee8989a1e02544873ea9d7f")
 OLD_HOLD, NEW_HOLD = 1 << 20, 1 << 19
 ORDER, STATE, POINT, UNIT, SELECT = 27, 103, 104, 105, 28
 FAMILY = (ORDER, STATE, POINT, UNIT)
@@ -258,6 +261,15 @@ def changed_revivals(source, archive, rows):
     return dict(sorted(counts.items()))
 
 
+def eligible_units(units, parent, conflicts):
+    """Retained historical bytes do not grant permission to use a conflicted snapshot."""
+    check(all(type(i) is int for i in conflicts) and conflicts == sorted(set(conflicts)),
+          "Malformed position exclusions")
+    denied = set(conflicts)
+    check(denied <= units.keys() and denied.isdisjoint(parent), "Exclusion outside detached fields")
+    return {i: unit for i, unit in units.items() if i not in denied}
+
+
 def read_parent(archive, source, p):
     from heroprotocol.decoders import BitPackedDecoder
     with ZipFile(BytesIO(archive)) as z:
@@ -265,6 +277,7 @@ def read_parent(archive, source, p):
         index = json.loads(z.read("game/source-ordinals.json"))
         raw = z.read("game/sparse-game-inputs.bin")
         payload = z.read("game/unit-targets/fields.bin")
+        conflicts = json.loads(z.read("game/unit-targets/receipt.json"))["prior_position_conflicts"]
         locations = [json.loads(v) for v in z.read("game/unit-targets/source-index.jsonl").splitlines()]
     parent = {}
     for (i, loop, kind), row in zip(index, p.decode_replay_game_events(raw), strict=True):
@@ -280,7 +293,7 @@ def read_parent(archive, source, p):
         units[loc["ordinal"]] = unit
         offset += size
     check(offset == len(payload), "Incomplete detached targets")
-    return parent, raw, units
+    return parent, raw, eligible_units(units, parent, conflicts), len(conflicts)
 
 
 def compact(value):
@@ -298,9 +311,11 @@ def build(source, base, evidence):
     check(digest(game_raw) == SOURCE_GAME_SHA256, "Different source game member")
     events = [strip(e) for e in old.decode_replay_game_events(game_raw)]
     check(len(events) == ROWS, "Different source length")
-    parent, raw, units = read_parent(archive, source, p)
+    parent, raw, units, excluded = read_parent(archive, source, p)
     check(len(parent) == rows and digest(raw) == wire, "Different parent stream")
-    receipt = json.loads(evidence.read_bytes())
+    proof = evidence.read_bytes().replace(b"\r\n", b"\n")
+    check((len(proof), digest(proof)) == SHAPE_PIN, "Unrecognized order shape evidence")
+    receipt = json.loads(proof)
     check(receipt["format"] == "fire-record-evidence-v1" and receipt["build"] == 98858, "Wrong order shape receipt")
     witnessed = {k: v["recordings"] for k, v in receipt["order_shapes"].items()}
     added, fate, home, used = convert(events, parent, units, witnessed)
@@ -324,7 +339,8 @@ def build(source, base, evidence):
     kinds = Counter((events[i]["_eventid"], fate[i]) for i in range(ROWS))
     reached = sum(v is not None for v in mapping)
     report = dict(
-        format="fire-records-98858-v1", source=SOURCE, build=98858, parent_inputs=rows, source_rows=ROWS,
+        format="fire-records-98858-v2", source=SOURCE, build=98858, parent_inputs=rows, source_rows=ROWS,
+        excluded_position_conflicts=excluded, eligible_unit_fields=len(units), order_evidence_sha256=SHAPE_PIN[1],
         source_rows_with_destination=reached, source_rows_without_target_object=sum(v == NO_OBJECT for v in fate.values()),
         source_rows_withheld=sum(v in WITHHELD for v in fate.values()), output_rows=len(order),
         new_orders=dict(Counter("%s/%s" % ({1: "fire_once", 2: "fire_many"}[events[i]["m_state"]],
