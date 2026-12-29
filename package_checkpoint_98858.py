@@ -2,6 +2,7 @@
 from argparse import ArgumentParser
 from contextlib import closing
 from hashlib import sha256
+from io import BytesIO
 import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -24,46 +25,65 @@ PRIOR_TERMINAL = "e11388be575a9588886366cd64dc216bdb8f311df7c66a65b8b662e4e8c8fa
 DEFENDER_FIELDS = "1a275d6f92b8a961f26c3bbfb38f89d4c8f1bf2c092f8cd9bd8c537fe73a9454"
 
 
+LANE_FIELDS = "8f89580463f7dc779581d90f9e1b3ebeb2042caca585ada3094d459f6a9ac6b7"
+ORDER_STAGES = (
+    ("defender_orders",201,DEFENDER_FIELDS),
+    ("lane_orders",202,LANE_FIELDS),
+)
+
+
 def validate_defender_orders(receipt, data, ledger, accounting, fields_hash):
-    """Match the historical camp branch within the complete source ledger."""
+    """Match the camp and all subsequent target branches within the complete source ledger."""
     from compose_98858 import BRANCHES
     from encoders import encode_game_events
     from opening_birth_wire import target_protocol
     from point_sessions_98785 import strip
 
-    name = "defender_orders"
-    expected = [list(pair) for pair in BRANCHES[name]]
-    branch = receipt["branches"].get(name)
-    if branch != expected or not {"tyrande_heal","talent_extension"} <= receipt["branches"].keys():
+    stages = [step for step in ORDER_STAGES if step[0] in receipt["branches"]]
+    if (not stages or stages != list(ORDER_STAGES[:len(stages)]) or
+            not {"tyrande_heal","talent_extension"} <= receipt["branches"].keys()):
         raise ValueError("Missing or different defender parent")
-    if fields_hash != DEFENDER_FIELDS:
-        raise ValueError("Missing or different defender fields")
+    if fields_hash != stages[-1][2]:
+        raise ValueError("Missing or different target fields")
+    expected = {name:[list(pair) for pair in BRANCHES[name]] for name,_,_ in stages}
+    if any(receipt["branches"][name] != pins for name,pins in expected.items()):
+        raise ValueError("Different projected order branch")
+    known = {name for name,_,_ in ORDER_STAGES}
     wanted = {}
     seen = 0
     for i,raw in enumerate(accounting.splitlines()):
         line = json.loads(raw)
-        if line[4] and name in line[4]:
-            if line[4] != [name] or line[0] != i or line[3] != 27 or len(line) != 6:
-                raise ValueError("Conflicting defender attribution")
-            wanted[i] = line[:4]
+        if len(line) < 5:
+            raise ValueError("Truncated input accounting")
+        names = line[4] or []
+        if known.intersection(names):
+            if (len(names) != 1 or names[0] not in expected or line[0] != i
+                    or line[3] != 27 or len(line) != 6):
+                raise ValueError("Conflicting unit order attribution")
+            wanted[i] = names[0],line[:4]
         seen += 1
-    if seen != 104257 or len(wanted) != 201:
-        raise ValueError("Incomplete defender ledger")
+    if seen != 104257 or len(wanted) != sum(count for _,count,_ in stages):
+        raise ValueError("Incomplete unit order ledger")
     p = target_protocol()
-    orders, rows = [], []
+    orders = {name:[] for name in expected}
+    rows = {name:[] for name in expected}
     for entry,r in zip(json.loads(ledger),p.decode_replay_game_events(data),strict=True):
         i,t,k = entry
         if i not in wanted:
             continue
-        if (wanted[i] != [i,r["_gameloop"],r["_userid"]["m_userId"],r["_eventid"]] or
+        name,source = wanted.pop(i)
+        if (source != [i,r["_gameloop"],r["_userid"]["m_userId"],r["_eventid"]] or
                 (t,k) != (r["_gameloop"],27)):
-            raise ValueError("Changed defender order binding")
-        orders.append(strip(r))
-        rows.append(entry)
-    wire = encode_game_events(orders,p)
-    index = json.dumps(rows,separators=(",",":")).encode()
-    if [[len(v),digest(v)] for v in (wire,index)] != expected:
-        raise ValueError("Detached defender branch differs")
+            raise ValueError("Changed unit order binding")
+        orders[name].append(strip(r))
+        rows[name].append(entry)
+    if wanted:
+        raise ValueError("Missing projected orders")
+    for name,count,_ in stages:
+        wire = encode_game_events(orders[name],p)
+        index = json.dumps(rows[name],separators=(",",":")).encode()
+        if len(rows[name]) != count or [[len(v),digest(v)] for v in (wire,index)] != expected[name]:
+            raise ValueError(f"Reconstructed {name} differs")
 
 
 def validate_talent_branch(receipt, evidence, data, ledger):
@@ -93,12 +113,36 @@ def validate_talent_branch(receipt, evidence, data, ledger):
             raise ValueError("Inconsistent talent branch")
 
 
+def write_verified(paths,archive):
+    """Seal the same bytes to an unused path or an empty in-memory stream."""
+    if isinstance(archive,BytesIO) and (archive.tell() or archive.getvalue()):
+        raise ValueError("Expected an empty archive stream")
+    with ZipFile(archive, "x") as z:
+        for name, data in sorted(paths.items()):
+            info = ZipInfo(name, (2026,12,11,0,0,0))
+            info.compress_type = ZIP_DEFLATED
+            z.writestr(info, data)
+    with ZipFile(archive) as z:
+        if sorted(z.namelist()) != sorted(paths) or z.testzip() is not None:
+            raise ValueError("Backup ZIP membership or CRC mismatch")
+        for name, data in paths.items():
+            if z.read(name) != data:
+                raise ValueError("Backup readback differs at "+name)
+    if isinstance(archive,BytesIO):
+        archive.seek(0)
+        data = archive.getvalue()
+    else:
+        data = archive.read_bytes()
+    return dict(entries=len(paths), bytes=len(data), sha256=digest(data))
+
+
 def seal(projection, original, message_dir, message_receipt, tracker, tracker_receipt, wells,
          setup, opening, output, talent_awards=None, talent_receipt=None, lobby_projection=None,
          dialog_projection=None, loadout_projection=None, match_objectives=None, match_scores=None,
          match_end_score=None, terminal_players=None, input_life_windows=None, unit_target_fields=None,
          sound_bindings=None, constant_slots=None, literal_cache=None):
-    if output.exists():
+    memory = isinstance(output,BytesIO)
+    if not memory and output.exists():
         raise ValueError("Choose a fresh backup name")
     paths = {}
     def add(name, path, expected=None, *, crlf=False):
@@ -231,7 +275,7 @@ def seal(projection, original, message_dir, message_receipt, tracker, tracker_re
             add("tracker/terminal/"+member,terminal_players/file,terminal["files"][file]["sha256"])
     if input_life_windows is not None:
         from input_revive_windows_98858 import inspect as verify_windows
-        with TemporaryDirectory(dir=output.parent) as tmp:
+        with TemporaryDirectory(dir=projection.parent if memory else output.parent) as tmp:
             rebuilt=Path(tmp)/"verified"
             life=verify_windows(original,input_life_windows/"intervals.private.json",projection,rebuilt)
             for file,member in (("affected.private.jsonl","affected.jsonl"), ("intervals.private.json","intervals.json"),
@@ -242,7 +286,7 @@ def seal(projection, original, message_dir, message_receipt, tracker, tracker_re
         from opening_birth_wire import target_protocol
         raw_fields = add("game/unit-targets/receipt.json", unit_target_fields/"report.json")
         if digest(raw_fields) not in {
-                DEFENDER_FIELDS,
+                *(stage[2] for stage in ORDER_STAGES),
                 "62ccc5d6e5f9b9c7d7171515bc7db691f7ffb253825e9fbe532b9a052f6cdd96",
                 "d6b2fc41ff856c1439ad900d6e79771ce618711909e3e74cc85c96b401462bad",
                 "d477163ac1974d96f04950cd73dded113e5255a699f4c2d3d9491664af6d362c",
@@ -274,11 +318,11 @@ def seal(projection, original, message_dir, message_receipt, tracker, tracker_re
                 if (k,t)!=(105,loc["loop"]) or row["m_target"]!=decoder.instance(child) or decoder.used_bits()!=loc["bits"]:
                     raise ValueError("Complete event and detached target disagree")
                 complete_with_field += 1
-    if "defender_orders" in receipt["branches"]:
+    if any(name in receipt["branches"] for name,_,_ in ORDER_STAGES):
         validate_defender_orders(receipt,paths["game/sparse-game-inputs.bin"],paths["game/source-ordinals.json"],
                                  paths["game/all-source-inputs.jsonl"],digest(paths.get("game/unit-targets/receipt.json",b"")))
-    elif "game/unit-targets/receipt.json" in paths and digest(paths["game/unit-targets/receipt.json"]) == DEFENDER_FIELDS:
-        raise ValueError("Defender fields require the matching orders")
+    elif digest(paths.get("game/unit-targets/receipt.json",b"")) in {stage[2] for stage in ORDER_STAGES}:
+        raise ValueError("Detached fields require the matching orders")
     if "talents" in receipt["branches"]:
         if talent_awards is None or talent_receipt is None:
             raise ValueError("Provide the award stream and receipt for the selected talents")
@@ -386,20 +430,11 @@ def seal(projection, original, message_dir, message_receipt, tracker, tracker_re
     if literal_cache is not None:
         manifest["sound_roles"]["literal_cache_hypotheses"] = cache["hypotheses"]
     paths["manifest.json"] = (json.dumps(manifest, indent=2)+"\n").encode()
+    if memory:
+        return write_verified(paths,output)
     with TemporaryDirectory(dir=output.parent) as tmp:
         archive = Path(tmp)/"checkpoint.zip"
-        with ZipFile(archive, "x") as z:
-            for name, data in sorted(paths.items()):
-                info = ZipInfo(name, (2026,12,11,0,0,0))
-                info.compress_type = ZIP_DEFLATED
-                z.writestr(info, data)
-        with ZipFile(archive) as z:
-            if sorted(z.namelist()) != sorted(paths) or z.testzip() is not None:
-                raise ValueError("Backup ZIP membership or CRC mismatch")
-            for name, data in paths.items():
-                if z.read(name) != data:
-                    raise ValueError("Backup readback differs at "+name)
-        result = dict(entries=len(paths), bytes=archive.stat().st_size, sha256=digest(archive.read_bytes()))
+        result = write_verified(paths,archive)
         archive.rename(output)
     return result
 
