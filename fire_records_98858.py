@@ -28,6 +28,8 @@ from unit_target_fields_98858 import TargetField
 ROWS = 104257
 # Accepted parents: projected inputs -> archive length and digest, digest of its sparse stream.
 PARENTS = {
+    28414: (4188447, "9e29ea78a61bd4bc97c716fcf74116fb244610eeaec63aff81a8e3dec76b285a",
+            "85e43f21f3cbb39a1092de8f505fe48d48a9314111b885755d358b9c8c01c703"),
     27595: (4179570, "f7cb2f097426ef0f92474ef307ed67275a489d27574f72052f9d6198486536a0",
             "2c546788fb223cd4a30cb4be28318de7d1b23d49287f2de72b8457a584cd4abc"),
     27470: (4136787, "5ac4f5bae0e0a9b400cb164e69b508103e05d7cefa4a861ba8a693ec5042f146",
@@ -271,6 +273,12 @@ def eligible_units(units, parent, conflicts):
 
 
 def read_parent(archive, source, p):
+    """Keep the original three-value API for evidence collection."""
+    parent, raw, eligible, _ = _read_parent(archive, source, p)
+    return parent, raw, eligible
+
+
+def _read_parent(archive, source, p):
     from heroprotocol.decoders import BitPackedDecoder
     with ZipFile(BytesIO(archive)) as z:
         check(z.read("original/41810.StormReplay") == source.read_bytes(), "Source archive mismatch")
@@ -311,7 +319,7 @@ def build(source, base, evidence):
     check(digest(game_raw) == SOURCE_GAME_SHA256, "Different source game member")
     events = [strip(e) for e in old.decode_replay_game_events(game_raw)]
     check(len(events) == ROWS, "Different source length")
-    parent, raw, units, excluded = read_parent(archive, source, p)
+    parent, raw, units, excluded = _read_parent(archive, source, p)
     check(len(parent) == rows and digest(raw) == wire, "Different parent stream")
     proof = evidence.read_bytes().replace(b"\r\n", b"\n")
     check((len(proof), digest(proof)) == SHAPE_PIN, "Unrecognized order shape evidence")

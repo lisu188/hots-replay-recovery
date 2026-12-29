@@ -31,7 +31,11 @@ ORDER_STAGES = (
     ("defender_orders",201,DEFENDER_FIELDS),
     ("lane_orders",202,LANE_FIELDS),
     ("floor_orders",125,FLOOR_FIELDS),
+    ("mobile_clicks",819,FLOOR_FIELDS),
 )
+
+
+STAGE_KINDS = {"mobile_clicks": 39}
 
 
 def validate_defender_orders(receipt, data, ledger, accounting, fields_hash):
@@ -60,7 +64,7 @@ def validate_defender_orders(receipt, data, ledger, accounting, fields_hash):
         names = line[4] or []
         if known.intersection(names):
             if (len(names) != 1 or names[0] not in expected or line[0] != i
-                    or line[3] != 27 or len(line) != 6):
+                    or line[3] != STAGE_KINDS.get(names[0], 27) or len(line) != 6):
                 raise ValueError("Conflicting unit order attribution")
             wanted[i] = names[0],line[:4]
         seen += 1
@@ -75,7 +79,7 @@ def validate_defender_orders(receipt, data, ledger, accounting, fields_hash):
             continue
         name,source = wanted.pop(i)
         if (source != [i,r["_gameloop"],r["_userid"]["m_userId"],r["_eventid"]] or
-                (t,k) != (r["_gameloop"],27)):
+                (t,k) != (r["_gameloop"], STAGE_KINDS.get(name, 27))):
             raise ValueError("Changed unit order binding")
         orders[name].append(strip(r))
         rows[name].append(entry)

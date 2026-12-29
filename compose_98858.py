@@ -14,6 +14,8 @@ from well_resources_98785 import WELLS
 BUILD = 98858
 ROOT = "38e51a5494abb1b49d61d36343cf9ec3"
 BRANCHES = {
+    "mobile_clicks": ((5791, "f8acef2ee1fd8f6e470d8d6581b34b998f6eb33cd9e89a9691f790af12702275"),
+                       (13457, "5f415d99399e08a90d32e7818b340cf07516388785540b7389eeeb9ac25b3f1a")),
     "floor_orders": ((3997, "7daa57071f5aa014db9c68e0be0647c72567b482b5ca2ca2ebac258b69497489"),
                      (2023, "163ee7690d7c2fb04d3992e09ae1c01d8a62194da2b215804332b4e93c42cf0b")),
     "lane_orders": ((6453, "c35c794fa3ac2b729d2b4eac842d72750d3eb29be823bc1db1df9b5244cb3a4a"),
@@ -317,6 +319,8 @@ def generate(source, branches, output):
     if "activation_bounds" in branches:
         check("unit_closures" in branches,
               "Activation bounds require the 26,861-event baseline")
+    if "mobile_clicks" in branches:
+        check("floor_orders" in branches, "Mobile clicks require the verified 27,595-event parent")
     if "floor_orders" in branches:
         check("lane_orders" in branches, "Terrain orders require the verified 27,470-event parent")
     if "lane_orders" in branches:
@@ -487,6 +491,7 @@ if __name__ == "__main__":
     cli.add_argument("--unit-closures", type=Path, help="Closures after recorded unit observations")
     cli.add_argument("--activation-bounds", type=Path, help="Keys before a higher command activation")
     cli.add_argument("--tyrande-heal", type=Path, help="Light of Elune hero orders in ordinary unit mode")
+    cli.add_argument("--mobile-clicks", type=Path, help="Witnessed clicks on soldiers, captured mercenaries and camp defenders")
     cli.add_argument("--floor-orders", type=Path, help="Historical orders matching the bounded terrain grid")
     cli.add_argument("--lane-orders", type=Path, help="Recorded attempts targeting soldiers and captured mercenaries")
     cli.add_argument("--defender-orders", type=Path, help="Recorded attempts targeting neutral camp defenders")

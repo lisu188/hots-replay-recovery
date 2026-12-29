@@ -241,6 +241,12 @@ class Audit(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "Unit field"):
                 audit.inspect(**dict(self.case(), eligible=fire.eligible_units(units, parent, excluded)))
 
+    def test_reference_collector_still_receives_three_values(self):
+        from unittest.mock import patch
+        with patch.object(fire, "_read_parent", return_value=({1: {}}, b"wire", {3: {}}, 1)):
+            parent, raw, eligible = fire.read_parent(None, None, None)
+        self.assertEqual((parent, raw, eligible), ({1: {}}, b"wire", {3: {}}))
+
     def test_exclusion_integrity(self):
         source, parent, units, _ = converted()
         for bad in ([8, 8], [10, 8], [12], [8.0], [False]):

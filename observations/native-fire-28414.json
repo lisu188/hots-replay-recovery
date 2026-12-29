@@ -1,0 +1,170 @@
+{
+  "format": "fire-records-98858-v2",
+  "source": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "build": 98858,
+  "parent_inputs": 28414,
+  "source_rows": 104257,
+  "excluded_position_conflicts": 18,
+  "eligible_unit_fields": 8291,
+  "order_evidence_sha256": "fda02c9a0ee3a314b5ed8ec86d79ec87305b189deee8989a1e02544873ea9d7f",
+  "source_rows_with_destination": 90851,
+  "source_rows_without_target_object": 258,
+  "source_rows_withheld": 13148,
+  "output_rows": 77262,
+  "new_orders": {
+    "fire_many/TargetPoint": 10106,
+    "fire_once/TargetPoint": 213,
+    "fire_many/None": 79,
+    "fire_many/TargetUnit": 2460,
+    "fire_once/TargetUnit": 810
+  },
+  "fate": {
+    "command_withheld": 6144,
+    "descriptor": 178,
+    "follower": 35180,
+    "merged": 13589,
+    "no_sequence": 1,
+    "no_target_object": 258,
+    "not_a_command": 2105,
+    "order": 13668,
+    "parent": 28414,
+    "selection": 1640,
+    "target_omitted": 808,
+    "unit_target": 2272
+  },
+  "fate_by_event": {
+    "5": {
+      "parent": 2
+    },
+    "7": {
+      "parent": 10
+    },
+    "27": {
+      "command_withheld": 541,
+      "parent": 4017
+    },
+    "28": {
+      "not_a_command": 143,
+      "parent": 15
+    },
+    "32": {
+      "parent": 2
+    },
+    "36": {
+      "not_a_command": 9,
+      "parent": 72
+    },
+    "39": {
+      "not_a_command": 260,
+      "parent": 2496
+    },
+    "46": {
+      "not_a_command": 998
+    },
+    "47": {
+      "not_a_command": 51
+    },
+    "48": {
+      "not_a_command": 181
+    },
+    "49": {
+      "parent": 17593
+    },
+    "55": {
+      "not_a_command": 313
+    },
+    "56": {
+      "parent": 10
+    },
+    "64": {
+      "parent": 46
+    },
+    "98": {
+      "not_a_command": 121
+    },
+    "101": {
+      "parent": 2
+    },
+    "103": {
+      "command_withheld": 2490,
+      "descriptor": 92,
+      "follower": 12908,
+      "merged": 13589,
+      "no_sequence": 1,
+      "no_target_object": 258,
+      "order": 79,
+      "parent": 1455,
+      "selection": 856,
+      "target_omitted": 808,
+      "unit_target": 1010
+    },
+    "104": {
+      "command_withheld": 1347,
+      "descriptor": 27,
+      "follower": 18045,
+      "order": 10319,
+      "parent": 2626,
+      "selection": 544
+    },
+    "105": {
+      "command_withheld": 1766,
+      "descriptor": 59,
+      "follower": 4227,
+      "order": 3270,
+      "parent": 27,
+      "selection": 240,
+      "unit_target": 1262
+    },
+    "110": {
+      "not_a_command": 29,
+      "parent": 41
+    }
+  },
+  "order_shapes_used": 30,
+  "fewest_recordings_behind_a_shape": 1,
+  "lifecycle": {
+    "held_at_boundary": 21,
+    "held_at_end": 302,
+    "held_orders": 14735,
+    "orders": 17685,
+    "orders_on_a_held_key": 49,
+    "orders_on_an_earlier_key": 49,
+    "point_updates": 20671,
+    "releases": 14363,
+    "same_descriptor_as_previous": 13795,
+    "unit_updates": 4254
+  },
+  "orders_in_changed_revival_windows": {
+    "parent": {
+      "recorded_alive_before_current_timer": 6
+    },
+    "added": {
+      "recorded_alive_before_current_timer": 17
+    }
+  },
+  "original_sync_records_preserved": 308,
+  "verified_target_sync_records": 0,
+  "native_playback_verified": false,
+  "files": {
+    "baseline-28414.zip": {
+      "bytes": 4188447,
+      "sha256": "9e29ea78a61bd4bc97c716fcf74116fb244610eeaec63aff81a8e3dec76b285a"
+    },
+    "game-inputs.bin": {
+      "bytes": 1104662,
+      "sha256": "d2688052586afe281dca636ea65dbcfa0f2c16f66a636aa21c0b1bf69b3b68f2"
+    },
+    "source-to-output.json": {
+      "bytes": 599179,
+      "sha256": "be4125c774a5433e3b68250b6a4201c0b53ac6c5eec7314219e6a9f9159f5cdd"
+    },
+    "source-fate.json": {
+      "bytes": 216958,
+      "sha256": "7c4df5f617fc46c4ef47ddca3c9bc06ef12b8ffd90abbd344c29efd249b3415c"
+    }
+  },
+  "archive": {
+    "bytes": 4963640,
+    "sha256": "2c1909d803f48bf96a2c93c204b87b15001dcdb6833dfe541e72d5bc5ead102f"
+  }
+}
