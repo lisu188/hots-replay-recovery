@@ -1,0 +1,41 @@
+{
+  "playback_verified": false,
+  "recordings": 83,
+  "records": 65,
+  "refused": [
+    "header",
+    "load information",
+    "loop",
+    "kind",
+    "user",
+    "name length",
+    "name",
+    "truncate",
+    "trailing byte",
+    "physical order",
+    "recovery color",
+    "recovery header"
+  ],
+  "restored_resumable_bytes": 1195,
+  "target": 98858,
+  "target_sync_values": 0,
+  "type_zero_records": 34,
+  "verified_files": {
+    "replay.load.info": {
+      "bytes": 52,
+      "sha256": "7955cb2de90dd9efc6df9fdbf5f5d10c114f4135a9a6b52db1003be749e32f7a"
+    },
+    "replay.resumable.events": {
+      "bytes": 935,
+      "sha256": "2d439945492b06bb4a606451b81c73d7299dd0ce29fe1c9e36ce91621741735c"
+    },
+    "undo.private.json": {
+      "bytes": 978,
+      "sha256": "52e7f04724e6974f47ae743cd16a71b00ddf336b829781e4eb81dc6ff0a3f0d8"
+    },
+    "user-data-header.bin": {
+      "bytes": 119,
+      "sha256": "6723eb41b1a7307627c4ccabf0dda24c1812d665062309f6b00f7e79835ffb09"
+    }
+  }
+}
