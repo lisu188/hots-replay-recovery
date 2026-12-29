@@ -4,7 +4,11 @@ Recover and experimentally transcode the preserved TEN_GREYMANE replay from prot
 
 **Protocol validation is not proof of in-game playback.** No checkpoint is currently certified to reproduce the match in a HotS client. Original game-data identifiers, opaque synchronization streams, catalog semantics and target compatibility hashes still need client-level validation. The target protocol number is not a claim about the newest live HotS release.
 
-## Current workflow
+## Current status
+
+The conversion targets **Heroes of the Storm 2.57.1.98858**. Of 104,257 recorded inputs, [97,768 are settled](docs/RECORDER_FORM_98858.md) in the form that a current recorder writes. None of the 308 target synchronization values is established and no 98858 replay file exists yet. Read the [status of 2026-12-29](docs/STATUS_2026-12-29.md) for what is done, what blocks playback and what comes next. The sections below describe the earlier protocol checkpoints.
+
+## Protocol checkpoint workflow
 
 The `Replay recovery checkpoints` GitHub Actions workflow tests the original replay, compares local schemas with a pinned Blizzard checkout, and attempts targets **44256, 57547 and 96477**. Each successful checkpoint is independently read by Blizzard's decoder, mpyq and StormLib before it is committed and pushed to `main`. Read `progress.json` and `checkpoints/<build>/report.json` for actual results; the target list alone does not establish success.
 

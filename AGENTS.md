@@ -19,6 +19,8 @@ Work autonomously within the requested scope. Parallelize independent investigat
 
 ## Continuation state
 
+**The current state is the last section of this file and [docs/STATUS_2026-12-29.md](docs/STATUS_2026-12-29.md). Everything between here and there is dated history.**
+
 Read `progress.json` with the additive latest supplement `observations/startup-and-probe-diagnostics-checkpoint-2026-09-29.json` and `docs/STARTUP_AUDIT_AND_PROBE_DIAGNOSTICS_2026-09-29.md`. Preserve older checkpoint and diagnostic history. The old 43905 bootstrap state and R7-only progress are historical, not the current replay checkpoint.
 
 Latest replay: `98285-resumable-r8`, SHA-256 `4f2435e8cd678aeac16c0b1403cfdf67ab8e513b04f0f93e22d504c187bbaf19`. R8 repairs the observed resumable record layout while retaining all synchronization data. No R8 client outcome has been confirmed. R5 rendering Dragon Shire then Replay Desync at displayed 0:04 remains the last explicit user playback outcome. R6 repairs packed references and R7 changes a bounded command-flag hypothesis; neither establishes current object allocation or deterministic simulation equivalence.
@@ -2422,3 +2424,34 @@ and observations/lift-protocol-98785.json: both native schema tables
 unchanged. The native codecs apply to 98785 replays through this receipt;
 their 98348 pins stay unchanged. Not established: code equivalence, catalog
 or script data, handles/checksums, synchronization, playback.
+
+## Current state on 98858 - 2026-12-29
+
+Read docs/STATUS_2026-12-29.md, docs/RECORDER_FORM_98858.md and
+docs/STORED_TARGETS_98858.md. Live EU/US and installed client:
+2.57.1.98858 (seqn 4179458, BuildConfig 6771afb0..., executable SHA-256
+979c24d8...). 98785 is no longer installed; docs named *_98785 remain valid
+history where the 98858 docs cite them. The replay schema is unchanged since
+98348. The offline-only constraint above still holds.
+
+Inputs: the strict checkpoint holds 28,414 of 104,257 recorded inputs. Old
+manager states 1 and 2 are Blizzard's e_fireOnce and e_fireMany: the last
+recorded order issued again under a new number. If such a repeat has no
+target record, the old game kept the stored target, so the target is known.
+The newest projection places 97,245 inputs. recorder_form_98858.py writes it
+the way a 98858 recorder does and leaves 6,489 open.
+Never encode events 103, 104 or 105 without a sequence number: the form is
+legal but occurs in none of 5.4 million current records.
+
+To add inputs, extend the newest projection with sparse_extension_98858.py,
+audit it, add its length and digest to PROJECTIONS in recorder_form_98858.py
+and rebuild. Older projections stay unchanged inside the newer ones.
+
+Open: 0 of 308 target synchronization values; no recorded value of any
+genuine recording has been reproduced offline. The mod checksum of the
+adapted map is unknown and is compared before the map opens. The adapted map
+is not on Blizzard's depot as far as is known. The tracker ends at loop 690.
+No 98858 replay file is assembled; R8 (98285) is still the newest file.
+
+Run the corpus from a blob-exact export of heroprotocol 9af3ea7, because the
+private checkout has CRLF line endings.

@@ -64,7 +64,7 @@
   "latest_client_candidate": 98285,
   "legacy_json_projection": "hots-replay-json-v1",
   "local_head_before_remote_sync": "dc52914",
-  "next": "Run the pinned unchanged genuine98348 control through Battle.net/HotS Computer Use, record actual executable/data build and replay-clock progression, then collect same-session catalog diagnostics before evidence-bound TEN_GREYMANE conversion. Native execution is authorized; authentication remains manual. R8 still declares98285 and full upgrade is unproved.",
+  "next": "Read docs/STATUS_2026-12-29.md. Offline work only: do not run or automate the game, launcher, maps or replays. Choose the map target, settle the remaining unit orders, and reproduce one synchronization value of a genuine recording before working on target values.",
   "observed_target_client": {
     "build": 98285,
     "version": "2.57.0.98285",
@@ -845,5 +845,23 @@
     ],
     "format": "hots-source-backup-observation-v1",
     "old_onedrive_files_overwritten": false
+  },
+  "current_state_2026_12_29": {
+    "build": 98858,
+    "version": "2.57.1.98858",
+    "documentation": "docs/STATUS_2026-12-29.md",
+    "source_inputs": 104257,
+    "strict_checkpoint_inputs": 28414,
+    "projection_inputs": 97245,
+    "settled_inputs": 97768,
+    "open_inputs": 6489,
+    "recorder_form": "docs/RECORDER_FORM_98858.md",
+    "conditional_tracker_last_loop": 690,
+    "target_sync_records_verified": 0,
+    "genuine_sync_values_reproduced_offline": 0,
+    "target_mod_checksum_known": false,
+    "replay_file_assembled": false,
+    "latest_replay_id": "98285-resumable-r8",
+    "client_playback_validated": false
   }
 }
