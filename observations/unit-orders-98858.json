@@ -1,0 +1,120 @@
+{
+  "added_frames": 3477,
+  "added_inputs": 4287,
+  "allocation_verified": false,
+  "archive": {
+    "bytes": 12022269,
+    "sha256": "a7e08030a9dd4c5f5953c7ff960024d1d11b12f124754efc2430d977cd82796d"
+  },
+  "branch": "unit-orders-v1",
+  "build": 98858,
+  "complete": false,
+  "evidence": {
+    "added": {
+      "clicks": 86,
+      "full orders": 297,
+      "later points": 238,
+      "later units": 1293,
+      "pings": 1,
+      "releases": 738,
+      "repeated orders": 812,
+      "selections": 12
+    },
+    "left_open": {
+      "click: soldier of the first wave": 34,
+      "later unit: soldier of the first wave": 2,
+      "order: ability without a translation": 236,
+      "order: order without a number": 1,
+      "order: soldier of the first wave": 79,
+      "order: stored target is a unit": 1,
+      "order: type without a number": 16
+    },
+    "references": [
+      "df95a4890f86914d92a3a57007e60c5dd4fdaf3b694b06687f46f8c903e3fb2c",
+      "60ef388cc154d19a23602d81782f17eb115068c1505144e6102b1e59883f48e2"
+    ]
+  },
+  "fates": {
+    "command_withheld": 468,
+    "descriptor": 106,
+    "follower": 40759,
+    "merged": 15338,
+    "no_sequence": 1,
+    "no_target_object": 258,
+    "not_a_command": 1727,
+    "order": 16296,
+    "parent": 29139,
+    "target_omitted": 1,
+    "unit_target": 164
+  },
+  "files": {
+    "additional-ordinals.private.json": {
+      "bytes": 665275,
+      "sha256": "5edeeeb520739814d7c8a04ed0907f8f7cf53dabb0bb184d6d2f7a3bc64a1623"
+    },
+    "command-provenance.private.json": {
+      "bytes": 1154102,
+      "sha256": "a388b9ad2a17198ea1d4acec4c14c7eb93269f28898c3f1826ad8990e7ce6d32"
+    },
+    "game-inputs.bin": {
+      "bytes": 1271372,
+      "sha256": "c30bc2534596495ab8a6fafe06b7713ee79f1c24c10166ee16899dde16704b9d"
+    },
+    "previous.private.zip": {
+      "bytes": 10654638,
+      "sha256": "f3b0594d635e3e872b902fd08057cb5bfdb95f8bfc03d794d3b0ce5249e58e84"
+    },
+    "source-fate.json": {
+      "bytes": 210905,
+      "sha256": "0d575f17c3a2a4c3ed5090c4b3038aa0cd595c91c955a0216fe982c5dde6a468"
+    },
+    "source-to-output.json": {
+      "bytes": 609896,
+      "sha256": "9511e382ea524961373105d8fa14136f0aab6437824defa214523e9a2b69e62a"
+    }
+  },
+  "first_gap": {
+    "event": 46,
+    "loop": 68,
+    "ordinal": 33
+  },
+  "format": "sparse-projection-v1",
+  "frames": 86194,
+  "lifecycle": {
+    "held_at_boundary": 22,
+    "held_at_end": 342,
+    "held_orders": 17172,
+    "orders": 20660,
+    "orders_on_a_held_key": 81,
+    "orders_on_an_earlier_key": 81,
+    "point_updates": 21999,
+    "releases": 16727,
+    "same_descriptor_as_previous": 16433,
+    "unit_updates": 6141
+  },
+  "native_playback_verified": false,
+  "no_target_object": 258,
+  "represented": 101532,
+  "restored_prior_frames": 82717,
+  "retained_original_sync": 308,
+  "root": "38e51a5494abb1b49d61d36343cf9ec3",
+  "source": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "source_inputs": 104257,
+  "target_sync_values": 0,
+  "unresolved": 2467,
+  "unresolved_by_cause": {
+    "descriptor": 112,
+    "event_110": 29,
+    "event_39": 34,
+    "event_46": 998,
+    "event_47": 51,
+    "event_48": 181,
+    "event_55": 313,
+    "event_98": 121,
+    "follower_target": 2,
+    "no_sequence": 6,
+    "original_order": 250,
+    "target_omitted": 1,
+    "unit_target": 369
+  }
+}

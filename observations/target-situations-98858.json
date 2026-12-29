@@ -1,0 +1,1740 @@
+{
+  "builds": {
+    "41810": {
+      "heights": {},
+      "recordings": 24,
+      "selections": {
+        "groups by falling priority, then rising number": 20,
+        "selections of several types": 20,
+        "units by tag across groups": 8,
+        "units by tag within each group": 20
+      },
+      "situations": {
+        "click/alive/ally": [
+          3789,
+          24
+        ],
+        "click/alive/enemy": [
+          18054,
+          24
+        ],
+        "click/alive/neutral": [
+          2599,
+          21
+        ],
+        "click/alive/own": [
+          2415,
+          24
+        ],
+        "click/just died/ally": [
+          31,
+          12
+        ],
+        "click/just died/enemy": [
+          305,
+          23
+        ],
+        "click/just died/neutral": [
+          53,
+          11
+        ],
+        "click/just died/own": [
+          18,
+          9
+        ],
+        "click/unknown/neutral": [
+          1,
+          1
+        ],
+        "order/alive/ally": [
+          2267,
+          24
+        ],
+        "order/alive/ally/several positions": [
+          84,
+          16
+        ],
+        "order/alive/enemy": [
+          18956,
+          24
+        ],
+        "order/alive/enemy/several positions": [
+          1526,
+          24
+        ],
+        "order/alive/neutral": [
+          2530,
+          24
+        ],
+        "order/alive/neutral/several positions": [
+          19,
+          7
+        ],
+        "order/alive/own": [
+          348,
+          18
+        ],
+        "order/alive/own/several positions": [
+          5,
+          5
+        ],
+        "order/just died/ally": [
+          12,
+          7
+        ],
+        "order/just died/ally/several positions": [
+          1,
+          1
+        ],
+        "order/just died/enemy": [
+          297,
+          24
+        ],
+        "order/just died/enemy/several positions": [
+          19,
+          14
+        ],
+        "order/just died/neutral": [
+          47,
+          16
+        ],
+        "order/just died/own": [
+          2,
+          1
+        ],
+        "order/unseen/enemy": [
+          119,
+          21
+        ],
+        "order/unseen/neutral": [
+          5,
+          3
+        ],
+        "ping/alive/ally": [
+          296,
+          23
+        ],
+        "ping/alive/enemy": [
+          475,
+          24
+        ],
+        "ping/alive/neutral": [
+          144,
+          20
+        ],
+        "ping/alive/own": [
+          54,
+          15
+        ],
+        "ping/dead/enemy": [
+          1,
+          1
+        ],
+        "update/alive/ally": [
+          6485,
+          24
+        ],
+        "update/alive/ally/several positions": [
+          12,
+          4
+        ],
+        "update/alive/enemy": [
+          210641,
+          24
+        ],
+        "update/alive/enemy/several positions": [
+          19492,
+          24
+        ],
+        "update/alive/neutral": [
+          34090,
+          24
+        ],
+        "update/alive/neutral/other owner": [
+          2,
+          1
+        ],
+        "update/alive/neutral/several positions": [
+          244,
+          15
+        ],
+        "update/alive/own": [
+          4,
+          3
+        ],
+        "update/dead/enemy": [
+          7,
+          1
+        ],
+        "update/just died/ally": [
+          5,
+          4
+        ],
+        "update/just died/ally/several positions": [
+          1,
+          1
+        ],
+        "update/just died/enemy": [
+          5084,
+          24
+        ],
+        "update/just died/enemy/several positions": [
+          234,
+          24
+        ],
+        "update/just died/neutral": [
+          611,
+          23
+        ],
+        "update/just died/neutral/several positions": [
+          4,
+          1
+        ],
+        "update/unseen/enemy": [
+          1031,
+          24
+        ],
+        "update/unseen/neutral": [
+          15,
+          4
+        ]
+      },
+      "ticks_since_death": {
+        "0": 2989,
+        "1": 2462,
+        "12": 1,
+        "13": 1,
+        "16": 4,
+        "2": 683,
+        "3": 96,
+        "4": 38,
+        "5": 18,
+        "6": 12,
+        "7": 7,
+        "8": 2,
+        "9": 4
+      },
+      "type_numbers": {
+        "AbathurEvolvedMonstrosity": {
+          "36": 549
+        },
+        "AbathurLocustBombardStrain": {
+          "33": 446
+        },
+        "AbathurLocustNest": {
+          "37": 169
+        },
+        "AbathurLocustNormal": {
+          "32": 559
+        },
+        "AbathurSymbiote": {
+          "302": 605
+        },
+        "AbathurToxicNest": {
+          "35": 435
+        },
+        "AnubarakBeetleSpitBeetle": {
+          "737": 326
+        },
+        "AnubarakNewCocoonCocoon": {
+          "748": 128
+        },
+        "AnubarakNewCocoonCocoonFat": {
+          "752": 10
+        },
+        "AzmodanDemon": {
+          "26": 450
+        },
+        "AzmodanDemonLieutenant": {
+          "25": 262
+        },
+        "AzmodanDemonicInvasionZombie": {
+          "24": 200
+        },
+        "BossDuelBossHeaven": {
+          "1043": 5101
+        },
+        "BossDuelBossHell": {
+          "1042": 3636
+        },
+        "BossDuelLanerHeaven": {
+          "1040": 702
+        },
+        "BossDuelLanerHell": {
+          "1041": 1360
+        },
+        "CatapultMinion": {
+          "378": 1332
+        },
+        "CursedShrineMinion": {
+          "1034": 1416
+        },
+        "DiabloShrine": {
+          "1039": 42
+        },
+        "DocksPirateCaptain": {
+          "405": 511
+        },
+        "DocksTreasureChest": {
+          "561": 874
+        },
+        "DryadWispUnit": {
+          "799": 11
+        },
+        "FootmanMinion": {
+          "421": 20425
+        },
+        "GallEyeOfKilroggPlacedUnit": {
+          "969": 77
+        },
+        "GhostShipBeacon": {
+          "404": 187
+        },
+        "HeroAbathur": {
+          "60": 843
+        },
+        "HeroAnubarak": {
+          "739": 5004
+        },
+        "HeroArtanis": {
+          "758": 6129
+        },
+        "HeroAzmodan": {
+          "62": 3293
+        },
+        "HeroBarbarian": {
+          "63": 1238
+        },
+        "HeroButcher": {
+          "769": 4112
+        },
+        "HeroCho": {
+          "972": 2094
+        },
+        "HeroCrusader": {
+          "788": 1443
+        },
+        "HeroDehaka": {
+          "1008": 10940
+        },
+        "HeroDemonHunter": {
+          "65": 7482
+        },
+        "HeroDiablo": {
+          "66": 3773
+        },
+        "HeroDryad": {
+          "803": 665
+        },
+        "HeroFaerieDragon": {
+          "64": 805
+        },
+        "HeroFalstad": {
+          "69": 1277
+        },
+        "HeroGall": {
+          "975": 1
+        },
+        "HeroGreymane": {
+          "807": 5599
+        },
+        "HeroIllidan": {
+          "70": 11508
+        },
+        "HeroJaina": {
+          "820": 4038
+        },
+        "HeroKaelthas": {
+          "827": 1422
+        },
+        "HeroKerrigan": {
+          "71": 1882
+        },
+        "HeroLeoric": {
+          "842": 2367
+        },
+        "HeroLiLi": {
+          "72": 399
+        },
+        "HeroMalfurion": {
+          "73": 4373
+        },
+        "HeroMedic": {
+          "882": 3971
+        },
+        "HeroMonk": {
+          "886": 2998
+        },
+        "HeroMuradin": {
+          "74": 1786
+        },
+        "HeroMurky": {
+          "893": 1682
+        },
+        "HeroNecromancer": {
+          "994": 6841
+        },
+        "HeroNova": {
+          "75": 3419
+        },
+        "HeroRaynor": {
+          "77": 7784
+        },
+        "HeroRehgar": {
+          "76": 926
+        },
+        "HeroSgtHammer": {
+          "78": 4008
+        },
+        "HeroStitches": {
+          "79": 2060
+        },
+        "HeroSylvanas": {
+          "917": 6751
+        },
+        "HeroTassadar": {
+          "80": 591
+        },
+        "HeroThrall": {
+          "932": 4217
+        },
+        "HeroTinker": {
+          "81": 837
+        },
+        "HeroTyrael": {
+          "83": 2881
+        },
+        "HeroTyrande": {
+          "84": 2256
+        },
+        "HeroUther": {
+          "85": 558
+        },
+        "HeroWitchDoctor": {
+          "86": 684
+        },
+        "HeroWizard": {
+          "983": 6250
+        },
+        "HeroZagara": {
+          "760": 389
+        },
+        "HeroZeratul": {
+          "87": 3776
+        },
+        "JungleGraveGolemDefender": {
+          "599": 2741
+        },
+        "JungleGraveGolemLaner": {
+          "600": 1189
+        },
+        "JunglePlantHorror": {
+          "705": 2115
+        },
+        "KerriganUltralisk": {
+          "47": 69
+        },
+        "KingsCore": {
+          "595": 2858
+        },
+        "LeoricWraithWalkUnit": {
+          "853": 30
+        },
+        "MercDefenderMeleeKnight": {
+          "527": 5956
+        },
+        "MercDefenderRangedMage": {
+          "528": 1455
+        },
+        "MercDefenderSiegeGiant": {
+          "559": 4959
+        },
+        "MercGoblinSapperDefender": {
+          "1045": 1988
+        },
+        "MercGoblinSapperLaner": {
+          "1046": 266
+        },
+        "MercHorsemanDefender": {
+          "1052": 621
+        },
+        "MercLanerMeleeKnight": {
+          "562": 1580
+        },
+        "MercLanerRangedMage": {
+          "529": 637
+        },
+        "MercLanerSiegeGiant": {
+          "558": 1975
+        },
+        "MercPunisherLaner": {
+          "1038": 435
+        },
+        "MercSiegeTrooperDefender": {
+          "1029": 3188
+        },
+        "MercSiegeTrooperLaner": {
+          "1030": 745
+        },
+        "MercSummonerDefender": {
+          "1027": 2183
+        },
+        "MercSummonerDefenderMinion": {
+          "1017": 942
+        },
+        "MercSummonerLaner": {
+          "1028": 405
+        },
+        "MercSummonerLanerMinion": {
+          "1021": 196
+        },
+        "MurkyPufferfish": {
+          "890": 89
+        },
+        "MurkyRespawnEgg": {
+          "891": 41
+        },
+        "NecromancerRaiseSkeleton": {
+          "996": 274
+        },
+        "NecromancerRaiseSkeletonBonePrisonTalentJailor": {
+          "997": 14
+        },
+        "NecromancerSkeletalMage": {
+          "995": 1
+        },
+        "NovaHoloClone": {
+          "89": 681
+        },
+        "NovaHoloCloneCloaked": {
+          "207": 567
+        },
+        "PlantHorrorOvergrowthPlant": {
+          "1024": 445
+        },
+        "PlantZombie": {
+          "703": 371
+        },
+        "PlantZombieRanged": {
+          "704": 431
+        },
+        "RangedMinion": {
+          "594": 28928
+        },
+        "RavenLordTribute": {
+          "445": 279
+        },
+        "RaynorRaynorsBanshee": {
+          "38": 84
+        },
+        "RehgarEarthbindTotem": {
+          "27": 23
+        },
+        "ScoringAltar": {
+          "1053": 1565
+        },
+        "SgtHammerMine": {
+          "48": 108
+        },
+        "SkeletalPirate": {
+          "560": 977
+        },
+        "SoulCage": {
+          "1032": 1338
+        },
+        "SoulEater": {
+          "1037": 1634
+        },
+        "SoulEaterMinion": {
+          "1029": 383
+        },
+        "TempleDefenderRanged": {
+          "1025": 1546
+        },
+        "TempleGuardianBoss": {
+          "1028": 1748
+        },
+        "TinkerRockItTurret": {
+          "51": 280
+        },
+        "TownCannonTowerDead": {
+          "531": 55,
+          "532": 26,
+          "533": 19,
+          "534": 2
+        },
+        "TownCannonTowerL2": {
+          "531": 4748
+        },
+        "TownCannonTowerL2Standalone": {
+          "532": 1195
+        },
+        "TownCannonTowerL3": {
+          "533": 1425
+        },
+        "TownCannonTowerL3Standalone": {
+          "534": 527
+        },
+        "TownGateL215BLUR": {
+          "499": 505
+        },
+        "TownGateL215BRUL": {
+          "502": 459
+        },
+        "TownGateL2BLUR": {
+          "493": 102
+        },
+        "TownGateL2VerticalLeftVisionBlocked": {
+          "491": 10
+        },
+        "TownGateL2VerticalRightVisionBlocked": {
+          "492": 88
+        },
+        "TownGateL315BLUR": {
+          "521": 59
+        },
+        "TownGateL315BRUL": {
+          "517": 119
+        },
+        "TownGateL3BLURBRVisionBlocked": {
+          "513": 12
+        },
+        "TownGateL3BLURTLVisionBlocked": {
+          "512": 94
+        },
+        "TownGateL3BRUL": {
+          "514": 1
+        },
+        "TownGateL3BRULBLVisionBlocked": {
+          "515": 83
+        },
+        "TownGateL3BRULTRVisionBlocked": {
+          "516": 77
+        },
+        "TownGateL3VerticalLeftVisionBlocked": {
+          "509": 93
+        },
+        "TownGateL3VerticalRightVisionBlocked": {
+          "510": 59
+        },
+        "TownMoonwellL2": {
+          "537": 5125
+        },
+        "TownMoonwellL3": {
+          "537": 2,
+          "538": 1915
+        },
+        "TownTownHallL2": {
+          "569": 4389
+        },
+        "TownTownHallL3": {
+          "548": 3659
+        },
+        "TownWallRadial14L3": {
+          "648": 17
+        },
+        "TownWallRadial15L3": {
+          "651": 6
+        },
+        "TownWallRadial16L2": {
+          "653": 12
+        },
+        "TownWallRadial17L2": {
+          "656": 241
+        },
+        "TownWallRadial17L3": {
+          "657": 112
+        },
+        "TownWallRadial18L2": {
+          "659": 254
+        },
+        "TownWallRadial18L3": {
+          "660": 89
+        },
+        "TownWallRadial19L2": {
+          "662": 120
+        },
+        "TownWallRadial20L3": {
+          "666": 32
+        },
+        "TownWallRadial21L3": {
+          "669": 4
+        },
+        "TownWallRadial2L3": {
+          "612": 24
+        },
+        "TownWallRadial3L3": {
+          "615": 83
+        },
+        "TownWallRadial4L2": {
+          "617": 166
+        },
+        "TownWallRadial4L3": {
+          "618": 10
+        },
+        "TownWallRadial5L2": {
+          "620": 233
+        },
+        "TownWallRadial5L3": {
+          "621": 32
+        },
+        "TownWallRadial6L2": {
+          "623": 224
+        },
+        "TownWallRadial6L3": {
+          "624": 26
+        },
+        "TownWallRadial7L2": {
+          "626": 49
+        },
+        "TownWallRadial8L3": {
+          "630": 51
+        },
+        "TownWallRadial9L3": {
+          "633": 18
+        },
+        "VehicleDragon": {
+          "67": 2348
+        },
+        "VehiclePlantHorror": {
+          "88": 1496
+        },
+        "WaygateEntrance": {
+          "1054": 248
+        },
+        "WitchDoctorGargantuan": {
+          "43": 139
+        },
+        "WitchDoctorZombie": {
+          "53": 117
+        },
+        "WizardMinion": {
+          "420": 9614
+        },
+        "ZagaraBaneling": {
+          "942": 2
+        },
+        "ZagaraCreepTumorBurrowed": {
+          "940": 24
+        },
+        "ZagaraHydralisk": {
+          "944": 37
+        },
+        "ZagaraRoach": {
+          "941": 4
+        }
+      }
+    },
+    "98858": {
+      "heights": {
+        "hero/more than 1024 off": [
+          1585,
+          12
+        ],
+        "hero/on the ground": [
+          23867,
+          12
+        ],
+        "hero/up to 1024 off": [
+          269,
+          10
+        ],
+        "other unit/more than 1024 off": [
+          102,
+          9
+        ],
+        "other unit/on the ground": [
+          41856,
+          12
+        ],
+        "other unit/up to 1024 off": [
+          8,
+          3
+        ]
+      },
+      "recordings": 83,
+      "selections": {
+        "groups by falling priority, then rising number": 2,
+        "selections of several types": 2,
+        "units by tag across groups": 1,
+        "units by tag within each group": 2
+      },
+      "situations": {
+        "click/alive/ally": [
+          17378,
+          83
+        ],
+        "click/alive/enemy": [
+          54998,
+          83
+        ],
+        "click/alive/neutral": [
+          10708,
+          82
+        ],
+        "click/alive/own": [
+          8119,
+          82
+        ],
+        "click/just died/ally": [
+          59,
+          32
+        ],
+        "click/just died/enemy": [
+          743,
+          72
+        ],
+        "click/just died/neutral": [
+          118,
+          39
+        ],
+        "click/just died/own": [
+          15,
+          7
+        ],
+        "order/alive/ally": [
+          25724,
+          83
+        ],
+        "order/alive/ally/several positions": [
+          307,
+          75
+        ],
+        "order/alive/enemy": [
+          326991,
+          83
+        ],
+        "order/alive/enemy/other owner": [
+          101,
+          26
+        ],
+        "order/alive/enemy/several positions": [
+          6062,
+          83
+        ],
+        "order/alive/neutral": [
+          61736,
+          83
+        ],
+        "order/alive/neutral/other owner": [
+          1,
+          1
+        ],
+        "order/alive/neutral/several positions": [
+          97,
+          34
+        ],
+        "order/alive/own": [
+          1991,
+          75
+        ],
+        "order/alive/own/several positions": [
+          9,
+          9
+        ],
+        "order/dead/ally": [
+          18,
+          5
+        ],
+        "order/dead/enemy": [
+          77,
+          14
+        ],
+        "order/just died/ally": [
+          60,
+          36
+        ],
+        "order/just died/ally/several positions": [
+          3,
+          3
+        ],
+        "order/just died/enemy": [
+          4352,
+          83
+        ],
+        "order/just died/enemy/several positions": [
+          66,
+          29
+        ],
+        "order/just died/neutral": [
+          853,
+          80
+        ],
+        "order/just died/own": [
+          19,
+          5
+        ],
+        "order/unseen/ally": [
+          3,
+          3
+        ],
+        "order/unseen/enemy": [
+          2165,
+          83
+        ],
+        "order/unseen/neutral": [
+          40,
+          10
+        ],
+        "ping/alive/ally": [
+          280,
+          69
+        ],
+        "ping/alive/enemy": [
+          623,
+          78
+        ],
+        "ping/alive/neutral": [
+          108,
+          46
+        ],
+        "ping/alive/own": [
+          53,
+          34
+        ],
+        "ping/dead/ally": [
+          4,
+          3
+        ],
+        "ping/dead/enemy": [
+          3,
+          3
+        ],
+        "ping/just died/ally": [
+          1,
+          1
+        ],
+        "ping/just died/enemy": [
+          2,
+          2
+        ],
+        "ping/unknown/neutral": [
+          1,
+          1
+        ],
+        "update/alive/ally": [
+          163,
+          74
+        ],
+        "update/alive/enemy": [
+          9291,
+          83
+        ],
+        "update/alive/enemy/several positions": [
+          88,
+          48
+        ],
+        "update/alive/neutral": [
+          927,
+          82
+        ],
+        "update/alive/neutral/several positions": [
+          4,
+          4
+        ],
+        "update/alive/own": [
+          5,
+          4
+        ],
+        "update/dead/enemy": [
+          2,
+          1
+        ],
+        "update/just died/enemy": [
+          66,
+          44
+        ],
+        "update/just died/neutral": [
+          15,
+          12
+        ],
+        "update/unseen/enemy": [
+          226,
+          76
+        ],
+        "update/unseen/neutral": [
+          6,
+          6
+        ]
+      },
+      "ticks_since_death": {
+        "0": 3093,
+        "1": 1820,
+        "10": 1,
+        "12": 1,
+        "2": 369,
+        "3": 73,
+        "4": 43,
+        "5": 27,
+        "6": 4,
+        "7": 2,
+        "8": 1
+      },
+      "type_numbers": {
+        "AVCapturePointDefender": {
+          "1307": 559
+        },
+        "AbathurLocustNormal": {
+          "487": 16
+        },
+        "AbathurSymbiote": {
+          "438": 89
+        },
+        "AbathurToxicNest": {
+          "496": 6
+        },
+        "AllianceCavalry": {
+          "1305": 154
+        },
+        "AnubarakBeetleSpitBeetle": {
+          "500": 564
+        },
+        "AnubarakCocoonFat": {
+          "505": 18
+        },
+        "AnubarakCocoonNormal": {
+          "504": 504
+        },
+        "AurielResurrectSpirit": {
+          "1037": 3
+        },
+        "BaleogsGravestone": {
+          "693": 18
+        },
+        "BioticEmitter": {
+          "1294": 11
+        },
+        "BossDuelBossHeaven": {
+          "1310": 4983
+        },
+        "BossDuelBossHell": {
+          "1308": 4420
+        },
+        "BossDuelLanerHeaven": {
+          "1306": 2197
+        },
+        "BossDuelLanerHell": {
+          "1307": 1342
+        },
+        "CapturedSoldier": {
+          "1296": 349
+        },
+        "CatapultMinion": {
+          "152": 1,
+          "159": 5072
+        },
+        "ChromieTimeTrap": {
+          "1020": 138
+        },
+        "CursedShrineMinion": {
+          "1299": 4366
+        },
+        "DeathwingDragonflightUnit": {
+          "471": 1
+        },
+        "DiabloShrine": {
+          "1304": 199
+        },
+        "DrekThar": {
+          "1315": 22
+        },
+        "DryadWispUnit": {
+          "598": 40
+        },
+        "EriksGravestone": {
+          "693": 23
+        },
+        "FirebatBunkerDropBunkerUnit": {
+          "976": 832
+        },
+        "FirebatBunkerDropTurretUnit": {
+          "977": 166
+        },
+        "FootmanMinion": {
+          "201": 29236
+        },
+        "GallEyeOfKilroggPlacedUnit": {
+          "987": 47
+        },
+        "GardenTerror": {
+          "1295": 813
+        },
+        "HealingPulsePickup": {
+          "1301": 20
+        },
+        "HeroAbathur": {
+          "493": 7
+        },
+        "HeroAlarak": {
+          "467": 287
+        },
+        "HeroAlexstrasza": {
+          "1110": 291,
+          "1111": 1
+        },
+        "HeroAlexstraszaDragon": {
+          "1110": 2,
+          "1111": 35
+        },
+        "HeroAmazon": {
+          "1091": 879
+        },
+        "HeroAna": {
+          "1133": 361
+        },
+        "HeroAnduin": {
+          "1226": 3176
+        },
+        "HeroAnubarak": {
+          "468": 7495
+        },
+        "HeroArtanis": {
+          "514": 888
+        },
+        "HeroArthas": {
+          "30": 3702
+        },
+        "HeroAuriel": {
+          "1035": 1746
+        },
+        "HeroBaleog": {
+          "679": 501,
+          "680": 103
+        },
+        "HeroBarbarian": {
+          "542": 1986
+        },
+        "HeroChen": {
+          "563": 2228
+        },
+        "HeroCho": {
+          "988": 479
+        },
+        "HeroChromie": {
+          "1027": 1757
+        },
+        "HeroCrusader": {
+          "571": 16801
+        },
+        "HeroDVaMech": {
+          "485": 248
+        },
+        "HeroDVaPilot": {
+          "1083": 65
+        },
+        "HeroDeathwing": {
+          "471": 5254
+        },
+        "HeroDeckard": {
+          "1186": 557
+        },
+        "HeroDehaka": {
+          "472": 5863
+        },
+        "HeroDemonHunter": {
+          "575": 2336
+        },
+        "HeroDiablo": {
+          "584": 1973
+        },
+        "HeroDryad": {
+          "477": 459
+        },
+        "HeroErik": {
+          "680": 92,
+          "681": 310
+        },
+        "HeroFaerieDragon": {
+          "470": 2605
+        },
+        "HeroFalstad": {
+          "473": 2975
+        },
+        "HeroFenix": {
+          "474": 166
+        },
+        "HeroFirebat": {
+          "983": 6234
+        },
+        "HeroGall": {
+          "997": 1
+        },
+        "HeroGarrosh": {
+          "1109": 4727
+        },
+        "HeroGenji": {
+          "1106": 1734
+        },
+        "HeroGreymane": {
+          "614": 3294
+        },
+        "HeroGuldan": {
+          "1032": 1666
+        },
+        "HeroHanzo": {
+          "1158": 2627
+        },
+        "HeroHogger": {
+          "1253": 4806
+        },
+        "HeroIllidan": {
+          "621": 201
+        },
+        "HeroImperius": {
+          "1216": 1993
+        },
+        "HeroJaina": {
+          "627": 861
+        },
+        "HeroJunkrat": {
+          "974": 1310
+        },
+        "HeroKaelthas": {
+          "632": 619
+        },
+        "HeroKerrigan": {
+          "645": 704
+        },
+        "HeroL90ETC": {
+          "651": 7196
+        },
+        "HeroLeoric": {
+          "654": 7389
+        },
+        "HeroLiLi": {
+          "664": 155
+        },
+        "HeroLucio": {
+          "476": 807
+        },
+        "HeroMaiev": {
+          "1166": 274
+        },
+        "HeroMalGanis": {
+          "1193": 3391
+        },
+        "HeroMalfurion": {
+          "698": 985
+        },
+        "HeroMalthael": {
+          "1094": 1877
+        },
+        "HeroMedic": {
+          "704": 139
+        },
+        "HeroMedivh": {
+          "478": 753
+        },
+        "HeroMedivhRaven": {
+          "478": 6
+        },
+        "HeroMeiOW": {
+          "1242": 228
+        },
+        "HeroMephisto": {
+          "479": 407
+        },
+        "HeroMonk": {
+          "713": 139
+        },
+        "HeroMuradin": {
+          "113": 7619
+        },
+        "HeroMurky": {
+          "722": 245
+        },
+        "HeroNecromancer": {
+          "734": 1065
+        },
+        "HeroNexusHunter": {
+          "1227": 1077
+        },
+        "HeroNova": {
+          "112": 164
+        },
+        "HeroOlaf": {
+          "680": 798
+        },
+        "HeroOrphea": {
+          "1205": 308
+        },
+        "HeroRagnaros": {
+          "481": 350
+        },
+        "HeroRaynor": {
+          "749": 1824
+        },
+        "HeroRehgar": {
+          "482": 3683
+        },
+        "HeroRexxar": {
+          "761": 962
+        },
+        "HeroSgtHammer": {
+          "483": 1248
+        },
+        "HeroStitches": {
+          "114": 1984
+        },
+        "HeroStukov": {
+          "1141": 2029
+        },
+        "HeroSylvanas": {
+          "790": 4417
+        },
+        "HeroTassadar": {
+          "804": 820
+        },
+        "HeroThrall": {
+          "812": 2797
+        },
+        "HeroTinker": {
+          "822": 360
+        },
+        "HeroTracer": {
+          "486": 154
+        },
+        "HeroTychus": {
+          "833": 3288
+        },
+        "HeroTyrael": {
+          "843": 6916
+        },
+        "HeroTyrande": {
+          "850": 1101
+        },
+        "HeroUther": {
+          "854": 1196
+        },
+        "HeroValeera": {
+          "1066": 546
+        },
+        "HeroVarian": {
+          "1060": 3799
+        },
+        "HeroWhitemane": {
+          "1188": 552
+        },
+        "HeroWitchDoctor": {
+          "861": 524
+        },
+        "HeroWizard": {
+          "877": 2697
+        },
+        "HeroXalatath": {
+          "1276": 4001
+        },
+        "HeroYrel": {
+          "1191": 5068
+        },
+        "HeroZarya": {
+          "1040": 1542
+        },
+        "HeroZuljin": {
+          "1053": 292
+        },
+        "HordeCavalry": {
+          "1306": 343
+        },
+        "ImperiusWrathOfTheAngirisCursorUnit": {
+          "1215": 20
+        },
+        "JainaWaterElemental": {
+          "626": 86
+        },
+        "JungleGraveGolemDefender": {
+          "338": 2354
+        },
+        "JungleGraveGolemLaner": {
+          "339": 1182
+        },
+        "JunkratRIPTire": {
+          "950": 89
+        },
+        "KerriganChrysalis": {
+          "646": 2
+        },
+        "KerriganUltralisk": {
+          "107": 42
+        },
+        "KingsCore": {
+          "336": 5662
+        },
+        "LeoricWraithWalkUnit": {
+          "659": 279
+        },
+        "MalfurionEntanglingRootsVengefulRootsTreant": {
+          "697": 22
+        },
+        "MedivhPortal": {
+          "1013": 795
+        },
+        "MedivhPortalPlacementMarker": {
+          "1013": 38
+        },
+        "MercDefenderMeleeIndividual": {
+          "1309": 504
+        },
+        "MercDefenderMeleeKnight": {
+          "290": 8380
+        },
+        "MercDefenderRangedMage": {
+          "291": 2278
+        },
+        "MercDefenderSiegeGiant": {
+          "315": 7239
+        },
+        "MercGoblinSapperDefender": {
+          "931": 2197
+        },
+        "MercGoblinSapperLaner": {
+          "932": 767
+        },
+        "MercHorsemanDefender": {
+          "1322": 523
+        },
+        "MercLanerMeleeKnight": {
+          "318": 3876
+        },
+        "MercLanerRangedMage": {
+          "292": 1813
+        },
+        "MercLanerSiegeGiant": {
+          "314": 3688
+        },
+        "MercPunisherLaner": {
+          "1303": 2338
+        },
+        "MercSiegeTrooperDefender": {
+          "935": 10207
+        },
+        "MercSiegeTrooperLaner": {
+          "936": 4559
+        },
+        "MercSummonerDefender": {
+          "945": 5378
+        },
+        "MercSummonerDefenderMinion": {
+          "940": 2566
+        },
+        "MercSummonerLaner": {
+          "946": 2389
+        },
+        "MercSummonerLanerMinion": {
+          "944": 620
+        },
+        "MonkEarthAlly": {
+          "710": 21
+        },
+        "MurkyPufferfish": {
+          "720": 20
+        },
+        "MurkyRespawnEgg": {
+          "721": 9
+        },
+        "NecromancerRaiseSkeleton": {
+          "732": 56
+        },
+        "NecromancerRaiseSkeletonBonePrisonTalentJailor": {
+          "733": 37
+        },
+        "NecromancerSkeletalMage": {
+          "731": 6
+        },
+        "NovaHoloClone": {
+          "743": 79
+        },
+        "OlafsGravestone": {
+          "693": 13
+        },
+        "OvergrowthPlant": {
+          "1292": 182
+        },
+        "OverwatchMechanic": {
+          "1310": 354
+        },
+        "OverwatchTurret": {
+          "1311": 642
+        },
+        "OverwatchTurretPlayer": {
+          "1292": 121
+        },
+        "RagnarosBigRag": {
+          "1062": 14
+        },
+        "RangedMinion": {
+          "335": 45670
+        },
+        "RavenLordTribute": {
+          "218": 135
+        },
+        "RaynorRaynorsBanshee": {
+          "748": 125
+        },
+        "ReaverMinion": {
+          "1308": 218
+        },
+        "RehgarEarthbindTotem": {
+          "755": 764
+        },
+        "RexxarMisha": {
+          "760": 1323
+        },
+        "ScoringAltar": {
+          "1324": 915
+        },
+        "Seed": {
+          "1302": 193
+        },
+        "SgtHammerSpiderMinesUnit": {
+          "768": 75
+        },
+        "Shambler": {
+          "1298": 467
+        },
+        "SoulCage": {
+          "1310": 1648
+        },
+        "SoulEater": {
+          "1315": 2543
+        },
+        "SoulEaterMinion": {
+          "1307": 444
+        },
+        "TalentHealingWard": {
+          "24": 63
+        },
+        "TempleDefenderRanged": {
+          "1302": 234
+        },
+        "TempleGuardianBoss": {
+          "1308": 364
+        },
+        "TerranArchangelDefender": {
+          "1337": 341
+        },
+        "TerranArchangelLaner": {
+          "1338": 109
+        },
+        "TerranGoliath": {
+          "1305": 91
+        },
+        "TerranGoliathDefender": {
+          "1306": 476
+        },
+        "TerranHellbat": {
+          "925": 616
+        },
+        "TerranHellbatDefender": {
+          "926": 1699
+        },
+        "TerranRaven": {
+          "1307": 82
+        },
+        "TerranRavenDefender": {
+          "1308": 120
+        },
+        "TinkerRockItTurret": {
+          "108": 68
+        },
+        "TownCannonTowerDead": {
+          "294": 86,
+          "296": 50
+        },
+        "TownCannonTowerL2": {
+          "294": 9114
+        },
+        "TownCannonTowerL3": {
+          "296": 4167
+        },
+        "TownCannonTowerL3Standalone": {
+          "297": 45
+        },
+        "TownGateL215BLUR": {
+          "264": 582
+        },
+        "TownGateL215BRUL": {
+          "267": 646
+        },
+        "TownGateL215BRULBLVisionBlocked": {
+          "268": 10
+        },
+        "TownGateL2VerticalLeftVisionBlocked": {
+          "256": 53
+        },
+        "TownGateL2VerticalRightVisionBlocked": {
+          "257": 60
+        },
+        "TownGateL315BLUR": {
+          "286": 46
+        },
+        "TownGateL315BRUL": {
+          "282": 22
+        },
+        "TownGateL3BLUR": {
+          "276": 38
+        },
+        "TownGateL3BLURBRVisionBlocked": {
+          "278": 133
+        },
+        "TownGateL3BLURTLVisionBlocked": {
+          "277": 137
+        },
+        "TownGateL3BRUL": {
+          "279": 4
+        },
+        "TownGateL3BRULBLVisionBlocked": {
+          "280": 147
+        },
+        "TownGateL3BRULTRVisionBlocked": {
+          "281": 188
+        },
+        "TownGateL3VerticalLeftVisionBlocked": {
+          "274": 92
+        },
+        "TownGateL3VerticalRightVisionBlocked": {
+          "275": 88
+        },
+        "TownMoonwellL2": {
+          "299": 7409
+        },
+        "TownMoonwellL3": {
+          "300": 2404
+        },
+        "TownTownHallL2": {
+          "324": 13210
+        },
+        "TownTownHallL3": {
+          "310": 8127,
+          "324": 1
+        },
+        "TownWallRadial14L3": {
+          "387": 127
+        },
+        "TownWallRadial15L3": {
+          "390": 152
+        },
+        "TownWallRadial16L2": {
+          "392": 161
+        },
+        "TownWallRadial17L2": {
+          "395": 383
+        },
+        "TownWallRadial17L3": {
+          "396": 74
+        },
+        "TownWallRadial18L2": {
+          "398": 671
+        },
+        "TownWallRadial18L3": {
+          "399": 96
+        },
+        "TownWallRadial19L2": {
+          "401": 342
+        },
+        "TownWallRadial19L3": {
+          "402": 20
+        },
+        "TownWallRadial20L3": {
+          "405": 116
+        },
+        "TownWallRadial21L3": {
+          "408": 69
+        },
+        "TownWallRadial2L3": {
+          "351": 82
+        },
+        "TownWallRadial3L3": {
+          "354": 136
+        },
+        "TownWallRadial4L2": {
+          "356": 275
+        },
+        "TownWallRadial4L3": {
+          "357": 2
+        },
+        "TownWallRadial5L2": {
+          "359": 682
+        },
+        "TownWallRadial5L3": {
+          "360": 93
+        },
+        "TownWallRadial6L2": {
+          "362": 201
+        },
+        "TownWallRadial6L3": {
+          "363": 70
+        },
+        "TownWallRadial7L2": {
+          "365": 26
+        },
+        "TownWallRadial7L3": {
+          "366": 5
+        },
+        "TownWallRadial8L3": {
+          "369": 87
+        },
+        "TownWallRadial9L2": {
+          "371": 10
+        },
+        "TownWallRadial9L3": {
+          "372": 92
+        },
+        "TurretPickup": {
+          "1303": 80
+        },
+        "VanndarStormpike": {
+          "1314": 97
+        },
+        "VarianBannerOfDalaran": {
+          "1054": 146
+        },
+        "VehicleDragon": {
+          "29": 3342
+        },
+        "VolskayaVehicle": {
+          "31": 1054
+        },
+        "VolskayaVehicleGunner": {
+          "32": 14
+        },
+        "WaygateEntrance": {
+          "1325": 22
+        },
+        "WitchDoctorGargantuan": {
+          "857": 24
+        },
+        "WitchDoctorRavenousSpiritUnit": {
+          "109": 4
+        },
+        "WitchDoctorZombieWallUnit": {
+          "859": 61
+        },
+        "WizardMinion": {
+          "200": 14604
+        },
+        "XalatathVoidMinion": {
+          "1267": 56
+        },
+        "ZergBaneling": {
+          "1330": 2
+        },
+        "ZergGuardian": {
+          "1331": 109
+        },
+        "ZergHydralisk": {
+          "1332": 84
+        },
+        "ZergUltralisk": {
+          "1335": 248
+        },
+        "ZergZergling": {
+          "1336": 32
+        }
+      }
+    }
+  },
+  "cohort_sha256": "0267cbc661484684e03eb067a45b092a842d0e4703a8b891cb649f9ccb55e09c",
+  "format": "target-situations-v1",
+  "just_died_within": 16
+}

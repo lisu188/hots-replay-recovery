@@ -1,0 +1,52 @@
+{
+  "build": 98858,
+  "catalogs_sha256": "e6f5cb365585124eb9c01fbf8bfce68fdd9c4dd89a8c7fd4818c2df937bf593d",
+  "derived": {
+    "AbathurEvolvedMonstrosity": {
+      "after": {
+        "HeroAbathur": 493
+      },
+      "before": {
+        "AbathurLocustNormal": 487
+      },
+      "number": 491
+    },
+    "AbathurLocustBombardStrain": {
+      "after": {
+        "HeroAbathur": 493
+      },
+      "before": {
+        "AbathurLocustNormal": 487
+      },
+      "number": 488
+    },
+    "AbathurLocustNest": {
+      "after": {
+        "AnubarakBeetleSpitBeetle": 500
+      },
+      "before": {
+        "AbathurToxicNest": 496
+      },
+      "number": 498
+    },
+    "NovaHoloCloneCloaked": null,
+    "TownCannonTowerL2Standalone": {
+      "after": {
+        "TownCannonTowerL3": 296
+      },
+      "before": {
+        "TownCannonTowerL2": 294
+      },
+      "number": 295
+    }
+  },
+  "files": 3461,
+  "format": "unit-numbers-v1",
+  "held_out": {
+    "right": 135,
+    "undecided": 15,
+    "wrong": 0
+  },
+  "known_numbers": 150,
+  "types": 941
+}
