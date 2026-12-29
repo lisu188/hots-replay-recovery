@@ -91,6 +91,8 @@ With their releases and separate targets these are 440 inputs. The other 1,693 o
 
 The audit does not call the converter. It finds each ability itself, by number or by the birth of the item, and checks that the item belongs to the sender. It uses a fixed flag table that must explain all earlier orders. For numbers that current recordings contain, those recordings must show the same kind of target and the same held flag. It then derives every new row and requires exactly the same result. A second codec reproduces all 86,478 frames. Two builds are identical. The audit refused 132 of 132 random corruptions, among them 12 exchanged pairs of ability numbers, and the tests caught 85 of 85 broken variants of the code.
 
+The private archive has 13,367,537 bytes, SHA-256 `8550682ea0b84301edef3ff27a1ec3370067c4e5eb81f662cd713ba9281216e3`. The [recorder form](RECORDER_FORM_98858.md) is built from it.
+
 ## Limits
 
 * Nine numbers are derived, and three of them have no direct sighting in any build.

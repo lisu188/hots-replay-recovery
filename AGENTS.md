@@ -2427,8 +2427,9 @@ or script data, handles/checksums, synchronization, playback.
 
 ## Current state on 98858 - 2026-12-29
 
-Read docs/STATUS_2026-12-29.md, docs/RECORDER_FORM_98858.md and
-docs/STORED_TARGETS_98858.md. Live EU/US and installed client:
+Read docs/STATUS_2026-12-29.md, docs/RECORDER_FORM_98858.md,
+docs/STORED_TARGETS_98858.md, docs/UNIT_ORDERS_98858.md and
+docs/ABILITY_ORDERS_98858.md. Live EU/US and installed client:
 2.57.1.98858 (seqn 4179458, BuildConfig 6771afb0..., executable SHA-256
 979c24d8...). 98785 is no longer installed; docs named *_98785 remain valid
 history where the 98858 docs cite them. The replay schema is unchanged since
@@ -2438,14 +2439,18 @@ Inputs: the strict checkpoint holds 28,414 of 104,257 recorded inputs. Old
 manager states 1 and 2 are Blizzard's e_fireOnce and e_fireMany: the last
 recorded order issued again under a new number. If such a repeat has no
 target record, the old game kept the stored target, so the target is known.
-The newest projection places 97,245 inputs. recorder_form_98858.py writes it
-the way a 98858 recorder does and leaves 6,489 open.
+The newest projection places 101,866 inputs. recorder_form_98858.py writes it
+the way a 98858 recorder does and leaves 2,132 open.
 Never encode events 103, 104 or 105 without a sequence number: the form is
 legal but occurs in none of 5.4 million current records.
 
 To add inputs, extend the newest projection with sparse_extension_98858.py,
 audit it, add its length and digest to PROJECTIONS in recorder_form_98858.py
 and rebuild. Older projections stay unchanged inside the newer ones.
+
+The match depends on a bug of build 41810: both Kael'thas players cast Living
+Bomb without mana and cooldown after dying with their trait active. The stock
+map cannot reproduce that (docs/LIVING_BOMB_BUG_41810.md).
 
 Open: 0 of 308 target synchronization values; no recorded value of any
 genuine recording has been reproduced offline. The mod checksum of the

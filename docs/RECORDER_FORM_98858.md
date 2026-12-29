@@ -2,7 +2,7 @@
 
 [Rules measured on genuine recordings](../observations/recorder-rules-98858.json) · [Result](../observations/recorder-form-98858.json) · [Audit](../observations/recorder-form-audit-98858.json) · [Fire records](FIRE_RECORDS_98858.md)
 
-The [projections](STORED_TARGETS_98858.md) keep TEN's recorded inputs one for one. That is right for recovering data, but the two builds do not write one command the same way, so a one-for-one stream contains records that no 98858 client produces. This stage applies to a finished projection and writes its commands the way the current recorder does. The projection itself stays unchanged inside the result.
+The projections, of which [the newest](ABILITY_ORDERS_98858.md) places 101,866 inputs, keep TEN's recorded inputs one for one. That is right for recovering data, but the two builds do not write one command the same way, so a one-for-one stream contains records that no 98858 client produces. This stage applies to a finished projection and writes its commands the way the current recorder does. The projection itself stays unchanged inside the result.
 
 ## Why the two forms differ
 
@@ -16,50 +16,45 @@ In build 41810 a player had one current command. Plain updates and releases carr
 
 The same function that found no breach in the genuine recordings also reads the converted streams:
 
-| Measured rule | Genuine 98858 | Projection with 97,245 inputs | This stage |
+| Measured rule | Genuine 98858 | Projection with 101,866 inputs | This stage |
 | --- | ---: | ---: | ---: |
-| Orders on a number already used | 0 | 55 | 0 |
-| Unit updates that name the same unit again | 0 | 4,746 | 0 |
+| Orders on a number already used | 0 | 83 | 0 |
+| Unit updates that name the same unit again | 0 | 5,993 | 0 |
 | Point updates within 256 units of the last point | 0 | 0 | 0 |
 | Queued orders without an immediate release | 0 | 15 | 0 |
-| Commands never released | 6, at a leave or reset | 339 | 0 |
-| Ordinary orders issued while another ordinary one is open | 0 | 209,952 pairs | 0 |
-| Most commands of one player open at once | 4 | 130 | 2 |
+| Commands never released | 6, at a leave or reset | 381 | 0 |
+| Ordinary orders issued while another ordinary one is open | 0 | 249,614 pairs | 0 |
+| Most commands of one player open at once | 4 | 140 | 2 |
 
 ## What changes
 
 | Recorded inputs | Before | After |
 | --- | ---: | ---: |
-| With a record in the stream | 97,245 | 92,472 |
-| Repeat a target that is already set, no record needed | – | 5,038 |
+| With a record in the stream | 101,866 | 95,815 |
+| Repeat a target that is already set, no record needed | – | 6,052 |
 | Releases without an object on 98858 | 258 | 258 |
-| Still unresolved | 6,754 | 6,489 |
+| Still unresolved | 2,133 | 2,132 |
 | All | 104,257 | 104,257 |
 
-* 4,782 records that only repeat a target disappear. 256 more had no translation, and need none for the same reason.
-* 20 returns that bring a new target become an update with the number of their command.
-* 9 updates and releases come back. They had been withheld only because the return before them was.
-* 348 releases are **derived**. No recording contains them. They are listed separately with their reason and are never counted as recovered inputs.
+* 6,051 records that only repeat a target disappear. One more had no translation, and needs none for the same reason.
+* 25 returns that bring a new target become an update with the number of their command.
+* 396 releases are **derived**. No recording contains them. They are listed separately with their reason and are never counted as recovered inputs.
 
-The stream now has 78,292 records. The private archive has 11,435,357 bytes, SHA-256 `4a15928bebb4d16b1bf7a521e693a41330ffb7b67eba9ef8301b3c216336b05f`. Two builds are identical.
+The stream now has 80,823 records. The private archive has 14,165,209 bytes, SHA-256 `c02f2201bb2519c0d8ca1eec686671d120bb6c4e73f0053642c2c17a238eb77b`. Two builds are identical.
 
 ## What is still open
 
 | Cause | Recorded inputs |
 | --- | ---: |
-| Repeated order on a unit that has no translation yet, with its later updates and release | 2,965 |
-| Full recorded order without a translation, with its later updates and release | 778 |
-| Order while Abathur's Monstrosity is selected, whose current type number is unknown | 717 |
-| Order whose ability or flags have no accepted form | 184 |
-| Later unit target of a converted order | 12 |
+| Order on a soldier of the first wave, whose tag must change ([why](WAVE_READY_98858.md)), with its later updates and release | 342 |
+| Order on a cloaked clone of Nova, whose type no longer exists, with the same | 56 |
 | Order without a number, or on a stored unit target | 7 |
+| Click on a soldier of the first wave | 34 |
 | Sound positions reported by the client | 998 |
 | Dialog controls | 313 |
 | Transmissions and cutscene ends | 353 |
-| Unit clicks | 120 |
 | Talent choices | 29 |
-| Selections and pings | 13 |
-| All | 6,489 |
+| All | 2,132 |
 
 ## Where a derived release goes
 
@@ -71,12 +66,12 @@ In the [static receiver model](REPLAY_COMMAND_MANAGER_98858.md) a release retire
 
 ## Checks
 
-The audit does not call the builder. It takes the command structure from the separate index of the [offline checkpoint](OFFLINE_CHECKPOINT_90851.md), replays each of the 19,496 commands once as recorded and once as written, and requires a reason for every difference. A second codec reproduces all 78,292 records. The unit tests corrupt a small result in 22 ways, and the audit refuses each of them.
+The audit does not call the builder. It takes the command structure from the separate index of the [offline checkpoint](OFFLINE_CHECKPOINT_90851.md), replays each of the 20,813 commands once as recorded and once as written, and requires a reason for every difference. A second codec reproduces all 80,823 records. The unit tests corrupt a small result in 22 ways, and the audit refuses each of them.
 
 ## Limits
 
 * The rules describe what a recorder writes. They do not show that the simulation reaches the same state from it.
-* 6,489 inputs still have no translation. The first is at ordinal 33, loop 68.
+* 2,132 inputs still have no translation. The first is at ordinal 33, loop 68.
 * None of the 308 target synchronization values is known, and nothing was played back.
 
 ## Reproduction

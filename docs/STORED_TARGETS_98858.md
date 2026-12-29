@@ -4,7 +4,7 @@
 
 Build 41810 did not record a target when a player repeated an ordinary order at most 256 units (1/16 of a cell) from the last recorded one. TEN has 877 such orders that were otherwise ready to convert. They stayed out because nobody knows where the player clicked. The conversion does not need that click. It needs the target that the old game used, and that is the one already set.
 
-This adds 2,355 inputs. The projection now places 97,245 of 104,257.
+This adds 2,355 inputs. The projection then places 97,245 of 104,257. The [unit orders](UNIT_ORDERS_98858.md) come next.
 
 ## Why the old game kept the stored target
 
@@ -44,7 +44,7 @@ One order stays out. Its stored target is a unit that has no translation yet. 25
 
 The audit does not call the builder. For every added record it walks back through the player's records to the target, the last full order and the command. It also replays the selections of both streams. It refused 200 random changes to the real result, including removed records and swapped points. Removing the additions restores the previous stream byte for byte, a second codec reproduces all 82,717 records, and two builds are identical.
 
-The private archive has 10,654,638 bytes, SHA-256 `f3b0594d635e3e872b902fd08057cb5bfdb95f8bfc03d794d3b0ce5249e58e84`. The [recorder form](RECORDER_FORM_98858.md) is built from it.
+The private archive has 10,654,638 bytes, SHA-256 `f3b0594d635e3e872b902fd08057cb5bfdb95f8bfc03d794d3b0ce5249e58e84`.
 
 ## Limits
 
