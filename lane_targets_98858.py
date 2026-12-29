@@ -196,10 +196,11 @@ def collect(old,histories,frames,parent,states,users,geo,conflicts,teams,groups,
                exact_repeated_key_pairs=len(repeated),update_sequences=sequences)
     return sorted(attempts.items()),updates,stats
 
-def read_fields(folder):
-    receipt=json.loads(pinned(folder/"report.json",*PREVIOUS))
-    raw=pinned(folder/"unit-targets.private.bin",*FIELD_BASE)
-    index=pinned(folder/"unit-targets.private.jsonl",*FIELD_INDEX)
+def read_fields(folder,*,pins=(PREVIOUS,FIELD_BASE,FIELD_INDEX),count=5640):
+    previous,base,ledger=pins
+    receipt=json.loads(pinned(folder/"report.json",*previous))
+    raw=pinned(folder/"unit-targets.private.bin",*base)
+    index=pinned(folder/"unit-targets.private.jsonl",*ledger)
     check((receipt["wire_sha256"],receipt["index_sha256"])==(digest(raw),digest(index)),"Previous field report")
     entries={}
     for line in index.splitlines():
@@ -208,23 +209,27 @@ def read_fields(folder):
         order=item["ordinal"]
         check(start==len(entries)*20 and item["bits"]==154 and order not in entries,"Bad field range")
         entries[order]=(item,raw[start:start+20])
-    check(len(entries)==receipt["target_fields"]==5640 and len(raw)==20*len(entries),"Field coverage")
+    check(len(entries)==receipt["target_fields"]==count and len(raw)==20*len(entries),"Field coverage")
     return receipt,entries
 
 
 def append_fields(prior,entries,extra,parent,codec,stats):
-    check(entries.keys().isdisjoint(extra),"Overlapping target fields")
     check(stats["status"].total()==2911 and stats["status"]["105/outside_match"]==1,
           "Wrong original target population")
     held=Counter(prior["withheld"])
-    added=Counter(e["unit"] for e,_ in extra.values())
-    peers=Counter(e["unit"] for e,_ in extra.values() if e["peer_confirmed"])
     for key,count in stats["status"].items():
         kind,reason=key.split("/")
         if kind=="105" and reason!="outside_match":
             held["no_live_primary"]-=count
             if reason!="included":
                 held["lane_"+reason]+=count
+    return merge_fields(prior,entries,extra,parent,codec,stats,held,7498,BASE,PREVIOUS)
+
+
+def merge_fields(prior,entries,extra,parent,codec,stats,held,expected,base,previous):
+    check(entries.keys().isdisjoint(extra),"Overlapping target fields")
+    added=Counter(e["unit"] for e,_ in extra.values())
+    peers=Counter(e["unit"] for e,_ in extra.values() if e["peer_confirmed"])
     wire=bytearray()
     index=bytearray()
     complete={i:r["m_target"] for i,r in parent.items() if r["_eventid"]==105}
@@ -238,11 +243,11 @@ def append_fields(prior,entries,extra,parent,codec,stats):
         index.extend(compact(dict(entry,offset=len(wire)))+b"\n")
         wire.extend(data)
     admitted=Counter(prior["admitted"])+added
-    check(admitted.total()==len(all_entries)==7498 and admitted.total()+held.total()==10851
+    check(admitted.total()==len(all_entries)==expected and admitted.total()+held.total()==10851
           and min(held.values())>=0,"Detached accounting")
     report=dict(build=98858,root=ROOT,source=SOURCE,source_updates=10851,target_fields=len(all_entries),
                 parent_complete=len(complete),outside_parent=len(all_entries)-len(complete),complete_inputs_added=0,
-                admitted=admitted,withheld=held,controls=MOBILE,baseline_wire=BASE[1],prior_receipt=PREVIOUS[1],
+                admitted=admitted,withheld=held,controls=MOBILE,baseline_wire=base[1],prior_receipt=previous[1],
                 prior_position_conflicts=prior["prior_position_conflicts"],added=added,peer_confirmed=peers,
                 added_sequences=stats["update_sequences"],wire_bytes=len(wire),wire_sha256=digest(wire),
                 index_sha256=digest(index),positions_simulated=False,allocation_verified=False)

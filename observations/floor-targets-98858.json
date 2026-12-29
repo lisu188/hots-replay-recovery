@@ -1,0 +1,80 @@
+{
+  "allocation_verified": false,
+  "branch": {
+    "game_bytes": 3997,
+    "game_sha256": "7daa57071f5aa014db9c68e0be0647c72567b482b5ca2ca2ebac258b69497489",
+    "ledger_sha256": "163ee7690d7c2fb04d3992e09ae1c01d8a62194da2b215804332b4e93c42cf0b",
+    "rows": 125
+  },
+  "build": 98858,
+  "counts": {
+    "admitted": {
+      "105/FootmanMinion": 185,
+      "105/HeroAnubarak": 74,
+      "105/HeroBarbarian": 31,
+      "105/HeroFaerieDragon": 7,
+      "105/HeroGreymane": 72,
+      "105/HeroKaelthas": 110,
+      "105/HeroTyrande": 26,
+      "105/RangedMinion": 200,
+      "105/WizardMinion": 106,
+      "27/FootmanMinion": 21,
+      "27/HeroAnubarak": 10,
+      "27/HeroBarbarian": 3,
+      "27/HeroFaerieDragon": 2,
+      "27/HeroGreymane": 18,
+      "27/HeroKaelthas": 24,
+      "27/RangedMinion": 27,
+      "27/WizardMinion": 20
+    },
+    "exact_repeated_key_pairs": 1,
+    "modes": {
+      "Barbarian/261/1048832": 3,
+      "FaerieDragon/186/256": 4,
+      "FaerieDragon/270/256": 3,
+      "Greymane/26/256": 13,
+      "Greymane/354/1048832": 4,
+      "Greymane/354/256": 2,
+      "Greymane/357/1048832": 3,
+      "Kaelthas/387/1048832": 28,
+      "Kaelthas/387/256": 8,
+      "Tyrande/668/256": 1,
+      "Tyrande/674/256": 2,
+      "implicit": 54
+    },
+    "status": {
+      "105/hero/height": 10,
+      "105/hero/included": 320,
+      "105/hero/same_tick": 47,
+      "105/soldier/allied": 1,
+      "105/soldier/first_wave": 121,
+      "105/soldier/included": 491,
+      "105/soldier/same_tick": 9,
+      "27/hero/actor": 6,
+      "27/hero/included": 57,
+      "27/hero/issuer_mode": 5,
+      "27/hero/reuse": 3,
+      "27/hero/same_tick": 13,
+      "27/soldier/allied": 11,
+      "27/soldier/first_wave": 4,
+      "27/soldier/included": 68,
+      "27/soldier/issuer_mode": 1
+    },
+    "update_sequences": {
+      "absent": 435,
+      "present": 376
+    }
+  },
+  "detached_updates_promoted": 0,
+  "field_receipt": "c283405b2daecf803ff4a0f7283711cd8a344d956fb21e6435e6bd63318b147e",
+  "floor_evidence": "08d6538ee790affd62a7b8867274fd3d4fbfbfa91f4271e031bb3a9bf2d8aef9",
+  "hero_controls": "eb1662dabb48972fcd88b508f50ede1791e697310a931428234089861ea1f078",
+  "map": "3e76baaf8905017fc36a782a80fde8db620552d585ab0e2a0596cb9dd6ad489e",
+  "mobile": "867b4c7914fcf50f680b234fef9913a972bd7a4afc4c63863fa82c86045c35b5",
+  "orders": "8ca81cc097c1c2aa42dbd99d59efeeb32ef63fad7a8eaa8e2d2e33c944d26efc",
+  "parent": "cc43479feed90550089b2ed47a3e505435b6cdf741d4a3b899f23ff97017419c",
+  "positions_simulated": false,
+  "prior_fields": "8f89580463f7dc779581d90f9e1b3ebeb2042caca585ada3094d459f6a9ac6b7",
+  "root": "38e51a5494abb1b49d61d36343cf9ec3",
+  "source": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824"
+}
