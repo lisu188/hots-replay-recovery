@@ -1,0 +1,62 @@
+{
+  "format": "fire-records-audit-98858-v1",
+  "source": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "archive": {
+    "bytes": 4900098,
+    "sha256": "0447461168512454e4ea0b6b2c9b2e9d0c1833283d802275d9b659083e6bd0cb"
+  },
+  "parent_inputs": 27470,
+  "output_rows": 75203,
+  "source_rows_with_destination": 88424,
+  "rebuilt": {
+    "parent": 27470,
+    "follower/103": 12629,
+    "follower/104": 17996,
+    "follower/105": 3808,
+    "order/fire_many/None": 79,
+    "order/fire_many/TargetPoint": 10106,
+    "order/fire_many/TargetUnit": 2221,
+    "order/fire_once/TargetPoint": 213,
+    "order/fire_once/TargetUnit": 681
+  },
+  "fates": {
+    "command_withheld": 7034,
+    "descriptor": 178,
+    "follower": 34433,
+    "merged": 13221,
+    "no_sequence": 1,
+    "no_target_object": 258,
+    "not_a_command": 2924,
+    "order": 13300,
+    "parent": 27470,
+    "selection": 1640,
+    "target_omitted": 808,
+    "unit_target": 2990
+  },
+  "keys": 17147,
+  "keys_never_released": 313,
+  "keys_with_several_orders": 45,
+  "refused_changes": [
+    "order sequence",
+    "order flags",
+    "order point",
+    "order tick",
+    "order sender",
+    "order unit tag",
+    "order unit position",
+    "order without target",
+    "update sequence",
+    "update point",
+    "unit update link",
+    "release sequence",
+    "release state",
+    "missing row",
+    "exchanged destinations",
+    "false fate",
+    "no current shapes",
+    "unconverted selection"
+  ],
+  "original_sync_records_preserved": 308,
+  "verified_target_sync_records": 0,
+  "native_playback_verified": false
+}

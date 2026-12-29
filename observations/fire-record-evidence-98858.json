@@ -1,0 +1,281 @@
+{
+  "build": 98858,
+  "current": {
+    "full_orders": 2338054,
+    "manager_states": {
+      "0": 1862211
+    },
+    "recordings": 80,
+    "recordings_sha256": "847dd3538c40676a16dd15a0de923add1ff6491796e2d6da8f7d7ec096dd8df4"
+  },
+  "definition": {
+    "commit": "45b18b873be0e1c7b5a1b72578f7cabdac0f0dbd",
+    "path": "json/protocol51702.json",
+    "repository": "https://github.com/Blizzard/s2protocol",
+    "sha256": "4c04d34d103b4e82280694ba3571b68d140181db0820c4a295fc82c7932a0758",
+    "states": {
+      "e_fireDone": 0,
+      "e_fireMany": 2,
+      "e_fireOnce": 1
+    }
+  },
+  "format": "fire-record-evidence-v1",
+  "order_shapes": {
+    "0x100/111/0/None": {
+      "orders": 16038,
+      "recordings": 79
+    },
+    "0x100/115/0/None": {
+      "orders": 798,
+      "recordings": 79
+    },
+    "0x100/154/0/TargetPoint": {
+      "orders": 64,
+      "recordings": 1
+    },
+    "0x100/155/0/TargetPoint": {
+      "orders": 11,
+      "recordings": 1
+    },
+    "0x100/186/0/TargetUnit": {
+      "orders": 169,
+      "recordings": 4
+    },
+    "0x100/199/0/TargetUnit": {
+      "orders": 104,
+      "recordings": 1
+    },
+    "0x100/202/0/TargetPoint": {
+      "orders": 303,
+      "recordings": 1
+    },
+    "0x100/212/0/TargetPoint": {
+      "orders": 246,
+      "recordings": 8
+    },
+    "0x100/216/0/TargetPoint": {
+      "orders": 314,
+      "recordings": 7
+    },
+    "0x100/23/0/None": {
+      "orders": 2682,
+      "recordings": 58
+    },
+    "0x100/26/0/TargetPoint": {
+      "orders": 10653,
+      "recordings": 56
+    },
+    "0x100/26/0/TargetUnit": {
+      "orders": 16365,
+      "recordings": 56
+    },
+    "0x100/269/0/TargetPoint": {
+      "orders": 8,
+      "recordings": 4
+    },
+    "0x100/269/0/TargetUnit": {
+      "orders": 58,
+      "recordings": 5
+    },
+    "0x100/270/0/TargetUnit": {
+      "orders": 203,
+      "recordings": 4
+    },
+    "0x100/271/0/TargetPoint": {
+      "orders": 469,
+      "recordings": 4
+    },
+    "0x100/351/0/TargetPoint": {
+      "orders": 276,
+      "recordings": 4
+    },
+    "0x100/352/0/TargetPoint": {
+      "orders": 338,
+      "recordings": 3
+    },
+    "0x100/353/0/None": {
+      "orders": 290,
+      "recordings": 11
+    },
+    "0x100/354/0/TargetUnit": {
+      "orders": 214,
+      "recordings": 3
+    },
+    "0x100/355/0/TargetPoint": {
+      "orders": 85,
+      "recordings": 3
+    },
+    "0x100/385/0/TargetPoint": {
+      "orders": 221,
+      "recordings": 2
+    },
+    "0x100/386/0/TargetPoint": {
+      "orders": 58,
+      "recordings": 1
+    },
+    "0x100/387/0/TargetUnit": {
+      "orders": 169,
+      "recordings": 1
+    },
+    "0x100/668/0/TargetUnit": {
+      "orders": 90,
+      "recordings": 2
+    },
+    "0x100/672/0/TargetPoint": {
+      "orders": 85,
+      "recordings": 2
+    },
+    "0x100/674/0/TargetUnit": {
+      "orders": 140,
+      "recordings": 1
+    },
+    "0x100/675/0/TargetPoint": {
+      "orders": 85,
+      "recordings": 2
+    },
+    "0x100/71/0/TargetPoint": {
+      "orders": 23,
+      "recordings": 5
+    },
+    "0x100/71/0/TargetUnit": {
+      "orders": 87,
+      "recordings": 5
+    },
+    "0x100/89/0/TargetUnit": {
+      "orders": 32,
+      "recordings": 7
+    },
+    "0x100/98/0/TargetPoint": {
+      "orders": 95,
+      "recordings": 9
+    },
+    "0x100100/258/0/TargetPoint": {
+      "orders": 290,
+      "recordings": 5
+    },
+    "0x100100/261/0/TargetUnit": {
+      "orders": 1556,
+      "recordings": 5
+    },
+    "0x100100/351/0/TargetPoint": {
+      "orders": 431,
+      "recordings": 7
+    },
+    "0x100100/352/0/TargetPoint": {
+      "orders": 613,
+      "recordings": 8
+    },
+    "0x100100/354/0/TargetUnit": {
+      "orders": 411,
+      "recordings": 8
+    },
+    "0x100100/355/0/TargetPoint": {
+      "orders": 177,
+      "recordings": 8
+    },
+    "0x100100/357/0/TargetUnit": {
+      "orders": 10,
+      "recordings": 2
+    },
+    "0x100100/385/0/TargetPoint": {
+      "orders": 223,
+      "recordings": 3
+    },
+    "0x100100/386/0/TargetPoint": {
+      "orders": 68,
+      "recordings": 4
+    },
+    "0x100100/387/0/TargetUnit": {
+      "orders": 407,
+      "recordings": 4
+    },
+    "0x100100/388/0/TargetPoint": {
+      "orders": 19,
+      "recordings": 2
+    },
+    "0x10a/None/None/TargetPoint": {
+      "orders": 8428,
+      "recordings": 78
+    },
+    "0x10a/None/None/TargetUnit": {
+      "orders": 219,
+      "recordings": 46
+    },
+    "0x40100/270/0/None": {
+      "orders": 36,
+      "recordings": 2
+    },
+    "0x80100/110/0/None": {
+      "orders": 30,
+      "recordings": 22
+    },
+    "0x80100/188/0/None": {
+      "orders": 68,
+      "recordings": 1
+    },
+    "0x80100/200/0/None": {
+      "orders": 139,
+      "recordings": 1
+    },
+    "0x80100/201/0/None": {
+      "orders": 144,
+      "recordings": 1
+    },
+    "0x80100/213/0/None": {
+      "orders": 430,
+      "recordings": 13
+    },
+    "0x80100/215/0/None": {
+      "orders": 1134,
+      "recordings": 13
+    },
+    "0x80100/259/0/None": {
+      "orders": 19,
+      "recordings": 3
+    },
+    "0x80100/260/0/None": {
+      "orders": 231,
+      "recordings": 6
+    },
+    "0x80108/None/None/TargetPoint": {
+      "orders": 1538657,
+      "recordings": 80
+    },
+    "0x80108/None/None/TargetUnit": {
+      "orders": 242568,
+      "recordings": 80
+    },
+    "0x88108/None/None/TargetPoint": {
+      "orders": 8879,
+      "recordings": 80
+    }
+  },
+  "summons": {
+    "creating_abilities": 7,
+    "fire_records": {
+      "after_a_creating_ability/created_its_unit": 641,
+      "after_a_creating_ability/no_unit": 189,
+      "after_another_ability/created_another_unit": 2,
+      "after_another_ability/no_unit": 266773
+    },
+    "full_orders_of_creating_abilities": 1148,
+    "full_orders_that_created_their_unit": 795,
+    "recordings": 24,
+    "recordings_with_a_match": 12,
+    "unit_types": 9
+  },
+  "summons_without_ten": {
+    "creating_abilities": 7,
+    "fire_records": {
+      "after_a_creating_ability/created_its_unit": 579,
+      "after_a_creating_ability/no_unit": 183,
+      "after_another_ability/created_another_unit": 2,
+      "after_another_ability/no_unit": 255951
+    },
+    "full_orders_of_creating_abilities": 1057,
+    "full_orders_that_created_their_unit": 729,
+    "recordings": 23,
+    "recordings_with_a_match": 11,
+    "unit_types": 9
+  }
+}
