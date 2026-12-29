@@ -6,7 +6,7 @@ import audit_recorder_form_98858 as audit
 import recorder_form_98858 as form
 from encoders import encode_game_events
 from opening_birth_wire import target_protocol
-from recorder_rules_98858 import BREACHES, returns, review
+from recorder_rules_98858 import BREACHES, returns, review, same_target
 from test_fire_records_98858 import CAST, MOVE, NEW_MOVE, current, event, order, point, select, state, unit, update
 
 QUEUED, HELD_CAST, NEW_HELD_CAST = 0x10A, 0x100100, 0x80100
@@ -124,6 +124,19 @@ class Rules(unittest.TestCase):
         self.assertEqual(review([move, update(2, point(258), 1), end])["point_update_within_256"], 0)
         self.assertEqual(review([queued])["queued_order_not_released_at_once"], 1)
 
+    def test_when_a_target_is_new(self):
+        moved, nothing = dict(unit(3, 4), m_snapshotPoint=point(1)), dict(unit(0, 4), m_tag=0)
+        cases = [(("None", None), ("None", None), True), (("None", None), ("TargetPoint", point(1)), False),
+                 (("TargetPoint", point(0, 0)), ("TargetPoint", point(256, 0, z=9)), True),
+                 (("TargetPoint", point(0, 0)), ("TargetPoint", point(256, 1)), False),
+                 (("TargetUnit", unit(3, 4)), ("TargetUnit", moved), True),
+                 (("TargetUnit", unit(3, 4)), ("TargetUnit", unit(3, 4, generation=2)), False),
+                 (("TargetUnit", nothing), ("TargetUnit", nothing), True),
+                 (("TargetUnit", nothing), ("TargetUnit", dict(nothing, m_snapshotPoint=point(1))), False)]
+        for old, new, same in cases:
+            with self.subTest(old=old, new=new):
+                self.assertEqual((same_target(old, new), audit.repeats(old, new)), (same, same))
+
     def test_old_returns_repeat_their_command(self):
         seen = returns(recording())
         self.assertEqual((seen["returns"], seen["returns_that_repeat_the_descriptor"]), (2, 2))
@@ -174,6 +187,14 @@ class Form(unittest.TestCase):
         # Nothing is derived for a command that has no order in the stream.
         old = projection(withheld={10: "unit_target", 11: "unit_target", 12: "command_withheld", 13: "command_withheld"})
         self.assertEqual([why for *_, why in finished(old)["derived"]], ["queued_order"])
+
+    def test_a_number_starts_again_after_leaving(self):
+        move = {"TargetPoint": point(1)}
+        source = [order(1, 1, move), event(101, 2, m_leaveReason=0), order(3, 1, move), order(4, 2, {"None": None}, CAST, 5),
+                  order(5, 1, move), state(5, 0)]
+        found = form.lives(source)
+        self.assertEqual([([c.issue for c in life.issues], life.displaced, life.released) for life in found],
+                         [([0], None, False), ([2, 4], None, True), ([3], None, False)])
 
     def test_players_are_independent(self):
         first, second = recording(), recording()

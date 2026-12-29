@@ -75,6 +75,12 @@ def position_conflicts(source):
     return {i for i, key in keys.items() if len(positions[key]) > 1}
 
 
+def recorded_shape(flags, ability, target, witnessed):
+    """Do current recordings contain an order with these flags, this ability and this kind of target?"""
+    name = "%s/%s/%s/%s" % (hex(flags), ability and ability["m_abilLink"], ability and ability["m_abilCmdIndex"], target)
+    return witnessed.get(name, {}).get("recordings", 0) > 0
+
+
 def inspect(source, parent, rows, mapping, names, fate, links, witnessed, eligible, pilots=None):
     check(len(mapping) == len(fate) == len(source), "Incomplete accounting")
     check(all(type(k) is int and 0 <= k < len(rows) or k is None for k in mapping), "Bad destination")
@@ -101,6 +107,14 @@ def inspect(source, parent, rows, mapping, names, fate, links, witnessed, eligib
         at = bisect_left(table[user], i)
         check(at > 0, "No earlier record")
         return table[user][at - 1]
+
+    def selected(user, i):
+        """Is every selection that this user's current selection depends on present in the stream?"""
+        chain = [before(picks, user, i)]
+        while (source[chain[-1]]["m_delta"]["m_removeMask"] != {"ZeroIndices": []}
+               and chain[-1] != picks[user][0]):
+            chain.append(before(picks, user, chain[-1]))
+        return all(n in parent for n in chain)
 
     accepted = defaultdict(set)
     for i, row in parent.items():
@@ -143,16 +157,8 @@ def inspect(source, parent, rows, mapping, names, fate, links, witnessed, eligib
             check([names[fate[i]] for i in group] == ["order", "merged"][:len(group)], "Wrong fate of an order")
             form = json.dumps([row[k] for k in ("m_cmdFlags", "m_abil", "m_otherUnit", "m_unitGroup", "m_vector")], sort_keys=True)
             check(accepted.get((user, descriptor(source[last]))) == {form}, "Descriptor without an accepted order")
-            pick = before(picks, user, group[-1])
-            chain = [pick]
-            while (source[chain[-1]]["m_delta"]["m_removeMask"] != {"ZeroIndices": []}
-                   and chain[-1] != picks[user][0]):
-                chain.append(before(picks, user, chain[-1]))
-            check(all(n in parent for n in chain), "Order after an unconverted selection")
-            ability = row["m_abil"]
-            name = "%s/%s/%s/%s" % (hex(row["m_cmdFlags"]), ability and ability["m_abilLink"],
-                                    ability and ability["m_abilCmdIndex"], data[0])
-            check(witnessed.get(name, {}).get("recordings", 0) > 0, "Order shape without a current recording")
+            check(selected(user, group[-1]), "Order after an unconverted selection")
+            check(recorded_shape(row["m_cmdFlags"], row["m_abil"], data[0], witnessed), "Order shape without a current recording")
             counts["order", "fire_once" if state == 1 else "fire_many", data[0]] += 1
         else:
             check(len(group) == 1 and names[fate[first]] == "follower", "Wrong fate of a follower")
@@ -163,6 +169,38 @@ def inspect(source, parent, rows, mapping, names, fate, links, witnessed, eligib
                 old["m_target"] = old_unit(row["m_target"], links, (pilots or {}).get(first))
             check(old == e, "Follower does not restore its record")
             counts["follower", kind] += 1
+    def true_reason(i, name):
+        """Does the reason hold that keeps this record out of the stream?"""
+        e = source[i]
+        user, kind = e["_userid"]["m_userId"], e["_eventid"]
+        if kind not in (27, 103, 104, 105):
+            return name == "not_a_command"
+        if kind == 27:
+            return name == "command_withheld"
+        paired = kind != 103 and e["m_sequence"] is not None
+        if not paired and (kind != 103 or not e["m_state"]):
+            issue = before(starts, user, i)
+            return (mapping[issue] is None if name == "command_withheld" else
+                    name == "unit_target" and kind == 105 and i not in eligible and mapping[issue] is not None)
+        issue = i + 1 if paired else i
+        behind_it = source[issue - 1]
+        target = behind_it if (behind_it["_eventid"] in (104, 105) and behind_it["_userid"] == e["_userid"]
+                               and behind_it["m_sequence"] is not None) else None
+        last = source[before(orders, user, issue)]
+        form = accepted.get((user, descriptor(last)))
+        kept = next(iter(last["m_data"]))
+        wanted = kept if target is None else {v: k for k, v in OLD_KIND.items()}[target["_eventid"]]
+        facts = dict(no_sequence=source[issue]["m_sequence"] is None, descriptor=form is None,
+                     selection=not selected(user, issue), target_omitted=target is None and kept != "None",
+                     unit_target=wanted == "TargetUnit" and target is not None and issue - 1 not in eligible)
+        if name == "order_shape":
+            flags, ability, *_ = json.loads(next(iter(form))) if form else (0, None)
+            return form is not None and not recorded_shape(flags, ability, wanted, witnessed)
+        return fate[i] == fate[issue] and facts.get(name, False)
+
+    for i, k in enumerate(mapping):
+        check(k is not None or names[fate[i]] == "no_target_object" or true_reason(i, names[fate[i]]),
+              "Record withheld for a reason that does not hold")
     life = defaultdict(str)
     held = {}
     for row in rows:

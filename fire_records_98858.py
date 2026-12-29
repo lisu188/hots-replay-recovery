@@ -85,6 +85,10 @@ def commands(events):
                 template[user] = i
             else:
                 check(user in template, "Fire record without an earlier order")
+                near = events[i - 1] if i else e
+                check(e["m_sequence"] is not None or near["_eventid"] not in (POINT, UNIT) or
+                      (near["_userid"], near["_gameloop"]) != (e["_userid"], e["_gameloop"]),
+                      "Target update could belong to either command")
                 check(e["m_state"] == 1 + bool(events[template[user]]["m_cmdFlags"] & OLD_HOLD),
                       "Fire state differs from the last recorded descriptor")
                 check(prior is None or events[prior]["_gameloop"] == e["_gameloop"]

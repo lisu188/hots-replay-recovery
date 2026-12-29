@@ -1,5 +1,7 @@
 # Conditional activation pairs, TEN 41810 to 98858
 
+> **Superseded on 29 December 2026** by [fire records as full orders](FIRE_RECORDS_98858.md). The text below describes the earlier experiment.
+
 The [27,034-row checkpoint](CHECKPOINT_27034_98858.md) stays intact. A separate experiment assigns a possible ordinary issue to 10,185 apparent starts. It maps 62,392 of 104,257 input ordinals into 52,207 rows. Each of the 9,060 point pairs and 1,125 unit pairs consumes two source rows. The remaining 41,865 ordinals have no destination. No invented issues enter the base.
 
 ## Assumptions under test

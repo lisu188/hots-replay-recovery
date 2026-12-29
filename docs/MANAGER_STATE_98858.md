@@ -1,5 +1,7 @@
 # What the missing TEN manager records represent
 
+> **Answered on 29 December 2026.** States 1 and 2 are repeated orders. [Fire records](FIRE_RECORDS_98858.md) has the evidence and the conversion. The text below is the earlier analysis.
+
 The 18,944-input build-98858 projection includes nine state-zero manager records. The other 33,537 source manager records have the following states. A pair means the user's preceding command-related record at the same loop is a target update. The lookup considers events 25, 27, 103, 104 and 105.
 
 | Source manager state | All TEN records | Missing in the projection | Same-loop point update before manager, all TEN | Same-loop unit update before manager, all TEN |

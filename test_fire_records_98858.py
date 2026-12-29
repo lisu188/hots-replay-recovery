@@ -122,6 +122,7 @@ class CommandGrammar(unittest.TestCase):
             "release with a key": [move, state(2, 0, 1)],
             "update without a command": [update(2, point(2))],
             "update after leaving": [move, event(101, 2, m_leaveReason=0), update(3, point(2))],
+            "unnumbered target before an unnumbered fire record": [move, update(2, point(2)), state(2, 2)],
         }
         for name, rows in cases.items():
             with self.subTest(name), self.assertRaises(ValueError):
@@ -167,6 +168,36 @@ class Conversion(unittest.TestCase):
         source[4]["m_sequence"] = source[5]["m_sequence"] = None
         with self.assertRaises(ValueError):
             converted(source)
+
+    def test_descriptors_belong_to_one_player_and_one_form(self):
+        # Player 2 repeats a cast that only player 1 has in the accepted parent.
+        source = recording() + [select(70, 5 << 18 | 1, user=2), order(71, 1, {"TargetPoint": point(1)}, CAST, 5, user=2),
+                                update(72, point(9), 2, user=2), state(72, 1, 2, user=2)]
+        parent = {**converted()[1], 17: select(70, 5 << 22 | 1, user=2)}
+        fate = fire.convert(source, parent, {}, WITNESS)[1]
+        self.assertEqual([fate[i] for i in (18, 19, 20)], ["command_withheld", "descriptor", "descriptor"])
+        # The same flags and ability with another unit or unit group are another descriptor.
+        for name in ("m_otherUnit", "m_unitGroup"):
+            source = recording()
+            source[12] = dict(source[12], **{name: 7})
+            source.insert(15, order(51, 6, {"TargetPoint": point(7000)}, CAST, 5))
+            source[16:16] = [update(52, point(1), 7), state(52, 1, 7)]
+            parent = {0: select(0, 5 << 22 | 1), 1: current(source[1], flags=NEW_MOVE), 12: current(source[12], 9)}
+            fate = fire.convert(source, parent, {}, WITNESS)[1]
+            with self.subTest(name):
+                self.assertEqual([fate[i] for i in (13, 14, 15, 16, 17)],
+                                 ["order", "merged", "command_withheld", "descriptor", "descriptor"])
+
+    def test_control_groups_and_other_banks_invalidate_a_selection(self):
+        rows = [select(0, 1), event(39, 1, m_unitTag=1), select(2, 2)]
+        self.assertEqual(fire.selections(rows, {0, 2}), [True, True, True])
+        group = {"_event": "NNet.Game.SControlGroupUpdateEvent", "_eventid": 29, "_gameloop": 1, "_userid": {"m_userId": 1}}
+        self.assertEqual(fire.selections([rows[0], group, rows[2]], {0, 1, 2}), [True, False, False])
+        other = select(1, 3)
+        other["m_controlGroupId"] = 2
+        self.assertEqual(fire.selections([rows[0], other, rows[2]], {0, 1, 2}), [True, False, False])
+        cleared = select(3, 4, {"ZeroIndices": []})
+        self.assertEqual(fire.selections([rows[0], group, cleared], {0, 1, 2}), [True, False, True])
 
     def test_release_without_a_target_object(self):
         source = recording()
@@ -226,6 +257,39 @@ class Audit(unittest.TestCase):
                 audit.inspect(**changed)
             names.append(name)
         self.assertEqual(len(names), 22)
+
+    def test_a_withheld_record_needs_a_true_reason(self):
+        def without(case, gone, name):
+            """Take the rows of these source ordinals out and give the ordinals another fate."""
+            rows = {case["mapping"][i] for i in gone}
+            left = [k for k in range(len(case["rows"])) if k not in rows]
+            place = {k: n for n, k in enumerate(left)}
+            fate = [case["names"].index(name) if i in gone else n for i, n in enumerate(case["fate"])]
+            return dict(case, rows=[case["rows"][k] for k in left], mapping=[place.get(k) for k in case["mapping"]], fate=fate)
+
+        case = self.case()
+        for name in fire.WITHHELD:
+            for gone in ({6}, {7}, {10}, {13, 14}, {4, 5, 6, 7}):
+                with self.subTest(name, gone=gone), self.assertRaises(ValueError):
+                    audit.inspect(**without(case, gone, name))
+        # The true reasons of a converter with less evidence are accepted.
+        source, parent, _, _ = converted()
+        for units, witness in (({}, WITNESS), ({8: unit(7, 60, split=22)}, WITNESS),
+                               ({}, {k: v for k, v in WITNESS.items() if not k.startswith("0x100/")})):
+            added, fate, home, _ = fire.convert(source, parent, units, witness)
+            ordered = sorted({**parent, **added})
+            place = {n: k for k, n in enumerate(ordered)}
+            less = dict(case, rows=[{**parent, **added}[n] for n in ordered], eligible=units,
+                        mapping=[place[home[i]] if i in home else None for i in range(len(source))],
+                        fate=[case["names"].index(fate[i]) for i in range(len(source))],
+                        witnessed={k: {"recordings": n} for k, n in witness.items()})
+            audit.inspect(**less)
+            for i, name in fate.items():
+                if name in fire.WITHHELD:
+                    for other in set(fire.WITHHELD) - {name}:
+                        wrong = [case["names"].index(other) if n == i else v for n, v in enumerate(less["fate"])]
+                        with self.subTest("other reason", i=i, name=name, other=other), self.assertRaises(ValueError):
+                            audit.inspect(**dict(less, fate=wrong))
 
     def test_conflicting_detached_rows_are_not_full_orders(self):
         source, parent, units, _ = converted()

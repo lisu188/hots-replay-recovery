@@ -1,0 +1,118 @@
+{
+  "format": "fire-record-checks-v1",
+  "build": 41810,
+  "recordings_sha256": "327398d5fd5bdf249d53fefda9d3cbc536a58896cb6ecb4b931113fafad9dd4b",
+  "creating_abilities": {
+    "79": {
+      "units": [
+        "RehgarEarthbindTotem"
+      ],
+      "full_orders": 17,
+      "full_orders_that_created": 13,
+      "fire_records": 0,
+      "fire_records_that_created": 0
+    },
+    "173": {
+      "units": [
+        "AbathurToxicNest"
+      ],
+      "full_orders": 587,
+      "full_orders_that_created": 496,
+      "fire_records": 760,
+      "fire_records_that_created": 632
+    },
+    "244": {
+      "units": [
+        "NovaHoloClone",
+        "NovaHoloCloneCloaked"
+      ],
+      "full_orders": 215,
+      "full_orders_that_created": 175,
+      "fire_records": 49,
+      "fire_records_that_created": 6
+    },
+    "365": {
+      "units": [
+        "AbathurLocustNest",
+        "GallEyeOfKilroggPlacedUnit"
+      ],
+      "full_orders": 171,
+      "full_orders_that_created": 51,
+      "fire_records": 12,
+      "fire_records_that_created": 3
+    },
+    "379": {
+      "units": [
+        "TinkerRockItTurret"
+      ],
+      "full_orders": 120,
+      "full_orders_that_created": 36,
+      "fire_records": 2,
+      "fire_records_that_created": 0
+    },
+    "470": {
+      "units": [
+        "ButcherLambToTheSlaughterPost"
+      ],
+      "full_orders": 17,
+      "full_orders_that_created": 10,
+      "fire_records": 6,
+      "fire_records_that_created": 0
+    },
+    "703": {
+      "units": [
+        "PlantHorrorOvergrowthPlantDummyUnit"
+      ],
+      "full_orders": 21,
+      "full_orders_that_created": 14,
+      "fire_records": 1,
+      "fire_records_that_created": 0
+    }
+  },
+  "ten": {
+    "recordings": 1,
+    "later_full_order": {
+      "compared": 40,
+      "same_as/full_order_before_the_last": 0,
+      "same_as/full_order_with_the_next_smaller_number": 37,
+      "same_as/last_full_order": 40
+    },
+    "targets": {
+      "ability/point_recorded": 331,
+      "ability/point_recorded_within_256": 32,
+      "ordinary/point_not_recorded": 878,
+      "ordinary/point_recorded": 9977,
+      "ordinary/point_recorded_within_256": 0,
+      "unit_target_recorded": 4579,
+      "unit_target_recorded_again_unchanged": 2205
+    },
+    "smallest_squared_move_of_an_ordinary_order": 66722,
+    "grammar": {
+      "accepted": 1
+    }
+  },
+  "others": {
+    "recordings": 23,
+    "later_full_order": {
+      "compared": 1260,
+      "same_as/full_order_before_the_last": 0,
+      "same_as/full_order_with_the_next_smaller_number": 1000,
+      "same_as/last_full_order": 1260
+    },
+    "targets": {
+      "ability/point_not_recorded": 2,
+      "ability/point_recorded": 8356,
+      "ability/point_recorded_within_256": 1617,
+      "ordinary/point_not_recorded": 26385,
+      "ordinary/point_recorded": 231434,
+      "ordinary/point_recorded_within_256": 0,
+      "unit_target_recorded": 103138,
+      "unit_target_recorded_again_unchanged": 48855
+    },
+    "smallest_squared_move_of_an_ordinary_order": 65546,
+    "grammar": {
+      "Record without a held current command": 21,
+      "accepted": 2
+    }
+  }
+}
