@@ -1,0 +1,158 @@
+{
+  "archive": {
+    "bytes": 5343614,
+    "sha256": "e2b6c0ab309ba17d45ea1e61ece203ab4743196c343b0e001f288ba2f2dd45f2"
+  },
+  "attributes": {
+    "conditional_additions": 140,
+    "source_qualified": 441,
+    "still_open_in_alternative": [
+      [
+        999,
+        4034,
+        1
+      ]
+    ],
+    "total": 582
+  },
+  "commands": {
+    "counts": {
+      "covered_command_records": 81863,
+      "issued_commands": 20993,
+      "no_target_object": 258,
+      "represented": 90851,
+      "translated_fire_issues": 13668,
+      "unresolved": 13148
+    },
+    "unresolved_by_cause": {
+      "descriptor": 184,
+      "event_110": 29,
+      "event_28": 143,
+      "event_36": 9,
+      "event_39": 260,
+      "event_46": 998,
+      "event_47": 51,
+      "event_48": 181,
+      "event_55": 313,
+      "event_98": 121,
+      "follower_target": 252,
+      "no_sequence": 6,
+      "original_order": 939,
+      "selection": 3171,
+      "target_omitted": 2179,
+      "unit_target": 4312
+    }
+  },
+  "complete_replay": false,
+  "complete_tracker": false,
+  "conditional_tracker_rows": 349,
+  "files": {
+    "alternatives/lobby/declared-choices.conditional.bin": {
+      "bytes": 1829,
+      "sha256": "755aa52fe6328a7ba1ee96754290fde74d8970101eb52258d47cb611565ad21d"
+    },
+    "alternatives/lobby/layout-mask.conditional.bin": {
+      "bytes": 7575,
+      "sha256": "9f0e19a9f8c6f7f0563a9174aaed6815d7e3b9dd49f5bf1367303c2816a15db2"
+    },
+    "alternatives/lobby/layout-values.conditional.bin": {
+      "bytes": 7575,
+      "sha256": "0b9c31c867321b7dec128aa29081c8bc6fc786b1f60588030739ec471394af3b"
+    },
+    "alternatives/lobby/lobby-581.conditional.bin": {
+      "bytes": 7562,
+      "sha256": "f232ded519a49c83573eb0780771ba785047da50b550e97875b1f5512cb07b5b"
+    },
+    "alternatives/lobby/receipt.json": {
+      "bytes": 1760,
+      "sha256": "04a07ecf79483def4da06ef691fa278717309f2f5cf310f26044720ebc161773"
+    },
+    "command-provenance.private.json": {
+      "bytes": 1419348,
+      "sha256": "754e512b402512a4d276ff5545012453025e0d83ce1b9213af120ff478e091ac"
+    },
+    "inputs-90851.zip": {
+      "bytes": 4963640,
+      "sha256": "2c1909d803f48bf96a2c93c204b87b15001dcdb6833dfe541e72d5bc5ead102f"
+    },
+    "startup/receipt.json": {
+      "bytes": 2142,
+      "sha256": "5d62c5e4b462a45e6c96e5e56c06883bb74963b219561fb3bdfdb2cbbba032c8"
+    },
+    "startup/replay.load.info": {
+      "bytes": 52,
+      "sha256": "7955cb2de90dd9efc6df9fdbf5f5d10c114f4135a9a6b52db1003be749e32f7a"
+    },
+    "startup/replay.resumable.events": {
+      "bytes": 935,
+      "sha256": "2d439945492b06bb4a606451b81c73d7299dd0ce29fe1c9e36ce91621741735c"
+    },
+    "startup/undo.private.json": {
+      "bytes": 978,
+      "sha256": "52e7f04724e6974f47ae743cd16a71b00ddf336b829781e4eb81dc6ff0a3f0d8"
+    },
+    "startup/user-data-header.bin": {
+      "bytes": 119,
+      "sha256": "6723eb41b1a7307627c4ccabf0dda24c1812d665062309f6b00f7e79835ffb09"
+    }
+  },
+  "first_omitted_input": {
+    "kind": 46,
+    "loop": 68,
+    "ordinal": 33,
+    "prefix_bytes": 701
+  },
+  "format": "TEN-private-partial-98858-v1",
+  "known_input_limits": {
+    "assume_preserved_dynamic_tags": true,
+    "excluded_position_conflicts": 18,
+    "prior_full_orders_with_position_conflicts": 28,
+    "revival_windows": {
+      "added": {
+        "recorded_alive_before_current_timer": 17
+      },
+      "parent": {
+        "recorded_alive_before_current_timer": 6
+      }
+    },
+    "runtime_semantics_verified": false
+  },
+  "messages": 155,
+  "mod_checksum_verified": false,
+  "native_playback_verified": false,
+  "root": "38e51a5494abb1b49d61d36343cf9ec3",
+  "source": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "source_inputs": 104257,
+  "startup": {
+    "header_tags_changed": [
+      1,
+      5,
+      6,
+      7
+    ],
+    "load_changed": false,
+    "loops": 19732,
+    "recovered_color_words": 65,
+    "resume_order_preserved": true
+  },
+  "sync": {
+    "first_loop": 64,
+    "last_loop": 19712,
+    "original": 308,
+    "original_streams": {
+      "replay.sync.events": {
+        "bytes": 1540,
+        "sha256": "62a68b50c8cf0c94da98403dad8cda0f92e02580ec9590b2b32815ee32f8d8ae"
+      },
+      "replay.sync.history": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "step": 64,
+    "target_verified": 0
+  },
+  "target": 98858,
+  "target_rows": 77262,
+  "target_server_battlelobby": false
+}
