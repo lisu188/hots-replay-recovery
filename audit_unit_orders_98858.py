@@ -182,13 +182,17 @@ def replay_selections(recording, rows, mapping):
     return count
 
 
-def inspect(old, world, proof, case):
-    """Raise unless the new rows are exactly those that follow from the recording. Return what was added and left open."""
+def inspect(old, world, proof, case, more=()):
+    """Raise unless the new rows are exactly those that follow from the recording. Return what was added and left open.
+
+    `more` holds further pairs of an old and a current order descriptor."""
     recording, source, mapping, labels = Recording(old, world, proof), old["source"], old["mapping"], old["labels"]
     forms, wanted, pairs, fates, counts, left = defaultdict(set), {}, [], {}, Counter(), Counter()
     for i, k in enumerate(mapping):
         if k is not None and source[i]["_eventid"] == 27:
             forms[form(source[i])].add(form(old["rows"][k]))
+    for before, after in more:
+        forms[before].add(after)
     check(all(len(found) == 1 for found in forms.values()), "Two forms for one descriptor")
 
     def add(i, row, fate, what):

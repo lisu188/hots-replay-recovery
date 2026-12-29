@@ -59,15 +59,12 @@ def number_table(old, states, numbers):
             names[link].update(states[divmod(tag, 1 << 18)][0][1] for tag in tags)
     check(all(len(types) == 1 for types in names.values()), "One number for several types")
     table = {link: numbers.get(name) for link, (name,) in names.items()}
-    for i, k in enumerate(old["mapping"]):
-        e = old["source"][i]
-        if k is None:
-            continue
-        pairs = [(unit_of(e), unit_of(old["rows"][k]), "m_snapshotUnitLink")] if unit_of(e) else []
-        if e["_eventid"] == 28:
-            pairs = [(a, b, "m_unitLink") for a, b in zip(e["m_delta"]["m_addSubgroups"], old["rows"][k]["m_delta"]["m_addSubgroups"], strict=True)]
-        for before, after, key in pairs:
-            check(table[before[key]] == after[key], "The type names contradict an earlier translation")
+    def recorded(row):
+        return [unit_of(row)["m_snapshotUnitLink"]] if unit_of(row) else [group["m_unitLink"] for group in row["m_delta"]["m_addSubgroups"]]
+    for e, k in zip(old["source"], old["mapping"], strict=True):
+        if k is not None and (unit_of(e) or e["_eventid"] == 28):  # groups can have changed places
+            check(Counter(table[link] for link in recorded(e)) == Counter(recorded(old["rows"][k])),
+                  "The type names contradict an earlier translation")
     return table, {link: name for link, (name,) in names.items()}
 
 
@@ -267,8 +264,10 @@ class Orders:
             self.follow(followers, number, hold)
 
 
-def additions(old, view, history, proof, soldiers):
+def additions(old, view, history, proof, soldiers, forms=()):
+    """Add everything that qualifies. A later stage can supply the current form of further order descriptors."""
     orders = Orders(old, view, history, proof)
+    orders.forms.update(forms)
     check(len(orders.units.first_wave) == soldiers, "Different first wave")
     orders.single()
     orders.commands()

@@ -2,7 +2,7 @@
 
 [Units in 83 current recordings](../observations/target-situations-98858.json) · [Type numbers](../observations/unit-numbers-98858.json) · [Result](../observations/unit-orders-98858.json) · [Audit](../observations/audit-unit-orders-98858.json)
 
-After the [stored targets](STORED_TARGETS_98858.md), most open commands of TEN had one thing in common: the unit they name. This stage adds 4,287 recorded inputs. The projection now places 101,532 of 104,257 inputs, and 2,467 stay open.
+After the [stored targets](STORED_TARGETS_98858.md), most open commands of TEN had one thing in common: the unit they name. This stage adds 4,287 recorded inputs. The projection then places 101,532 of 104,257 inputs, and 2,467 stay open. The [next stage](ABILITY_ORDERS_98858.md) adds the orders whose ability had no number.
 
 ## Why these orders were open
 
@@ -60,7 +60,7 @@ A selection lists its groups by falling priority, then by rising type number, an
 
 | Reason | Commands and clicks |
 | --- | ---: |
-| The ability or its flags have no translation yet | 236 |
+| The ability or its flags have no translation yet ([next stage](ABILITY_ORDERS_98858.md)) | 236 |
 | A soldier of the first wave, whose tag must change ([why](WAVE_READY_98858.md)) | 115 |
 | A cloaked clone of Nova, whose type no longer exists | 16 |
 | No number, or a stored target that is a unit | 2 |
@@ -74,7 +74,7 @@ The audit does not call the converter. It walks through the records of every pla
 ## Limits
 
 * Tags are kept. This assumes that the new client creates the same units in the same order, which nobody has shown for the whole match.
-* The four derived numbers have no direct sighting. A recording with Abathur's Monstrosity on the current build would settle three of them.
+* The four derived numbers were never seen on build 98858. Older builds support them, because all types near them had the same numbers there. Build 97605 records the Monstrosity as 491, and build 98348 records the other two types of Abathur as 488 and 498. For the tower, only the order of the three neighbours is known, from build 59799 ([measurement](../observations/ability-use-98858.json)).
 * None of the 308 target synchronization values is known, and nothing was played back.
 
 ## Reproduction

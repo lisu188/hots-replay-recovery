@@ -1,0 +1,475 @@
+{
+  "abilities_counted": 749,
+  "build": 98858,
+  "catalogs_sha256": "e6f5cb365585124eb9c01fbf8bfce68fdd9c4dd89a8c7fd4818c2df937bf593d",
+  "format": "ability-numbers-v1",
+  "held_rule": {
+    "abilities": 335,
+    "held": 119
+  },
+  "other_builds": {
+    "66488": {
+      "HeroBarbarian": {
+        "best_of_120_other_distances": 2,
+        "distance": 12,
+        "numbers": {
+          "BarbarianAncientSpear": 253,
+          "BarbarianSeismicSlam": 256,
+          "BarbarianWhirlwind": 255,
+          "BarbarianWrathoftheBerserker": 252
+        }
+      },
+      "HeroFaerieDragon": {
+        "best_of_120_other_distances": 3,
+        "distance": 10,
+        "numbers": {
+          "BrightwingPhaseShift": 262,
+          "FaerieDragonArcaneFlare": 264,
+          "FaerieDragonEmeraldWind": 266,
+          "FaerieDragonPixieDust": 263
+        }
+      }
+    },
+    "97605": {
+      "HeroAbathur": {
+        "best_of_120_other_distances": 5,
+        "distance": 18,
+        "numbers": {
+          "AbathurAssumingDirectControlCancel": 189,
+          "AbathurEvolveMonstrosity": 197,
+          "AbathurEvolveMonstrosityActiveSymbiote": 196,
+          "AbathurMonstrosityDeepTunnel": 206,
+          "AbathurSymbiote": 200,
+          "AbathurSymbioteCarapace": 201,
+          "AbathurSymbioteSpikeBurst": 202,
+          "AbathurSymbioteStab": 203
+        }
+      },
+      "HeroBarbarian": {
+        "best_of_120_other_distances": 3,
+        "distance": 18,
+        "numbers": {
+          "BarbarianAncientSpear": 259,
+          "BarbarianBattleRage": 254,
+          "BarbarianIgnorePain": 263,
+          "BarbarianLeap": 256,
+          "BarbarianSeismicSlam": 262,
+          "BarbarianWhirlwind": 261
+        }
+      },
+      "HeroFaerieDragon": {
+        "best_of_120_other_distances": 4,
+        "distance": 18,
+        "numbers": {
+          "BrightwingCalmingMist": 266,
+          "BrightwingPhaseOut": 265,
+          "BrightwingPhaseShift": 270,
+          "FaerieDragonArcaneFlare": 272,
+          "FaerieDragonBlinkHealDash": 268,
+          "FaerieDragonPixieDust": 271,
+          "FaerieDragonPolymorph": 187
+        }
+      }
+    },
+    "98348": {
+      "HeroAbathur": {
+        "best_of_120_other_distances": 5,
+        "distance": 19,
+        "numbers": {
+          "AbathurAssumingDirectControlCancel": 190,
+          "AbathurLocustNest": 208,
+          "AbathurLocustSwarm": 199,
+          "AbathurSymbiote": 201,
+          "AbathurSymbioteCarapace": 202,
+          "AbathurSymbioteSpikeBurst": 203,
+          "AbathurSymbioteStab": 204,
+          "AbathurUltimateEvolution": 205
+        }
+      },
+      "HeroBarbarian": {
+        "best_of_120_other_distances": 4,
+        "distance": 19,
+        "numbers": {
+          "BarbarianBattleRage": 255,
+          "BarbarianCancelLeapArreatCrater": 256,
+          "BarbarianIgnorePain": 264,
+          "BarbarianLeap": 257,
+          "BarbarianNervesOfSteel": 254,
+          "BarbarianWhirlwindCancel": 261,
+          "BarbarianWrathoftheBerserker": 259
+        }
+      },
+      "HeroFaerieDragon": {
+        "best_of_120_other_distances": 2,
+        "distance": 19,
+        "numbers": {
+          "BrightwingFaerieProtector": 265,
+          "BrightwingPhaseOut": 266,
+          "FaerieDragonBlinkHealDash": 269
+        }
+      }
+    }
+  },
+  "ranges": [
+    {
+      "best_of_40_other_distances": 33,
+      "distance": 17,
+      "first": 22,
+      "last": 290,
+      "recorded_numbers": 97,
+      "unlocked_by_a_talent": 31
+    },
+    {
+      "best_of_40_other_distances": 94,
+      "distance": 19,
+      "first": 293,
+      "last": 707,
+      "recorded_numbers": 246,
+      "unlocked_by_a_talent": 93
+    }
+  ],
+  "recorded_numbers": 343,
+  "translations": {
+    "242/0": {
+      "ability": "TyrandeSentinelShot",
+      "between": {
+        "671": "TyrandeTrueshotAura",
+        "673": "TyrandeShadowstalk"
+      },
+      "forms": [
+        "TargetPoint/0x100",
+        "TargetPoint/0x100100",
+        "TargetPoint/0x108100",
+        "TargetPoint/0x8100"
+      ],
+      "number": 672,
+      "recorded": true,
+      "unlocked_by": []
+    },
+    "244/0": {
+      "ability": "NovaHoloDecoy",
+      "between": {
+        "520": "NovaGhostProtocol",
+        "522": "NovaTripleTap"
+      },
+      "forms": [
+        "TargetPoint/0x100",
+        "TargetPoint/0x100100"
+      ],
+      "number": 521,
+      "recorded": true,
+      "unlocked_by": []
+    },
+    "245/0": {
+      "ability": "TyrandeShadowstalk",
+      "between": {
+        "672": "TyrandeSentinelShot",
+        "674": "TyrandeLightofElune"
+      },
+      "forms": [
+        "None/0x80100"
+      ],
+      "number": 673,
+      "recorded": true,
+      "unlocked_by": [
+        "TyrandeHeroicAbilityShadowstalk"
+      ]
+    },
+    "279/0": {
+      "ability": "NovaTripleTap",
+      "between": {
+        "521": "NovaHoloDecoy",
+        "523": "NovaSnipeStorm"
+      },
+      "forms": [
+        "TargetUnit/0x100",
+        "TargetUnit/0x100100"
+      ],
+      "number": 522,
+      "recorded": true,
+      "unlocked_by": [
+        "NovaHeroicAbilityTripleTap"
+      ]
+    },
+    "285/0": {
+      "ability": "NovaSnipeStorm",
+      "between": {
+        "522": "NovaTripleTap",
+        "524": "NovaPrecisionStrike"
+      },
+      "forms": [
+        "TargetPoint/0x100",
+        "TargetPoint/0x100100"
+      ],
+      "number": 523,
+      "recorded": true,
+      "unlocked_by": []
+    },
+    "351/0": {
+      "ability": "TyrandeLightofElune",
+      "between": {
+        "673": "TyrandeShadowstalk",
+        "675": "TyrandeLunarFlare"
+      },
+      "forms": [
+        "None/0x140100",
+        "None/0x40100",
+        "TargetUnit/0x100",
+        "TargetUnit/0x100100"
+      ],
+      "number": 674,
+      "recorded": true,
+      "unlocked_by": []
+    },
+    "378/0": {
+      "ability": "NovaPinningShot",
+      "between": {
+        "181": "MuradinStormBolt",
+        "183": "MalfurionTwilightDream"
+      },
+      "forms": [
+        "TargetUnit/0x100",
+        "TargetUnit/0x100100"
+      ],
+      "number": 182,
+      "recorded": true,
+      "unlocked_by": []
+    },
+    "411/0": {
+      "ability": "FaerieDragonEmeraldWind",
+      "between": {
+        "271": "FaerieDragonArcaneFlare",
+        "286": "L90ETCStageDive"
+      },
+      "forms": [
+        "None/0x80100"
+      ],
+      "number": 273,
+      "recorded": false,
+      "unlocked_by": [
+        "FaerieDragonHeroicAbilityEmeraldWind"
+      ]
+    },
+    "44/0": {
+      "ability": "AbathurEvolveMonstrosityActiveSymbiote",
+      "between": {
+        "188": "AbathurAssumingDirectControlCancel",
+        "199": "AbathurSymbiote"
+      },
+      "forms": [
+        "None/0x80100"
+      ],
+      "number": 195,
+      "recorded": false,
+      "unlocked_by": []
+    },
+    "45/0": {
+      "ability": "AbathurEvolveMonstrosity",
+      "between": {
+        "188": "AbathurAssumingDirectControlCancel",
+        "199": "AbathurSymbiote"
+      },
+      "forms": [
+        "TargetUnit/0x100",
+        "TargetUnit/0x100100"
+      ],
+      "number": 196,
+      "recorded": false,
+      "unlocked_by": [
+        "AbathurHeroicAbilityEvolveMonstrosity"
+      ]
+    },
+    "492/0": {
+      "ability": "AnubarakLocustSwarm",
+      "between": {
+        "213": "AnubarakBurrowChargeCancel",
+        "215": "AnubarakHardenCarapace"
+      },
+      "forms": [
+        "None/0x80100"
+      ],
+      "number": 214,
+      "recorded": false,
+      "unlocked_by": [
+        "AnubarakLocustSwarm"
+      ]
+    },
+    "555/0": {
+      "ability": "GreymaneGoForTheThroat",
+      "between": {
+        "356": "GreymaneCursedBullet",
+        "360": "IllidanBladesOfAzzinoth"
+      },
+      "forms": [
+        "TargetUnit/0x100",
+        "TargetUnit/0x100100"
+      ],
+      "number": 357,
+      "recorded": true,
+      "unlocked_by": [
+        "GreymaneHeroicAbilityGoForTheThroat"
+      ]
+    },
+    "576/0": {
+      "ability": "KaelthasPyroblast",
+      "between": {
+        "388": "KaelthasPhoenix",
+        "393": "KaelthasVerdantSpheres"
+      },
+      "forms": [
+        "TargetUnit/0x100",
+        "TargetUnit/0x100100"
+      ],
+      "number": 392,
+      "recorded": true,
+      "unlocked_by": [
+        "KaelthasHeroicAbilityPyroblast"
+      ]
+    },
+    "577/0": {
+      "ability": "KaelthasVerdantSpheres",
+      "between": {
+        "392": "KaelthasPyroblast",
+        "396": "KerriganChrysalisCancel"
+      },
+      "forms": [
+        "None/0x80100"
+      ],
+      "number": 393,
+      "recorded": true,
+      "unlocked_by": []
+    },
+    "61/0": {
+      "ability": "BarbarianWrathoftheBerserker",
+      "between": {
+        "255": "BarbarianLeap",
+        "258": "BarbarianAncientSpear"
+      },
+      "forms": [
+        "None/0x80100"
+      ],
+      "number": 257,
+      "recorded": false,
+      "unlocked_by": [
+        "BarbarianHeroicAbilityWrathoftheBerserker"
+      ]
+    },
+    "AbathurLocustNestItem/4": {
+      "ability": "AbathurLocustNest",
+      "between": {
+        "203": "AbathurUltimateEvolution",
+        "208": "MurkyRespawnEgg"
+      },
+      "forms": [
+        "TargetPoint/0x100",
+        "TargetPoint/0x100100"
+      ],
+      "number": 206,
+      "recorded": false,
+      "unlocked_by": [
+        "AbathurMasteryLocustMaster"
+      ]
+    },
+    "AbathurLocustSwarm/4": {
+      "ability": "AbathurLocustSwarm",
+      "between": {
+        "188": "AbathurAssumingDirectControlCancel",
+        "199": "AbathurSymbiote"
+      },
+      "forms": [
+        "TargetPoint/0x100",
+        "TargetPoint/0x100100"
+      ],
+      "number": 197,
+      "recorded": false,
+      "unlocked_by": [
+        "AbathurCombatStyleLocustBrood"
+      ]
+    },
+    "KaelthasArcaneBarrierItem/3": {
+      "ability": "KaelthasArcaneBarrier",
+      "between": {
+        "379": "JainaFrostbolt",
+        "385": "KaelthasFlamestrike"
+      },
+      "forms": [
+        "None/0x80100"
+      ],
+      "number": 383,
+      "recorded": true,
+      "unlocked_by": []
+    },
+    "SonyaTalentIgnorePain/3": {
+      "ability": "BarbarianIgnorePain",
+      "between": {
+        "261": "BarbarianSeismicSlam",
+        "263": "BrightwingFaerieProtector"
+      },
+      "forms": [
+        "None/0x80100"
+      ],
+      "number": 262,
+      "recorded": true,
+      "unlocked_by": [
+        "BarbarianIgnorePain"
+      ]
+    },
+    "SonyaTalentNervesOfSteel/3": {
+      "ability": "BarbarianNervesOfSteel",
+      "between": {
+        "240": "ArthasHowlingBlast",
+        "253": "BarbarianBattleRage"
+      },
+      "forms": [
+        "None/0x80100"
+      ],
+      "number": 252,
+      "recorded": true,
+      "unlocked_by": [
+        "BarbarianNervesOfSteel"
+      ]
+    },
+    "TalentArcanePower/3": {
+      "ability": "TalentArcanePower",
+      "between": {
+        "46": "MapMechanicAbilityTarget2",
+        "51": "TalentImposingPresence"
+      },
+      "forms": [
+        "None/0x80100"
+      ],
+      "number": 49,
+      "recorded": false,
+      "unlocked_by": []
+    },
+    "TalentBucketShrinkRay/4": {
+      "ability": "TalentBucketShrinkRay",
+      "between": {
+        "110": "Dismount",
+        "98": "VehicleDragonFireBreath"
+      },
+      "forms": [
+        "TargetUnit/0x100"
+      ],
+      "number": 106,
+      "recorded": false,
+      "unlocked_by": []
+    },
+    "TalentRewind/3": {
+      "ability": "TalentRewind",
+      "between": {
+        "71": "StormVehicleAttack",
+        "88": "TalentBucketIceBlock"
+      },
+      "forms": [
+        "None/0x80100"
+      ],
+      "number": 77,
+      "recorded": true,
+      "unlocked_by": [
+        "GenericTalentRewind"
+      ]
+    }
+  },
+  "use_sha256": "a92966ceabb01204d1b16e90064c0f45e270be3af0f2c2c1db16f21a6771aa77"
+}

@@ -193,6 +193,12 @@ class Stage(unittest.TestCase):
         self.assertEqual([g["m_unitLink"] for g in delta["m_addSubgroups"]], [438, 491])
         self.assertEqual((delta["m_addUnitTags"], delta["m_subgroupIndex"]), ([8 << 22 | 1, 7 << 22 | 1], 0))
 
+    def test_a_later_stage_can_start_from_the_result(self):
+        rows, mapping, _, labels = interleave(self.old, self.records, self.updates, self.merged)
+        ledger, _ = independently_index(self.old["source"], mapping, labels)
+        records, updates, merged, info = build(dict(self.old, rows=rows, mapping=mapping, labels=labels, ledger=dict(commands=ledger)))
+        self.assertEqual((records, updates, merged, info), ({}, {}, {}, dict(added={}, left_open=self.info["left_open"])))
+
     def test_an_unknown_form_keeps_an_order_out(self):
         reasons = build(self.old, proof(forms={k: v for k, v in FORMS.items() if "Unit" not in k}))[3]["left_open"]
         self.assertEqual(reasons["order: form without a current recording"], 7)
