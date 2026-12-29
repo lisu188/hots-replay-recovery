@@ -1,0 +1,54 @@
+{
+  "build": 98858,
+  "cohort_sha256": "0267cbc661484684e03eb067a45b092a842d0e4703a8b891cb649f9ccb55e09c",
+  "current": {
+    "displaced_then/point": 23661,
+    "displaced_then/release": 35735,
+    "displaced_then/release_on_the_same_tick": 21174,
+    "displaced_then/unit": 264,
+    "fire_record": 0,
+    "held_at_a_boundary": 6,
+    "held_at_the_end": 0,
+    "held_orders": 1913174,
+    "most_open": 4,
+    "order_on_a_used_number": 0,
+    "orders": 2414946,
+    "ordinary_order_over_an_open_one": 0,
+    "point_update_within_256": 0,
+    "point_updates": 3661323,
+    "queued_order_not_released_at_once": 0,
+    "queued_order_released_at_once": 9014,
+    "queued_orders": 9014,
+    "record_without_a_number": 0,
+    "reference_without_an_earlier_order": 20,
+    "releases": 1922550,
+    "unit_update_to_the_same_unit": 0,
+    "unit_updates": 10793
+  },
+  "format": "recorder-rules-v1",
+  "old": {
+    "others": {
+      "displaced_and_never_continued": 9855,
+      "fire_records_on_an_open_number": 0,
+      "recordings": 23,
+      "returns": 3478,
+      "returns_that_repeat_the_descriptor": 3478,
+      "then/another_command": 534,
+      "then/release": 1975,
+      "then/update": 969
+    },
+    "ten": {
+      "displaced_and_never_continued": 382,
+      "fire_records_on_an_open_number": 0,
+      "returns": 83,
+      "returns_that_repeat_the_descriptor": 83,
+      "then/another_command": 4,
+      "then/release": 63,
+      "then/update": 16
+    }
+  },
+  "recordings": 83,
+  "recordings_with_a_displaced_command": 83,
+  "recordings_with_queued_orders": 81,
+  "recordings_with_unit_updates": 83
+}

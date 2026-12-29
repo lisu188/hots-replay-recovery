@@ -1,0 +1,106 @@
+{
+  "format": "recorder-form-v1",
+  "source": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "build": 98858,
+  "rules_sha256": "ee1b607f96afc50051f8b233c142bd1b55cd3db733585eed070e6442a9bf8469",
+  "projection": {
+    "bytes": 9314175,
+    "sha256": "26f5e994f26acd1b1524c868bccf2d049baa1d43b32c395695c7cf2e1ddfa717",
+    "represented": 94890,
+    "frames": 80362,
+    "commands": {
+      "fire_record": 0,
+      "held_at_a_boundary": 21,
+      "held_at_the_end": 315,
+      "held_orders": 15507,
+      "most_open": 127,
+      "order_on_a_used_number": 54,
+      "orders": 18675,
+      "ordinary_order_over_an_open_one": 191038,
+      "point_update_within_256": 0,
+      "point_updates": 21154,
+      "queued_order_not_released_at_once": 15,
+      "queued_orders": 15,
+      "record_without_a_number": 0,
+      "releases": 15117,
+      "unit_update_to_the_same_unit": 4746,
+      "unit_updates": 4848
+    }
+  },
+  "source_inputs": 104257,
+  "with_a_record": 90117,
+  "without_a_new_target": 5038,
+  "no_target_object": 258,
+  "unresolved": 8844,
+  "changes": {
+    "command_withheld -> follower": 9,
+    "command_withheld -> unchanged_target": 8,
+    "follower -> unchanged_target": 4722,
+    "parent -> continued": 19,
+    "parent -> unchanged_target": 60,
+    "unit_target -> unchanged_target": 248
+  },
+  "frames": 75934,
+  "derived_releases": {
+    "displaced_command": 330,
+    "queued_order": 15
+  },
+  "commands": {
+    "displaced_then/point": 16,
+    "displaced_then/release": 36,
+    "displaced_then/release_on_the_same_tick": 297,
+    "displaced_then/unit": 1,
+    "fire_record": 0,
+    "held_at_a_boundary": 0,
+    "held_at_the_end": 0,
+    "held_orders": 15453,
+    "most_open": 2,
+    "order_on_a_used_number": 0,
+    "orders": 18621,
+    "ordinary_order_over_an_open_one": 0,
+    "point_update_within_256": 0,
+    "point_updates": 21174,
+    "queued_order_not_released_at_once": 0,
+    "queued_order_released_at_once": 15,
+    "queued_orders": 15,
+    "record_without_a_number": 0,
+    "releases": 15468,
+    "unit_update_to_the_same_unit": 0,
+    "unit_updates": 103
+  },
+  "first_gap": {
+    "ordinal": 33,
+    "loop": 68,
+    "event": 46
+  },
+  "retained_original_sync": 308,
+  "target_sync_values": 0,
+  "complete": false,
+  "native_playback_verified": false,
+  "files": {
+    "previous.private.zip": {
+      "bytes": 9314175,
+      "sha256": "26f5e994f26acd1b1524c868bccf2d049baa1d43b32c395695c7cf2e1ddfa717"
+    },
+    "game-inputs.bin": {
+      "bytes": 1039078,
+      "sha256": "ae4269fdd89a5db6897ac3f5090c0ca77609c151a30d2a523d8e33e9f18e8f5b"
+    },
+    "source-to-output.json": {
+      "bytes": 598415,
+      "sha256": "62f4073ad24048a34cc78675c319baa8510e775257578915d1c9e0fd2a36cfd8"
+    },
+    "source-fate.json": {
+      "bytes": 219862,
+      "sha256": "be5c8789fbf6827bc67fcb3cc84fed3cabcced0be53851056ba7037d074f3263"
+    },
+    "derived-releases.private.json": {
+      "bytes": 13670,
+      "sha256": "3224cdbb74bb96a549726c1a12c505b7faeea3c3fdea190b18f199a7cd1e758d"
+    }
+  },
+  "archive": {
+    "bytes": 10081948,
+    "sha256": "7f68ae8d3d9c3ce4a3a46f451d76be62daa128caeaa3cf803edd307940c4d8cd"
+  }
+}
