@@ -1,0 +1,120 @@
+{
+  "static": {
+    "reference": [
+      53573840,
+      "efdf5a2f13dfe4f66a63f525f4d4ae3c953064232c60da74b4e6540aa534dca9"
+    ],
+    "text": [
+      36581376,
+      "3ef739d3cda2f8c592fcbeb3a2fdb690224458c13916f1abc8d525191a32df83"
+    ],
+    "latest": [
+      53588176,
+      "979c24d87e60a40c36d540bbe39a926bfa55497ffc3dd6ef1bf5991b70fbf3e1"
+    ],
+    "checked_windows": 22,
+    "reference_window_bytes": 4614,
+    "signatures": {
+      "UnitGroup": 1799,
+      "UnitGroupCount": 1818,
+      "UnitGroupUnit": 1819,
+      "UnitGroupUnitFromEnd": 1820,
+      "UnitRemove": 1459
+    },
+    "constants": {
+      "c_unitCountAll": 0,
+      "c_playerAny": 16,
+      "c_targetFilterMissile": 21,
+      "c_targetFilterDead": 34,
+      "c_targetFilterHidden": 36
+    },
+    "unwind_candidates": {
+      "0x992f50": {
+        "address": "0x992460",
+        "via": "following_gap"
+      },
+      "0x20c5420": {
+        "address": "0x20c8740",
+        "via": "unwind_span"
+      },
+      "0x20c59c0": {
+        "address": "0x20c8ce0",
+        "via": "unwind_span"
+      },
+      "0x20c7f40": {
+        "address": "0x20cb260",
+        "via": "unwind_span"
+      },
+      "0x20c69e0": {
+        "address": "0x20c9d00",
+        "via": "unwind_span"
+      },
+      "0x20c8170": {
+        "address": "0x20cb490",
+        "via": "unwind_span"
+      },
+      "0x20cabf0": {
+        "address": "0x20cdf10",
+        "via": "unwind_span"
+      },
+      "0x20cad00": {
+        "address": "0x20ce020",
+        "via": "unwind_span"
+      },
+      "0x64e870": {
+        "address": "0x64dd50",
+        "via": "unwind_span"
+      },
+      "0x20c5c66": {
+        "address": "0x20c8f86",
+        "via": "unwind_span"
+      },
+      "0x20c5d5c": {
+        "address": "0x20c907c",
+        "via": "unwind_span"
+      },
+      "0x2007e43": {
+        "address": "0x200b0b3",
+        "via": "unwind_span"
+      },
+      "0x200819f": {
+        "address": "0x200b40f",
+        "via": "unwind_span"
+      },
+      "0xaeea40": {
+        "address": "0xaedfd0",
+        "via": "unwind_span"
+      },
+      "0x200f380": {
+        "address": "0x20125f0",
+        "via": "unwind_span"
+      }
+    },
+    "current_instructions_verified": false
+  },
+  "script": {
+    "map_sha256": "3e76baaf8905017fc36a782a80fde8db620552d585ab0e2a0596cb9dd6ad489e",
+    "files_examined": 26,
+    "checked_regions": 4,
+    "same_group_expressions": 2,
+    "seed_resets": 0,
+    "seed_lock_mentions": 2,
+    "runtime_inclusion_verified": false
+  },
+  "source": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "checked_source_frames": 156,
+  "adapted_order": {
+    "visible": 48,
+    "unobserved": 6,
+    "fixed_schedules": 3,
+    "constructive_cases": 162,
+    "first_slot_alternatives_per_schedule": 54,
+    "same_visible_order_cases": 3,
+    "also_match_unsorted_death_order": 0,
+    "first_target_slot": null,
+    "actual_active_order": null,
+    "actual_pass_count": null
+  },
+  "new_tracker_rows": 0,
+  "new_current_sync_markers": 0
+}
