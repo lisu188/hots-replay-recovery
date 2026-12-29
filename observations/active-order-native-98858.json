@@ -1,0 +1,153 @@
+{
+  "original": [
+    53573840,
+    "efdf5a2f13dfe4f66a63f525f4d4ae3c953064232c60da74b4e6540aa534dca9"
+  ],
+  "text": [
+    36581376,
+    "3ef739d3cda2f8c592fcbeb3a2fdb690224458c13916f1abc8d525191a32df83"
+  ],
+  "latest": [
+    53588176,
+    "979c24d87e60a40c36d540bbe39a926bfa55497ffc3dd6ef1bf5991b70fbf3e1"
+  ],
+  "reference_windows": 47,
+  "direct_calls": 46,
+  "old_table": "0x2994c60",
+  "latest_table": "0x2997c60",
+  "table_anchor": "9b3bc554bb0a5fd0c55760bc2db39128fa595da550035d3886646678055f2579",
+  "matching_anchor_bytes": 248,
+  "table_words_used": 61,
+  "forward_draw_comparisons": 16512,
+  "setup_slot_end": "0x1d428",
+  "stream": 12,
+  "seed_setters": {
+    "GameSetSeed": 709,
+    "GameSetSeedLocked": 710
+  },
+  "other_immediate_selector_calls": [
+    "0x978f24",
+    "0x978f8a",
+    "0x992d09",
+    "0x992dac",
+    "0x9b4148",
+    "0xbb82f1"
+  ],
+  "unwind_candidates": {
+    "0x990a40": {
+      "candidate": "0x98ff50",
+      "location": "unwind_span"
+    },
+    "0x997b80": {
+      "candidate": "0x997090",
+      "location": "unwind_span"
+    },
+    "0x999690": {
+      "candidate": "0x998ba0",
+      "location": "unwind_span"
+    },
+    "0x9997d2": {
+      "candidate": "0x998ce2",
+      "location": "unwind_span"
+    },
+    "0x999976": {
+      "candidate": "0x998e86",
+      "location": "unwind_span"
+    },
+    "0x99a1e7": {
+      "candidate": "0x9996f7",
+      "location": "unwind_span"
+    },
+    "0x99a2d0": {
+      "candidate": "0x9997e0",
+      "location": "unwind_span"
+    },
+    "0x99a44a": {
+      "candidate": "0x99995a",
+      "location": "unwind_span"
+    },
+    "0x99a473": {
+      "candidate": "0x999983",
+      "location": "unwind_span"
+    },
+    "0x99a490": {
+      "candidate": "0x9999a0",
+      "location": "unwind_span"
+    },
+    "0x99a6fe": {
+      "candidate": "0x999c0e",
+      "location": "unwind_span"
+    },
+    "0x986e97": {
+      "candidate": "0x9863a7",
+      "location": "unwind_span"
+    },
+    "0x20e1d5b": {
+      "candidate": "0x20e507b",
+      "location": "unwind_span"
+    },
+    "0xb623c0": {
+      "candidate": "0xb602f0",
+      "location": "following_gap"
+    },
+    "0x1f1cf00": {
+      "candidate": "0x1f20170",
+      "location": "unwind_span"
+    },
+    "0xb623f0": {
+      "candidate": "0xb60320",
+      "location": "unwind_span"
+    },
+    "0xd00f9a": {
+      "candidate": "0xcfd93a",
+      "location": "unwind_span"
+    },
+    "0xd0099c": {
+      "candidate": "0xcfd33c",
+      "location": "unwind_span"
+    },
+    "0xd01174": {
+      "candidate": "0xcfdb14",
+      "location": "unwind_span"
+    },
+    "0x97c0d8": {
+      "candidate": "0x97a9a8",
+      "location": "unwind_span"
+    },
+    "0x134b0d0": {
+      "candidate": "0x1349080",
+      "location": "unwind_span"
+    },
+    "0xd021aa": {
+      "candidate": "0xcfeb4a",
+      "location": "unwind_span"
+    },
+    "0x97a1cd": {
+      "candidate": "0x978a9d",
+      "location": "unwind_span"
+    },
+    "0x645a90": {
+      "candidate": "0x644f70",
+      "location": "unwind_span"
+    },
+    "0x134b297": {
+      "candidate": "0x1349247",
+      "location": "unwind_span"
+    },
+    "0xe0c13a": {
+      "candidate": "0xe088da",
+      "location": "unwind_span"
+    },
+    "0xe0c2d0": {
+      "candidate": "0xe08a70",
+      "location": "unwind_span"
+    },
+    "0x9872f2": {
+      "candidate": "0x986802",
+      "location": "unwind_span"
+    }
+  },
+  "latest_instructions_verified": false,
+  "actual_draw_position": null,
+  "target_first_generation_two_tag": null
+}

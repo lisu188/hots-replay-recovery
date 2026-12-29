@@ -115,7 +115,7 @@ def source_bounds(raw, p, ledger):
     return result
 
 
-def inspect(case):
+def inspect(case, *, return_orders=False):
     sha, path = case
     check(digest(path.read_bytes())==sha, "Wrong replay")
     with closing(MPQArchive(path)) as arc:
@@ -130,7 +130,7 @@ def inspect(case):
             check(header["m_ngdpRootKey"]["m_data"].hex()==ROOT, "Different content root")
         map_key = p.decode_replay_details(read_member(arc,"replay.details"))["m_cacheHandles"][-1][8:].hex()
         raw = read_member(arc, "replay.tracker.events")
-        if sha==SOURCE:
+        if sha==SOURCE and not return_orders:
             game = read_member(arc, "replay.game.events")
     initial, removed, observed = {}, {}, set()
     ledger = []
@@ -163,6 +163,8 @@ def inspect(case):
               "Original tracker frame differs")
         checked += 1
     check(initial.keys()==removed.keys() and bool(ledger), "No observed reuse or gate remains")
+    if return_orders:
+        return sha, build, map_key, initial, removed, ledger, checked
     cuts = possible_cuts(ledger)
     check(cuts==strict_cuts(ledger), "Independent cut computation disagrees")
     kind, rank, tick, *_ = ledger[0]
