@@ -1,0 +1,163 @@
+{
+  "added_frames": 328,
+  "added_inputs": 411,
+  "allocation_verified": false,
+  "archive": {
+    "bytes": 9314175,
+    "sha256": "26f5e994f26acd1b1524c868bccf2d049baa1d43b32c395695c7cf2e1ddfa717"
+  },
+  "branch": "witnessed-entities-v1",
+  "build": 98858,
+  "complete": false,
+  "evidence": {
+    "additions": {
+      "follower_103": 72,
+      "follower_104": 21,
+      "follower_105": 119,
+      "full": 9,
+      "short": 83
+    },
+    "clicks": {
+      "AnubarakBeetleSpitBeetle": 10,
+      "NovaHoloClone": 3,
+      "RegenGlobe": 3
+    },
+    "excluded": {
+      "no_selected_opponent": 2,
+      "sequence_or_no_witness": 2,
+      "unmatched_combination/AnubarakBeetleSpitBeetle/0x100100/387/0/TargetUnit": 18
+    },
+    "historical_slot_and_generation": true,
+    "links": {
+      "AnubarakBeetleSpitBeetle": 500,
+      "HeroNova": 112,
+      "NovaHoloClone": 743
+    },
+    "orders": {
+      "AnubarakBeetleSpitBeetle/0x100/26/0/TargetUnit": 2,
+      "AnubarakBeetleSpitBeetle/0x80108/None/None/TargetUnit": 29,
+      "HeroNova/0x100/26/0/TargetUnit": 7,
+      "HeroNova/0x100/354/0/TargetUnit": 5,
+      "HeroNova/0x100/668/0/TargetUnit": 1,
+      "HeroNova/0x100100/387/0/TargetUnit": 1,
+      "HeroNova/0x80108/None/None/TargetUnit": 46,
+      "NovaHoloClone/0x80108/None/None/TargetUnit": 1
+    },
+    "original_bytes": 6365,
+    "pings": {
+      "FootmanMinion/11/5/0/1": 1,
+      "MercLanerMeleeKnight/12/3/0/1": 1,
+      "RangedMinion/11/3/0/1": 1,
+      "VehicleDragon/neutral/1/0/1": 1,
+      "VehicleDragon/player/5/0/1": 4
+    },
+    "reference": "32e202e0616b82b9935a14c64857d532573422daac03fcf5475bd89fccdf7088",
+    "rejected_fields": {
+      "HeroNova/coordinates": 20
+    },
+    "tag_cross_checks": [
+      41025,
+      48125,
+      48400,
+      80384,
+      94622,
+      94731,
+      94950
+    ],
+    "target_effects_proved": false,
+    "uses": {
+      "AnubarakBeetleSpitBeetle/105": 39,
+      "AnubarakBeetleSpitBeetle/27": 31,
+      "HeroNova/105": 80,
+      "HeroNova/27": 60,
+      "NovaHoloClone/27": 1
+    }
+  },
+  "fates": {
+    "command_withheld": 4255,
+    "descriptor": 178,
+    "follower": 37011,
+    "merged": 14528,
+    "no_sequence": 1,
+    "no_target_object": 258,
+    "not_a_command": 1826,
+    "order": 14608,
+    "parent": 28743,
+    "selection": 304,
+    "target_omitted": 877,
+    "unit_target": 1668
+  },
+  "files": {
+    "additional-ordinals.private.json": {
+      "bytes": 486689,
+      "sha256": "871e7b50039ea65f119b22aba83ca259ac22094b6f74258e75d460d14012fdc4"
+    },
+    "command-provenance.private.json": {
+      "bytes": 1329016,
+      "sha256": "12f0f7e5f5db201f80ea4fd635d9420b99644d1aa711fd2f6f648f0b3004abaf"
+    },
+    "game-inputs.bin": {
+      "bytes": 1161005,
+      "sha256": "e483bdf39f1d44dc36b66638e7e5410001bbe948afd0e59c2edeb7e8c5d79c6f"
+    },
+    "previous.private.zip": {
+      "bytes": 7989018,
+      "sha256": "d53e1d033821cd507ecc581c6fbe310f880e32098709269c0129cf54495f6209"
+    },
+    "source-fate.json": {
+      "bytes": 214791,
+      "sha256": "0c5b206f2aa21f401ca951411c162dd2bae016c96508a7d61378d9e5aba412e0"
+    },
+    "source-to-output.json": {
+      "bytes": 603196,
+      "sha256": "a262770749d00a4fb1e1f29121b10bf69cb9033dfa0e5a6b1987b3b8bde61631"
+    }
+  },
+  "first_gap": {
+    "event": 46,
+    "loop": 68,
+    "ordinal": 33
+  },
+  "format": "sparse-projection-v1",
+  "frames": 80362,
+  "lifecycle": {
+    "held_at_boundary": 21,
+    "held_at_end": 315,
+    "held_orders": 15507,
+    "orders": 18675,
+    "orders_on_a_held_key": 54,
+    "orders_on_an_earlier_key": 54,
+    "point_updates": 21154,
+    "releases": 15117,
+    "same_descriptor_as_previous": 14739,
+    "unit_updates": 4848
+  },
+  "native_playback_verified": false,
+  "no_target_object": 258,
+  "represented": 94890,
+  "restored_prior_frames": 80034,
+  "retained_original_sync": 308,
+  "root": "38e51a5494abb1b49d61d36343cf9ec3",
+  "source": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "source_inputs": 104257,
+  "target_sync_values": 0,
+  "unresolved": 9109,
+  "unresolved_by_cause": {
+    "descriptor": 184,
+    "event_110": 29,
+    "event_28": 12,
+    "event_36": 1,
+    "event_39": 120,
+    "event_46": 998,
+    "event_47": 51,
+    "event_48": 181,
+    "event_55": 313,
+    "event_98": 121,
+    "follower_target": 260,
+    "no_sequence": 6,
+    "original_order": 795,
+    "selection": 717,
+    "target_omitted": 2356,
+    "unit_target": 2965
+  }
+}
