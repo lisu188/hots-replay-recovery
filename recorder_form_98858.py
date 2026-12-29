@@ -180,14 +180,16 @@ def build(source, projection, rules):
         DERIVED: compact(dict(columns=["output", "issue", "after", "reason"],
                               rows=sorted([place[at, step], issue, at, why] for at, step, issue, why in derived))),
     }
-    reached, silent = sum(k is not None for k in mapping), fate.count(UNCHANGED)
-    gap = next(i for i, k in enumerate(mapping) if k is None and fate[i] not in (UNCHANGED, NO_OBJECT))
+    causes = dict(old["ledger"]["unresolved"])
+    unresolved = [i for i, k in enumerate(mapping) if k is None and fate[i] not in (UNCHANGED, NO_OBJECT)]
+    gap = unresolved[0]
     report = dict(
         format="recorder-form-v1", source=SOURCE, build=98858, rules_sha256=digest(proof),
         projection=dict(record(raw), represented=size[pin], frames=len(old["rows"]),
                         commands=dict(sorted(review(old["rows"]).items()))),
-        source_inputs=len(mapping), with_a_record=reached, without_a_new_target=silent,
-        no_target_object=fate.count(NO_OBJECT), unresolved=len(mapping) - reached - silent - fate.count(NO_OBJECT),
+        source_inputs=len(mapping), with_a_record=sum(k is not None for k in mapping),
+        without_a_new_target=fate.count(UNCHANGED), no_target_object=fate.count(NO_OBJECT), unresolved=len(unresolved),
+        unresolved_by_cause=dict(sorted(Counter(causes[i] for i in unresolved).items())),
         changes=dict(sorted(Counter("%s -> %s" % pair for pair in zip(old["labels"], fate) if pair[0] != pair[1]).items())),
         frames=len(rows), derived_releases=dict(sorted(Counter(why for *_, why in derived).items())),
         commands=dict(sorted(after.items())), first_gap=dict(ordinal=gap, loop=old["source"][gap]["_gameloop"],

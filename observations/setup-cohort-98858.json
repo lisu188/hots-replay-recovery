@@ -1,0 +1,202 @@
+{
+  "adapted_map": {
+    "leading_resources_shared_with_every_recording": 4,
+    "mod_checksum": null,
+    "recordings_with_the_same_list": 0,
+    "resources": 5
+  },
+  "cohort_sha256": "0267cbc661484684e03eb067a45b092a842d0e4703a8b891cb649f9ccb55e09c",
+  "fields_compared": 39,
+  "format": "setup-cohort-v1",
+  "mode_attributes": [
+    "Amm",
+    "stan",
+    "fcfs"
+  ],
+  "quick_matches": [
+    75589,
+    95301,
+    98285
+  ],
+  "recordings": 83,
+  "resource_lists": [
+    {
+      "map_checksum": "0x7b895beb",
+      "mod_checksum": "0x32668e10",
+      "recordings": 18,
+      "resources": 8,
+      "titles": [
+        "H\u00f6llenschreine",
+        "Infernal Shrines",
+        "Les sanctuaires infernaux"
+      ]
+    },
+    {
+      "map_checksum": "0x564652b2",
+      "mod_checksum": "0xb78f0d05",
+      "recordings": 13,
+      "resources": 7,
+      "titles": [
+        "Battlefield of Eternity",
+        "Les champs de l\u2019\u00e9ternit\u00e9",
+        "Schlachtfeld der Ewigkeit"
+      ]
+    },
+    {
+      "map_checksum": "0x34d3c979",
+      "mod_checksum": "0x52159204",
+      "recordings": 12,
+      "resources": 6,
+      "titles": [
+        "Dracheng\u00e4rten",
+        "Dragon Shire",
+        "Le comt\u00e9 du dragon"
+      ]
+    },
+    {
+      "map_checksum": "0x83b27152",
+      "mod_checksum": "0x8df43a1d",
+      "recordings": 10,
+      "resources": 6,
+      "titles": [
+        "Grabkammer der Spinnenk\u00f6nigin",
+        "La tombe de la reine araign\u00e9e",
+        "Tomb of the Spider Queen"
+      ]
+    },
+    {
+      "map_checksum": "0x11c76bd0",
+      "mod_checksum": "0x58f2cb1e",
+      "recordings": 10,
+      "resources": 6,
+      "titles": [
+        "Towers of Doom"
+      ]
+    },
+    {
+      "map_checksum": "0xa1ff5b6e",
+      "mod_checksum": "0x7fb03269",
+      "recordings": 5,
+      "resources": 6,
+      "titles": [
+        "Garden of Terror"
+      ]
+    },
+    {
+      "map_checksum": "0x108b3178",
+      "mod_checksum": "0x1709f1e4",
+      "recordings": 4,
+      "resources": 10,
+      "titles": [
+        "Volskaya Foundry"
+      ]
+    },
+    {
+      "map_checksum": "0x664ab59b",
+      "mod_checksum": "0x5b4726",
+      "recordings": 4,
+      "resources": 8,
+      "titles": [
+        "Braxis Holdout"
+      ]
+    },
+    {
+      "map_checksum": "0x78e839d5",
+      "mod_checksum": "0xbfd4a5e2",
+      "recordings": 3,
+      "resources": 7,
+      "titles": [
+        "Alterac Pass"
+      ]
+    },
+    {
+      "map_checksum": "0x98663f19",
+      "mod_checksum": "0x4616c8c9",
+      "recordings": 2,
+      "resources": 7,
+      "titles": [
+        "Sky Temple",
+        "Tempel des Himmels"
+      ]
+    },
+    {
+      "map_checksum": "0xbddb660f",
+      "mod_checksum": "0x942cd458",
+      "recordings": 2,
+      "resources": 6,
+      "titles": [
+        "Cursed Hollow",
+        "\u041f\u0440\u043e\u043a\u043b\u044f\u0442\u0430\u044f \u043b\u043e\u0449\u0438\u043d\u0430"
+      ]
+    }
+  ],
+  "source_sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "values_without_a_current_example": [
+    {
+      "field": "m_gameOptions.m_amm",
+      "in_2016": true,
+      "in_current_recordings": [
+        false
+      ],
+      "in_quick_matches": [
+        75589,
+        95301,
+        98285
+      ],
+      "kept_from_2016": true,
+      "target": true
+    },
+    {
+      "field": "m_gameOptions.m_ammId",
+      "in_2016": "absent",
+      "in_current_recordings": [
+        null
+      ],
+      "in_quick_matches": [
+        75589,
+        95301,
+        98285
+      ],
+      "kept_from_2016": false,
+      "target": 50001
+    },
+    {
+      "field": "m_gameOptions.m_competitive",
+      "in_2016": true,
+      "in_current_recordings": [
+        false
+      ],
+      "in_quick_matches": [
+        75589,
+        95301,
+        98285
+      ],
+      "kept_from_2016": true,
+      "target": true
+    },
+    {
+      "field": "m_gameOptions.m_heroDuplicatesAllowed",
+      "in_2016": true,
+      "in_current_recordings": [
+        false
+      ],
+      "in_quick_matches": [
+        75589,
+        95301,
+        98285
+      ],
+      "kept_from_2016": true,
+      "target": true
+    },
+    {
+      "field": "m_slotDescriptions.m_allowedColors",
+      "in_2016": "[[16, 1024], [16, 1024], [16, 1024], [16, 1024], [16, 1024], [16, 16384], [16, 16384], [16, 16384], [16, 16384], [16, 16384], [16, 256], [16, 256], [16, 256], [16, 256], [16, 256], [16, 256]]",
+      "in_current_recordings": [
+        "[[16, 512], [16, 1024], [16, 2048], [16, 4096], [16, 8192], [16, 16384], [16, 32768], [16, 1], [16, 2], [16, 4], [16, 256], [16, 256], [16, 256], [16, 256], [16, 256], [16, 256]]"
+      ],
+      "in_quick_matches": [],
+      "kept_from_2016": true,
+      "target": "[[16, 1024], [16, 1024], [16, 1024], [16, 1024], [16, 1024], [16, 16384], [16, 16384], [16, 16384], [16, 16384], [16, 16384], [16, 256], [16, 256], [16, 256], [16, 256], [16, 256], [16, 256]]"
+    }
+  ]
+}

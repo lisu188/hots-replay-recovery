@@ -41,7 +41,25 @@ The same function that found no breach in the genuine recordings also reads the 
 * 9 updates and releases come back. They had been withheld only because the return before them was.
 * 348 releases are **derived**. No recording contains them. They are listed separately with their reason and are never counted as recovered inputs.
 
-The stream now has 78,292 records. The private archive has 11,435,233 bytes, SHA-256 `12aed2fb94006e29dc6bfdc6ad83650df4f4c5ac470eaabf7db17849248ac317`. Two builds are identical.
+The stream now has 78,292 records. The private archive has 11,435,357 bytes, SHA-256 `4a15928bebb4d16b1bf7a521e693a41330ffb7b67eba9ef8301b3c216336b05f`. Two builds are identical.
+
+## What is still open
+
+| Cause | Recorded inputs |
+| --- | ---: |
+| Repeated order on a unit that has no translation yet, with its later updates and release | 2,965 |
+| Full recorded order without a translation, with its later updates and release | 778 |
+| Order while Abathur's Monstrosity is selected, whose current type number is unknown | 717 |
+| Order whose ability or flags have no accepted form | 184 |
+| Later unit target of a converted order | 12 |
+| Order without a number, or on a stored unit target | 7 |
+| Sound positions reported by the client | 998 |
+| Dialog controls | 313 |
+| Transmissions and cutscene ends | 353 |
+| Unit clicks | 120 |
+| Talent choices | 29 |
+| Selections and pings | 13 |
+| All | 6,489 |
 
 ## Where a derived release goes
 

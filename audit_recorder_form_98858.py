@@ -206,7 +206,9 @@ def audit(source, projection, path, rules):
     counts, commands = inspect(old["source"], old, dict(rows=rows, mapping=mapping, labels=labels, derived=ledger["rows"]))
     totals = Counter(labels)
     reached = len(mapping) - mapping.count(None)
-    unresolved = sum(n for name, n in totals.items() if name not in WRITTEN | SILENT)
+    _, missing = independently_index(old["source"], old["mapping"], old["labels"])
+    causes = Counter(cause for i, cause in missing if labels[i] not in WRITTEN | SILENT)
+    unresolved = sum(causes.values())
     gap = next(i for i, label in enumerate(labels) if label not in WRITTEN | SILENT)
     moves = Counter("%s -> %s" % pair for pair in zip(old["labels"], labels) if pair[0] != pair[1])
     expected = dict(
@@ -214,7 +216,8 @@ def audit(source, projection, path, rules):
         projection=dict(record(old["raw"]), represented=len(mapping) - old["mapping"].count(None), frames=len(old["rows"]),
                         commands=dict(review(old["rows"]))),
         source_inputs=len(mapping), with_a_record=reached, without_a_new_target=totals["unchanged_target"],
-        no_target_object=totals["no_target_object"], unresolved=unresolved, changes=dict(moves), frames=len(rows),
+        no_target_object=totals["no_target_object"], unresolved=unresolved, unresolved_by_cause=dict(causes),
+        changes=dict(moves), frames=len(rows),
         derived_releases={k: counts[k] for k in ("queued_order", "displaced_command")}, commands=commands,
         first_gap=dict(ordinal=gap, loop=old["source"][gap]["_gameloop"], event=old["source"][gap]["_eventid"]),
         retained_original_sync=308, target_sync_values=0, complete=False, native_playback_verified=False,
