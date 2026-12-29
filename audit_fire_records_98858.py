@@ -32,18 +32,26 @@ def descriptor(row):
     return json.dumps([row["m_cmdFlags"], row["m_abil"], row["m_otherUnit"], row["m_unitGroup"]], sort_keys=True)
 
 
-def old_unit(unit, links):
-    """Undo the tag layout and the type link. Every other field of the snapshot must be unchanged."""
+def old_unit(unit, links, pilot_pair=None):
+    """Restore the tag and type. Only a measured active vehicle may also have changed upkeep."""
     index, generation = unit["m_tag"] >> 22, unit["m_tag"] & 0x3FFFFF
     check(generation < 1 << 18, "Generation does not fit the original tag")
-    return dict(unit, m_tag=index << 18 | generation, m_snapshotUnitLink=links[unit["m_snapshotUnitLink"]])
+    original = dict(unit, m_tag=index << 18 | generation, m_snapshotUnitLink=links[unit["m_snapshotUnitLink"]])
+    if pilot_pair is not None:
+        driver, side = pilot_pair
+        check(unit["m_snapshotUnitLink"] == 29 and original["m_snapshotUnitLink"] == 67 and
+              1 <= driver <= 10 and side in (11, 12) and
+              (unit["m_snapshotControlPlayerId"], unit["m_snapshotUpkeepPlayerId"]) == (driver, side),
+              "Incorrect Dragon Knight pilot or team")
+        original["m_snapshotUpkeepPlayerId"] = driver
+    return original
 
 
 def unit_of(row):
     return row["m_target"] if row["_eventid"] == 105 else row["m_data"].get("TargetUnit") if row["_eventid"] == 27 else None
 
 
-def links_from_parent(source, parent, detached):
+def links_from_parent(source, parent, detached, pilots=None):
     """Collect the type link pairs of the parent's complete rows and detached targets. They must be one-to-one."""
     forward, backward = {}, {}
     pairs = [(unit_of(source[i]), unit_of(row)) for i, row in parent.items() if unit_of(row) is not None]
@@ -51,7 +59,8 @@ def links_from_parent(source, parent, detached):
         a, b = old["m_snapshotUnitLink"], new["m_snapshotUnitLink"]
         check(forward.setdefault(a, b) == b and backward.setdefault(b, a) == a, "Type links are not one-to-one")
     for i, unit in detached.items():
-        check(old_unit(unit, backward) == source[i]["m_target"], "Detached target does not restore its record")
+        check(old_unit(unit, backward, (pilots or {}).get(i)) == source[i]["m_target"],
+              "Detached target does not restore its record")
     return backward
 
 
@@ -66,7 +75,7 @@ def position_conflicts(source):
     return {i for i, key in keys.items() if len(positions[key]) > 1}
 
 
-def inspect(source, parent, rows, mapping, names, fate, links, witnessed, eligible):
+def inspect(source, parent, rows, mapping, names, fate, links, witnessed, eligible, pilots=None):
     check(len(mapping) == len(fate) == len(source), "Incomplete accounting")
     check(all(type(k) is int and 0 <= k < len(rows) or k is None for k in mapping), "Bad destination")
     check(all(mapping[i] is not None for i in parent), "Missing parent input")
@@ -123,7 +132,7 @@ def inspect(source, parent, rows, mapping, names, fate, links, witnessed, eligib
                       "_userid": row["_userid"], "m_state": state, "m_sequence": row["m_sequence"]}
             rebuilt = [record]
             if data[0] != "None":
-                target = old_unit(data[1], links) if data[0] == "TargetUnit" else data[1]
+                target = old_unit(data[1], links, (pilots or {}).get(first)) if data[0] == "TargetUnit" else data[1]
                 number = OLD_KIND[data[0]]
                 rebuilt.insert(0, {"_event": source[first]["_event"], "_eventid": number, "_gameloop": row["_gameloop"],
                                    "_userid": row["_userid"], "m_sequence": row["m_sequence"], "m_target": target})
@@ -151,7 +160,7 @@ def inspect(source, parent, rows, mapping, names, fate, links, witnessed, eligib
             check(source[issue]["m_sequence"] == row["m_sequence"] and mapping[issue] is not None, "Follower of another command")
             old = dict(row, m_sequence=None)
             if kind == 105:
-                old["m_target"] = old_unit(row["m_target"], links)
+                old["m_target"] = old_unit(row["m_target"], links, (pilots or {}).get(first))
             check(old == e, "Follower does not restore its record")
             counts["follower", kind] += 1
     life = defaultdict(str)

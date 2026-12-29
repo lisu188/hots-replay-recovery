@@ -1,0 +1,161 @@
+{
+  "allocator_verified": false,
+  "archive": {
+    "bytes": 6660258,
+    "sha256": "f57080658958bf0ae7bb79c7495a8ff2c49ae9912fbd7994f614f51c21e7afca"
+  },
+  "build": 98858,
+  "changed_revival_windows": {
+    "recorded_alive_before_current_timer": 23
+  },
+  "changes": {
+    "command_withheld/follower": 1171,
+    "command_withheld/parent": 37,
+    "command_withheld/unit_target": 24,
+    "not_a_command/parent": 187,
+    "selection/merged": 334,
+    "selection/order": 335,
+    "selection/target_omitted": 20,
+    "selection/unit_target": 20,
+    "unit_target/follower": 10,
+    "unit_target/merged": 234,
+    "unit_target/order": 234
+  },
+  "command_life": {
+    "held_at_boundary": 21,
+    "held_at_end": 311,
+    "held_orders": 15222,
+    "orders": 18291,
+    "orders_on_a_held_key": 54,
+    "orders_on_an_earlier_key": 54,
+    "point_updates": 20904,
+    "releases": 14836,
+    "same_descriptor_as_previous": 14364,
+    "unit_updates": 4729
+  },
+  "complete_replay": false,
+  "detached_targets_used": {
+    "29": 514,
+    "487": 7,
+    "496": 62
+  },
+  "direct_and_detached": {
+    "AbathurLocustNormal/click": 15,
+    "AbathurLocustNormal/detached": 9,
+    "AbathurToxicNest/click": 43,
+    "AbathurToxicNest/detached": 64,
+    "VehicleDragon/click": 66,
+    "VehicleDragon/detached": 533,
+    "VehicleDragon/implicit_order": 37,
+    "paired_symbiote_selections": 60,
+    "pilot_selections": 3
+  },
+  "dynamic_tags": "retained_source_slot_and_generation",
+  "evidence": {
+    "fire_shapes": "fda02c9a0ee3a314b5ed8ec86d79ec87305b189deee8989a1e02544873ea9d7f",
+    "role_controls": "bc2a58b339b64840b087ed7466da8d377d39466350954b3ad50e6b4d198fb880"
+  },
+  "exclusions": {
+    "AbathurLocustNormal/other_order": 6,
+    "AbathurLocustNormal/position_conflict": 2,
+    "AbathurToxicNest/other_order": 1,
+    "AbathurToxicNest/outside_prior_live": 6,
+    "VehicleDragon/other_order": 30,
+    "VehicleDragon/outside_prior_live": 8,
+    "VehicleDragon/position_conflict": 50,
+    "VehicleDragon/terrain": 13
+  },
+  "files": {
+    "baseline-90851-offline.zip": {
+      "bytes": 5343614,
+      "sha256": "e2b6c0ab309ba17d45ea1e61ece203ab4743196c343b0e001f288ba2f2dd45f2"
+    },
+    "command-provenance.private.json": {
+      "bytes": 1361735,
+      "sha256": "1853bb97a511754b52bb2beb61e603835a2a1e6ba91393e522d2254ab3d5f7bd"
+    },
+    "game-inputs.bin": {
+      "bytes": 1141985,
+      "sha256": "8be2fde53b0b4a7fc8fb6b9fa8f8600764567c27d76d8073c639ef78e912b3b9"
+    },
+    "role-bindings.private.json": {
+      "bytes": 457653,
+      "sha256": "7cf193496ef88ad87a04f909660d01644a8f77bf576598d088687f1333a7e42e"
+    },
+    "source-fate.json": {
+      "bytes": 215539,
+      "sha256": "99933111befe05540c507bbf85cb302bf685667610f32b0e76a56c1f9083d904"
+    },
+    "source-to-output.json": {
+      "bytes": 601706,
+      "sha256": "bb9763df0c3d1b28bbdb938951179a36eb52dc8a7aa5f80bc6a1ff6067ef3407"
+    }
+  },
+  "first_missing": {
+    "event": 46,
+    "loop": 68,
+    "ordinal": 33
+  },
+  "format": "role-inputs-98858-v1",
+  "historical_match_timeline_verified_in_target": false,
+  "native_playback_verified": false,
+  "old_wire": {
+    "bytes": 1104662,
+    "sha256": "d2688052586afe281dca636ea65dbcfa0f2c16f66a636aa21c0b1bf69b3b68f2"
+  },
+  "output_rows": 79236,
+  "previous_inputs": 90851,
+  "prior_rows_restored": 77262,
+  "root": "38e51a5494abb1b49d61d36343cf9ec3",
+  "selected_short_orders": {
+    "AbathurSymbiote": 34,
+    "VehicleDragon": 244,
+    "after_return": 57
+  },
+  "source": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "source_commands": {
+    "counts": {
+      "covered_command_records": 81863,
+      "issued_commands": 20993,
+      "no_target_object": 258,
+      "represented": 93393,
+      "translated_fire_issues": 14237,
+      "unresolved": 10606
+    },
+    "unresolved_by_cause": {
+      "descriptor": 184,
+      "event_110": 29,
+      "event_28": 80,
+      "event_36": 9,
+      "event_39": 136,
+      "event_46": 998,
+      "event_47": 51,
+      "event_48": 181,
+      "event_55": 313,
+      "event_98": 121,
+      "follower_target": 266,
+      "no_sequence": 6,
+      "original_order": 818,
+      "selection": 1859,
+      "target_omitted": 2232,
+      "unit_target": 3323
+    }
+  },
+  "source_fates": {
+    "command_withheld": 4912,
+    "descriptor": 178,
+    "follower": 36361,
+    "merged": 14157,
+    "no_sequence": 1,
+    "no_target_object": 258,
+    "not_a_command": 1918,
+    "order": 14237,
+    "parent": 28638,
+    "selection": 931,
+    "target_omitted": 828,
+    "unit_target": 1838
+  },
+  "source_inputs": 104257,
+  "source_sync_preserved": 308,
+  "target_sync_values": 0
+}
