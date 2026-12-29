@@ -59,7 +59,7 @@ The converted stream has 77,262 records, because 13,589 pairs become one order e
 | Descriptor without an accepted current form | 178 |
 | No command number | 1 |
 
-The 808 omitted targets are ordinary orders. The old recorder left a point out when it was at most 256 units (1/16 of a cell) from the player's last recorded target: among 241,411 ordinary repeats that did record a point, none is closer. The exact point is unknown, so these orders stay out.
+The 808 omitted targets are ordinary orders. The old recorder left a point out when it was at most 256 units (1/16 of a cell) from the player's last recorded target: among 241,411 ordinary repeats that did record a point, none is closer. Where the player clicked is unknown, but the target is not: the old game kept the one already set. [A later stage](STORED_TARGETS_98858.md) adds these orders.
 
 Later projections resolve more of these inputs. [The current status](STATUS_2026-12-29.md) has the total.
 

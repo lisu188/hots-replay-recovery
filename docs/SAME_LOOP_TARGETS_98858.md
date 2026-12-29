@@ -18,7 +18,7 @@ The last case targets a mercenary knight. The different-key example targets Leor
 
 Start with an ordinary implicit point order at flags 524552. Follow point updates on the same command key through release, then inspect a subsequent ordinary point order from that user. Reset on a selection or control change, departure, unit update, different order or key mismatch. The [distance comparison](COMMAND_TARGET_WRITER_98858.md) uses XY and includes radius 256.
 
-In 1,186,900 comparisons the new point lies outside that radius. Inside it, 25,653 points match exactly and **30,736 differ**. Both outcomes occur in all 83 games. A threshold of 256 could lose the exact point in 54.5% of the in-radius controls. These are measurements of actual current orders under a hypothetical filter. They do not prove which historical targets were suppressed. Keep the 41810 commands lacking a recorded target open. No new input or sync value comes from this study.
+In 1,186,900 comparisons the new point lies outside that radius. Inside it, 25,653 points match exactly and **30,736 differ**. Both outcomes occur in all 83 games. A threshold of 256 could lose the exact point in 54.5% of the in-radius controls. These are measurements of actual current orders under a hypothetical filter. They do not show where a player of build 41810 clicked. The target of those orders is known all the same, because [the old game kept the stored point](STORED_TARGETS_98858.md). No sync value comes from this study.
 
 ```text
 python same_loop_targets_98858.py CURRENT_INDEX observations FRESH_JSON --workers 2

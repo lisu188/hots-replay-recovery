@@ -27,9 +27,11 @@ from offline_checkpoint_98858 import encoded, record
 from opening_birth_wire import target_protocol
 from recorder_rules_98858 import BREACHES, NEW_HOLD, ORDER, POINT, STATE, UNIT, order_target, review, same_target, update_target
 from sparse_extension_98858 import PREVIOUS, STATUS, TRACE, UNIT as STREAM, baseline, compact
+from stored_targets_98858 import stored_targets
 
 # Accepted projections: represented inputs -> archive length and digest.
-PROJECTIONS = {94890: (9314175, "26f5e994f26acd1b1524c868bccf2d049baa1d43b32c395695c7cf2e1ddfa717")}
+PROJECTIONS = {94890: (9314175, "26f5e994f26acd1b1524c868bccf2d049baa1d43b32c395695c7cf2e1ddfa717"),
+               97245: (10654638, "f3b0594d635e3e872b902fd08057cb5bfdb95f8bfc03d794d3b0ce5249e58e84")}
 RULES = "recorder-rules-98858.json"
 RULES_PIN = (1602, "ee1b607f96afc50051f8b233c142bd1b55cd3db733585eed070e6442a9bf8469")
 DERIVED = "derived-releases.private.json"
@@ -78,12 +80,11 @@ def lives(source):
     return found
 
 
-def issue_target(source, c):
-    """The recorded target of a command, or None if the recording omits it."""
+def issue_target(source, c, stored):
+    """The target of a command. A repeated order without one keeps the target that was already set."""
     if c.target is not None:
         return update_target(source[c.target])
-    target = order_target(source[c.template])
-    return target if c.issue == c.template or target[0] == "None" else None
+    return order_target(source[c.issue]) if c.issue == c.template else stored[c.issue]
 
 
 def rewrite(source, rows, mapping, labels):
@@ -94,6 +95,7 @@ def rewrite(source, rows, mapping, labels):
             anchor.setdefault(k, i)
     check(list(anchor) == list(range(len(rows))), "Projection rows are not in recorded order")
     cells, fate, derived = {(i, 0): rows[k] for k, i in anchor.items()}, list(labels), []
+    stored = stored_targets(source)
 
     def silent(*ordinals):
         for i in ordinals:
@@ -110,7 +112,7 @@ def rewrite(source, rows, mapping, labels):
     for life in lives(source):
         opened = target = None
         for c in life.issues:
-            frame, goal = mapping[c.issue], issue_target(source, c)
+            frame, goal = mapping[c.issue], issue_target(source, c, stored)
             if opened is None:
                 if frame is None:
                     continue  # still needs a translation, with everything that refers to it

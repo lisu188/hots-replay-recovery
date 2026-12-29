@@ -67,21 +67,22 @@ def histories(source, trace):
     """List, per player and number, what the recording says about the command and who displaced it."""
     check(not {e["_eventid"] for e in source} & {25, 29, 102}, "Unexpected reset, control group or join")
     left = {e["_userid"]["m_userId"]: i for i, e in enumerate(source) if e["_eventid"] == 101}
-    found, issues = {}, defaultdict(list)
+    found, issues, stored = {}, defaultdict(list), {}
     for issue, last, _, paired, _, number, followers, _ in trace:
         user = source[issue]["_userid"]["m_userId"]
         check(issue < left.get(user, len(source)), "Command after leaving")
         if issues[user]:
             found[issues[user][-1]]["next"] = issue
-        said = recorded(source[last if paired is None else paired])
-        if paired is None and issue != last and said[0] != "None":
-            said = None  # the recording omits the target
+        said = recorded(source[issue if paired is None else paired])
+        if said == (RELEASE, None):
+            said = stored[user]  # a fire record without an update keeps the target
         key = user, number if number is not None else ("unnumbered", issue)
         if key in found:
             check(found[key]["items"][-1][1] != (RELEASE, None), "Number of a released command")
         life = found.setdefault(key, dict(items=[], next=None))
         life["items"].append(((issue,) if paired is None else (paired, issue), said))
         life["items"] += [((n,), recorded(source[n])) for n in followers]
+        stored[user] = [s for _, s in life["items"] if s != (RELEASE, None)][-1]
         life["next"] = None
         issues[user].append(key)
     return found
