@@ -1,0 +1,87 @@
+{
+  "added_catalog_ids": 0,
+  "after_checks": {
+    "content_members": 73,
+    "live_blocks": 75,
+    "native_member_flags": {
+      "256": 1,
+      "336": 74
+    },
+    "raw_table_results": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "armor_interactions_verified": false,
+  "before_checks": {
+    "content_members": 73,
+    "live_blocks": 75,
+    "native_member_flags": {
+      "256": 1,
+      "336": 74
+    },
+    "raw_table_results": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "build": 98858,
+  "candidate_bytes": 2246996,
+  "candidate_sha256": "bff17b362c715c4fc406f125661083190e8d51b3335df27aaf8d30ea9aa1804e",
+  "changed": {
+    "Base.StormData\\GameData\\AbilData.xml": {
+      "after": "52f609eeaf0dab165b81e9fb6b452cf687c927f5a92d1795d7d147d695bb7816",
+      "before": "07c392ec4de38ef6be2800d63d8308c4e486e027c52a158b989e4575d9a79841"
+    },
+    "Base.StormData\\GameData\\BehaviorData.xml": {
+      "after": "5596455f78d6dab1a8e4c2fd29b737ee9a90c59999e9794536477e4cedaa65b1",
+      "before": "2d63846411fdc3bf9c1f56e00c44a42b18d1dc889ff05a75e87e9ca101f15bca"
+    },
+    "Base.StormData\\GameData\\EffectData.xml": {
+      "after": "274635d9692d1a0db8d69293a93ea83833c47080afdad77824e984eb11181a0a",
+      "before": "6532bc3fb4c47a3ccf1411292b62d86d255c13bcc2e8a394875e7744c02982a6"
+    },
+    "Base.StormData\\GameData\\HeroData.xml": {
+      "after": "2bdad1996ed75d219520ec14ecc3bba00d10b6efe79bbd3f8e8f8d6b5728d5e0",
+      "before": "c5376f0caa1708e2febb12c1b104a0d53ac0de7a145724d9337bf2a0b46f9f1b"
+    },
+    "Base.StormData\\GameData\\TalentData.xml": {
+      "after": "63119fc16cd4673e9729221d3469faa9a9f909fbc8bbd0e06910d7e41c1b5501",
+      "before": "d1dfbe2ce16b6c3c05309d92dbdb35277904d36fff60ad1ee25bba30b5232df3"
+    }
+  },
+  "conditional": true,
+  "damage_order_verified": false,
+  "effects": "3dc961a1d5dd7a165258d4dbee5db70555c1b1349354b27b795c2f1a0a226ba6",
+  "format": "ten-two-hero-map-v1",
+  "native_playback_verified": false,
+  "root": "38e51a5494abb1b49d61d36343cf9ec3",
+  "simulation_verified": false,
+  "source_map": "5ef348208cd767b73954e5881e722ecd7e60f6f36a5b6477fce4ed9eeca9584e",
+  "target_sync_values": 0,
+  "tree_slots": {
+    "Anubarak": [
+      11,
+      5,
+      1,
+      "AnubarakMasteryUrticatingSpines",
+      "GenericTalentBurningRage"
+    ],
+    "Barbarian": [
+      9,
+      3,
+      3,
+      "BarbarianBattleRage",
+      "GenericTalentFollowThrough"
+    ]
+  },
+  "unchanged_members": 68
+}

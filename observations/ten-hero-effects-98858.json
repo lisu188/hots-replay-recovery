@@ -1,0 +1,141 @@
+{
+  "anubarak": {
+    "base_cooldown": [
+      14,
+      16
+    ],
+    "base_damage": [
+      91,
+      107
+    ],
+    "energy": 65,
+    "epicenter_multiplier": "1.85",
+    "hive": {
+      "damage": [
+        165,
+        153
+      ],
+      "heal": [
+        80,
+        37
+      ],
+      "period": 3
+    },
+    "per_hit_refund_removed": true,
+    "post_knockup_slow_removed": true,
+    "underking_cooldown": 14
+  },
+  "burning": {
+    "base_damage": 23,
+    "historical_radius_verified": false,
+    "per_level": "0.04",
+    "period": 1,
+    "stock_radius": "2.5"
+  },
+  "choices": [
+    {
+      "current": "GenericTalentFollowThrough",
+      "face": "GenericFollowThroughTalent",
+      "hero": "Barbarian",
+      "level": 7,
+      "source": "GenericTalentFollowThrough"
+    },
+    {
+      "current": "BarbarianHeroicAbilityWrathoftheBerserker",
+      "face": "BarbarianWrathoftheBerserker",
+      "hero": "Barbarian",
+      "level": 10,
+      "source": "BarbarianHeroicAbilityWrathoftheBerserker"
+    },
+    {
+      "current": "BarbarianMysticalSpear",
+      "face": "BarbarianAncientSpearMysticalSpearTalent",
+      "hero": "Barbarian",
+      "level": 13,
+      "source": "BarbarianMasteryMysticalSpearAncientSpear"
+    },
+    {
+      "current": "BarbarianNervesOfSteel",
+      "face": "BarbarianNervesOfSteel",
+      "hero": "Barbarian",
+      "level": 16,
+      "source": "SonyaTalentNervesOfSteel"
+    },
+    {
+      "current": "BarbarianIgnorePain",
+      "face": "BarbarianIgnorePain",
+      "hero": "Barbarian",
+      "level": 20,
+      "source": "SonyaTalentIgnorePain"
+    },
+    {
+      "current": "GenericTalentBurningRage",
+      "face": "GenericBurningRageTalent",
+      "hero": "Anubarak",
+      "level": 13,
+      "source": "GenericTalentBurningRage"
+    },
+    {
+      "current": "AnubarakMasteryEpicenterBurrowCharge",
+      "face": "AnubarakBurrowChargeEpicenterTalent",
+      "hero": "Anubarak",
+      "level": 16,
+      "source": "AnubarakMasteryEpicenterBurrowCharge"
+    },
+    {
+      "current": "AnubarakLocustSwarmHiveMaster",
+      "face": "AnubarakLocustSwarmHiveMasterTalent",
+      "hero": "Anubarak",
+      "level": 20,
+      "source": "AnubarakMasteryHiveMasterCarrionSwarm"
+    }
+  ],
+  "data_matches_only": true,
+  "follow": {
+    "bonus": "0.4",
+    "ordinary_trigger_excludes_spear": true,
+    "seconds": 6,
+    "source_requires": "TalentBucketFollowThroughCarryBehavior",
+    "substitute": "TalentBucketFollowThroughApplyBehavior",
+    "terminal": "BarbarianAncientSpearInitialPersistentFinalSet",
+    "unresolved_link": "BarbarianAncientSpearApplyFollowThroughBehavior"
+  },
+  "format": "ten-two-hero-comparison-v1",
+  "game_data_helper": "947590b406ae9e2b6af956976c444455d081964c79b6d49dff57ad034acdc6d0",
+  "native_playback_verified": false,
+  "original": "aaf264de6c3e31ce4bee1b1a5d658d695036393e4077e539630dd553698e9bbb",
+  "simulation_verified": false,
+  "sonya": {
+    "armor": {
+      "seconds": 4,
+      "values": [
+        60,
+        75
+      ]
+    },
+    "shield": {
+      "maximum_life_percent": [
+        25,
+        30
+      ],
+      "seconds": [
+        3,
+        5
+      ]
+    },
+    "spear": {
+      "amount": 173,
+      "base_cooldown": 13,
+      "fury": 40,
+      "intended_talent_cooldown": 9,
+      "miss_refund": 5
+    },
+    "wrath": {
+      "bonus": "0.4",
+      "disables_verified": false,
+      "seconds": 15
+    }
+  },
+  "texts": "4a1ea412af951ff2d325b4ebb527380f5868ef5e5ea614c440c09905e745ec03",
+  "xml": "e6f5cb365585124eb9c01fbf8bfce68fdd9c4dd89a8c7fd4818c2df937bf593d"
+}
