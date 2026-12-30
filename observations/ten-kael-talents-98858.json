@@ -1,0 +1,213 @@
+{
+  "added_frames": 7,
+  "added_inputs": 7,
+  "allocation_verified": false,
+  "archive": {
+    "bytes": 20083901,
+    "sha256": "b5adb82abee3bbb8a445f227872d486e565ccf6ce3ffebbe288813a825ae55ee"
+  },
+  "branch": "kael-purchases-v1",
+  "build": 98858,
+  "complete": false,
+  "evidence": {
+    "additions": [
+      {
+        "column": 2,
+        "coordinate_and_index_count": 242,
+        "loop": 4692,
+        "ordinal": 25892,
+        "selector": 7,
+        "source_index": 7,
+        "tier": 3,
+        "title": "KaelthasGravityCrush"
+      },
+      {
+        "column": 2,
+        "coordinate_and_index_count": 370,
+        "loop": 7071,
+        "ordinal": 40645,
+        "selector": 10,
+        "source_index": 10,
+        "tier": 4,
+        "title": "KaelthasHeroicAbilityPyroblast"
+      },
+      {
+        "column": 3,
+        "coordinate_and_index_count": 263,
+        "loop": 9640,
+        "ordinal": 55612,
+        "selector": 13,
+        "source_index": 13,
+        "tier": 5,
+        "title": "KaelthasLivingBombFissionBomb"
+      },
+      {
+        "column": 2,
+        "coordinate_and_index_count": 236,
+        "loop": 11539,
+        "ordinal": 65471,
+        "selector": 15,
+        "source_index": 15,
+        "tier": 6,
+        "title": "KaelthasLivingBombSunKingsFury"
+      },
+      {
+        "column": 2,
+        "coordinate_and_index_count": 236,
+        "loop": 11930,
+        "ordinal": 67525,
+        "selector": 15,
+        "source_index": 15,
+        "tier": 6,
+        "title": "KaelthasLivingBombSunKingsFury"
+      },
+      {
+        "column": 3,
+        "coordinate_and_index_count": 87,
+        "loop": 15394,
+        "ordinal": 83965,
+        "selector": 19,
+        "source_index": 19,
+        "tier": 7,
+        "title": "KaelthasMasterOfFlames"
+      },
+      {
+        "column": 4,
+        "coordinate_and_index_count": 91,
+        "loop": 15548,
+        "ordinal": 84674,
+        "selector": 20,
+        "source_index": 20,
+        "tier": 7,
+        "title": "GenericArcanePower"
+      }
+    ],
+    "admitted": 58,
+    "assumed_source_levels": true,
+    "assumed_tiers_enabled": true,
+    "audit": "add7f37fd4d6aefc7f05aa20e133442d1dccc2358923cc70efc38f2ca8a8a0d2",
+    "effect_execution_verified": false,
+    "extension": {
+      "game-inputs.private.bin": {
+        "bytes": 56,
+        "sha256": "50578fa754b26dc6894f5be8b866f90348cfaa8316789258013a5ad79275626a"
+      },
+      "ordinals.private.json": {
+        "bytes": 124,
+        "sha256": "6015e99a61c5646e0cdc0a3732bb13eb649478210c1fec83b21af0160a4d4a3a"
+      },
+      "talent-awards.sparse.private.bin": {
+        "bytes": 732,
+        "sha256": "e5d34dceb83d26af772019fded9d7c01f2de5c6126b6831b52c0729117de050c"
+      }
+    },
+    "files": {
+      "game-inputs.private.bin": {
+        "bytes": 433,
+        "sha256": "7d1b7540d1fb92c347d33baa3e6ee8da500387077abfd9712d693e963f3c677b"
+      },
+      "ordinals.private.json": {
+        "bytes": 979,
+        "sha256": "de169fba4370ee6717a8bcf033a2c9649b13046ac00653fce5f55b3495a50713"
+      },
+      "talent-awards.sparse.private.bin": {
+        "bytes": 6239,
+        "sha256": "cddd2f1d36e4d2c1eff5c629b3ee43822fd752a1328570bfaddf2af35bbbb5a9"
+      }
+    },
+    "map_sha256": "ec016457d56343fbb7c760c6a2e7de21a8a92b48c3b03a7d7b5c672f127f1f01",
+    "native_playback_verified": false,
+    "original": 70,
+    "prior": 51,
+    "prior_receipt": "3a5c2c47eb302d5bdb34592754202f11ffc2e44ae8a7a0d082b0feda901693b4",
+    "same_hero_required_for_coordinates": false,
+    "selector_diagnostics": {
+      "name_or_definition": 2,
+      "prior_gap": 10,
+      "stored": 58
+    },
+    "source": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+    "still_missing": 12,
+    "stock_control_report": "29218564fa9e76f47c5ee78a413be431b5c5570016d82d20c95686e422eb4a07",
+    "trace": "99a8b886742d64f4ed29381d173f7787b168f8853e617c70575a5fb575afda0c"
+  },
+  "fates": {
+    "command_withheld": 206,
+    "follower": 40836,
+    "merged": 15399,
+    "no_sequence": 1,
+    "no_target_object": 258,
+    "not_a_command": 1710,
+    "order": 16364,
+    "parent": 29341,
+    "unit_target": 142
+  },
+  "files": {
+    "additional-ordinals.private.json": {
+      "bytes": 508442,
+      "sha256": "da32901cedb06bae32b83594d2eac6bb3b992ea277e075c14e9be0f7e4a8456e"
+    },
+    "command-provenance.private.json": {
+      "bytes": 1141917,
+      "sha256": "b85347007a8756c2dc00497fd3f986f50cd2c55d64f818756726d64550f51005"
+    },
+    "game-inputs.bin": {
+      "bytes": 1278447,
+      "sha256": "000fd0b80910e4b3c8bad9f0f12530e682b94d04de7d5559f8dc0c15b7da0466"
+    },
+    "previous.private.zip": {
+      "bytes": 18740391,
+      "sha256": "58236b56571cded6eabf7d9c10fb9e01c109a10072b0662aa0c0f87cac10d3fd"
+    },
+    "source-fate.json": {
+      "bytes": 210626,
+      "sha256": "0c39eaae0c9ad241b46930a1cf598b1c910cea475b740de45ed34d7a4c1fefed"
+    },
+    "source-to-output.json": {
+      "bytes": 610302,
+      "sha256": "e9ebd2f5d4785736c557c22a9580d42dca6563ab1dcc6d97a1fe304dd2bcbe4d"
+    }
+  },
+  "first_gap": {
+    "event": 46,
+    "loop": 68,
+    "ordinal": 33
+  },
+  "format": "sparse-projection-v1",
+  "frames": 86541,
+  "lifecycle": {
+    "held_at_boundary": 29,
+    "held_at_end": 353,
+    "held_orders": 17252,
+    "orders": 20913,
+    "orders_on_a_held_key": 83,
+    "orders_on_an_earlier_key": 83,
+    "point_updates": 22001,
+    "releases": 16787,
+    "same_descriptor_as_previous": 16364,
+    "unit_updates": 6156
+  },
+  "native_playback_verified": false,
+  "no_target_object": 258,
+  "represented": 101940,
+  "restored_prior_frames": 86534,
+  "retained_original_sync": 308,
+  "root": "38e51a5494abb1b49d61d36343cf9ec3",
+  "source": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "source_inputs": 104257,
+  "target_sync_values": 0,
+  "unresolved": 2059,
+  "unresolved_by_cause": {
+    "event_110": 12,
+    "event_39": 34,
+    "event_46": 998,
+    "event_47": 51,
+    "event_48": 181,
+    "event_55": 313,
+    "event_98": 121,
+    "follower_target": 2,
+    "no_sequence": 6,
+    "original_order": 19,
+    "unit_target": 322
+  }
+}

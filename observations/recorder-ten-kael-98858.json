@@ -1,0 +1,117 @@
+{
+  "archive": {
+    "bytes": 20881809,
+    "sha256": "76b66342c14ffd8263b62ff8f3355a0019d3bef51c28c548e700f637187f48c3"
+  },
+  "build": 98858,
+  "changes": {
+    "follower -> unchanged_target": 5983,
+    "parent -> continued": 25,
+    "parent -> unchanged_target": 83,
+    "unit_target -> unchanged_target": 1
+  },
+  "commands": {
+    "displaced_then/point": 24,
+    "displaced_then/release": 52,
+    "displaced_then/release_on_the_same_tick": 373,
+    "displaced_then/unit": 3,
+    "fire_record": 0,
+    "held_at_a_boundary": 0,
+    "held_at_the_end": 0,
+    "held_orders": 17169,
+    "most_open": 2,
+    "order_on_a_used_number": 0,
+    "orders": 20830,
+    "ordinary_order_over_an_open_one": 0,
+    "point_update_within_256": 0,
+    "point_updates": 22023,
+    "queued_order_not_released_at_once": 0,
+    "queued_order_released_at_once": 15,
+    "queued_orders": 15,
+    "record_without_a_number": 0,
+    "releases": 17184,
+    "unit_update_to_the_same_unit": 0,
+    "unit_updates": 151
+  },
+  "complete": false,
+  "derived_releases": {
+    "displaced_command": 382,
+    "queued_order": 15
+  },
+  "files": {
+    "derived-releases.private.json": {
+      "bytes": 15744,
+      "sha256": "74339cc3527c5e37e00859e279493ae3f1f05a1c1e0bc08d91b272aeb9c7b570"
+    },
+    "game-inputs.bin": {
+      "bytes": 1123326,
+      "sha256": "eaffb56091810ebceac98b779ce1368bd53345675ae9cc1b3ba1f62aea313b43"
+    },
+    "previous.private.zip": {
+      "bytes": 20083901,
+      "sha256": "b5adb82abee3bbb8a445f227872d486e565ccf6ce3ffebbe288813a825ae55ee"
+    },
+    "source-fate.json": {
+      "bytes": 216749,
+      "sha256": "25fd4f193a6b9f4c9ccc4b632c5ebac598f699ae81c4581fe1532fcff39a4f0c"
+    },
+    "source-to-output.json": {
+      "bytes": 604194,
+      "sha256": "8b98366af6f3db85fa19482c30f23066f9d7742a88f53a86b931dbf634278610"
+    }
+  },
+  "first_gap": {
+    "event": 46,
+    "loop": 68,
+    "ordinal": 33
+  },
+  "format": "recorder-form-v1",
+  "frames": 80872,
+  "native_playback_verified": false,
+  "no_target_object": 258,
+  "projection": {
+    "bytes": 20083901,
+    "commands": {
+      "fire_record": 0,
+      "held_at_a_boundary": 29,
+      "held_at_the_end": 353,
+      "held_orders": 17252,
+      "most_open": 140,
+      "order_on_a_used_number": 83,
+      "orders": 20913,
+      "ordinary_order_over_an_open_one": 251852,
+      "point_update_within_256": 0,
+      "point_updates": 22001,
+      "queued_order_not_released_at_once": 15,
+      "queued_orders": 15,
+      "record_without_a_number": 0,
+      "releases": 16787,
+      "unit_update_to_the_same_unit": 6008,
+      "unit_updates": 6156
+    },
+    "frames": 86541,
+    "represented": 101940,
+    "sha256": "b5adb82abee3bbb8a445f227872d486e565ccf6ce3ffebbe288813a825ae55ee"
+  },
+  "retained_original_sync": 308,
+  "rules_sha256": "ee1b607f96afc50051f8b233c142bd1b55cd3db733585eed070e6442a9bf8469",
+  "source": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "source_inputs": 104257,
+  "target_sync_values": 0,
+  "unresolved": 2058,
+  "unresolved_by_cause": {
+    "event_110": 12,
+    "event_39": 34,
+    "event_46": 998,
+    "event_47": 51,
+    "event_48": 181,
+    "event_55": 313,
+    "event_98": 121,
+    "follower_target": 1,
+    "no_sequence": 6,
+    "original_order": 19,
+    "unit_target": 322
+  },
+  "with_a_record": 95874,
+  "without_a_new_target": 6067
+}
