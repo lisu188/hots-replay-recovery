@@ -1,0 +1,87 @@
+{
+  "archive": {
+    "bytes": 17397094,
+    "sha256": "78c427693243044c174f9716a6886c068afa4adf8f7618ef137ac5d730776459"
+  },
+  "historical_levels_assumed": true,
+  "inverse": {
+    "current_bytes": 1123263,
+    "frames": 80863,
+    "input_bytes_restored": 1123207,
+    "prior_frames": 80855,
+    "unchanged_releases": 397
+  },
+  "native_playback_verified": false,
+  "paired_streams": {
+    "breakdown": {
+      "earlier_tier_unresolved": 6,
+      "missing_talent": 13,
+      "moved_tier": 2,
+      "projected": 49
+    },
+    "earlier_bytes_restored": 1278328,
+    "extension": {
+      "game-inputs.private.bin": {
+        "bytes": 64,
+        "sha256": "d35fee61429d64bda74cc8c2eb9a4ff3fb9259fdc394d488d0f9f137f3e09976"
+      },
+      "ordinals.private.json": {
+        "bytes": 141,
+        "sha256": "470ccf08717b850c82540aac0400ef19fe04b167a68d474783c056154ac3bfd5"
+      },
+      "talent-awards.sparse.private.bin": {
+        "bytes": 851,
+        "sha256": "83b07a5acbda45ed8ce6e07480528f9a6c0d8a4d818a2ad45be70eff973a85ac"
+      }
+    },
+    "files": {
+      "game-inputs.private.bin": {
+        "bytes": 367,
+        "sha256": "6fd70a211c18212bb6721c46ec0c6d7897b83f00813fa2fdb2414ac79e14297c"
+      },
+      "ordinals.private.json": {
+        "bytes": 820,
+        "sha256": "8beea1657e710ad83f9108d7cf3b30e9dafecd3978550040ef14b6d5bdf6e2e0"
+      },
+      "talent-awards.sparse.private.bin": {
+        "bytes": 5300,
+        "sha256": "341ee4f07e6af3b112f2e7d49ec20a915f2bfbb64aabe6b6b2a30d63c922ef29"
+      }
+    },
+    "new_exact_hero_picks_in_seven": [
+      65350
+    ],
+    "pairs": 49,
+    "reference_counts": {
+      "4420b31e760c5f7b84be9a13b3482cff782443b79e7cb1312e68947071b18430": 63,
+      "4dc5914f8f6ee3d8a2d12617aeac7430e01932442c29ce49731bf94eddce4afd": 63,
+      "a5a1ea962634a363637ca4188646f4f749a548221b20b337e68abdea536eba2c": 62,
+      "c33a33c6fc580e78db3f288ade91cf5599a709056ecc1408b6789c8f09f75775": 70,
+      "d8e531923e8e9c91773085c1dcda6ef404a81503a21ce1d41032d591b3ab942e": 63,
+      "e0e0a0294059514fbc56f59a1fc3355c5354c1569e151619bd65f50707dc013a": 63,
+      "efae33cc2b3e66afc3cff542c37613a80b6e6380a9a8ba5f19ca137c5a8e3892": 63
+    },
+    "sparse_frames_checked": 86532
+  },
+  "recorder": {
+    "archive": {
+      "bytes": 18194997,
+      "sha256": "2529d6a059df8af7315c5675728c5f2a8a7ccdf648dd60cf4603e4c1e002a93a"
+    },
+    "commands_compared": 20830,
+    "counts": {
+      "displaced_command": 382,
+      "queued_order": 15,
+      "repeated": 6067,
+      "still_unresolved_target": 1
+    },
+    "frames_checked_by_two_codecs": 80863,
+    "native_playback_verified": false,
+    "records_with_a_changed_fate": 6092,
+    "target_sync_values": 0,
+    "unresolved": 2067
+  },
+  "retained_original_sync": 308,
+  "simulation_verified": false,
+  "target_sync_values": 0
+}

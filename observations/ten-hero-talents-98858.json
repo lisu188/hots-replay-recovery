@@ -1,0 +1,224 @@
+{
+  "added_frames": 8,
+  "added_inputs": 8,
+  "allocation_verified": false,
+  "archive": {
+    "bytes": 17397094,
+    "sha256": "78c427693243044c174f9716a6886c068afa4adf8f7618ef137ac5d730776459"
+  },
+  "branch": "two-hero-talents-v1",
+  "build": 98858,
+  "complete": false,
+  "evidence": {
+    "additions": [
+      {
+        "column": 3,
+        "loop": 4307,
+        "ordinal": 23457,
+        "selector": 9,
+        "source_index": 10,
+        "stock_tier_column_index_samples": 5,
+        "tier": 3,
+        "title": "GenericTalentFollowThrough"
+      },
+      {
+        "column": 2,
+        "loop": 6458,
+        "ordinal": 36521,
+        "selector": 11,
+        "source_index": 13,
+        "stock_tier_column_index_samples": 9,
+        "tier": 4,
+        "title": "BarbarianHeroicAbilityWrathoftheBerserker"
+      },
+      {
+        "column": 1,
+        "loop": 8677,
+        "ordinal": 50051,
+        "selector": 12,
+        "source_index": 16,
+        "stock_tier_column_index_samples": 5,
+        "tier": 5,
+        "title": "BarbarianMysticalSpear"
+      },
+      {
+        "column": 1,
+        "loop": 9446,
+        "ordinal": 55188,
+        "selector": 11,
+        "source_index": 14,
+        "stock_tier_column_index_samples": 279,
+        "tier": 5,
+        "title": "GenericTalentBurningRage"
+      },
+      {
+        "column": 1,
+        "loop": 11478,
+        "ordinal": 65350,
+        "selector": 14,
+        "source_index": 18,
+        "stock_tier_column_index_samples": 211,
+        "tier": 6,
+        "title": "AnubarakMasteryEpicenterBurrowCharge"
+      },
+      {
+        "column": 3,
+        "loop": 11940,
+        "ordinal": 67563,
+        "selector": 17,
+        "source_index": 21,
+        "stock_tier_column_index_samples": 27,
+        "tier": 6,
+        "title": "BarbarianNervesOfSteel"
+      },
+      {
+        "column": 1,
+        "loop": 14776,
+        "ordinal": 81111,
+        "selector": 17,
+        "source_index": 22,
+        "stock_tier_column_index_samples": 139,
+        "tier": 7,
+        "title": "AnubarakLocustSwarmHiveMaster"
+      },
+      {
+        "column": 4,
+        "loop": 15241,
+        "ordinal": 83327,
+        "selector": 21,
+        "source_index": 25,
+        "stock_tier_column_index_samples": 3,
+        "tier": 7,
+        "title": "BarbarianIgnorePain"
+      }
+    ],
+    "admitted": 49,
+    "assumed_source_levels": true,
+    "assumed_tiers_enabled": true,
+    "audit": "2fc030094be418f1c9c30f7f8dda1d4c682e5e7da893e7423a6f599cc458adfe",
+    "effect_comparison": "3dc961a1d5dd7a165258d4dbee5db70555c1b1349354b27b795c2f1a0a226ba6",
+    "effect_execution_verified": false,
+    "extension": {
+      "game-inputs.private.bin": {
+        "bytes": 64,
+        "sha256": "d35fee61429d64bda74cc8c2eb9a4ff3fb9259fdc394d488d0f9f137f3e09976"
+      },
+      "ordinals.private.json": {
+        "bytes": 141,
+        "sha256": "470ccf08717b850c82540aac0400ef19fe04b167a68d474783c056154ac3bfd5"
+      },
+      "talent-awards.sparse.private.bin": {
+        "bytes": 851,
+        "sha256": "83b07a5acbda45ed8ce6e07480528f9a6c0d8a4d818a2ad45be70eff973a85ac"
+      }
+    },
+    "files": {
+      "game-inputs.private.bin": {
+        "bytes": 367,
+        "sha256": "6fd70a211c18212bb6721c46ec0c6d7897b83f00813fa2fdb2414ac79e14297c"
+      },
+      "ordinals.private.json": {
+        "bytes": 820,
+        "sha256": "8beea1657e710ad83f9108d7cf3b30e9dafecd3978550040ef14b6d5bdf6e2e0"
+      },
+      "talent-awards.sparse.private.bin": {
+        "bytes": 5300,
+        "sha256": "341ee4f07e6af3b112f2e7d49ec20a915f2bfbb64aabe6b6b2a30d63c922ef29"
+      }
+    },
+    "map_sha256": "bff17b362c715c4fc406f125661083190e8d51b3335df27aaf8d30ea9aa1804e",
+    "native_playback_verified": false,
+    "original": 70,
+    "prior": 41,
+    "resolved_tree_sha256": "0aa6c6e0e3d731544e6ce4429cf506d6960ecd3800f4a789445e530440475349",
+    "same_hero_required_for_coordinates": false,
+    "selector_diagnostics": {
+      "different_tier": 1,
+      "name_or_definition": 4,
+      "prior_gap": 16,
+      "stored": 49
+    },
+    "source": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+    "still_missing": 21,
+    "stock_control_report": "29218564fa9e76f47c5ee78a413be431b5c5570016d82d20c95686e422eb4a07"
+  },
+  "fates": {
+    "command_withheld": 206,
+    "follower": 40836,
+    "merged": 15399,
+    "no_sequence": 1,
+    "no_target_object": 258,
+    "not_a_command": 1719,
+    "order": 16364,
+    "parent": 29332,
+    "unit_target": 142
+  },
+  "files": {
+    "additional-ordinals.private.json": {
+      "bytes": 508421,
+      "sha256": "2c84608a989e0d7e2c7e510e4db689db37578d1e75f15071d178ca0680064a01"
+    },
+    "command-provenance.private.json": {
+      "bytes": 1142097,
+      "sha256": "8bf7765a8261981b53132427faa6ac111fbc4ee41c671609ceecc956193bf1d2"
+    },
+    "game-inputs.bin": {
+      "bytes": 1278384,
+      "sha256": "9bcf7867d2a5498cdba9442f48aa3c047e6feefbe6cdc1ec17625228e6854d66"
+    },
+    "previous.private.zip": {
+      "bytes": 16053411,
+      "sha256": "1e6e8cd46c10ebbb2c0502d28dc5f8e9c7a2c14015cc4d417ce2ecf6f46edecd"
+    },
+    "source-fate.json": {
+      "bytes": 210635,
+      "sha256": "d387fbcdbccd2e965b8a4a3ab5862c4777e1b41d009fbac5283276872c2263f9"
+    },
+    "source-to-output.json": {
+      "bytes": 610293,
+      "sha256": "d7b45276a64dd421c58e6d742a477ace2b435de2bdddeebe40705ce267f35612"
+    }
+  },
+  "first_gap": {
+    "event": 46,
+    "loop": 68,
+    "ordinal": 33
+  },
+  "format": "sparse-projection-v1",
+  "frames": 86532,
+  "lifecycle": {
+    "held_at_boundary": 29,
+    "held_at_end": 353,
+    "held_orders": 17252,
+    "orders": 20913,
+    "orders_on_a_held_key": 83,
+    "orders_on_an_earlier_key": 83,
+    "point_updates": 22001,
+    "releases": 16787,
+    "same_descriptor_as_previous": 16364,
+    "unit_updates": 6156
+  },
+  "native_playback_verified": false,
+  "no_target_object": 258,
+  "represented": 101931,
+  "restored_prior_frames": 86524,
+  "retained_original_sync": 308,
+  "root": "38e51a5494abb1b49d61d36343cf9ec3",
+  "source": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "source_inputs": 104257,
+  "target_sync_values": 0,
+  "unresolved": 2068,
+  "unresolved_by_cause": {
+    "event_110": 21,
+    "event_39": 34,
+    "event_46": 998,
+    "event_47": 51,
+    "event_48": 181,
+    "event_55": 313,
+    "event_98": 121,
+    "follower_target": 2,
+    "no_sequence": 6,
+    "original_order": 19,
+    "unit_target": 322
+  }
+}
