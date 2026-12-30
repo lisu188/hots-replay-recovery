@@ -1,0 +1,138 @@
+{
+  "after_checks": {
+    "content_members": 73,
+    "live_blocks": 75,
+    "native_member_flags": {
+      "256": 1,
+      "336": 74
+    },
+    "raw_table_results": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "after_member_sha256": "6532bc3fb4c47a3ccf1411292b62d86d255c13bcc2e8a394875e7744c02982a6",
+  "applied_on_death_verified": false,
+  "before_checks": {
+    "content_members": 73,
+    "live_blocks": 75,
+    "native_member_flags": {
+      "256": 1,
+      "336": 74
+    },
+    "raw_table_results": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "before_member_sha256": "0e02f64abed5bec1d2d2e08762aa0e1d7b26fab1c175a0cb43963d68d5de14bb",
+  "candidate_bytes": 2242323,
+  "candidate_sha256": "5ef348208cd767b73954e5881e722ecd7e60f6f36a5b6477fce4ed9eeca9584e",
+  "client_execution_verified": false,
+  "complete": false,
+  "condition": "TEN only. Both first activations must end on death through the caster final effect.",
+  "format": "ten-bomb-map-v1",
+  "layer": {
+    "activation": "KaelthasVerdantSpheresCastSet",
+    "active": "KaelthasVerdantSpheresActive",
+    "caster_effect": "KaelthasVerdantSpheresDeactivateLivingBombModifyPlayer",
+    "final": "KaelthasVerdantSpheresDeactivateSet",
+    "old_fields": [
+      {
+        "field": "Abil,KaelthasLivingBomb,Cost[0].Vital[Energy]",
+        "index": 0,
+        "value": "50"
+      },
+      {
+        "field": "Abil,KaelthasLivingBomb,Cost[0].Cooldown.TimeUse",
+        "index": 1,
+        "value": "10"
+      }
+    ],
+    "prep": "KaelthasLivingBombPrepSet",
+    "selector": "Caster"
+  },
+  "member": "Base.StormData\\GameData\\EffectData.xml",
+  "new_effect_ids": 0,
+  "new_fields": [
+    {
+      "index": 0,
+      "value": "0"
+    },
+    {
+      "index": 1,
+      "value": "0.000"
+    }
+  ],
+  "parent_sha256": "3e76baaf8905017fc36a782a80fde8db620552d585ab0e2a0596cb9dd6ad489e",
+  "root": "38e51a5494abb1b49d61d36343cf9ec3",
+  "source_scope": {
+    "activation_orders": 2,
+    "historical_frames": 1542,
+    "projected_frames": 889,
+    "recorder": "c02f2201bb2519c0d8ca1eec686671d120bb6c4e73f0053642c2c17a238eb77b",
+    "represented_bomb_orders": 885,
+    "source": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+    "spells": [
+      {
+        "activated_order": 799,
+        "attempts": 461,
+        "born": 74,
+        "first_bomb_order": 1389,
+        "first_death": 852,
+        "first_revival": 1092,
+        "omitted_targets": {
+          "RangedMinion": 2,
+          "WizardMinion": 1
+        },
+        "opportunities_under_cooldown_only": {
+          "adapted_0": 461,
+          "stock_160": 55
+        },
+        "player": 4,
+        "represented_bombs": 458,
+        "source_orders": {
+          "full": 123,
+          "repeated": 338
+        }
+      },
+      {
+        "activated_order": 846,
+        "attempts": 436,
+        "born": 58,
+        "first_bomb_order": 1345,
+        "first_death": 865,
+        "first_revival": 1105,
+        "omitted_targets": {
+          "FootmanMinion": 2,
+          "NovaHoloCloneCloaked": 2,
+          "RangedMinion": 5
+        },
+        "opportunities_under_cooldown_only": {
+          "adapted_0": 436,
+          "stock_160": 48
+        },
+        "player": 7,
+        "represented_bombs": 427,
+        "source_orders": {
+          "full": 133,
+          "repeated": 303
+        }
+      }
+    ],
+    "target_sync_values": 0,
+    "tracker_frames": 30,
+    "verified_successful_casts": null
+  },
+  "stock_catalog_sha256": "39cf6954288e32edd73dfed13f82e45ab5f944a54f9f3fa9adaf2aacc7ffc13b",
+  "target_build": 98858,
+  "unchanged_content_members": 72
+}

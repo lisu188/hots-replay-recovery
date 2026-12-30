@@ -18,14 +18,14 @@ These are all Kael'thas players in our 24 recordings of build 41810 and 6 of bui
 ## What this means for the conversion
 
 * The single trait order of each player is what started the bug. It has to stay, and it confirms that the old number 577 is Verdant Spheres.
-* The 897 Living Bomb orders convert like all others. A cooldown of ten seconds would let only 103 of them through. Units that died in 2016 would survive, and the match would take another course.
-* The stock map can therefore not reproduce this match, even with correct synchronization values. The adapted map would have to restore the bug for these two players. It does not do so yet.
+* TEN has 897 Living Bomb attempts. The [101,866-input projection in recorder form](TEN_BOMB_MAP_98858.md) contains 885 of them. The 12 outstanding orders refer to first-wave soldiers and cloaked decoys. A model with only the stock ten-second cooldown, starting ready and succeeding at the earliest opportunity, allows 103 starts. The actual damage, victims and times of death depend on the simulation.
+* Stock costs cannot explain the historical pattern. The [separate TEN map variant](TEN_BOMB_MAP_98858.md) models the two cost fields conditionally.
 
 ## What the map would have to change
 
 In the catalogs of build 98858 the trait sets the mana cost of Living Bomb to 0 for its player. A cast while the trait is active also sets the cooldown to 0. When the trait ends, `KaelthasVerdantSpheresDeactivateLivingBombModifyPlayer` sets both back to 50 mana and ten seconds. For players 4 and 7 both values would have to stay at 0 from their first death on, at ticks 852 and 865. Neither of them cast Living Bomb before that.
 
-Nothing of this is built or tested. It is also unknown whether the bug kept the trait's effects on Flamestrike and Gravity Lapse.
+The map variant changes these two indexed values in the existing end effect. It remains unknown whether the client takes that path on both deaths and whether the historical behavior also affected Flamestrike or Gravity Lapse.
 
 ## Reproduction
 
