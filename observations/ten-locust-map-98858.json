@@ -1,0 +1,75 @@
+{
+  "after_checks": {
+    "content_members": 73,
+    "live_blocks": 75,
+    "native_member_flags": {
+      "256": 1,
+      "336": 74
+    },
+    "raw_table_results": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "before_checks": {
+    "content_members": 73,
+    "live_blocks": 75,
+    "native_member_flags": {
+      "256": 1,
+      "336": 74
+    },
+    "raw_table_results": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "brood_cooldown": 45,
+  "build": 98858,
+  "candidate_bytes": 2251375,
+  "candidate_sha256": "7550db3c8c88bf27a997228b561f3fdabe082c4889318f3d90186497793f25d0",
+  "catalog_evidence": "6e224eb7c3554c2f02455aceb7e990aa7f8d79355314e334c95c18a8fba85ce9",
+  "changed": {
+    "Base.StormData\\GameData\\AbilData.xml": {
+      "after": "f450f25179c3792f51ed26ebb93d2e9d2f9d82c05fcf97747d98bc8d67138eef",
+      "before": "52f609eeaf0dab165b81e9fb6b452cf687c927f5a92d1795d7d147d695bb7816"
+    },
+    "Base.StormData\\GameData\\BehaviorData.xml": {
+      "after": "78269ee7bc323b76a7206e8f7b083c31406be32b30976335a14687aca8484070",
+      "before": "5596455f78d6dab1a8e4c2fd29b737ee9a90c59999e9794536477e4cedaa65b1"
+    },
+    "Base.StormData\\GameData\\EffectData.xml": {
+      "after": "1ab5f37330043848e5f8b002c8333db1c8791892a2939800605d5347548f9ade",
+      "before": "274635d9692d1a0db8d69293a93ea83833c47080afdad77824e984eb11181a0a"
+    },
+    "Base.StormData\\GameData\\HeroData.xml": {
+      "after": "b01f273cf9ea7b80423e61766e14a234d983e3b1ae46569db4299864a17f190a",
+      "before": "2bdad1996ed75d219520ec14ecc3bba00d10b6efe79bbd3f8e8f8d6b5728d5e0"
+    },
+    "Base.StormData\\GameData\\UnitData.xml": {
+      "after": "aa23d8afb80ec7d99faa2d2724145fd7522c6bfd848fe9f8ff9ed7647cbae5a1",
+      "before": "d9324f0ab75d2341be3c9e0aeb2c04396d65da1235e25274eae2bc07782c8e07"
+    }
+  },
+  "changed_talent_positions": 3,
+  "conditional": true,
+  "format": "ten-locust-map-v1",
+  "health_and_damage_restored": false,
+  "native_playback_verified": false,
+  "new_catalog_ids": 0,
+  "normal_and_bombard_timer_seconds": 25,
+  "outcome_verified": false,
+  "root": "38e51a5494abb1b49d61d36343cf9ec3",
+  "simulation_verified": false,
+  "source_map": "bff17b362c715c4fc406f125661083190e8d51b3335df27aaf8d30ea9aa1804e",
+  "source_trace": "21bdfaffafa4397aa4d779172cfa71a7bcd1c8ed66099c7938db50cdbb013bcc",
+  "target_sync_values": 0,
+  "unchanged_members": 68
+}

@@ -1,0 +1,69 @@
+{
+  "casts": {
+    "automatic_cooldown": 15,
+    "brood_cooldown": [
+      75,
+      45
+    ],
+    "brood_count": 3,
+    "brood_delay": "0.25",
+    "nest_cooldown": 45,
+    "nest_period": "0.5",
+    "only_one_nest_verified": false,
+    "random_offset_count": 6
+  },
+  "cells": [
+    {
+      "column": 4,
+      "current": "AbathurCombatStyleSurvivalInstincts",
+      "index": 3,
+      "previous": "AbathurCombatStyleLocustBrood",
+      "tier": 1
+    },
+    {
+      "column": 3,
+      "current": "AbathurCombatStyleLocustBrood",
+      "index": 18,
+      "previous": "AbathurVolatileMutation",
+      "tier": 6
+    },
+    {
+      "column": 4,
+      "current": "AbathurVolatileMutation",
+      "index": 19,
+      "previous": "AbathurCombatStyleSurvivalInstincts",
+      "tier": 6
+    }
+  ],
+  "format": "ten-locust-data-v1",
+  "healing": {
+    "base_damage_retained": 36,
+    "fatal_response_heal": [
+      "0.2",
+      "0"
+    ],
+    "historical_damage_verified": false,
+    "weapon_leech": [
+      "0.2",
+      "0"
+    ]
+  },
+  "native_playback_verified": false,
+  "original": "aaf264de6c3e31ce4bee1b1a5d658d695036393e4077e539630dd553698e9bbb",
+  "simulation_verified": false,
+  "strings": "4a1ea412af951ff2d325b4ebb527380f5868ef5e5ea614c440c09905e745ec03",
+  "timed_life": {
+    "base_health_retained": 225,
+    "base_rate_override": "0",
+    "bombard_decay_factor": "0.6",
+    "bombard_rate_override": "0",
+    "decay_duration": 17,
+    "duration": [
+      "-1",
+      "25"
+    ],
+    "inherited_expiry": "TimedLifeFate",
+    "original_health_verified": false
+  },
+  "xml": "e6f5cb365585124eb9c01fbf8bfce68fdd9c4dd89a8c7fd4818c2df937bf593d"
+}

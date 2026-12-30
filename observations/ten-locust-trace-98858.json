@@ -1,0 +1,78 @@
+{
+  "core_loss": 19521,
+  "evolution_handoffs": 6,
+  "format": "ten-locust-trace-v1",
+  "game_frames_checked": 22,
+  "lifetimes": {
+    "AbathurLocustBombardStrain": {
+      "earlier_external": 33,
+      "owner_at_400": 42,
+      "still_in_window": 5
+    },
+    "AbathurLocustNormal": {
+      "converted_to_monstrosity": 1,
+      "earlier_external": 26,
+      "owner_at_400": 7
+    }
+  },
+  "native_playback_verified": false,
+  "recorder": "2529d6a059df8af7315c5675728c5f2a8a7ccdf648dd60cf4603e4c1e002a93a",
+  "recorder_frames_checked": 14,
+  "schedules": {
+    "attribution_proven": false,
+    "brood_orders": [
+      11965,
+      12873,
+      13600,
+      14325,
+      15574,
+      16361,
+      17185,
+      18103,
+      19363
+    ],
+    "delays": [
+      5,
+      5,
+      5,
+      11,
+      24,
+      10,
+      5,
+      5,
+      5
+    ],
+    "first_nest_delay": 17,
+    "nest_counts": [
+      4,
+      4,
+      4,
+      1
+    ],
+    "nest_orders": [
+      15887,
+      16772,
+      17567,
+      19372
+    ],
+    "order_intervals_under_75s": 6,
+    "replacement_delay": 1,
+    "subsequent_interval": 240,
+    "triple_birth_loops": [
+      11970,
+      12878,
+      13605,
+      14336,
+      15598,
+      16371,
+      17190,
+      18108,
+      19368
+    ]
+  },
+  "simulation_verified": false,
+  "source": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "target_sync_values": 0,
+  "tracker_end": 19680,
+  "tracker_frames_checked": 255
+}
