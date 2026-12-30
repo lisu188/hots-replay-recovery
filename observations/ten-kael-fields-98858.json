@@ -1,0 +1,53 @@
+{
+  "Hero": [
+    "Kaelthas"
+  ],
+  "Unit": [
+    "HeroKaelthas"
+  ],
+  "Abil": [
+    "KaelthasGravityLapse"
+  ],
+  "Talent": [
+    "KaelthasGravityCrush",
+    "KaelthasLivingBombSunKingsFury",
+    "GenericArcanePower",
+    "KaelthasMasterOfFlames",
+    "KaelthasLivingBombFissionBomb"
+  ],
+  "Behavior": [
+    "TENGravityCrush",
+    "KaelthasLivingBombTarget",
+    "KaelthasLivingBombChainBombTarget"
+  ],
+  "Validator": [
+    "TENHasGravityCrush",
+    "TENOwnGravityCrush",
+    "KaelthasHasLivingBombSunKingsFury",
+    "KaelthasTargetHasLivingBombOrChainBomb",
+    "KaelthasTargetHasLivingBomb",
+    "KaelthasTargetHasLivingBombChainBomb"
+  ],
+  "Effect": [
+    "TENApplyGravityCrush",
+    "KaelthasGravityLapseImpactTalentSet",
+    "KaelthasGravityLapseNetherWindRestoreMana",
+    "KaelthasFlamestrikeVerdantSpheresImpactSet",
+    "KaelthasWeaponPostImpactSet",
+    "KaelthasFlamestrikeDamage",
+    "TENEmpoweredFlamestrikeDamage",
+    "KaelthasLivingBombImpactDamage",
+    "KaelthasLivingBombDoTDamage",
+    "KaelthasLivingBombExplosionDamage",
+    "KaelthasPyroblastDamage",
+    "KaelthasPyroblastSplashDamage",
+    "KaelthasWeaponDamage",
+    "TENSunKingsFuryDamage",
+    "KaelthasPhoenixMissileDamage",
+    "KaelthasPhoenixWeaponDamage",
+    "KaelthasPhoenixWeaponSplashDamage",
+    "KaelthasWeaponImpactSet",
+    "KaelthasLivingBombImpactSet",
+    "KaelthasLivingBombTicSet"
+  ]
+}

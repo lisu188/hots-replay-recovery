@@ -24,10 +24,12 @@ HERO_MAP = (2246996, "bff17b362c715c4fc406f125661083190e8d51b3335df27aaf8d30ea9a
 HERO_HANDLE = INITIAL[:8] + bytes.fromhex(HERO_MAP[1])
 LOCUST_MAP = (2251375, "7550db3c8c88bf27a997228b561f3fdabe082c4889318f3d90186497793f25d0")
 LOCUST_HANDLE = INITIAL[:8] + bytes.fromhex(LOCUST_MAP[1])
+LATER = {"kael": (2257915, "ec016457d56343fbb7c760c6a2e7de21a8a92b48c3b03a7d7b5c672f127f1f01")}
+LATER_HANDLES = {key: INITIAL[:8]+bytes.fromhex(pair[1]) for key, pair in LATER.items()}
 
 
 def replace_handle(handles, handle=HANDLE):
-    check(handle in (HANDLE, HERO_HANDLE, LOCUST_HANDLE), "Unknown target map")
+    check(handle in (HANDLE, HERO_HANDLE, LOCUST_HANDLE, *LATER_HANDLES.values()), "Unknown target map")
     check(len(handles) == 5 and handles[-1] == INITIAL and handles.count(INITIAL) == 1 and
           all(h[:8] == INITIAL[:8] and len(h) == 40 for h in handles) and handle not in handles,
           "Unexpected source dependencies")
@@ -78,13 +80,16 @@ def setup_replacement(p, previous, handles, map_word, handle=HANDLE):
     return data, len(words)
 
 
-def bind(parent, package, original, output, hero_map=False, locust_map=False):
-    check(not (hero_map and locust_map), "Choose one variant")
+def bind(parent, package, original, output, hero_map=False, locust_map=False, variant=None):
+    check(sum((bool(hero_map), bool(locust_map), variant is not None)) <= 1 and
+          (variant is None or variant in LATER), "Choose one known variant")
     check(not output.exists() and not output.is_symlink(), "Use a fresh destination")
     pinned(parent, 2240899, WELLS)
     target, handle = (HERO_MAP, HERO_HANDLE) if hero_map else (MAP, HANDLE)
     if locust_map:
         target, handle = LOCUST_MAP, LOCUST_HANDLE
+    if variant is not None:
+        target, handle = LATER[variant], LATER_HANDLES[variant]
     pinned(package, *target)
     files, deps = map_info(parent)
     check((files, deps) == map_info(package) and digest(files["DocumentHeader"]) ==
@@ -105,6 +110,8 @@ def bind(parent, package, original, output, hero_map=False, locust_map=False):
     kind = "ten-two-hero-resources-v1" if hero_map else "ten-bomb-resources-v1"
     if locust_map:
         kind = "ten-locust-resources-v1"
+    if variant is not None:
+        kind = "ten-"+variant+"-resources-v1"
     return dict(format=kind, source_map=WELLS, map_sha256=target[1], build=98858,
                 map_file_word=hex(map_word), handles=len(handles), changed_handle_index=4,
                 wire_samples=samples, unresolved_mod_bits=32, mod_checksum=None,
@@ -119,4 +126,5 @@ if __name__ == "__main__":
     variants = cli.add_mutually_exclusive_group()
     variants.add_argument("--hero-map", action="store_true", help="Bind the subsequent Sonya and Anubarak map")
     variants.add_argument("--locust-map", action="store_true", help="Bind the subsequent Abathur locust map")
+    variants.add_argument("--variant", choices=LATER, help="Bind an audited later TEN map")
     print(json.dumps(bind(**vars(cli.parse_args())), indent=2, sort_keys=True))

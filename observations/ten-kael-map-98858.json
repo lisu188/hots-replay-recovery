@@ -1,0 +1,92 @@
+{
+  "after_checks": {
+    "content_members": 73,
+    "live_blocks": 75,
+    "native_member_flags": {
+      "256": 1,
+      "336": 74
+    },
+    "raw_table_results": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "before_checks": {
+    "content_members": 73,
+    "live_blocks": 75,
+    "native_member_flags": {
+      "256": 1,
+      "336": 74
+    },
+    "raw_table_results": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "bonus_damage_type_verified": false,
+  "build": 98858,
+  "candidate_bytes": 2257915,
+  "candidate_sha256": "ec016457d56343fbb7c760c6a2e7de21a8a92b48c3b03a7d7b5c672f127f1f01",
+  "catalog_evidence": "70ea4515c73bdf550b14d75de0831b57ab5750fe13397337703a85f6a6be7b89",
+  "changed": {
+    "Base.StormData\\GameData\\AbilData.xml": {
+      "after": "7fa79d4574921ba386b880eb90abc66e83aaa57c73f7b9f95e175a35b051a652",
+      "before": "f450f25179c3792f51ed26ebb93d2e9d2f9d82c05fcf97747d98bc8d67138eef"
+    },
+    "Base.StormData\\GameData\\BehaviorData.xml": {
+      "after": "46ad5f7ba33732817032ff7e015499c595d444e3d2d1a5c57135c4513d29755e",
+      "before": "78269ee7bc323b76a7206e8f7b083c31406be32b30976335a14687aca8484070"
+    },
+    "Base.StormData\\GameData\\EffectData.xml": {
+      "after": "329f50f7a9dc90078c9e25e09e29e3619f0233ab48e2495cf0d04d46370754a9",
+      "before": "1ab5f37330043848e5f8b002c8333db1c8791892a2939800605d5347548f9ade"
+    },
+    "Base.StormData\\GameData\\HeroData.xml": {
+      "after": "1eb6b24cf5dc4caf8c384422015e608961bb9f59d278839b846a786961eb9837",
+      "before": "b01f273cf9ea7b80423e61766e14a234d983e3b1ae46569db4299864a17f190a"
+    },
+    "Base.StormData\\GameData\\TalentData.xml": {
+      "after": "46ff5789fa3e974915558f292c0bc5147b62aa16adce27e77b24cce43c56004b",
+      "before": "63119fc16cd4673e9729221d3469faa9a9f909fbc8bbd0e06910d7e41c1b5501"
+    },
+    "Base.StormData\\GameData\\UnitData.xml": {
+      "after": "0f7a09d7d228892486cc0a4c7a3181b5d247a8b62b48e18e2553016d610b35ac",
+      "before": "aa23d8afb80ec7d99faa2d2724145fd7522c6bfd848fe9f8ff9ed7647cbae5a1"
+    },
+    "Base.StormData\\GameData\\ValidatorData.xml": {
+      "after": "7df624df4081c6300f01fd763a1842745d1e63a0d3ae4c9bc2e499dac49b9758",
+      "before": "b6e2fa272930b9610e981435b5f4d9d653743a9800ed12784b79e20889f61e73"
+    }
+  },
+  "changed_talent_positions": 3,
+  "conditional": true,
+  "format": "ten-kael-map-v1",
+  "gravity_effects": 9,
+  "native_playback_verified": false,
+  "new_ability_or_unit_ids": 0,
+  "new_catalog_ids": [
+    "KaelthasGravityCrush",
+    "TENGravityCrush",
+    "TENHasGravityCrush",
+    "TENOwnGravityCrush",
+    "TENApplyGravityCrush",
+    "TENEmpoweredFlamestrikeDamage",
+    "TENSunKingsFuryDamage"
+  ],
+  "outcome_verified": false,
+  "proc_order_verified": false,
+  "root": "38e51a5494abb1b49d61d36343cf9ec3",
+  "simulation_verified": false,
+  "source_map": "7550db3c8c88bf27a997228b561f3fdabe082c4889318f3d90186497793f25d0",
+  "source_trace": "99a8b886742d64f4ed29381d173f7787b168f8853e617c70575a5fb575afda0c",
+  "target_sync_values": 0,
+  "unchanged_members": 66
+}

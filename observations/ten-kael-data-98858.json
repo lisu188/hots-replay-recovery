@@ -1,0 +1,112 @@
+{
+  "active": {
+    "ability_percent": 15,
+    "active": true,
+    "cooldown": 60,
+    "mana": 400,
+    "seconds": 10,
+    "unit": "TalentArcanePower"
+  },
+  "bomb": {
+    "current_bomb": 126,
+    "current_radius": "3.3",
+    "explosion": [
+      215,
+      114
+    ],
+    "fission_radius_percent": 20,
+    "fission_routes": 6,
+    "initial": 1,
+    "master_of_flames_chance": [
+      0,
+      1
+    ],
+    "modern_spread_bonus_percent": 35,
+    "periodic": 2,
+    "restored_bomb": 228
+  },
+  "changes": {
+    "base_range_restored": false,
+    "cooldown": [
+      12,
+      13
+    ],
+    "cost": [
+      90,
+      85
+    ],
+    "empowered_q": [
+      "345",
+      "320.4"
+    ],
+    "health": [
+      1595,
+      1465
+    ],
+    "normal_q": [
+      345,
+      213
+    ],
+    "phoenix": [
+      84,
+      78
+    ],
+    "pyroblast": [
+      810,
+      405
+    ],
+    "refund": [
+      80,
+      85
+    ],
+    "regeneration": [
+      "3.3164",
+      "3.0507"
+    ],
+    "splash": [
+      42,
+      39
+    ]
+  },
+  "earlier": {
+    "ability_power_percent": 15,
+    "bomb_over_time": 228,
+    "crush_percent": 25,
+    "crush_seconds": 4,
+    "explosion": 114,
+    "fury_damage": 190,
+    "mana_restored": 400,
+    "spell_power_duration": 10,
+    "wind_refund": 85
+  },
+  "format": "ten-kael-data-v1",
+  "hero": "39cf6954288e32edd73dfed13f82e45ab5f944a54f9f3fa9adaf2aacc7ffc13b",
+  "native_playback_verified": false,
+  "original": "aaf264de6c3e31ce4bee1b1a5d658d695036393e4077e539630dd553698e9bbb",
+  "positions": [
+    {
+      "column": 2,
+      "historical": "KaelthasGravityCrush",
+      "index": 7,
+      "retail": "KaelthasLivingBombSunKingsFury",
+      "tier": 3
+    },
+    {
+      "column": 2,
+      "historical": "KaelthasLivingBombSunKingsFury",
+      "index": 15,
+      "retail": "KaelthasLivingBombIgnite",
+      "tier": 6
+    },
+    {
+      "column": 4,
+      "historical": "GenericArcanePower",
+      "index": 20,
+      "retail": "KaelthasMasteryFlamethrower",
+      "tier": 7
+    }
+  ],
+  "simulation_verified": false,
+  "texts": "4a1ea412af951ff2d325b4ebb527380f5868ef5e5ea614c440c09905e745ec03",
+  "xml": "e6f5cb365585124eb9c01fbf8bfce68fdd9c4dd89a8c7fd4818c2df937bf593d"
+}
