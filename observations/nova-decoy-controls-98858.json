@@ -1,0 +1,124 @@
+{
+  "abilities": "420ca51f8618ad81b6f98c3a440be86b5e6218a702f289ce4661b900030c7462",
+  "allocation_verified": false,
+  "catalog": {
+    "ability": "NovaHoloDecoy",
+    "actual_cloak_verified": false,
+    "base_seconds": 5,
+    "conditional_removal": [
+      "NovaHoloCloneRemovePersistentCloak",
+      "NovaPermanentCloak",
+      "SourceIsNotCloaked"
+    ],
+    "created": "NovaHoloClone",
+    "shared_with": "NovaGhostProtocol"
+  },
+  "controls": [
+    {
+      "births": {
+        "NovaHoloClone": 40
+      },
+      "build": 98858,
+      "game": "5cb7c5f6182c3b8ace5c7a46c109b3d7db8b03c93070c3d215156b410e72cf37",
+      "linked": {
+        "105": 2,
+        "27": 12
+      },
+      "linked_81": {
+        "105": 1,
+        "27": 7
+      },
+      "linked_81_types": {
+        "NovaHoloClone/743": 8
+      },
+      "live": {
+        "NovaHoloClone/743": 28
+      },
+      "orders": 39,
+      "outside_life": {},
+      "same_tick_point": 28,
+      "sha256": "95e82736b508c35a9eaa9c379b02b2274d94182ddfb3211b2310023c14436cf5",
+      "targeted_81_generations": 4,
+      "tracker": "80ffdb2c273bc57dcea3a70ad4698e36a041ebfdecd9b131892b968ed24e2008",
+      "verified_game": 68,
+      "verified_tracker": 93
+    },
+    {
+      "births": {
+        "NovaHoloClone": 37
+      },
+      "build": 98858,
+      "game": "70f8bf562fea745707cd2eae4c77863e1a2fd904219b2f7b32b88d51dfaf1e87",
+      "linked": {
+        "105": 4,
+        "27": 28
+      },
+      "linked_81": {
+        "105": 2,
+        "27": 14
+      },
+      "linked_81_types": {
+        "NovaHoloClone/743": 16
+      },
+      "live": {
+        "NovaHoloClone/743": 50
+      },
+      "orders": 39,
+      "outside_life": {
+        "27": 1
+      },
+      "same_tick_point": 23,
+      "sha256": "badd21389865c44a6cad07cca13d4c7d91885079bd9568949b46aaf60b302b2c",
+      "targeted_81_generations": 7,
+      "tracker": "fa4b8994249cfa37ceb66288806854cc7a793666689067c924b2b1f097f09c79",
+      "verified_game": 91,
+      "verified_tracker": 88
+    }
+  ],
+  "map": {
+    "map_sha256": "5ef348208cd767b73954e5881e722ecd7e60f6f36a5b6477fce4ed9eeca9584e",
+    "modifies_cloak": true,
+    "modifies_spawn_type": false
+  },
+  "new_link": 743,
+  "nova_sha256": "721086138a01ff65659616556ea617c85f968d8bd28ec888fa6397bde0ce113a",
+  "old_links": [
+    89,
+    207
+  ],
+  "root": "38e51a5494abb1b49d61d36343cf9ec3",
+  "simulated": false,
+  "source": {
+    "births": {
+      "NovaHoloClone": 2,
+      "NovaHoloCloneCloaked": 13
+    },
+    "build": 41810,
+    "game": "ea69dd77edd02f3ed2c42a2def1faab6dc4d0eb46da291c44f76bfb49a65eed6",
+    "linked": {
+      "105": 26,
+      "27": 6
+    },
+    "linked_81": {
+      "105": 26,
+      "27": 6
+    },
+    "linked_81_types": {
+      "NovaHoloClone/89": 1,
+      "NovaHoloCloneCloaked/207": 31
+    },
+    "live": {
+      "NovaHoloClone/89": 1,
+      "NovaHoloCloneCloaked/207": 31
+    },
+    "orders": 15,
+    "outside_life": {},
+    "same_tick_point": 13,
+    "sha256": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+    "targeted_81_generations": 3,
+    "tracker": "1a9a556f9f1fde466d17c4a3a3fbb31cbec8d8086bef97efeb796f1f5175245f",
+    "verified_game": 48,
+    "verified_tracker": 45
+  },
+  "validators_sha256": "6b489a399b643e3f3a5f622edacd6838a09f5e6e53bc8db8e4709404f3ae2b14"
+}

@@ -1,0 +1,110 @@
+{
+  "added_frames": 45,
+  "added_inputs": 56,
+  "allocation_verified": false,
+  "archive": {
+    "bytes": 14710694,
+    "sha256": "d80a684c5f2dfa09397d3864714a17566cdc9c5962680d832a0e92408f858820"
+  },
+  "branch": "nova-decoys-v1",
+  "build": 98858,
+  "complete": false,
+  "evidence": {
+    "added": {
+      "full orders": 5,
+      "later points": 2,
+      "later units": 15,
+      "releases": 12,
+      "repeated orders": 11
+    },
+    "controls": "aa0860181c6f023e36d64f7a43684c8cb0faa03ec7d4c26903fa0f402aba252c",
+    "left_open": {
+      "click: soldier of the first wave": 34,
+      "later unit: soldier of the first wave": 2,
+      "order: order without a number": 1,
+      "order: soldier of the first wave": 79,
+      "order: stored target is a unit": 1
+    }
+  },
+  "fates": {
+    "command_withheld": 206,
+    "follower": 40836,
+    "merged": 15399,
+    "no_sequence": 1,
+    "no_target_object": 258,
+    "not_a_command": 1727,
+    "order": 16363,
+    "parent": 29324,
+    "target_omitted": 1,
+    "unit_target": 142
+  },
+  "files": {
+    "additional-ordinals.private.json": {
+      "bytes": 510209,
+      "sha256": "4564bc4467cd03a13415f8fcabb2257f60b4a4224b547bf2cbb0de43ed07384c"
+    },
+    "command-provenance.private.json": {
+      "bytes": 1142293,
+      "sha256": "47f6a2413d2deefb29bde3a10c42341fc305e3dca5f73c2e27c59cb5d7c005bf"
+    },
+    "game-inputs.bin": {
+      "bytes": 1278298,
+      "sha256": "4a33526be3d90deb2a17b0e49da55b40eb33bfc28995b82a76dae21afd3794f2"
+    },
+    "previous.private.zip": {
+      "bytes": 13367537,
+      "sha256": "8550682ea0b84301edef3ff27a1ec3370067c4e5eb81f662cd713ba9281216e3"
+    },
+    "source-fate.json": {
+      "bytes": 210643,
+      "sha256": "92cf8065fafeb3622342d4ef2563ddcd8cad5d1c5832ea397acbf7ad355243c4"
+    },
+    "source-to-output.json": {
+      "bytes": 610284,
+      "sha256": "4495bc40d055e9f90a8a355f53771c34024273f22e9b82b052c3c60f203c44f9"
+    }
+  },
+  "first_gap": {
+    "event": 46,
+    "loop": 68,
+    "ordinal": 33
+  },
+  "format": "sparse-projection-v1",
+  "frames": 86523,
+  "lifecycle": {
+    "held_at_boundary": 29,
+    "held_at_end": 352,
+    "held_orders": 17251,
+    "orders": 20912,
+    "orders_on_a_held_key": 83,
+    "orders_on_an_earlier_key": 83,
+    "point_updates": 22001,
+    "releases": 16787,
+    "same_descriptor_as_previous": 16363,
+    "unit_updates": 6156
+  },
+  "native_playback_verified": false,
+  "no_target_object": 258,
+  "represented": 101922,
+  "restored_prior_frames": 86478,
+  "retained_original_sync": 308,
+  "root": "38e51a5494abb1b49d61d36343cf9ec3",
+  "source": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "source_inputs": 104257,
+  "target_sync_values": 0,
+  "unresolved": 2077,
+  "unresolved_by_cause": {
+    "event_110": 29,
+    "event_39": 34,
+    "event_46": 998,
+    "event_47": 51,
+    "event_48": 181,
+    "event_55": 313,
+    "event_98": 121,
+    "follower_target": 2,
+    "no_sequence": 6,
+    "original_order": 19,
+    "target_omitted": 1,
+    "unit_target": 322
+  }
+}

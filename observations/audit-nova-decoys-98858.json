@@ -1,0 +1,99 @@
+{
+  "allocation_verified": false,
+  "archive": {
+    "bytes": 14710694,
+    "sha256": "d80a684c5f2dfa09397d3864714a17566cdc9c5962680d832a0e92408f858820"
+  },
+  "bomb_checks": [
+    {
+      "activated_order": 799,
+      "attempts": 461,
+      "born": 74,
+      "first_bomb_order": 1389,
+      "first_death": 852,
+      "first_revival": 1092,
+      "omitted_birth_ticks": {
+        "695": 1,
+        "696": 2
+      },
+      "omitted_targets": {
+        "RangedMinion": 2,
+        "WizardMinion": 1
+      },
+      "opportunities_under_cooldown_only": {
+        "adapted_0": 461,
+        "stock_160": 55
+      },
+      "player": 4,
+      "represented_bombs": 458
+    },
+    {
+      "activated_order": 846,
+      "attempts": 436,
+      "born": 58,
+      "first_bomb_order": 1345,
+      "first_death": 865,
+      "first_revival": 1105,
+      "omitted_birth_ticks": {
+        "691": 2,
+        "693": 5
+      },
+      "omitted_targets": {
+        "FootmanMinion": 2,
+        "RangedMinion": 5
+      },
+      "opportunities_under_cooldown_only": {
+        "adapted_0": 436,
+        "stock_160": 48
+      },
+      "player": 7,
+      "represented_bombs": 429
+    }
+  ],
+  "cloak_verified": false,
+  "controls": "aa0860181c6f023e36d64f7a43684c8cb0faa03ec7d4c26903fa0f402aba252c",
+  "native_playback_verified": false,
+  "patch_fates": {
+    "follower": 14,
+    "merged": 11,
+    "order": 11,
+    "parent": 5,
+    "unchanged_target": 15
+  },
+  "physical_records_checked": 86523,
+  "recorder": {
+    "archive": {
+      "bytes": 15508552,
+      "sha256": "992906a4f388523746f4f68d24b966280dbb021f6a9344f4f3e33974696a2c97"
+    },
+    "commands_compared": 20829,
+    "counts": {
+      "displaced_command": 381,
+      "queued_order": 15,
+      "repeated": 6067,
+      "still_unresolved_target": 1
+    },
+    "frames_checked_by_two_codecs": 80853,
+    "native_playback_verified": false,
+    "records_with_a_changed_fate": 6092,
+    "target_sync_values": 0,
+    "unresolved": 2076
+  },
+  "restored_prior_bytes": 1277300,
+  "retained_original_sync": 308,
+  "target_sync_values": 0,
+  "translated": {
+    "changed_inputs": 56,
+    "compressed_pairs": 11,
+    "new_rows": 45,
+    "orders_by_actor": {
+      "10": 14,
+      "7": 2
+    },
+    "orders_by_skill": {
+      "261": 2,
+      "387": 2,
+      "None": 12
+    }
+  }
+}
