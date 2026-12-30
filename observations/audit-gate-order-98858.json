@@ -1,0 +1,40 @@
+{
+  "archive": {
+    "bytes": 16053411,
+    "sha256": "1e6e8cd46c10ebbb2c0502d28dc5f8e9c7a2c14015cc4d417ce2ecf6f46edecd"
+  },
+  "compared_sparse": 86524,
+  "hidden_tag_preserved": true,
+  "inverse": {
+    "displacement_ordinal": 3658,
+    "input_rows_restored": 80853,
+    "new_recorder_bytes": 1123207,
+    "order_loop": 798,
+    "recorder_bytes_restored": 1123170,
+    "release_loop": 799,
+    "source_ordinal": 3653
+  },
+  "native_playback_verified": false,
+  "observed_gate_hit": false,
+  "recorder": {
+    "archive": {
+      "bytes": 16851383,
+      "sha256": "c8d31806cdbb49fa2dadd8314adbe3ad23149555ced79be5f363dd7ccc7d4225"
+    },
+    "commands_compared": 20830,
+    "counts": {
+      "displaced_command": 382,
+      "queued_order": 15,
+      "repeated": 6067,
+      "still_unresolved_target": 1
+    },
+    "frames_checked_by_two_codecs": 80855,
+    "native_playback_verified": false,
+    "records_with_a_changed_fate": 6092,
+    "target_sync_values": 0,
+    "unresolved": 2075
+  },
+  "restored_bytes": 1278298,
+  "retained_original_sync": 308,
+  "target_sync_values": 0
+}

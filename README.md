@@ -6,7 +6,7 @@ Recover and experimentally transcode the preserved TEN_GREYMANE replay from prot
 
 ## Current status
 
-The conversion targets **Heroes of the Storm 2.57.1.98858**. Of 104,257 recorded inputs, [102,125 are settled](docs/RECORDER_FORM_98858.md) in the form that a current recorder writes. None of the 308 target synchronization values is established and no 98858 replay file exists yet. Read the [status of 2026-12-29](docs/STATUS_2026-12-29.md) for what is done, what blocks playback and what comes next. The sections below describe the earlier protocol checkpoints.
+The conversion targets **Heroes of the Storm 2.57.1.98858**. Of 104,257 recorded inputs, [102,182 are settled](docs/GATE_ORDER_98858.md) in the form that a current recorder writes. None of the 308 target synchronization values is established and no 98858 replay file exists yet. Since the [status of 2026-12-29](docs/STATUS_2026-12-29.md), a [separate map](docs/TEN_BOMB_MAP_98858.md) models the two Living Bomb cost changes. [Decoy targets](docs/NOVA_DECOYS_98858.md) and a repeated command on an unseen gate account for 57 additional inputs. The sections below describe the earlier protocol checkpoints.
 
 ## Protocol checkpoint workflow
 
