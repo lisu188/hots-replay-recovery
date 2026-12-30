@@ -1,0 +1,165 @@
+{
+  "added_frames": 2,
+  "added_inputs": 2,
+  "allocation_verified": false,
+  "archive": {
+    "bytes": 18740391,
+    "sha256": "58236b56571cded6eabf7d9c10fb9e01c109a10072b0662aa0c0f87cac10d3fd"
+  },
+  "branch": "locust-purchases-v1",
+  "build": 98858,
+  "complete": false,
+  "evidence": {
+    "additions": [
+      {
+        "column": 3,
+        "coordinate_and_index_count": 0,
+        "coordinate_count": 254,
+        "loop": 11946,
+        "ordinal": 67599,
+        "selector": 18,
+        "source_index": 20,
+        "tier": 6,
+        "title": "AbathurCombatStyleLocustBrood"
+      },
+      {
+        "column": 4,
+        "coordinate_and_index_count": 3,
+        "coordinate_count": 99,
+        "loop": 15709,
+        "ordinal": 85330,
+        "selector": 23,
+        "source_index": 25,
+        "tier": 7,
+        "title": "AbathurMasteryLocustMaster"
+      }
+    ],
+    "admitted": 51,
+    "assumed_source_levels": true,
+    "assumed_tiers_enabled": true,
+    "audit": "a031992e30e96ab2b5931197dc359a268b0fa10c7b51d49c84c724d6894ceb92",
+    "effect_execution_verified": false,
+    "extension": {
+      "game-inputs.private.bin": {
+        "bytes": 16,
+        "sha256": "c229581369f0c46fb92cc3e1e14c610f61f266cc6cf8a1705726d5f851741277"
+      },
+      "ordinals.private.json": {
+        "bytes": 37,
+        "sha256": "7be4eb357bf0ec00ed8302772dde9fa377b88193b23325e50c2395281f69738b"
+      },
+      "talent-awards.sparse.private.bin": {
+        "bytes": 214,
+        "sha256": "c438c3071d3ed8da1e9c74dd27c7279e2adad96cf9aac266313a33418e0a3682"
+      }
+    },
+    "files": {
+      "game-inputs.private.bin": {
+        "bytes": 382,
+        "sha256": "3d3f5f5ec71c6567e54d3aa658013013b1ac3312423cdc0fe5504bcaeda60dbc"
+      },
+      "ordinals.private.json": {
+        "bytes": 856,
+        "sha256": "dfd2780ac67c36ac9f0727ef6b0e08de753028e1592ed38f2e45df93245eba60"
+      },
+      "talent-awards.sparse.private.bin": {
+        "bytes": 5512,
+        "sha256": "77d265c7cca0c728757183512266d6fb0e63ba4ef76a810c38b9ece7f0a82a63"
+      }
+    },
+    "map_sha256": "7550db3c8c88bf27a997228b561f3fdabe082c4889318f3d90186497793f25d0",
+    "native_playback_verified": false,
+    "original": 70,
+    "prior": 49,
+    "prior_receipt": "41615bc37a728a76535c66825cdd52ccfa4055835653542d245ffeaf09b3677e",
+    "same_hero_required_for_coordinates": false,
+    "selector_diagnostics": {
+      "different_tier": 1,
+      "name_or_definition": 3,
+      "prior_gap": 15,
+      "stored": 51
+    },
+    "source": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+    "still_missing": 19,
+    "stock_control_report": "29218564fa9e76f47c5ee78a413be431b5c5570016d82d20c95686e422eb4a07"
+  },
+  "fates": {
+    "command_withheld": 206,
+    "follower": 40836,
+    "merged": 15399,
+    "no_sequence": 1,
+    "no_target_object": 258,
+    "not_a_command": 1717,
+    "order": 16364,
+    "parent": 29334,
+    "unit_target": 142
+  },
+  "files": {
+    "additional-ordinals.private.json": {
+      "bytes": 508235,
+      "sha256": "8efed1e9c12b2376a1cbd065bcb7c45f21d8fab11fec1c71fba1054da808ef84"
+    },
+    "command-provenance.private.json": {
+      "bytes": 1142057,
+      "sha256": "f9206e70575369d466690b2fc2aebb51e704249b39333380e6021a14a529975b"
+    },
+    "game-inputs.bin": {
+      "bytes": 1278398,
+      "sha256": "446c2040b4e225e41a54d951df576da82c6474cee4e9448cb0c1af25336dbc22"
+    },
+    "previous.private.zip": {
+      "bytes": 17397094,
+      "sha256": "78c427693243044c174f9716a6886c068afa4adf8f7618ef137ac5d730776459"
+    },
+    "source-fate.json": {
+      "bytes": 210633,
+      "sha256": "1f9d358bebb475137b135122b281bf4760107c7878378a80b36fd5aee25c5039"
+    },
+    "source-to-output.json": {
+      "bytes": 610295,
+      "sha256": "10b8a62f8ffd8cb734825f66a816e4a905c6e9b5050e67738b49973ad3aae7f7"
+    }
+  },
+  "first_gap": {
+    "event": 46,
+    "loop": 68,
+    "ordinal": 33
+  },
+  "format": "sparse-projection-v1",
+  "frames": 86534,
+  "lifecycle": {
+    "held_at_boundary": 29,
+    "held_at_end": 353,
+    "held_orders": 17252,
+    "orders": 20913,
+    "orders_on_a_held_key": 83,
+    "orders_on_an_earlier_key": 83,
+    "point_updates": 22001,
+    "releases": 16787,
+    "same_descriptor_as_previous": 16364,
+    "unit_updates": 6156
+  },
+  "native_playback_verified": false,
+  "no_target_object": 258,
+  "represented": 101933,
+  "restored_prior_frames": 86532,
+  "retained_original_sync": 308,
+  "root": "38e51a5494abb1b49d61d36343cf9ec3",
+  "source": "e8f167cbb163f178c3f01c0eaf6eba393d9f010c2eec533e3ca82c35e7f4c824",
+  "source_inputs": 104257,
+  "target_sync_values": 0,
+  "unresolved": 2066,
+  "unresolved_by_cause": {
+    "event_110": 19,
+    "event_39": 34,
+    "event_46": 998,
+    "event_47": 51,
+    "event_48": 181,
+    "event_55": 313,
+    "event_98": 121,
+    "follower_target": 2,
+    "no_sequence": 6,
+    "original_order": 19,
+    "unit_target": 322
+  }
+}

@@ -6,7 +6,7 @@ Recover and experimentally transcode the preserved TEN_GREYMANE replay from prot
 
 ## Current status
 
-The conversion targets **Heroes of the Storm 2.57.1.98858**. Of 104,257 recorded inputs, [102,190 are accounted for](docs/TEN_HERO_TALENTS_98858.md) in the form that a current recorder writes. None of the 308 target synchronization values is established and no 98858 replay file exists yet. Since the [status of 2026-12-29](docs/STATUS_2026-12-29.md), [decoy targets](docs/NOVA_DECOYS_98858.md) and a [repeated gate command](docs/GATE_ORDER_98858.md) account for 57 additional inputs. A [separate map](docs/TEN_HERO_MAP_98858.md) retains the [Living Bomb cost changes](docs/TEN_BOMB_MAP_98858.md) and supports eight more selections for Sonya and Anub'arak, bringing the conditional total to 49 of 70. The sections below describe the earlier protocol checkpoints.
+The conversion targets **Heroes of the Storm 2.57.1.98858**. Of 104,257 recorded inputs, [102,192 are accounted for](docs/TEN_LOCUST_TALENTS_98858.md) in the form that a current recorder writes. None of the 308 target synchronization values is established and no 98858 replay file exists yet. Since the [status of 2026-12-29](docs/STATUS_2026-12-29.md), [decoy targets](docs/NOVA_DECOYS_98858.md) and a [repeated gate command](docs/GATE_ORDER_98858.md) account for 57 additional inputs. A [separate map](docs/TEN_HERO_MAP_98858.md) retains the [Living Bomb cost changes](docs/TEN_BOMB_MAP_98858.md) and supports eight more selections for Sonya and Anub'arak, followed by [two Abathur choices](docs/TEN_LOCUST_MAP_98858.md) on its derivative. The conditional total is 51 of 70. The sections below describe the earlier protocol checkpoints.
 
 ## Protocol checkpoint workflow
 
