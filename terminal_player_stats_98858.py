@@ -21,6 +21,7 @@ from verify_signed_tracker import frames
 DEATH_REPORT="fb4049163ccc8a6c6a13585b10bfeab8d6b95f645954a8a4fa02e04667858881"
 TALENTS_REPORT="7bce309203e9be50661a9a42d32c683756efdd5914c0893ecb9780eecfd0758e"
 EXTENDED_TALENTS_REPORT="29bc3c2b0e59aafe79191a8b5ba2458a8e595bb4629c2b8ad46aa95f7e193ac1"
+LOCUST_TALENTS_REPORT="36a5279ddabbdc9098ce58695d54f5fe2f91de02019d3bd6d2bf28adabcce31c"
 
 
 def score_slots(original):
@@ -38,7 +39,8 @@ def generate(original,death_report,death_stream,talent_directory,output):
     d=json.loads(pinned(death_report,11089,DEATH_REPORT))
     raw_talents=(talent_directory/"receipt.json").read_bytes()
     receipt_key=digest(raw_talents)
-    check((len(raw_talents),receipt_key) in ((1852,TALENTS_REPORT),(1959,EXTENDED_TALENTS_REPORT)),
+    check((len(raw_talents),receipt_key) in ((1852,TALENTS_REPORT),(1959,EXTENDED_TALENTS_REPORT),
+                                            (2600,LOCUST_TALENTS_REPORT)),
           "Unknown terminal talent receipt")
     t=json.loads(raw_talents)
     check((d["source"],d["target_root"],t["original"],t["root"])==(SOURCE,ROOT,SOURCE,ROOT),"Different match or build")
